@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "design": {
+    "source_plan_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "arms": [
+      {
+        "id": "1e3pd",
+        "encoders": 1,
+        "pd": 3
+      },
+      {
+        "id": "2e2pd",
+        "encoders": 2,
+        "pd": 2
+      }
+    ],
+    "orders": [
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ],
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ],
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ]
+    ],
+    "assignment": "deterministic_alternating_order",
+    "primary_window_s": 360,
+    "planned_rate_rps": 24.95,
+    "reference_slo_ms": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50
+    }
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "arm": "1e3pd",
+      "audit_report": "seed-101/1e3pd/audit.json",
+      "runner_status": "seed-101/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 101,
+      "arm": "2e2pd",
+      "audit_report": "seed-101/2e2pd/audit.json",
+      "runner_status": "seed-101/2e2pd/runner-status.json"
+    },
+    {
+      "seed": 102,
+      "arm": "1e3pd",
+      "audit_report": "seed-102/1e3pd/audit.json",
+      "runner_status": "seed-102/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 102,
+      "arm": "2e2pd",
+      "audit_report": "seed-102/2e2pd/audit.json",
+      "runner_status": "seed-102/2e2pd/runner-status.json"
+    },
+    {
+      "seed": 103,
+      "arm": "1e3pd",
+      "audit_report": "seed-103/1e3pd/audit.json",
+      "runner_status": "seed-103/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 103,
+      "arm": "2e2pd",
+      "audit_report": "seed-103/2e2pd/audit.json",
+      "runner_status": "seed-103/2e2pd/runner-status.json"
+    },
+    {
+      "seed": 104,
+      "arm": "1e3pd",
+      "audit_report": "seed-104/1e3pd/audit.json",
+      "runner_status": "seed-104/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 104,
+      "arm": "2e2pd",
+      "audit_report": "seed-104/2e2pd/audit.json",
+      "runner_status": "seed-104/2e2pd/runner-status.json"
+    },
+    {
+      "seed": 105,
+      "arm": "1e3pd",
+      "audit_report": "seed-105/1e3pd/audit.json",
+      "runner_status": "seed-105/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 105,
+      "arm": "2e2pd",
+      "audit_report": "seed-105/2e2pd/audit.json",
+      "runner_status": "seed-105/2e2pd/runner-status.json"
+    },
+    {
+      "seed": 106,
+      "arm": "1e3pd",
+      "audit_report": "seed-106/1e3pd/audit.json",
+      "runner_status": "seed-106/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 106,
+      "arm": "2e2pd",
+      "audit_report": "seed-106/2e2pd/audit.json",
+      "runner_status": "seed-106/2e2pd/runner-status.json"
+    }
+  ],
+  "pair_reports": [
+    {
+      "seed": 101,
+      "report": "seed-101/pair.json"
+    },
+    {
+      "seed": 102,
+      "report": "seed-102/pair.json"
+    },
+    {
+      "seed": 103,
+      "report": "seed-103/pair.json"
+    },
+    {
+      "seed": 104,
+      "report": "seed-104/pair.json"
+    },
+    {
+      "seed": 105,
+      "report": "seed-105/pair.json"
+    },
+    {
+      "seed": 106,
+      "report": "seed-106/pair.json"
+    }
+  ]
+}

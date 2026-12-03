@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "validator_version": "1.0.4",
+  "seed": 103,
+  "audit_verdict": "INCONCLUSIVE",
+  "checks": [
+    {
+      "id": "jsonl_schema",
+      "verdict": "PASS"
+    },
+    {
+      "id": "frozen_input_hashes",
+      "verdict": "PASS"
+    },
+    {
+      "id": "event_digest",
+      "verdict": "PASS"
+    },
+    {
+      "id": "time_and_count_schema",
+      "verdict": "PASS"
+    },
+    {
+      "id": "frozen_request_schedule",
+      "verdict": "PASS"
+    },
+    {
+      "id": "entity_schedule_binding",
+      "verdict": "PASS"
+    },
+    {
+      "id": "event_identity_schema",
+      "verdict": "PASS"
+    },
+    {
+      "id": "terminal_coverage",
+      "verdict": "PASS"
+    },
+    {
+      "id": "lifecycle_consistency",
+      "verdict": "PASS"
+    },
+    {
+      "id": "executed_input_binding",
+      "verdict": "PASS"
+    },
+    {
+      "id": "timestamp_consistency",
+      "verdict": "PASS"
+    },
+    {
+      "id": "authorization_dispatch_boundary",
+      "verdict": "PASS"
+    },
+    {
+      "id": "latency_recomputation",
+      "verdict": "PASS",
+      "observed": {
+        "successful_requests_with_unknown_usage": 3
+      }
+    },
+    {
+      "id": "nonempty_primary_cohort",
+      "verdict": "PASS"
+    },
+    {
+      "id": "independent_summary_reconciliation",
+      "verdict": "PASS"
+    },
+    {
+      "id": "full_primary_wave",
+      "verdict": "PASS"
+    },
+    {
+      "id": "pool_manifest_binding",
+      "verdict": "PASS"
+    },
+    {
+      "id": "fixed_output_budget",
+      "verdict": "INCONCLUSIVE"
+    }
+  ],
+  "primary_window_s": 360,
+  "planned_rate_rps": 24.95,
+  "source_sha256": {
+    "events.jsonl": "0000000000000000000000000000000000000000000000000000000000000408",
+    "runner-status.json": "93f5b045eb33225caa66c56f1b0b752959507f08f23417f251fd6efb5a7d94c4"
+  },
+  "independently_recomputed": {
+    "terminal_request_count": 10100,
+    "status_counts": {
+      "success": 10000,
+      "failed": 100
+    },
+    "primary_arrival_count": 400,
+    "primary_arrival_status_counts": {
+      "success": 360,
+      "failed": 40
+    },
+    "measurement_window_fully_observed": true,
+    "completion_window_count": 8280,
+    "completion_window_throughput_rps": 23.0,
+    "primary_arrival_completed_per_window_second": 1.0,
+    "primary_arrival_slo_violations": 40,
+    "primary_arrival_slo_violation_fraction": 0.1
+  },
+  "reference_slo_observation": {
+    "limits_ms": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50
+    },
+    "actual_dispatch_joint_violations": 40,
+    "planned_arrival_joint_violations": 45,
+    "primary_requests": 400
+  },
+  "timing_ms": {
+    "completed_actual_dispatch_ttft": {
+      "count": 10000,
+      "p50": 100,
+      "p90": 200,
+      "p99": 300,
+      "minimum": 50,
+      "maximum": 500
+    },
+    "completed_planned_arrival_ttft": {
+      "count": 10000,
+      "p50": 100,
+      "p90": 200,
+      "p99": 300,
+      "minimum": 50,
+      "maximum": 500
+    },
+    "completed_tpot": {
+      "count": 10000,
+      "p50": 100,
+      "p90": 200,
+      "p99": 300,
+      "minimum": 50,
+      "maximum": 500
+    }
+  }
+}

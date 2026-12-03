@@ -1,0 +1,62 @@
+{
+  "kind": "author_runtime_recheck_correction",
+  "independent_review": false,
+  "corrects": [
+    "p0-independent-review.json: probe_accounting and unconditional readiness wording",
+    "audit_p0_capture_integrity.py: fixed expected one extra request",
+    "README-p0-integrity.md: unconditional expected extra readiness request"
+  ],
+  "error": "The reviewer incorrectly inferred that a potential readiness branch executed by default, without checking the effective CLI default and each actual runtime Namespace. The function signature default is not the effective CLI value.",
+  "actual_container_source": {
+    "native_benchmark": {
+      "sha256": "ad1f21c13d5094cc115c005f312489032b7e001c872930de7f734fcf05806bf0"
+    },
+    "native_dataset": {
+      "sha256": "6f2239d9d27fe439f255bef3bc8df1f484608fdd31b316fd21c32dd2d3f769f7"
+    }
+  },
+  "actual_source_checks": {
+    "enabled_readiness_branch_uses_first_preencoded_payload": true,
+    "readiness_branch_requires_positive_timeout": true,
+    "readiness_CLI_default": 0,
+    "readiness_else_logs_skipping": true,
+    "new_main_ID_prefix_per_benchmark": true,
+    "native_dataset_uses_Pillow_default_JPEG": true
+  },
+  "actual_training_branch": {
+    "ready_check_timeout_sec": 0,
+    "num_warmups": 0,
+    "probe_request_rate": 0.0,
+    "Skipping_endpoint_ready_check_logged_for_every_wave": true,
+    "expected_extra_native_requests_per_wave": 0
+  },
+  "corrected_accounting": {
+    "serial_main_prompts_per_anchor": 24,
+    "serial_generated_JPEGs_per_anchor": 24,
+    "serial_native_successes_per_anchor": 24,
+    "serial_completed_physical_forwards_per_anchor": 24,
+    "all_training_waves": 14,
+    "waves_with_integrity_findings": 0,
+    "all_wave_native_forward_and_JPEG_counts_equal_planned_main_prompts": true
+  },
+  "v2_branch_policy": "Only observed all-zero auxiliary parameters plus an explicit skip message imply zero extras. Nonzero, missing, or inconsistent branches remain unknown/INCONCLUSIVE; v2 never assumes exactly one readiness request.",
+  "conditional_probe_note": "If readiness is explicitly enabled, source passes input_requests[0].multi_modal_data to it; this potential payload reuse did not occur as an extra HTTP request in the actual audited training run.",
+  "preserved_artifacts": {
+    "audit_p0_capture_integrity.py_sha256": "af71a62e500a3814cdefb4f20214caa516833c4a00b58e6fdd7139bc696a0b59",
+    "p0-independent-review.json_sha256": "e166eeaadd3efb853ae6caff3d8e3fa4c3e058a5bf1f3103e44694416dca80f0",
+    "README-p0-integrity.md_sha256": "b50ae3132535d5192216fded6879727faa08f0bc4a60cafc275f7e9c5f964646"
+  },
+  "new_artifacts": {
+    "audit_p0_capture_integrity_v2.py_sha256": "6e87e26c134d605f654c60aded53dbea66190a2b593d76dae1c62fab0e7b6f4e",
+    "training-integrity-v2.json_sha256": "ec8dccda973a2f3ab7379764eb60f36ced4fe56fbef16d66513439d84dcf5c37"
+  },
+  "tests": {
+    "zero_branch_expected_zero": true,
+    "nonzero_branch_unknown": true,
+    "missing_skip_message_unknown": true,
+    "v1_script_digest_unchanged": true,
+    "actual_training_only_read": true
+  },
+  "campaign_verdict": "INCONCLUSIVE",
+  "no_change_statement": "No frozen fit, original qualification gate, rate, seed, sample, window, predictor or historical result was changed. No held-out results were read. Original v1 artifacts are preserved; this correction must accompany them."
+}
