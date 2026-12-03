@@ -1,0 +1,88 @@
+{
+  "review_kind": "author_runtime_recheck",
+  "reviewer_relation": "Author of the prospective harness, JPEG hook, and forward adapter; this is not independent review of those components.",
+  "independent_review": false,
+  "campaign_verdict": "INCONCLUSIVE",
+  "scope": "Read-only frozen prepared artifacts and runtime interfaces; no held-out results read.",
+  "frozen_identity": {
+    "prepared_protocol_sha256": "6dc1b12ab427363e75949b5641b6dd130287ded8f638082565849cf9b851f85b",
+    "prepared_files": {
+      "cold-proxy.py": "de67d561bef347b9702b5dd6ca35b5d3766e018d7e6ec75db4589461b5e052e8",
+      "config.json": "492b6279cb79b7241412395298c3ef0160c7cdd32c0f2e0664c42d8625047076",
+      "epd_profiling.py": "b09bf01c9c8e873cbadaac1914e6295a3c929b72759ac1a2ab42b9ef7af08e9a",
+      "heldout-waves.json": "8dd99ca97bb23d1345f06b9c4929e750482efdb7a7cf97ba3f728afcbb3f97d3",
+      "old-frozen-model.json": "91e22357828838743e77796a0eae05bb0e9cc0ed54fb46eaf06e04e2a63025ec",
+      "runner.py": "38f60418682dd93b798661c1c375a5353be36999d781d85a306d52ed194b8ccf",
+      "sitecustomize.py": "0b71388025ec60b423b312656b843e0e8d21dcf016680bd132f72d92fc021241",
+      "training-waves.json": "f99aa7989c484c07ec4001186fedcd12adae6f24c26e513d49c9f92da870fff5"
+    },
+    "harness_files": {
+      "prospective.py": "75b8dd27d6aa4b820b8de7aa27645ded229fa2d940e9b50203ee519d234eb2ff",
+      "sitecustomize.py": "0b71388025ec60b423b312656b843e0e8d21dcf016680bd132f72d92fc021241",
+      "reference/epd_capture.py": "e9d98f2bc0128b85c26cacf765de93c56b23750ef49134cc83b373abf0f2d723",
+      "reference/epd_demand.py": "02b40acba6c0f13768be99065e52dc12713367379150ceea6a4b1c7576184655",
+      "third_party/modserve/model.py": "37a54cee33eae2960037e5c61d52c6bb8215c69fc667c818670b045d03305644"
+    }
+  },
+  "checks": {
+    "all_prepared_and_harness_hashes_match": true,
+    "model_revision_forwarded_to_workers": true,
+    "context_16384_and_fixed_64_8_inputs": true,
+    "separate_baseline_and_serving_overlays": true,
+    "baseline_selected_by_process_PYTHONPATH": true,
+    "CLI_run_freeze_score_arguments_match": true,
+    "ROOT_relative_reference_import_available": true,
+    "JPEG_bytes_unchanged_in_CPU_fixture": true,
+    "JPEG_manifest_hash_matches_actual_bytes_in_CPU_fixture": true,
+    "profiled_and_unprofiled_forward_emitted_in_CPU_fixture": true,
+    "failed_forward_preserved_in_CPU_fixture": true
+  },
+  "resolved_findings": [
+    {
+      "topic": "preliminary seed lists",
+      "resolution": "amendment-0001 explicitly supersedes the preliminary protocol seed lists before new inference; normative config and generated waves agree.",
+      "amendment_sha256": "2fc600915bfe4fe559f1867e142948fe37da9d199257fd1360bb1b7b5e7f3a3b",
+      "declared_before_measurement": true
+    }
+  ],
+  "open_integrity_gaps": [
+    {
+      "topic": "missing PD queue metric can become zero",
+      "detail": "The frozen metric_summary defaults waiting to zero when finished counters exist but queue metric lines are absent. This is a validation coverage gap, not evidence that the real capture is missing data.",
+      "disposition": "Auxiliary read-only audit flags missing queue/counter observations INCONCLUSIVE; do not modify the original fit or select points."
+    },
+    {
+      "topic": "partial JPEG manifest can pass original nonempty check",
+      "detail": "The frozen gate checks nonempty/unique hashes but not generated record count against planned main prompts. A line-boundary truncation can evade the original check.",
+      "disposition": "Auxiliary audit checks exact generated count and identity fields without changing the original samples or gate."
+    }
+  ],
+  "probe_accounting": {
+    "expected_main_serial_prompts": 24,
+    "expected_generated_serial_JPEGs": 24,
+    "expected_native_serial_requests_with_one_successful_ready_probe": 25,
+    "probe_reuses_first_preencoded_payload": true,
+    "reused_payload_gets_distinct_HTTP_request_ID": true,
+    "request_scoped_shared_E_PD_UUID_prevents_probe_main_cache_reuse_by_construction": true,
+    "actual_probe_retries_and_capture_counts": "To be measured by the auxiliary integrity audit, not assumed."
+  },
+  "window_notes": [
+    "Frozen central window is 20%-80% of prompts/offered-rate seconds, anchored on first native ingress, including the readiness origin. This definition is retained.",
+    "Full serial reduction includes the readiness request; describe main requests and probes separately.",
+    "Only stop/length worker counters represent successful completion; all other terminal reasons remain visible.",
+    "Physical forward events are aggregate and cannot establish per-request payload binding."
+  ],
+  "auxiliary_audit": {
+    "path": "reviewer_notes/audit_p0_capture_integrity.py",
+    "sha256": "af71a62e500a3814cdefb4f20214caa516833c4a00b58e6fdd7139bc696a0b59",
+    "synthetic_consistent_capture_checked": true,
+    "truncated_JPEG_manifest_detected": true,
+    "missing_PD_queue_detected": true,
+    "no_new_sampling_density_threshold": true
+  },
+  "limits": [
+    "No frozen code, remote file, threshold, seed, sample, rate, window or historical result was changed.",
+    "No held-out capture, scientific estimator error or estimator ordering was inspected.",
+    "The GPU/runtime behavior and real telemetry completeness still require capture-specific audit and independent review."
+  ]
+}
