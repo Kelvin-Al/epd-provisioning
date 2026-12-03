@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "validator_version": "1.0.0",
+  "validator_sha256": "b54f5dbc9b8f1e65d9e77eb3360c7f6689fa27f6d81fb8b8f8045a559249a32a",
+  "campaign_verdict": "INCONCLUSIVE",
+  "audit_verdict": "INCONCLUSIVE",
+  "checks": [
+    {
+      "id": "arm_0_independent_audit",
+      "verdict": "INCONCLUSIVE",
+      "detail": "Each arm is independently validated before comparing paired observations.",
+      "observed": {}
+    },
+    {
+      "id": "arm_1_independent_audit",
+      "verdict": "INCONCLUSIVE",
+      "detail": "Each arm is independently validated before comparing paired observations.",
+      "observed": {}
+    },
+    {
+      "id": "paired_frozen_manifest",
+      "verdict": "PASS",
+      "detail": "Paired arms must use byte-identical frozen manifests, including arrival schedule and generation contract.",
+      "observed": {}
+    },
+    {
+      "id": "paired_request_schedule",
+      "verdict": "PASS",
+      "detail": "Stable IDs bind the same intended arrivals, primary membership, entity and payload irrespective of concurrent execution order.",
+      "observed": {
+        "planned_requests": [
+          18,
+          18
+        ],
+        "mismatched_schedule_rows": 0
+      }
+    },
+    {
+      "id": "paired_executed_payload",
+      "verdict": "PASS",
+      "detail": "Executed payloads are matched by stable request ID; missing dispatch cannot silently reduce the paired cohort.",
+      "observed": {
+        "common_dispatches": 18,
+        "missing_dispatches": [
+          0,
+          0
+        ],
+        "unequal_payloads": 0
+      }
+    },
+    {
+      "id": "paired_actual_token_lengths",
+      "verdict": "PASS",
+      "detail": "Input/output usage is compared for shared successful requests with known usage; failures remain in the original scheduled cohort and each arm's SLO accounting.",
+      "observed": {
+        "comparable_requests": 18,
+        "unavailable_requests": 0,
+        "unequal_input_tokens": 0,
+        "unequal_output_tokens": 0
+      }
+    }
+  ],
+  "scope": "Input/accounting comparison only; paired seed-level inference and prospectively frozen scientific acceptance remain external.",
+  "arm_a_source_sha256": {
+    "manifest.json": "12181cc0beee51deec2ec791882ba587c036fd941e56e79918f93aa1f4184277",
+    "requests.jsonl": "cb81a24d59553f6db1b07029b241e30746c704fd4940f606a54806c15f016501",
+    "entities.jsonl": "51064551255a62949c80e559c6a6ac26d509683b9e551e1b11ef72d7f7b9bb3b",
+    "events.jsonl": "b8278a402fcbb00caedb4d1be7613f748172a30a6714cd6bcb8aa313cc59f8fe",
+    "run-config.json": "fcf9b2811dd41fa5e6a328b6435d16b5fad6f527ff3c44f3166f82115f36cb7d",
+    "summary.json": "2374bb9c0714c34d048ecd9abd5be98e1f09ea2cbb08b1fb608a3f8527dd3668"
+  },
+  "arm_b_source_sha256": {
+    "manifest.json": "12181cc0beee51deec2ec791882ba587c036fd941e56e79918f93aa1f4184277",
+    "requests.jsonl": "cb81a24d59553f6db1b07029b241e30746c704fd4940f606a54806c15f016501",
+    "entities.jsonl": "51064551255a62949c80e559c6a6ac26d509683b9e551e1b11ef72d7f7b9bb3b",
+    "events.jsonl": "65e8c4113480054d89d1b8c7c32630bc8d110835311382724aa3a167bcd2a531",
+    "run-config.json": "f819071e8a886789213869ddc9b5c6d4f74f49713b370381ff3df918a0123487",
+    "summary.json": "09d9fe265b474d72be758a1e58a80cec4720c9ac5e91cbc595c0a60400a0d71e"
+  },
+  "arm_a_validator_components_sha256": {
+    "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+    "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+    "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+  },
+  "arm_b_validator_components_sha256": {
+    "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+    "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+    "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+  },
+  "observed_paired_differences": {
+    "primary_arrival_slo_violation_fraction": {
+      "arm_a": 0.0,
+      "arm_b": 0.0,
+      "b_minus_a": 0.0
+    },
+    "completion_window_throughput_rps": {
+      "arm_a": 18.000000000000004,
+      "arm_b": 18.000000000000004,
+      "b_minus_a": 0.0
+    },
+    "primary_arrival_completed_per_window_second": {
+      "arm_a": 17.000000000000004,
+      "arm_b": 17.000000000000004,
+      "b_minus_a": 0.0
+    }
+  },
+  "arm_a_check_counts": {
+    "PASS": 17,
+    "INCONCLUSIVE": 2
+  },
+  "arm_b_check_counts": {
+    "PASS": 17,
+    "INCONCLUSIVE": 2
+  }
+}

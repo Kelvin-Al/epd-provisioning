@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-03T21:56:10.172888+00:00",
+  "campaign_verdict": "INCONCLUSIVE",
+  "tests": {
+    "executed": 38,
+    "result": "OK",
+    "output_sha256": "8cfe8fca27bad045d19eddd5a11736f0536be8e3f6bc8e576d61ad8cfcc345e7"
+  },
+  "historical": {
+    "waves": 17,
+    "paired_groups": 4,
+    "wave_verdicts": {
+      "PASS": 0,
+      "FAIL": 0,
+      "INCONCLUSIVE": 17
+    },
+    "check_verdicts": {
+      "PASS": 310,
+      "FAIL": 0,
+      "INCONCLUSIVE": 89
+    }
+  },
+  "historical_report_sha256": "0bb5410616f9f64d0bc3b0c4080dcc3162d20ad6215adf49af9c605766f575b6",
+  "actual_client_fixture_index_sha256": "a87bad67df521fc76db53ad38f7ae33023a59dd94ba2ddaf6b73cbf9f4f79f8c",
+  "actual_client_source_sha256": {
+    "benchmark.py": "3b00e0b9e5da339a918c5ab941f6903d5e314267a4bc772ba10c44f2cda75291",
+    "test_benchmark.py": "c9cf70343e4325148faf4687a95880b4d5c05000de9b2b4a2ca041b7d2ad1b9f",
+    "make_selftest_evidence.py": "9eafbc9fd95d4292bd958786dc3f78ef9076ef501bf379be73363ad1f05b0a97"
+  },
+  "fixtures": [
+    {
+      "fixture": "success-a",
+      "audit_verdict": "INCONCLUSIVE",
+      "check_counts": {
+        "PASS": 17,
+        "INCONCLUSIVE": 2
+      },
+      "independently_recomputed": {
+        "terminal_request_count": 18,
+        "status_counts": {
+          "success": 18
+        },
+        "primary_arrival_count": 17,
+        "primary_arrival_status_counts": {
+          "success": 17
+        },
+        "observation_reached_measurement_end": true,
+        "primary_arrivals_fully_dispatched": true,
+        "measurement_window_fully_observed": true,
+        "completion_window_count": 18,
+        "completion_window_throughput_rps": 18.000000000000004,
+        "primary_arrival_completed_per_window_second": 17.000000000000004,
+        "primary_arrival_slo_violations": 0,
+        "primary_arrival_slo_violation_fraction": 0.0
+      },
+      "report_sha256": "1dd868efbb2b79fbd21b4888fd1904640f8917f76a48cc46b7ee07206e787496"
+    },
+    {
+      "fixture": "success-b",
+      "audit_verdict": "INCONCLUSIVE",
+      "check_counts": {
+        "PASS": 17,
+        "INCONCLUSIVE": 2
+      },
+      "independently_recomputed": {
+        "terminal_request_count": 18,
+        "status_counts": {
+          "success": 18
+        },
+        "primary_arrival_count": 17,
+        "primary_arrival_status_counts": {
+          "success": 17
+        },
+        "observation_reached_measurement_end": true,
+        "primary_arrivals_fully_dispatched": true,
+        "measurement_window_fully_observed": true,
+        "completion_window_count": 18,
+        "completion_window_throughput_rps": 18.000000000000004,
+        "primary_arrival_completed_per_window_second": 17.000000000000004,
+        "primary_arrival_slo_violations": 0,
+        "primary_arrival_slo_violation_fraction": 0.0
+      },
+      "report_sha256": "318a100cb43c6733e120ac8b9d845702bdfacde450df62abad25508f88f26859"
+    },
+    {
+      "fixture": "usage-missing",
+      "audit_verdict": "INCONCLUSIVE",
+      "check_counts": {
+        "PASS": 16,
+        "INCONCLUSIVE": 3
+      },
+      "independently_recomputed": {
+        "terminal_request_count": 18,
+        "status_counts": {
+          "success": 18
+        },
+        "primary_arrival_count": 17,
+        "primary_arrival_status_counts": {
+          "success": 17
+        },
+        "observation_reached_measurement_end": true,
+        "primary_arrivals_fully_dispatched": true,
+        "measurement_window_fully_observed": true,
+        "completion_window_count": 18,
+        "completion_window_throughput_rps": 18.000000000000004,
+        "primary_arrival_completed_per_window_second": 17.000000000000004,
+        "primary_arrival_slo_violations": 17,
+        "primary_arrival_slo_violation_fraction": 1.0
+      },
+      "report_sha256": "d53b8bc358cee8351e2102ec78570e0c895f69ab5067171e46a594e92b0e87f1"
+    },
+    {
+      "fixture": "error-finish",
+      "audit_verdict": "INCONCLUSIVE",
+      "check_counts": {
+        "PASS": 17,
+        "INCONCLUSIVE": 2
+      },
+      "independently_recomputed": {
+        "terminal_request_count": 18,
+        "status_counts": {
+          "failed": 18
+        },
+        "primary_arrival_count": 17,
+        "primary_arrival_status_counts": {
+          "failed": 17
+        },
+        "observation_reached_measurement_end": true,
+        "primary_arrivals_fully_dispatched": true,
+        "measurement_window_fully_observed": true,
+        "completion_window_count": 0,
+        "completion_window_throughput_rps": 0.0,
+        "primary_arrival_completed_per_window_second": 0.0,
+        "primary_arrival_slo_violations": 17,
+        "primary_arrival_slo_violation_fraction": 1.0
+      },
+      "report_sha256": "2c5570183935ea1f8db6d2934b39d822de8f9c816139470fb3da2aed6949ee95"
+    },
+    {
+      "fixture": "timeout",
+      "audit_verdict": "INCONCLUSIVE",
+      "check_counts": {
+        "PASS": 17,
+        "INCONCLUSIVE": 2
+      },
+      "independently_recomputed": {
+        "terminal_request_count": 18,
+        "status_counts": {
+          "timeout": 18
+        },
+        "primary_arrival_count": 17,
+        "primary_arrival_status_counts": {
+          "timeout": 17
+        },
+        "observation_reached_measurement_end": true,
+        "primary_arrivals_fully_dispatched": true,
+        "measurement_window_fully_observed": true,
+        "completion_window_count": 0,
+        "completion_window_throughput_rps": 0.0,
+        "primary_arrival_completed_per_window_second": 0.0,
+        "primary_arrival_slo_violations": 17,
+        "primary_arrival_slo_violation_fraction": 1.0
+      },
+      "report_sha256": "507a59e4b485a6f71292f916efa13a2758a5975d9c56a4c625315c19bfee3fcc"
+    },
+    {
+      "fixture": "early-cutoff",
+      "audit_verdict": "INCONCLUSIVE",
+      "check_counts": {
+        "PASS": 16,
+        "INCONCLUSIVE": 3
+      },
+      "independently_recomputed": {
+        "terminal_request_count": 18,
+        "status_counts": {
+          "unfinished": 5,
+          "not_dispatched": 13
+        },
+        "primary_arrival_count": 17,
+        "primary_arrival_status_counts": {
+          "unfinished": 4,
+          "not_dispatched": 13
+        },
+        "observation_reached_measurement_end": false,
+        "primary_arrivals_fully_dispatched": false,
+        "measurement_window_fully_observed": false,
+        "completion_window_count": 0,
+        "completion_window_throughput_rps": null,
+        "primary_arrival_completed_per_window_second": 0.0,
+        "primary_arrival_slo_violations": 17,
+        "primary_arrival_slo_violation_fraction": 1.0
+      },
+      "report_sha256": "8e41415bef46e481194ffe587f5827a0609733c3854012d7ffd34a113d254299"
+    }
+  ],
+  "paired_fixture_report_sha256": "19b0030227475d7b3a7c97809f433ebd43cb318876695efd5f42688b8ab62605",
+  "validator_freeze_sha256": "8d334e0c633ce13b02bd08c2272626b4f87187e51e5906a3c14ff6b9558aeb9a"
+}

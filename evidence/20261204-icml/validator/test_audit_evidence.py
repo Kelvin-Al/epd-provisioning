@@ -111,6 +111,21 @@ class EvidenceAuditTests(unittest.TestCase):
         self.records.append(42)
         self.assertEqual(self.check(self.result(), "telemetry_schema")["verdict"], "FAIL")
 
+    def test_missing_scrape_end_does_not_claim_strict_counter_bounds(self):
+        for row in self.records:
+            row.pop("scrape_end_mono_ns")
+        result = self.result()
+        self.assertEqual(self.check(result, "counter_observation_intervals")["verdict"], "INCONCLUSIVE")
+        self.assertEqual(self.check(result, "client_counter_reconciliation")["verdict"], "INCONCLUSIVE")
+
+    def test_slow_scrape_intervals_widen_counter_bounds(self):
+        for row in self.records:
+            row["scrape_end_mono_ns"] = row["monotonic_ns"] + 500_000_000
+        result = self.result()
+        bounds = result["telemetry"]["pool"]["pd"]
+        self.assertEqual(bounds["completed_delta_lower_bound"], 1)
+        self.assertEqual(bounds["completed_delta_upper_bound"], 4)
+
     def test_missing_queue_series_is_not_replaced_by_a_zero_measurement(self):
         for row in self.records:
             row["metrics"] = [line for line in row["metrics"] if not line.startswith("vllm:num_requests_waiting")]

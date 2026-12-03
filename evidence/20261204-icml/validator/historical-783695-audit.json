@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "validator_version": "1.0.2",
-  "validator_sha256": "f99894107b35daf16707bbb49e3e364da69a59c688250c060ff20e09f122af4d",
+  "validator_version": "1.0.4",
+  "validator_sha256": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
   "source_label": "results-783695",
   "plan_sha256": null,
   "audit_verdict": "INCONCLUSIVE",
@@ -16,9 +16,9 @@
       "INCONCLUSIVE": 17
     },
     "check_verdicts": {
-      "PASS": 327,
+      "PASS": 310,
       "FAIL": 0,
-      "INCONCLUSIVE": 55
+      "INCONCLUSIVE": 89
     }
   },
   "waves": [
@@ -155,9 +155,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 330,
             "counter_delta_bounds": [
@@ -319,6 +325,7 @@
             "queue_last": 290.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 328.8695670834894,
             "completed_delta_lower_bound": 299.0,
@@ -337,6 +344,7 @@
             "queue_last": 1.0,
             "running_mean": 3.5,
             "running_peak": 6.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 107.44367367726056,
             "completed_delta_lower_bound": 96.0,
@@ -355,6 +363,7 @@
             "queue_last": 0.0,
             "running_mean": 2.7857142857142856,
             "running_peak": 5.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 99.33875708290279,
             "completed_delta_lower_bound": 88.0,
@@ -373,6 +382,7 @@
             "queue_last": 0.0,
             "running_mean": 4.0,
             "running_peak": 7.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 120.92575069488981,
             "completed_delta_lower_bound": 116.0,
@@ -384,13 +394,19 @@
           "encoder": {
             "completion_rate_rps": 11.420507714850471,
             "completed_delta_lower_bound": 299.0,
-            "completed_delta_upper_bound": 348.0
+            "completed_delta_upper_bound": 348.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 11.380176790809372,
             "completed_delta_lower_bound": 300.0,
-            "completed_delta_upper_bound": 346.0
+            "completed_delta_upper_bound": 346.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -530,9 +546,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 261,
             "counter_delta_bounds": [
@@ -694,6 +716,7 @@
             "queue_last": 397.0,
             "running_mean": 0.08333333333333333,
             "running_peak": 1.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 258.9497360644147,
             "completed_delta_lower_bound": 250.0,
@@ -712,6 +735,7 @@
             "queue_last": 0.0,
             "running_mean": 3.75,
             "running_peak": 5.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 97.78274799106141,
             "completed_delta_lower_bound": 95.0,
@@ -730,6 +754,7 @@
             "queue_last": 0.0,
             "running_mean": 3.75,
             "running_peak": 6.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 80.8604563399823,
             "completed_delta_lower_bound": 78.0,
@@ -748,6 +773,7 @@
             "queue_last": 0.0,
             "running_mean": 3.25,
             "running_peak": 7.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 80.73082122591848,
             "completed_delta_lower_bound": 77.0,
@@ -759,13 +785,19 @@
           "encoder": {
             "completion_rate_rps": 11.243451512914026,
             "completed_delta_lower_bound": 250.0,
-            "completed_delta_upper_bound": 298.0
+            "completed_delta_upper_bound": 298.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 11.261873923414996,
             "completed_delta_lower_bound": 250.0,
-            "completed_delta_upper_bound": 300.0
+            "completed_delta_upper_bound": 300.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -905,9 +937,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 237,
             "counter_delta_bounds": [
@@ -1069,6 +1107,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.714099019694,
             "completed_delta_lower_bound": 176.0,
@@ -1087,6 +1126,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.7032260640896,
             "completed_delta_lower_bound": 176.0,
@@ -1105,6 +1145,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 187.4755346499606,
             "completed_delta_lower_bound": 177.0,
@@ -1123,6 +1164,7 @@
             "queue_last": 408.0,
             "running_mean": 6.277777777777778,
             "running_peak": 9.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 236.63147035989292,
             "completed_delta_lower_bound": 226.0,
@@ -1134,13 +1176,19 @@
           "encoder": {
             "completion_rate_rps": 15.582652698517903,
             "completed_delta_lower_bound": 529.0,
-            "completed_delta_upper_bound": 603.0
+            "completed_delta_upper_bound": 603.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 6.574064825692784,
             "completed_delta_lower_bound": 226.0,
-            "completed_delta_upper_bound": 254.0
+            "completed_delta_upper_bound": 254.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -1280,9 +1328,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 197,
             "counter_delta_bounds": [
@@ -1444,6 +1498,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.8137544667353,
             "completed_delta_lower_bound": 170.0,
@@ -1462,6 +1517,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.07378835246476,
             "completed_delta_lower_bound": 169.0,
@@ -1480,6 +1536,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.81298821547463,
             "completed_delta_lower_bound": 170.0,
@@ -1498,6 +1555,7 @@
             "queue_last": 460.0,
             "running_mean": 6.785714285714286,
             "running_peak": 8.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 198.83862503735108,
             "completed_delta_lower_bound": 183.0,
@@ -1509,13 +1567,19 @@
           "encoder": {
             "completion_rate_rps": 19.441872996875833,
             "completed_delta_lower_bound": 509.0,
-            "completed_delta_upper_bound": 588.0
+            "completed_delta_upper_bound": 588.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 6.9068994587216155,
             "completed_delta_lower_bound": 183.0,
-            "completed_delta_upper_bound": 208.0
+            "completed_delta_upper_bound": 208.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -1655,9 +1719,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 60,
             "counter_delta_bounds": [
@@ -1807,6 +1877,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 60.58789437551076,
             "completed_delta_lower_bound": 54.0,
@@ -1825,6 +1896,7 @@
             "queue_last": 0.0,
             "running_mean": 4.0,
             "running_peak": 7.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 58.927997382399894,
             "completed_delta_lower_bound": 53.0,
@@ -1836,13 +1908,19 @@
           "encoder": {
             "completion_rate_rps": 2.1189117929579706,
             "completed_delta_lower_bound": 54.0,
-            "completed_delta_upper_bound": 63.0
+            "completed_delta_upper_bound": 63.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 2.0608609999728342,
             "completed_delta_lower_bound": 53.0,
-            "completed_delta_upper_bound": 65.0
+            "completed_delta_upper_bound": 65.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -1982,9 +2060,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 296,
             "counter_delta_bounds": [
@@ -2134,6 +2218,7 @@
             "queue_last": 111.0,
             "running_mean": 0.09090909090909091,
             "running_peak": 1.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 354.1909974451885,
             "completed_delta_lower_bound": 331.0,
@@ -2152,6 +2237,7 @@
             "queue_last": 25.0,
             "running_mean": 9.909090909090908,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 100.69468976679642,
             "completed_delta_lower_bound": 94.0,
@@ -2170,6 +2256,7 @@
             "queue_last": 23.0,
             "running_mean": 9.818181818181818,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 99.93121959214183,
             "completed_delta_lower_bound": 95.0,
@@ -2188,6 +2275,7 @@
             "queue_last": 19.0,
             "running_mean": 9.818181818181818,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 98.69467242296719,
             "completed_delta_lower_bound": 93.0,
@@ -2199,13 +2287,19 @@
           "encoder": {
             "completion_rate_rps": 16.415332635240247,
             "completed_delta_lower_bound": 331.0,
-            "completed_delta_upper_bound": 398.0
+            "completed_delta_upper_bound": 398.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 13.872308867150052,
             "completed_delta_lower_bound": 282.0,
-            "completed_delta_upper_bound": 335.0
+            "completed_delta_upper_bound": 335.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -2345,9 +2439,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 233,
             "counter_delta_bounds": [
@@ -2497,6 +2597,7 @@
             "queue_last": 175.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 282.1907339007678,
             "completed_delta_lower_bound": 232.0,
@@ -2515,6 +2616,7 @@
             "queue_last": 15.0,
             "running_mean": 9.625,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 77.10777166687797,
             "completed_delta_lower_bound": 64.0,
@@ -2533,6 +2635,7 @@
             "queue_last": 22.0,
             "running_mean": 10.0,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 77.11678267129781,
             "completed_delta_lower_bound": 64.0,
@@ -2551,6 +2654,7 @@
             "queue_last": 27.0,
             "running_mean": 9.875,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 76.0277038997228,
             "completed_delta_lower_bound": 60.0,
@@ -2562,13 +2666,19 @@
           "encoder": {
             "completion_rate_rps": 16.363060899899928,
             "completed_delta_lower_bound": 232.0,
-            "completed_delta_upper_bound": 298.0
+            "completed_delta_upper_bound": 298.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 13.35136583616918,
             "completed_delta_lower_bound": 188.0,
-            "completed_delta_upper_bound": 243.0
+            "completed_delta_upper_bound": 243.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -2708,9 +2818,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 197,
             "counter_delta_bounds": [
@@ -2860,6 +2976,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 221.05851757400004,
             "completed_delta_lower_bound": 207.0,
@@ -2878,6 +2995,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 220.9308662168197,
             "completed_delta_lower_bound": 207.0,
@@ -2896,6 +3014,7 @@
             "queue_last": 160.0,
             "running_mean": 9.818181818181818,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 99.28016427210902,
             "completed_delta_lower_bound": 93.0,
@@ -2914,6 +3033,7 @@
             "queue_last": 151.0,
             "running_mean": 9.727272727272727,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 97.5007489534205,
             "completed_delta_lower_bound": 92.0,
@@ -2925,13 +3045,19 @@
           "encoder": {
             "completion_rate_rps": 20.483752848365707,
             "completed_delta_lower_bound": 414.0,
-            "completed_delta_upper_bound": 497.0
+            "completed_delta_upper_bound": 497.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 9.11970228157133,
             "completed_delta_lower_bound": 185.0,
-            "completed_delta_upper_bound": 219.0
+            "completed_delta_upper_bound": 219.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -3071,9 +3197,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 156,
             "counter_delta_bounds": [
@@ -3223,6 +3355,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 207.15698857480874,
             "completed_delta_lower_bound": 168.0,
@@ -3241,6 +3374,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 206.9426431755271,
             "completed_delta_lower_bound": 167.0,
@@ -3259,6 +3393,7 @@
             "queue_last": 156.0,
             "running_mean": 9.5,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 76.36455734787643,
             "completed_delta_lower_bound": 64.0,
@@ -3277,6 +3412,7 @@
             "queue_last": 167.0,
             "running_mean": 10.0,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 77.0398508883526,
             "completed_delta_lower_bound": 64.0,
@@ -3288,13 +3424,19 @@
           "encoder": {
             "completion_rate_rps": 24.01139546578692,
             "completed_delta_lower_bound": 335.0,
-            "completed_delta_upper_bound": 438.0
+            "completed_delta_upper_bound": 438.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 8.895091011758979,
             "completed_delta_lower_bound": 128.0,
-            "completed_delta_upper_bound": 161.0
+            "completed_delta_upper_bound": 161.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -3434,9 +3576,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 97,
             "counter_delta_bounds": [
@@ -3586,6 +3734,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 146.55587632728492,
             "completed_delta_lower_bound": 137.0,
@@ -3604,6 +3753,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 146.55336419004465,
             "completed_delta_lower_bound": 137.0,
@@ -3622,6 +3772,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 146.60826823481332,
             "completed_delta_lower_bound": 137.0,
@@ -3640,6 +3791,7 @@
             "queue_last": 436.0,
             "running_mean": 9.727272727272727,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 94.69867842127027,
             "completed_delta_lower_bound": 88.0,
@@ -3651,13 +3803,19 @@
           "encoder": {
             "completion_rate_rps": 20.37822416709665,
             "completed_delta_lower_bound": 411.0,
-            "completed_delta_upper_bound": 496.0
+            "completed_delta_upper_bound": 496.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 4.388706064202269,
             "completed_delta_lower_bound": 88.0,
-            "completed_delta_upper_bound": 106.0
+            "completed_delta_upper_bound": 106.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -3797,9 +3955,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 74,
             "counter_delta_bounds": [
@@ -3949,6 +4113,7 @@
             "queue_last": 1.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 138.119715711842,
             "completed_delta_lower_bound": 112.0,
@@ -3967,6 +4132,7 @@
             "queue_last": 1.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 138.9238945618067,
             "completed_delta_lower_bound": 112.0,
@@ -3985,6 +4151,7 @@
             "queue_last": 1.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 138.3902192501336,
             "completed_delta_lower_bound": 113.0,
@@ -4003,6 +4170,7 @@
             "queue_last": 424.0,
             "running_mean": 9.875,
             "running_peak": 10.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 75.1042608621785,
             "completed_delta_lower_bound": 62.0,
@@ -4014,13 +4182,19 @@
           "encoder": {
             "completion_rate_rps": 24.08941565006884,
             "completed_delta_lower_bound": 337.0,
-            "completed_delta_upper_bound": 439.0
+            "completed_delta_upper_bound": 439.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 4.355008255043042,
             "completed_delta_lower_bound": 62.0,
-            "completed_delta_upper_bound": 79.0
+            "completed_delta_upper_bound": 79.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -4160,9 +4334,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 268,
             "counter_delta_bounds": [
@@ -4324,6 +4504,7 @@
             "queue_last": 401.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 268.51735006170907,
             "completed_delta_lower_bound": 235.0,
@@ -4342,6 +4523,7 @@
             "queue_last": 0.0,
             "running_mean": 3.4545454545454546,
             "running_peak": 6.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 88.48391012087022,
             "completed_delta_lower_bound": 77.0,
@@ -4360,6 +4542,7 @@
             "queue_last": 0.0,
             "running_mean": 2.8181818181818183,
             "running_peak": 5.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 81.93133736260286,
             "completed_delta_lower_bound": 70.0,
@@ -4378,6 +4561,7 @@
             "queue_last": 0.0,
             "running_mean": 4.636363636363637,
             "running_peak": 7.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 95.17077071624871,
             "completed_delta_lower_bound": 86.0,
@@ -4389,13 +4573,19 @@
           "encoder": {
             "completion_rate_rps": 11.661070554048935,
             "completed_delta_lower_bound": 235.0,
-            "completed_delta_upper_bound": 284.0
+            "completed_delta_upper_bound": 284.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 11.533769775711486,
             "completed_delta_lower_bound": 233.0,
-            "completed_delta_upper_bound": 281.0
+            "completed_delta_upper_bound": 281.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -4535,9 +4725,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 210,
             "counter_delta_bounds": [
@@ -4699,6 +4895,7 @@
             "queue_last": 418.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 212.05384334212224,
             "completed_delta_lower_bound": 185.0,
@@ -4717,6 +4914,7 @@
             "queue_last": 0.0,
             "running_mean": 3.2222222222222223,
             "running_peak": 7.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 61.5164528775922,
             "completed_delta_lower_bound": 52.0,
@@ -4735,6 +4933,7 @@
             "queue_last": 1.0,
             "running_mean": 4.222222222222222,
             "running_peak": 8.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 75.88996853469033,
             "completed_delta_lower_bound": 70.0,
@@ -4753,6 +4952,7 @@
             "queue_last": 0.0,
             "running_mean": 4.666666666666667,
             "running_peak": 6.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 71.31700175534525,
             "completed_delta_lower_bound": 61.0,
@@ -4764,13 +4964,19 @@
           "encoder": {
             "completion_rate_rps": 11.416601447082977,
             "completed_delta_lower_bound": 185.0,
-            "completed_delta_upper_bound": 232.0
+            "completed_delta_upper_bound": 232.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 11.237297553391297,
             "completed_delta_lower_bound": 183.0,
-            "completed_delta_upper_bound": 227.0
+            "completed_delta_upper_bound": 227.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -4910,9 +5116,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 317,
             "counter_delta_bounds": [
@@ -5074,6 +5286,7 @@
             "queue_last": 34.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 264.53497961485704,
             "completed_delta_lower_bound": 234.0,
@@ -5092,6 +5305,7 @@
             "queue_last": 35.0,
             "running_mean": 0.09090909090909091,
             "running_peak": 1.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 259.2006377690287,
             "completed_delta_lower_bound": 225.0,
@@ -5110,6 +5324,7 @@
             "queue_last": 119.0,
             "running_mean": 6.2727272727272725,
             "running_peak": 7.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 158.60213890790484,
             "completed_delta_lower_bound": 140.0,
@@ -5128,6 +5343,7 @@
             "queue_last": 147.0,
             "running_mean": 6.454545454545454,
             "running_peak": 9.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 157.3759617040004,
             "completed_delta_lower_bound": 140.0,
@@ -5139,13 +5355,19 @@
           "encoder": {
             "completion_rate_rps": 22.744344269594468,
             "completed_delta_lower_bound": 459.0,
-            "completed_delta_upper_bound": 554.0
+            "completed_delta_upper_bound": 554.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 13.722027800721525,
             "completed_delta_lower_bound": 280.0,
-            "completed_delta_upper_bound": 333.0
+            "completed_delta_upper_bound": 333.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -5285,9 +5507,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 248,
             "counter_delta_bounds": [
@@ -5449,6 +5677,7 @@
             "queue_last": 100.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 204.55908322262115,
             "completed_delta_lower_bound": 179.0,
@@ -5467,6 +5696,7 @@
             "queue_last": 89.0,
             "running_mean": 0.1111111111111111,
             "running_peak": 1.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 218.88403957676198,
             "completed_delta_lower_bound": 191.0,
@@ -5485,6 +5715,7 @@
             "queue_last": 102.0,
             "running_mean": 6.333333333333333,
             "running_peak": 8.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 125.28857534953217,
             "completed_delta_lower_bound": 111.0,
@@ -5503,6 +5734,7 @@
             "queue_last": 118.0,
             "running_mean": 6.444444444444445,
             "running_peak": 8.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 122.47052053227532,
             "completed_delta_lower_bound": 109.0,
@@ -5514,13 +5746,19 @@
           "encoder": {
             "completion_rate_rps": 22.79752160119101,
             "completed_delta_lower_bound": 370.0,
-            "completed_delta_upper_bound": 462.0
+            "completed_delta_upper_bound": 462.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 13.338965816509631,
             "completed_delta_lower_bound": 220.0,
-            "completed_delta_upper_bound": 269.0
+            "completed_delta_upper_bound": 269.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -5660,9 +5898,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 157,
             "counter_delta_bounds": [
@@ -5824,6 +6068,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 193.5925631324084,
             "completed_delta_lower_bound": 169.0,
@@ -5842,6 +6087,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 193.24764590277292,
             "completed_delta_lower_bound": 170.0,
@@ -5860,6 +6106,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 193.6634999000804,
             "completed_delta_lower_bound": 169.0,
@@ -5878,6 +6125,7 @@
             "queue_last": 537.0,
             "running_mean": 6.7272727272727275,
             "running_peak": 8.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 157.09653722173238,
             "completed_delta_lower_bound": 139.0,
@@ -5889,13 +6137,19 @@
           "encoder": {
             "completion_rate_rps": 25.210070175705397,
             "completed_delta_lower_bound": 508.0,
-            "completed_delta_upper_bound": 608.0
+            "completed_delta_upper_bound": 608.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 6.822376268679201,
             "completed_delta_lower_bound": 139.0,
-            "completed_delta_upper_bound": 165.0
+            "completed_delta_upper_bound": 165.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
@@ -6035,9 +6289,15 @@
           "observed": {}
         },
         {
+          "id": "counter_observation_intervals",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+          "observed": {}
+        },
+        {
           "id": "client_counter_reconciliation",
-          "verdict": "PASS",
-          "detail": "Exact client completion count is compared with the counter endpoint brackets, not an invented percentage tolerance.",
+          "verdict": "INCONCLUSIVE",
+          "detail": "Exact client counts are compared with conservative counter bounds only when HTTP scrape intervals are recorded; other bounds remain point-timestamp estimates.",
           "observed": {
             "client_completions": 113,
             "counter_delta_bounds": [
@@ -6199,6 +6459,7 @@
             "queue_last": 0.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.99484479009962,
             "completed_delta_lower_bound": 166.0,
@@ -6217,6 +6478,7 @@
             "queue_last": 2.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 185.95615636461872,
             "completed_delta_lower_bound": 163.0,
@@ -6235,6 +6497,7 @@
             "queue_last": 2.0,
             "running_mean": 0.0,
             "running_peak": 0.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 186.3365486797062,
             "completed_delta_lower_bound": 163.0,
@@ -6253,6 +6516,7 @@
             "queue_last": 571.0,
             "running_mean": 6.444444444444445,
             "running_peak": 8.0,
+            "counter_endpoint_bounds_qualified": false,
             "interval_covered": true,
             "completed_delta_interpolated": 113.99399713222903,
             "completed_delta_lower_bound": 97.0,
@@ -6264,13 +6528,19 @@
           "encoder": {
             "completion_rate_rps": 30.109728445888642,
             "completed_delta_lower_bound": 492.0,
-            "completed_delta_upper_bound": 606.0
+            "completed_delta_upper_bound": 606.0,
+            "counter_endpoint_bounds_qualified": false
           },
           "pd": {
             "completion_rate_rps": 6.1369653215576765,
             "completed_delta_lower_bound": 97.0,
-            "completed_delta_upper_bound": 126.0
+            "completed_delta_upper_bound": 126.0,
+            "counter_endpoint_bounds_qualified": false
           }
+        },
+        "host_load": {
+          "in_window_samples": 0,
+          "mean_1_5_15_min": null
         },
         "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
       },
