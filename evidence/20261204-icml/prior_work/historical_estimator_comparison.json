@@ -1,0 +1,213 @@
+{
+  "analysis_status": "retrospective_cpu_analysis",
+  "acceptance_status": "INCONCLUSIVE",
+  "scope": "Encoder rate interpolation across retained held-out anchors; no new serving or quality experiment",
+  "inputs": {
+    "frozen_model": {
+      "name": "component-frozen.json",
+      "sha256": "a44914024e1c45a63a32b9a4dddb71a1c7a6e0ac54621ea5ee6b5edb111fa479"
+    },
+    "validation": {
+      "name": "component-validation.json",
+      "sha256": "bb4de54c3a0b498c3d5a11647a776d2908ef67603cdaf683394600f000353e60"
+    },
+    "modserve_model": {
+      "name": "third_party/modserve/model.py",
+      "sha256": "37a54cee33eae2960037e5c61d52c6bb8215c69fc667c818670b045d03305644",
+      "revision": "c7a3e9ac116b735b14bfaeaf575ee048b4c02c23"
+    }
+  },
+  "software": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.0"
+  },
+  "training_anchor_count": 11,
+  "heldout_anchor_count": 6,
+  "rf_configuration": {
+    "n_estimators": 300,
+    "random_state": 0,
+    "features": [
+      "parallelism",
+      "batch",
+      "load_unit"
+    ],
+    "adaptation": "parallelism=1, batch=1, load_unit=V; normalized mean service demand as latency target"
+  },
+  "bootstrap": {
+    "unit": "heldout_anchor",
+    "draws": 10000,
+    "seed": 327,
+    "effect": "baseline absolute rate error minus frozen component absolute rate error"
+  },
+  "metrics": {
+    "frozen_components": {
+      "mae_rps": 2.7601163380156724,
+      "rmse_rps": 5.568731525585416,
+      "bias_rps": 2.2762364869267695,
+      "mape_pct": 8.932241359355801,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "quadratic_G": {
+      "mae_rps": 10.854774332261918,
+      "rmse_rps": 18.02611490669509,
+      "bias_rps": 10.854774332261918,
+      "mape_pct": 43.46690532112561,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        2.427737530507596,
+        16.751496668334706
+      ]
+    },
+    "random_forest_G": {
+      "mae_rps": 8.162568485796328,
+      "rmse_rps": 11.901090705499854,
+      "bias_rps": 8.162568485796328,
+      "mape_pct": 36.1752862310557,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        2.1513272759924504,
+        8.913533206539357
+      ]
+    },
+    "quadratic_X": {
+      "mae_rps": 2.67858705827099,
+      "rmse_rps": 5.348970296033337,
+      "bias_rps": 2.2229578182519067,
+      "mape_pct": 8.82139772229848,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        -0.27153397258178574,
+        0.04384142217716581
+      ]
+    },
+    "random_forest_X": {
+      "mae_rps": 1.1189622807171768,
+      "rmse_rps": 2.1778765670208466,
+      "bias_rps": 0.9304959500206276,
+      "mape_pct": 4.5442526847222116,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        -4.3631345536490995,
+        -0.061860533478690506
+      ]
+    },
+    "direct_saturation_demand": {
+      "mae_rps": 1.582416410914994,
+      "rmse_rps": 2.5834260246388197,
+      "bias_rps": 0.15107575247289176,
+      "mape_pct": 5.270050162075082,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        -4.317656267234168,
+        0.9800337310834204
+      ]
+    },
+    "frozen_X_only": {
+      "mae_rps": 2.7601163380156724,
+      "rmse_rps": 5.568731525585416,
+      "bias_rps": 2.2762364869267695,
+      "mape_pct": 8.932241359355801,
+      "minus_component_mae_rps_bootstrap_95pct": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "frozen_X_only_max_abs_rate_difference_from_full_components": 0.0,
+  "coefficients_ms": {
+    "quadratic_G": [
+      10.800549337495013,
+      0.011605344046845222,
+      9.499676666032773e-07
+    ],
+    "quadratic_X": [
+      17.013238949145574,
+      0.01472265148461658,
+      9.975749523789026e-07
+    ],
+    "direct_saturation_demand": [
+      20.18573954686471,
+      0.014598064211233677,
+      1.1305970895937834e-06
+    ]
+  },
+  "heldout": [
+    {
+      "visual_tokens": 100,
+      "observed_e_rps": 41.07142857142857,
+      "predicted_e_rps": {
+        "frozen_components": 54.60684405601862,
+        "quadratic_G": 83.53811715021983,
+        "random_forest_G": 67.11563720800342,
+        "quadratic_X": 54.06726444867651,
+        "random_forest_X": 46.367013557009216,
+        "direct_saturation_demand": 46.17476274123387,
+        "frozen_X_only": 54.60684405601862
+      }
+    },
+    {
+      "visual_tokens": 1156,
+      "observed_e_rps": 29.642857142857142,
+      "predicted_e_rps": {
+        "frozen_components": 28.191217589590433,
+        "quadratic_G": 39.237531504950944,
+        "random_forest_G": 41.229486554698994,
+        "quadratic_X": 28.275969422799893,
+        "random_forest_X": 29.38519639312912,
+        "direct_saturation_demand": 25.925569154413896,
+        "frozen_X_only": 28.191217589590433
+      }
+    },
+    {
+      "visual_tokens": 2500,
+      "observed_e_rps": 16.07142857142857,
+      "predicted_e_rps": {
+        "frozen_components": 16.563040882779323,
+        "quadratic_G": 21.857346668331154,
+        "random_forest_G": 20.52384343546391,
+        "quadratic_X": 16.651482980535267,
+        "random_forest_X": 15.763690329066943,
+        "direct_saturation_demand": 15.686980267683474,
+        "frozen_X_only": 16.563040882779323
+      }
+    },
+    {
+      "visual_tokens": 3844,
+      "observed_e_rps": 10.654761904761905,
+      "predicted_e_rps": {
+        "frozen_components": 11.27260303175738,
+        "quadratic_G": 14.399152188058324,
+        "random_forest_G": 13.945696575366071,
+        "quadratic_X": 11.318924817900662,
+        "random_forest_X": 11.001410219132893,
+        "direct_saturation_demand": 10.751904225120262,
+        "frozen_X_only": 11.27260303175738
+      }
+    },
+    {
+      "visual_tokens": 5476,
+      "observed_e_rps": 7.5,
+      "predicted_e_rps": {
+        "frozen_components": 7.828916256732619,
+        "quadratic_G": 9.72406119357691,
+        "random_forest_G": 9.5519295723811,
+        "quadratic_X": 7.840165026565496,
+        "random_forest_X": 7.696895917693146,
+        "direct_saturation_demand": 7.46115676721249,
+        "frozen_X_only": 7.828916256732619
+      }
+    },
+    {
+      "visual_tokens": 7396,
+      "observed_e_rps": 5.416666666666666,
+      "predicted_e_rps": {
+        "frozen_components": 5.551939961825091,
+        "quadratic_G": 6.7295801455772,
+        "random_forest_G": 6.965960426007322,
+        "quadratic_X": 5.541083070176463,
+        "random_forest_X": 5.725912141235299,
+        "direct_saturation_demand": 5.263224216316211,
+        "frozen_X_only": 5.551939961825091
+      }
+    }
+  ]
+}

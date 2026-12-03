@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "purpose": "synthetic_loopback_client_validation_only",
+  "contains_real_dataset_or_model": false,
+  "fixture_deadlines": "in-memory future test boundaries; not campaign execution",
+  "manifest": "frozen/seed-4120401/manifest.json",
+  "image_root": "cohort",
+  "runs": [
+    {
+      "name": "success-a",
+      "manifest": "frozen/seed-4120401/manifest.json",
+      "run_directory": "success-a",
+      "status_counts": {
+        "success": 18
+      }
+    },
+    {
+      "name": "success-b",
+      "manifest": "frozen/seed-4120401/manifest.json",
+      "run_directory": "success-b",
+      "status_counts": {
+        "success": 18
+      }
+    },
+    {
+      "name": "usage-missing",
+      "manifest": "frozen/seed-4120401/manifest.json",
+      "run_directory": "usage-missing",
+      "status_counts": {
+        "success": 18
+      }
+    },
+    {
+      "name": "timeout",
+      "manifest": "frozen/seed-4120401/manifest.json",
+      "run_directory": "timeout",
+      "status_counts": {
+        "timeout": 18
+      }
+    },
+    {
+      "name": "early-cutoff",
+      "manifest": "frozen/seed-4120401/manifest.json",
+      "run_directory": "early-cutoff",
+      "status_counts": {
+        "unfinished": 5,
+        "not_dispatched": 13
+      }
+    }
+  ],
+  "source_sha256": {
+    "benchmark.py": "28e93dc7cc1d84e9e0e282f15ea04f6351b33920fb036dc21f9d60ebe823eccd",
+    "test_benchmark.py": "b86394d90c3920f1220094a85ca3f4454acfa3c7f34d020652bd8c93974a0d37",
+    "make_selftest_evidence.py": "c9f992e73c16941ed0026651dcc5fc3e106511a6c90a55f705ce0ff06055f32a"
+  }
+}

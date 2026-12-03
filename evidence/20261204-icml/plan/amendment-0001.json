@@ -1,0 +1,28 @@
+{
+  "amendment": 1,
+  "written_at_utc": "2026-12-03T21:52:46.827149+00:00",
+  "before_any_new_comparison_measurement": true,
+  "supersedes": "Only the preliminary calibration training_seeds and heldout_seeds_by_round fields in protocol.json; all exact P0 settings are given by the attached config.json and generated protocol.",
+  "reason": "Specify distinct native benchmark seeds for the serial and saturation waves at every anchor, and bind data-qualification checks before measurement.",
+  "normative_config": "harness/prospective_extrapolation/config.json",
+  "training_seed_base": 2026120401,
+  "heldout_seed_bases": [
+    2026121401,
+    2026122401
+  ],
+  "seed_rule": "For anchor index i: serial seed=phase seed base+2*i; saturation seed=phase seed base+2*i+1. Apply the separately declared order shuffle without changing anchor identities.",
+  "order_seeds": [
+    417,
+    418
+  ],
+  "eligibility": {
+    "encoder_mean_waiting_must_exceed": 0,
+    "pd_mean_waiting_maximum": 1,
+    "serial_timeline_residual_max_ms": 1e-06,
+    "require_one_forward_per_successful_encoder_request": true,
+    "require_fresh_jpeg_hashes": true
+  },
+  "success_counter_policy": "Only stop|length terminal reasons count as successful throughput. All other reasons remain in raw counters and disqualify affected rate interpretations.",
+  "resource_accounting": "P0 actively uses two GPUs within the same four-GPU, 32-CPU allocation reserved for this campaign; report active-device time and allocated GPU-hours separately.",
+  "runtime_lock": "A task-owned flock prevents concurrent alternatives; kernel release handles preemption. The initial successful queued batch script is retained separately from the later reviewed template."
+}

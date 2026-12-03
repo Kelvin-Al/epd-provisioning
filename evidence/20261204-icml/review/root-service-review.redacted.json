@@ -1,0 +1,53 @@
+{
+  "scope": [
+    "service_pool.py",
+    "cold_instrumentation.py",
+    "campaign.sbatch"
+  ],
+  "scope_exclusion": "No review verdict is given on the reviewer-authored prospective extrapolation harness.",
+  "review_status": "no_open_blockers_in_reviewed_snapshot",
+  "campaign_verdict": "INCONCLUSIVE",
+  "reviewed_sha256": {
+    "service_pool.py": "5c18f768ffbd32dc21ae24e72212732fef68ee81f5f1f7b48ac809992cb50c66",
+    "cold_instrumentation.py": "827694ef7425afe220d235bea3aff72bf732bdc8f4e2b91b5c08daa7c61d8297",
+    "campaign.sbatch": "ab2d29f8f41c5c53e3ae8739545793850e2a1ab7f920afe1e0be3169ef93fd04"
+  },
+  "checks": {
+    "explicit_model_revision": true,
+    "proxy_failure_observed": true,
+    "task_created_process_groups_receive_final_kill": true,
+    "live_profile_environment_cleared": true,
+    "task_overlay_parent_boundary_checked": true,
+    "allocation_lock_released_by_kernel": true,
+    "slurm_limit_before_authorization_end": true,
+    "runner_cleanup_before_authorization_end": true,
+    "new_attempt_refuses_overwrite": true,
+    "ec_cleanup_confined_to_new_attempt": true
+  },
+  "cpu_fixtures": {
+    "actual_proxy_extraction_and_rewrite_shared_UUID": true,
+    "different_HTTP_ID_different_UUID": true,
+    "audit_JSONL_valid": true,
+    "unprofiled_actual_forward_counted": true,
+    "profiled_actual_forward_omitted_by_cold_hook": true
+  },
+  "resolved_findings": [
+    "Cleanup now signals task-created process groups even when their API parent has already exited.",
+    "A kernel flock replaces a permanently stale allocation directory lock.",
+    "Proxy death is monitored alongside worker death.",
+    "Model revision is a required worker argument.",
+    "The instrumentation refuses write-through via ancestor directory symlinks outside its new overlay.",
+    "Live workers explicitly clear native-profile environment so the unprofiled cold-audit path is used."
+  ],
+  "window_and_counter_notes": [
+    "Raw counters retain per-port monotonic timestamps and finish-reason labels; validation must use the client-defined primary window.",
+    "request_success_total includes abort/error and repetition; only stop/length represent successful completion for the capacity diagnostic.",
+    "visual_forward has no request ID and supports aggregate item/miss checks only; do not claim per-request forward attribution.",
+    "Encoder scheduler IDs derive from chatcmpl-<HTTP_ID>:<item-index>:<six-hex-child-suffix>; the serving stack may add its own internal suffix."
+  ],
+  "limits": [
+    "Static review plus isolated CPU fixtures; no new GPU, live-service, preemption, or Slurm-runtime test performed by this reviewer.",
+    "The authorization cutoff assessment assumes launch through the reviewed campaign wrapper and its successful scontrol time-limit update.",
+    "No prior source files or PRs were modified during this review."
+  ]
+}

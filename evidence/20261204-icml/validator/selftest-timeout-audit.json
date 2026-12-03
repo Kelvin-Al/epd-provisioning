@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "validator_version": "1.0.2",
+  "validator_sha256": "b2db46abe99a75bfdf32038c243b0cf5a999f2e032acbd5e50dc76e868881e12",
+  "run_label": "timeout",
+  "validator_components_sha256": {
+    "audit_sse.py": "b2db46abe99a75bfdf32038c243b0cf5a999f2e032acbd5e50dc76e868881e12",
+    "audit_evidence.py": "f99894107b35daf16707bbb49e3e364da69a59c688250c060ff20e09f122af4d",
+    "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+  },
+  "checks": [
+    {
+      "id": "jsonl_schema",
+      "verdict": "PASS",
+      "detail": "Malformed JSONL records are counted without copying raw lines.",
+      "observed": {
+        "malformed_schedule": 0,
+        "malformed_entities": 0,
+        "malformed_events": 0
+      }
+    },
+    {
+      "id": "frozen_input_hashes",
+      "verdict": "PASS",
+      "detail": "Manifest checksum, frozen schedule/entities and executed run configuration must agree byte-for-byte.",
+      "observed": {}
+    },
+    {
+      "id": "event_digest",
+      "verdict": "PASS",
+      "detail": "The summary must bind the complete append-only event journal.",
+      "observed": {}
+    },
+    {
+      "id": "time_and_count_schema",
+      "verdict": "PASS",
+      "detail": "Frozen request count, monotonic boundaries and primary interval must be valid.",
+      "observed": {}
+    },
+    {
+      "id": "frozen_request_schedule",
+      "verdict": "PASS",
+      "detail": "Requests need unique stable IDs, ordered bounded arrivals, typed primary membership and input/payload digests.",
+      "observed": {}
+    },
+    {
+      "id": "entity_schedule_binding",
+      "verdict": "PASS",
+      "detail": "Every scheduled prompt/image/payload digest must match its frozen entity.",
+      "observed": {}
+    },
+    {
+      "id": "event_identity_schema",
+      "verdict": "PASS",
+      "detail": "Journal events must name scheduled requests and known lifecycle stages.",
+      "observed": {
+        "unknown_request_events": 0,
+        "unknown_event_types": 0
+      }
+    },
+    {
+      "id": "terminal_coverage",
+      "verdict": "PASS",
+      "detail": "Every frozen request needs exactly one terminal record; terminal omissions are never silently dropped.",
+      "observed": {
+        "scheduled": 18,
+        "terminals": 18,
+        "missing": 0,
+        "duplicate_lifecycles": 0
+      }
+    },
+    {
+      "id": "lifecycle_consistency",
+      "verdict": "PASS",
+      "detail": "Dispatch, first-token and terminal order/status must agree.",
+      "observed": {
+        "inconsistent_records": 0
+      }
+    },
+    {
+      "id": "executed_input_binding",
+      "verdict": "PASS",
+      "detail": "Executed payload bytes and copied frozen input fields must match the planned request.",
+      "observed": {
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "timestamp_consistency",
+      "verdict": "PASS",
+      "detail": "All available monotonic lifecycle times and planned dispatch timestamps are reconciled.",
+      "observed": {
+        "inconsistent_records": 0
+      }
+    },
+    {
+      "id": "authorization_dispatch_boundary",
+      "verdict": "PASS",
+      "detail": "No request may begin after the frozen authorization deadline.",
+      "observed": {
+        "after_deadline_dispatches": 0
+      }
+    },
+    {
+      "id": "latency_recomputation",
+      "verdict": "PASS",
+      "detail": "TTFT/E2E/TPOT are recomputed from monotonic timestamps and actual usage, never character or SSE-event counts.",
+      "observed": {
+        "mismatches": 0,
+        "successful_requests_with_unknown_usage": 0
+      }
+    },
+    {
+      "id": "nonempty_primary_cohort",
+      "verdict": "PASS",
+      "detail": "An empty arrival cohort cannot establish a service or latency observation.",
+      "observed": {
+        "count": 17
+      }
+    },
+    {
+      "id": "independent_summary_reconciliation",
+      "verdict": "PASS",
+      "detail": "Summary fields must match independently derived lifecycle accounting and the two distinct throughput denominators.",
+      "observed": {
+        "mismatched_fields": []
+      }
+    },
+    {
+      "id": "full_primary_wave",
+      "verdict": "PASS",
+      "detail": "Reaching the end while draining does not replace dispatching the complete planned primary cohort.",
+      "observed": {
+        "observation_reached_end": true,
+        "planned_primary_all_dispatched": true
+      }
+    },
+    {
+      "id": "server_cache_qualification",
+      "verdict": "INCONCLUSIVE",
+      "detail": "Client IDs and payload hashes alone do not prove cold EC/resident caches or actual visual execution. Server-side events are required.",
+      "observed": {}
+    },
+    {
+      "id": "fixed_output_budget",
+      "verdict": "PASS",
+      "detail": "When the frozen generation contract ignores EOS, successful known-usage requests must produce the declared output budget.",
+      "observed": {
+        "known_usage_successes": 0,
+        "successes_with_unknown_usage": 0,
+        "unequal_output_budget": 0
+      }
+    }
+  ],
+  "campaign_verdict": "INCONCLUSIVE",
+  "scope": "Consistency audit, not campaign acceptance, a stationary guarantee, model-weight verification or answer-quality qualification.",
+  "audit_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "manifest.json": "12181cc0beee51deec2ec791882ba587c036fd941e56e79918f93aa1f4184277",
+    "requests.jsonl": "cb81a24d59553f6db1b07029b241e30746c704fd4940f606a54806c15f016501",
+    "entities.jsonl": "51064551255a62949c80e559c6a6ac26d509683b9e551e1b11ef72d7f7b9bb3b",
+    "events.jsonl": "614231a63461a5b29538d0aca692ef565985e1fd9e7076621bf1dcadc0afa030",
+    "run-config.json": "7b35adfb48ae81748e5ba3ca95f17f282c8e3d4275645eb667d9072835d513a4",
+    "summary.json": "d23b772365064ecbd99b5790b06c4a5d3c67bff12ce43436362b840a2a562e34"
+  },
+  "request_schedule_sha256": "cb81a24d59553f6db1b07029b241e30746c704fd4940f606a54806c15f016501",
+  "entities_sha256": "51064551255a62949c80e559c6a6ac26d509683b9e551e1b11ef72d7f7b9bb3b",
+  "seed": 4120401,
+  "planned_rate_rps": 15,
+  "primary_window_s": 0.9999999999999999,
+  "independently_recomputed": {
+    "terminal_request_count": 18,
+    "status_counts": {
+      "timeout": 18
+    },
+    "primary_arrival_count": 17,
+    "primary_arrival_status_counts": {
+      "timeout": 17
+    },
+    "observation_reached_measurement_end": true,
+    "primary_arrivals_fully_dispatched": true,
+    "measurement_window_fully_observed": true,
+    "completion_window_count": 0,
+    "completion_window_throughput_rps": 0.0,
+    "primary_arrival_completed_per_window_second": 0.0,
+    "primary_arrival_slo_violations": 17,
+    "primary_arrival_slo_violation_fraction": 1.0
+  },
+  "reference_slo_observation": {
+    "limits_ms": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50
+    },
+    "actual_dispatch_joint_violations": 17,
+    "planned_arrival_joint_violations": 17,
+    "primary_requests": 17,
+    "note": "Failures, timeouts, unfinished/not-dispatched requests and unknown usage remain violations; this reference is not a scientific victory gate."
+  },
+  "timing_ms": {
+    "dispatch_lateness": {
+      "count": 18,
+      "p50": 7.7178315,
+      "p90": 12.931953100000001,
+      "p99": 14.599312099999999,
+      "minimum": 1.92555,
+      "maximum": 14.716879
+    },
+    "completed_actual_dispatch_ttft": {
+      "count": 0,
+      "p50": null,
+      "p90": null,
+      "p99": null,
+      "minimum": null,
+      "maximum": null
+    },
+    "completed_planned_arrival_ttft": {
+      "count": 0,
+      "p50": null,
+      "p90": null,
+      "p99": null,
+      "minimum": null,
+      "maximum": null
+    },
+    "completed_tpot": {
+      "count": 0,
+      "p50": null,
+      "p90": null,
+      "p99": null,
+      "minimum": null,
+      "maximum": null
+    }
+  },
+  "length_observation": {
+    "known_usage_successes": 0,
+    "input_output_sequence_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "minimum_output_tokens": null,
+    "maximum_output_tokens": null
+  },
+  "server_cache": null
+}
