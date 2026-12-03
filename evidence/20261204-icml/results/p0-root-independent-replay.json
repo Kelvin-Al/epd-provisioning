@@ -1,0 +1,300 @@
+{
+  "created_utc": "2026-12-03T23:05:43.835685+00:00",
+  "audit_kind": "independent_arithmetic_and_provenance_replay",
+  "reviewer_relation": "Root agent did not author the P0 estimator/capture implementation; this replay uses the standard library and never refits estimators.",
+  "script_sha256": "37a95287889ac33404ed478dd59e48afe2e06600549998934b4106e32353ba66",
+  "source_sha256": {
+    "results": "5b046e2469702f7d553e8a7944a486971515d2906094f864111fa7a12deeeacc",
+    "predictors": "a94e9d974f4a15f91b901f7c69358922ca85594de12f246513fc1b76edb82c30",
+    "protocol": "6dc1b12ab427363e75949b5641b6dd130287ded8f638082565849cf9b851f85b"
+  },
+  "all_recorded_rows": 12,
+  "all_rows_eligible": true,
+  "training_heldout_anchor_overlap": 0,
+  "training_heldout_generated_JPEG_overlap": 0,
+  "heldout_duplicate_generated_JPEGs": 0,
+  "heldout_generated_JPEG_count": 9520,
+  "all_frozen_row_predictions_match": true,
+  "all_completion_rate_arithmetic_matches": true,
+  "all_reported_summary_arithmetic_matches": true,
+  "max_full_vs_X_only_predicted_rate_difference": 0.0,
+  "per_anchor": [
+    {
+      "group": "in_range",
+      "visual_tokens": 1936,
+      "repeat_count": 2,
+      "all_eligible": true,
+      "repeat_observed_e_rps": [
+        19.88724772219357,
+        19.942798693484615
+      ],
+      "mean_observed_e_rps": 19.91502320783909,
+      "frozen_predicted_e_rps": {
+        "components": 21.970226421424144,
+        "frozen_X_only": 21.970226421424144,
+        "direct_X_quad": 21.957702024803023,
+        "G_quad": 28.894229511782843,
+        "direct_saturation": 20.55520032841467,
+        "RF_X": 21.814157428889924,
+        "RF_G": 28.620016821228162
+      },
+      "absolute_percentage_error": {
+        "components": 10.319863512767933,
+        "frozen_X_only": 10.319863512767933,
+        "direct_X_quad": 10.256974323584407,
+        "G_quad": 45.087601506832755,
+        "direct_saturation": 3.214543683401726,
+        "RF_X": 9.53618884211635,
+        "RF_G": 43.710687768430766
+      }
+    },
+    {
+      "group": "in_range",
+      "visual_tokens": 3600,
+      "repeat_count": 2,
+      "all_eligible": true,
+      "repeat_observed_e_rps": [
+        11.336914498141265,
+        11.225768277571252
+      ],
+      "mean_observed_e_rps": 11.281341387856259,
+      "frozen_predicted_e_rps": {
+        "components": 11.974164875469613,
+        "frozen_X_only": 11.974164875469613,
+        "direct_X_quad": 11.978235672787743,
+        "G_quad": 15.145139961120273,
+        "direct_saturation": 11.4747261572373,
+        "RF_X": 13.078380136071772,
+        "RF_G": 16.64999767352689
+      },
+      "absolute_percentage_error": {
+        "components": 6.141321885349033,
+        "frozen_X_only": 6.141321885349033,
+        "direct_X_quad": 6.177406223001577,
+        "G_quad": 34.249460595379034,
+        "direct_saturation": 1.7142001357144345,
+        "RF_X": 15.929300305989555,
+        "RF_G": 47.58881148167091
+      }
+    },
+    {
+      "group": "in_range",
+      "visual_tokens": 6084,
+      "repeat_count": 2,
+      "all_eligible": true,
+      "repeat_observed_e_rps": [
+        6.608135048231512,
+        6.7191961414791
+      ],
+      "mean_observed_e_rps": 6.663665594855306,
+      "frozen_predicted_e_rps": {
+        "components": 6.808088058625433,
+        "frozen_X_only": 6.808088058625433,
+        "direct_X_quad": 6.808991808819463,
+        "G_quad": 8.362677978552902,
+        "direct_saturation": 6.598603406938767,
+        "RF_X": 6.725753580364163,
+        "RF_G": 8.241657230688201
+      },
+      "absolute_percentage_error": {
+        "components": 2.1673125956624895,
+        "frozen_X_only": 2.1673125956624895,
+        "direct_X_quad": 2.180874953814546,
+        "G_quad": 25.496663353114855,
+        "direct_saturation": 0.9763723432756104,
+        "RF_X": 0.9317392150769371,
+        "RF_G": 23.680534585216666
+      }
+    },
+    {
+      "group": "extrapolation",
+      "visual_tokens": 9216,
+      "repeat_count": 2,
+      "all_eligible": true,
+      "repeat_observed_e_rps": [
+        3.9436332476435307,
+        3.9436332476435307
+      ],
+      "mean_observed_e_rps": 3.9436332476435307,
+      "frozen_predicted_e_rps": {
+        "components": 4.199244904395239,
+        "frozen_X_only": 4.199244904395239,
+        "direct_X_quad": 4.196683167827214,
+        "G_quad": 5.039019448260911,
+        "direct_saturation": 4.088732080678053,
+        "RF_X": 5.678178752149687,
+        "RF_G": 6.911239142690125
+      },
+      "absolute_percentage_error": {
+        "components": 6.481628506008913,
+        "frozen_X_only": 6.481628506008913,
+        "direct_X_quad": 6.416669712755103,
+        "G_quad": 27.776066683480632,
+        "direct_saturation": 3.6793186364686474,
+        "RF_X": 43.98343850921261,
+        "RF_G": 75.25055472183804
+      }
+    },
+    {
+      "group": "extrapolation",
+      "visual_tokens": 10816,
+      "repeat_count": 2,
+      "all_eligible": true,
+      "repeat_observed_e_rps": [
+        3.4679089026915118,
+        3.245962732919255
+      ],
+      "mean_observed_e_rps": 3.3569358178053834,
+      "frozen_predicted_e_rps": {
+        "components": 3.45254069018058,
+        "frozen_X_only": 3.45254069018058,
+        "direct_X_quad": 3.4490192483988933,
+        "G_quad": 4.1045874572039445,
+        "direct_saturation": 3.364855008530436,
+        "RF_X": 5.678178752149687,
+        "RF_G": 6.911239142690125
+      },
+      "absolute_percentage_error": {
+        "components": 2.8479803476760845,
+        "frozen_X_only": 2.8479803476760845,
+        "direct_X_quad": 2.7430798678096253,
+        "G_quad": 22.27184789869896,
+        "direct_saturation": 0.23590533614162587,
+        "RF_X": 69.14767098114584,
+        "RF_G": 105.87939471563647
+      }
+    },
+    {
+      "group": "extrapolation",
+      "visual_tokens": 12544,
+      "repeat_count": 2,
+      "all_eligible": true,
+      "repeat_observed_e_rps": [
+        2.8664490049751246,
+        2.8664490049751246
+      ],
+      "mean_observed_e_rps": 2.8664490049751246,
+      "frozen_predicted_e_rps": {
+        "components": 2.8655175579549845,
+        "frozen_X_only": 2.8655175579549845,
+        "direct_X_quad": 2.8613494757947997,
+        "G_quad": 3.376849993709597,
+        "direct_saturation": 2.7942238685998944,
+        "RF_X": 5.678178752149687,
+        "RF_G": 6.911239142690125
+      },
+      "absolute_percentage_error": {
+        "components": 0.03249480519358179,
+        "frozen_X_only": 0.03249480519358179,
+        "direct_X_quad": 0.17790406078998472,
+        "G_quad": 17.806037639204455,
+        "direct_saturation": 2.519672816431527,
+        "RF_X": 98.09104373719578,
+        "RF_G": 141.108044507148
+      }
+    }
+  ],
+  "recomputed_summary": {
+    "in_range": {
+      "qualified_anchor_count": 3,
+      "metrics": {
+        "components": {
+          "mae_rps": 0.964149721656178,
+          "mape_pct": 6.209499331259819,
+          "rmse_rps": 1.2549531840086694,
+          "bias_rps": 0.964149721656178
+        },
+        "frozen_X_only": {
+          "mae_rps": 0.964149721656178,
+          "mape_pct": 6.209499331259819,
+          "rmse_rps": 1.2549531840086694,
+          "bias_rps": 0.964149721656178
+        },
+        "direct_X_quad": {
+          "mae_rps": 0.9616331052865243,
+          "mape_pct": 6.205085166800178,
+          "rmse_rps": 1.2489086038228858,
+          "bias_rps": 0.9616331052865243
+        },
+        "G_quad": {
+          "mae_rps": 4.8473390869684545,
+          "mape_pct": 34.94457515177555,
+          "rmse_rps": 5.728342644066665,
+          "bias_rps": 4.8473390869684545
+        },
+        "direct_saturation": {
+          "mae_rps": 0.29954135929105313,
+          "mape_pct": 1.96837205413059,
+          "rmse_rps": 0.38792503701681214,
+          "bias_rps": 0.2561665673466935
+        },
+        "RF_X": {
+          "mae_rps": 1.2527536515917344,
+          "mape_pct": 8.799076121060946,
+          "rmse_rps": 1.5099573912419826,
+          "bias_rps": 1.2527536515917344
+        },
+        "RF_G": {
+          "mae_rps": 5.217213844964199,
+          "mape_pct": 38.32667794510612,
+          "rmse_rps": 5.9746531761426365,
+          "bias_rps": 5.217213844964199
+        }
+      }
+    },
+    "extrapolation": {
+      "qualified_anchor_count": 3,
+      "metrics": {
+        "components": {
+          "mae_rps": 0.11738265871568165,
+          "mape_pct": 3.120701219626193,
+          "rmse_rps": 0.15756319185518558,
+          "bias_rps": 0.1167616940355883
+        },
+        "frozen_X_only": {
+          "mae_rps": 0.11738265871568165,
+          "mape_pct": 3.120701219626193,
+          "rmse_rps": 0.15756319185518558,
+          "bias_rps": 0.1167616940355883
+        },
+        "direct_X_quad": {
+          "mae_rps": 0.11674429331917253,
+          "mape_pct": 3.1125512137849047,
+          "rmse_rps": 0.1554987947356281,
+          "bias_rps": 0.11334460719895596
+        },
+        "G_quad": {
+          "mae_rps": 0.7844796095834711,
+          "mape_pct": 22.617984073794684,
+          "rmse_rps": 0.8204395309221886,
+          "bias_rps": 0.7844796095834711
+        },
+        "direct_saturation": {
+          "mae_rps": 0.07508105337826827,
+          "mape_pct": 2.144965596347267,
+          "rmse_rps": 0.09368894501512351,
+          "bias_rps": 0.026930962461448143
+        },
+        "RF_X": {
+          "mae_rps": 2.2891727286750077,
+          "mape_pct": 70.40738440918474,
+          "rmse_rps": 2.3311399956953966,
+          "bias_rps": 2.2891727286750077
+        },
+        "RF_G": {
+          "mae_rps": 3.522233119215445,
+          "mape_pct": 107.41266464820751,
+          "rmse_rps": 3.5496518200972216,
+          "bias_rps": 3.522233119215445
+        }
+      }
+    }
+  },
+  "campaign_verdict": "INCONCLUSIVE",
+  "limits": [
+    "Three distinct anchors per regime, two repeats per anchor, one qualified model/runtime/resource setting.",
+    "Mean errors are descriptive point estimates; no new superiority threshold or post-result estimator choice is introduced.",
+    "P0 instrumented capacity calibration is separate from unprofiled P1 serving and from semantic answer quality.",
+    "The component model and its frozen X-only curve coincide on these held-out predictions."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "started_utc": "2026-12-03T21:58:55.195662+00:00",
+  "execute_token": {
+    "prepared_manifest_sha256": "9e97b2ea828323237a4d049f807944b318a1649fe09f682c9e62c881744f8e44",
+    "code_commit": "3af3f4b2f4cb0418f85304ac9254491be8b8c847",
+    "freeze_commit": "0f9852f05815a1881f8a90db7a52933616f17bf7"
+  },
+  "phase": "p1_long_serving",
+  "attempts": [
+    {
+      "label": "p0-training",
+      "started_utc": "2026-12-03T21:58:55.197781+00:00",
+      "execution": "completed",
+      "finished_utc": "2026-12-03T22:15:17.279409+00:00",
+      "exit_code": 0
+    },
+    {
+      "label": "p0-freeze",
+      "started_utc": "2026-12-03T22:15:17.379478+00:00",
+      "execution": "completed",
+      "finished_utc": "2026-12-03T22:15:19.382701+00:00",
+      "exit_code": 0
+    },
+    {
+      "label": "p0-heldout",
+      "started_utc": "2026-12-03T22:17:59.424844+00:00",
+      "execution": "completed",
+      "finished_utc": "2026-12-03T22:52:27.584730+00:00",
+      "exit_code": 0
+    },
+    {
+      "label": "p0-score",
+      "started_utc": "2026-12-03T22:52:27.702469+00:00",
+      "execution": "completed",
+      "finished_utc": "2026-12-03T22:52:29.705004+00:00",
+      "exit_code": 0
+    },
+    {
+      "label": "p1-pair-1-seed-4120401-1e",
+      "started_utc": "2026-12-03T22:52:29.707800+00:00",
+      "execution": "running"
+    }
+  ],
+  "stopped": false,
+  "active_calibration_gpus": 2,
+  "allocated_gpus": 4,
+  "heldout_token": {
+    "predictors_sha256": "a94e9d974f4a15f91b901f7c69358922ca85594de12f246513fc1b76edb82c30",
+    "freeze_commit": "1f3c54bd03029e2aa19502ce75badda78fbae4b5"
+  }
+}
