@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "campaign": "20261204-icml",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/2",
+  "protocol_written_at_utc": "2026-12-03T21:24:39.922389+00:00",
+  "execution_deadline_utc": "2026-12-04T04:00:00+00:00",
+  "latest_new_serving_dispatch_utc": "2026-12-04T03:45:00+00:00",
+  "change_plane": "harness",
+  "scope": "Prospective measurement and estimator comparison; identical model and engine across matched arms.",
+  "historical_reference_sha256": "91e22357828838743e77796a0eae05bb0e9cc0ed54fb46eaf06e04e2a63025ec",
+  "historical_analyses_are_retrospective": true,
+  "model": {
+    "repository": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "snapshot_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "weight_byte_manifest": "qualification/environment.json, required before comparison"
+  },
+  "qualification": {
+    "required_gpu_model": "NVIDIA H800",
+    "container": "vLLM 0.33.0 existing deployment image",
+    "record_cpu_affinity": true,
+    "shared_host_possible": true,
+    "no_gpu_sharing_within_allocated_device_set": true,
+    "runtime_source_and_container_sha256_required": true
+  },
+  "calibration_extrapolation": {
+    "gpus": 2,
+    "split": [
+      1,
+      1
+    ],
+    "encoder_max_seqs": 1,
+    "pd_kv_cache_bytes": 4294967296,
+    "pd_chunk_tokens": 2048,
+    "max_model_len": 16384,
+    "input_tokens": 64,
+    "output_tokens": 8,
+    "train_visual_tokens": [
+      1600,
+      2304,
+      3136,
+      4096,
+      5184,
+      6400,
+      7744
+    ],
+    "heldout_interpolation_visual_tokens": [
+      1936,
+      3600,
+      6084
+    ],
+    "heldout_extrapolation_visual_tokens": [
+      9216,
+      10816,
+      12544
+    ],
+    "image_protocol": "Independent seeded iid uint8 RGB images, Pillow default JPEG encoding; actual encoder visual tokens must match the declared square-token count.",
+    "serial_requests_per_anchor": 24,
+    "training_saturation_arrival_seconds": 45,
+    "heldout_saturation_arrival_seconds": 60,
+    "heldout_repeats": 2,
+    "training_seeds": [
+      5120400,
+      5120401,
+      5120402,
+      5120403,
+      5120404,
+      5120405,
+      5120406
+    ],
+    "heldout_seeds_by_round": [
+      [
+        6120400,
+        6120401,
+        6120402,
+        6120403,
+        6120404,
+        6120405
+      ],
+      [
+        6120500,
+        6120501,
+        6120502,
+        6120503,
+        6120504,
+        6120505
+      ]
+    ],
+    "offered_rate_rule": "min(64, 1.5 * historical_frozen_encoder_capacity_rps(V)), rounded to 0.001 rps; no outcome-dependent tuning.",
+    "rate_table": [
+      {
+        "visual_tokens": 1600,
+        "square_pixels": 1120,
+        "offered_rps": 38.193,
+        "historical_demand_ms": 39.27464327907431
+      },
+      {
+        "visual_tokens": 2304,
+        "square_pixels": 1344,
+        "offered_rps": 27.58,
+        "historical_demand_ms": 54.38630638456296
+      },
+      {
+        "visual_tokens": 3136,
+        "square_pixels": 1568,
+        "offered_rps": 20.564,
+        "historical_demand_ms": 72.94156640080533
+      },
+      {
+        "visual_tokens": 4096,
+        "square_pixels": 1792,
+        "offered_rps": 15.742,
+        "historical_demand_ms": 95.28843422813385
+      },
+      {
+        "visual_tokens": 5184,
+        "square_pixels": 2016,
+        "offered_rps": 12.312,
+        "historical_demand_ms": 121.82846090539365
+      },
+      {
+        "visual_tokens": 6400,
+        "square_pixels": 2240,
+        "offered_rps": 9.803,
+        "historical_demand_ms": 153.01673760994257
+      },
+      {
+        "visual_tokens": 7744,
+        "square_pixels": 2464,
+        "offered_rps": 7.921,
+        "historical_demand_ms": 189.36189565765102
+      },
+      {
+        "visual_tokens": 1936,
+        "square_pixels": 1232,
+        "offered_rps": 32.314,
+        "historical_demand_ms": 46.41968448758454
+      },
+      {
+        "visual_tokens": 3600,
+        "square_pixels": 1680,
+        "offered_rps": 17.939,
+        "historical_demand_ms": 83.61720724515239
+      },
+      {
+        "visual_tokens": 6084,
+        "square_pixels": 2184,
+        "offered_rps": 10.362,
+        "historical_demand_ms": 144.75699421126185
+      },
+      {
+        "visual_tokens": 9216,
+        "square_pixels": 2688,
+        "offered_rps": 6.482,
+        "historical_demand_ms": 231.42610650290226
+      },
+      {
+        "visual_tokens": 10816,
+        "square_pixels": 2912,
+        "offered_rps": 5.36,
+        "historical_demand_ms": 279.8250817385921
+      },
+      {
+        "visual_tokens": 12544,
+        "square_pixels": 3136,
+        "offered_rps": 4.475,
+        "historical_demand_ms": 335.22807309612904
+      }
+    ],
+    "training_before_test": "Fit and write immutable predictor parameters and SHA-256 after all training waves and before any heldout wave.",
+    "estimators": [
+      "mechanism-guided lane maximum",
+      "direct X quadratic",
+      "GPU G quadratic",
+      "ModServe-adapted RF-X: 300 trees, random_state=0",
+      "ModServe-adapted RF-G: 300 trees, random_state=0",
+      "direct saturation-demand quadratic"
+    ],
+    "matched_budget": "Use the same training waves and anchor means for all estimators. Report unused observations and profiling GPU minutes explicitly.",
+    "primary_metrics": [
+      "anchor-weighted E-rate MAE and MAPE, separately in-range and extrapolation",
+      "per-anchor signed error and measured bottleneck attainment"
+    ],
+    "eligibility": "For saturation-throughput interpretation require E backlog and no sustained PD bottleneck; otherwise retain the point and mark capacity interpretation INCONCLUSIVE.",
+    "no_payload_overlap_claim_without_hashes": true,
+    "gpu_walltime_budget_minutes": 75
+  },
+  "long_cold_serving": {
+    "gpus": 4,
+    "splits": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "encoder_max_seqs": 1,
+    "pd_kv_cache_bytes": 1073741824,
+    "pd_chunk_tokens": 512,
+    "max_model_len": 8192,
+    "output_tokens": 64,
+    "dataset": {
+      "repository": "MMMU/MMMU",
+      "revision": "876ce5cb130f7f7e290ce4d9984357737d4db5cf",
+      "cohort_requests": 720,
+      "cohort_sha256": "91c1a17aaee82b32a5b06ee6d6afd025d0171a66261a7787f3fce4e2632817e6",
+      "image_bytes_sha256": "f0ea553e03d8e533fda33187c7417b9b79436437ce8166fdaa8d58871a5b701a"
+    },
+    "arrival_process": "Poisson offsets generated and hashed before service comparison; paired arms share the same request/arrival manifest.",
+    "offered_rps": 24.95,
+    "rate_rationale": "Predeclared midpoint of the historical approximately 23.52 and 26.38 rps cold plateaus; the historical observations are disclosed, not treated as unseen outcomes.",
+    "seeds": [
+      4120401,
+      4120402,
+      4120403,
+      4120404,
+      4120405,
+      4120406
+    ],
+    "orders": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "arrival_seconds": 480,
+    "primary_interval_offsets_seconds": [
+      60,
+      420
+    ],
+    "maximum_drain_seconds": 180,
+    "fresh_worker_deployment_each_arm": true,
+    "cold_policy": "Fresh EC directory and request-scoped image keys; count actual visual forwards and EC/resident hits.",
+    "required_request_fields": [
+      "request_id",
+      "image_sha256",
+      "prompt_sha256",
+      "intended_arrival_offset_s",
+      "actual_dispatch_monotonic_s",
+      "first_token_monotonic_s",
+      "done_monotonic_s",
+      "input_tokens",
+      "output_tokens",
+      "finish_reason",
+      "error",
+      "status"
+    ],
+    "primary_metrics": [
+      "PD completion throughput in fixed common time window",
+      "all-arrival-cohort TTFT/TPOT violation rate",
+      "achieved goodput",
+      "queue trajectory and unfinished/failed counts"
+    ],
+    "operational_slo_reference": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50,
+      "meaning": "Paper-stated operational reference; not an answer-quality acceptance gate."
+    },
+    "statistics": "Paired wave effects, all seed results, exact two-sided paired sign/randomization test where supported; independent seed/deployment pair is the unit. No within-wave pseudo-replication.",
+    "budget_truncation": "Do not start an arm unless startup allowance 600s + arrival480s + drain180s + cleanup60s fit before the hard deadline. Incomplete pairs remain visible and are excluded only from paired inference, never from failure accounting.",
+    "gpu_walltime_budget_minutes": 240
+  },
+  "optional_configuration_sensitivity": {
+    "execute_only_after_primary_runs": true,
+    "splits": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "pd_kv_cache_bytes": 8589934592,
+    "pd_chunk_tokens": 512,
+    "seeds": [
+      7120401,
+      7120402
+    ],
+    "arrival_seconds": 300,
+    "primary_interval_offsets_seconds": [
+      60,
+      240
+    ],
+    "offered_rps": 24.95,
+    "claim_scope": "Measured sensitivity only; no frozen-model accuracy claim without separate PD calibration."
+  },
+  "failure_policy": "Retain failed, interrupted, preempted, timed-out and unfinished trials. No result-dependent parameter, seed, estimator or metric changes.",
+  "claim_policy": "Report scoped observations. No general SLO, quality-preservation, superiority or campaign PASS on missing required evidence."
+}
