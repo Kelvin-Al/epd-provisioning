@@ -1,0 +1,106 @@
+{
+  "review_kind": "independent_static_and_CPU_interface_review",
+  "reviewer_relation": "Not the author of service_pool, followup input generator or followup controller.",
+  "scope": [
+    "service_pool P2 argument interface",
+    "followup_inputs generator and frozen artifacts",
+    "serving overlay inventory capture design"
+  ],
+  "review_status": "no_open_input_or_service_interface_blockers",
+  "campaign_verdict": "INCONCLUSIVE",
+  "reviewed_sha256": {
+    "service_pool.py": "45861cae85fc608b9224c69835f1b80619c776b9aca0a5b39c1ef823ef1039f8",
+    "capture_serving_overlay.sh": "a9a95d82617cc88f57e4427a91fc926e30283ce601b899daf70be0a01fb950e7",
+    "P2_prepared_manifest": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0",
+    "serving_overlay_manifest": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5"
+  },
+  "source_files_sha256": {
+    "README.md": "03a6deec7736051e4466df3e6bba06cf1662f6702fa2ef97dbbdcdb42ac91499",
+    "freeze_inventory.py": "510110b906def566cd86ae427dd72da498319ff105e4b1677cbd35dca32057c7",
+    "prepare_followup.py": "76678450cde10f5a659180cb224f61a5e9b23a2ef32a64eab14bf1530b0e6c8e",
+    "test_followup.py": "cccd031061c63ca03dad6d3542ba30c3d6023cc791823b1c2007e5fc5d9f3a38"
+  },
+  "checks": {
+    "prepared_inventory_files_9_verified": true,
+    "source_files_4_verified": true,
+    "entities_byte_exact_reuse": true,
+    "source_entities_sha256": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+    "new_schedules_match_frozen_algorithm": true,
+    "model_runtime_generation_image_identity_inherited": true,
+    "original_optional_parameters_match": true,
+    "no_reencoding_or_image_data_read": true,
+    "new_output_directories_refuse_overwrite": true
+  },
+  "P2_inputs": {
+    "seeds": [
+      7120401,
+      7120402
+    ],
+    "request_counts": [
+      7483,
+      7406
+    ],
+    "duration_seconds": 300,
+    "primary_offsets_seconds": [
+      60,
+      240
+    ],
+    "offered_rps": 24.95,
+    "kv_cache_bytes": 8589934592,
+    "chunk_tokens": 512,
+    "context_tokens": 8192,
+    "orders": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "tests": {
+    "followup_inputs_unittest_independently_rerun": {
+      "tests": 4,
+      "passed": 4
+    },
+    "service_pool_mock_only_interface": {
+      "splits_checked": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "P2_worker_arguments_correct": true,
+      "revision_context_forwarded": true,
+      "all_6_task_groups_signalled": true,
+      "new_EC_directory_removed": true
+    }
+  },
+  "overlay": {
+    "entries": 5802,
+    "regular_overlay_files": 17,
+    "container_symlinks": 5785,
+    "paths_unique_relative_and_without_parent_traversal": true,
+    "base_package_identity": "Bound by separately pinned SIF SHA; symlink target strings are hashed.",
+    "runtime_leaf_check_still_required_in_followup_controller": true
+  },
+  "controller_requirement": [
+    "ready(workers) and ready(proxy) each allow startup_timeout; reserve twice that value or enforce a separate total startup bound.",
+    "Explicitly pass --kv-bytes 8589934592 and --chunk 512 for P2; service defaults are P1 1GiB/512.",
+    "Run only entirely unattempted original P1 pairs; retain existing failed or partial pairs without retry.",
+    "Begin P2 only after original primary attempt obligations terminate; enforce 03:45Z dispatch and 03:58Z cleanup before authorization ends 04:00Z.",
+    "Verify exact frozen input and runtime leaf identities before starting any worker; never overwrite old attempt directories."
+  ],
+  "limits": [
+    "The new followup controller is reviewed in a separate report once available.",
+    "Mock tests did not start GPUs, service workers or a benchmark client.",
+    "No P1 outcomes or P0 heldout results were read; no frozen source, original fit, gate, seed, rate or result was changed.",
+    "No P0-to-P1/P2 calibration-transfer or performance-superiority claim is supported by this interface review."
+  ]
+}

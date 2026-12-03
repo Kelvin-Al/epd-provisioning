@@ -1,0 +1,250 @@
+{
+  "synthetic_fixture": true,
+  "schema_version": 1,
+  "design": {
+    "seeds": [
+      900001,
+      900002,
+      900003,
+      900004,
+      900005,
+      900006
+    ],
+    "arms": [
+      {
+        "id": "1e3pd",
+        "encoders": 1,
+        "pd": 3
+      },
+      {
+        "id": "2e2pd",
+        "encoders": 2,
+        "pd": 2
+      }
+    ],
+    "primary_window_s": 360,
+    "planned_rate_rps": 24.95,
+    "assignment": "deterministic_alternating_order"
+  },
+  "pairs": [
+    {
+      "seed": 900001,
+      "complete_identity_matched_pair": true
+    },
+    {
+      "seed": 900002,
+      "complete_identity_matched_pair": true
+    },
+    {
+      "seed": 900003,
+      "complete_identity_matched_pair": true
+    },
+    {
+      "seed": 900004,
+      "complete_identity_matched_pair": true
+    },
+    {
+      "seed": 900005,
+      "complete_identity_matched_pair": false
+    },
+    {
+      "seed": 900006,
+      "complete_identity_matched_pair": false
+    }
+  ],
+  "all_recorded_attempts": [
+    {
+      "seed": 900001,
+      "arm": "1e3pd",
+      "attempt_ordinal": 1,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 21.0,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.12
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 240
+      }
+    },
+    {
+      "seed": 900001,
+      "arm": "2e2pd",
+      "attempt_ordinal": 2,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 22.0,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.095
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 190
+      }
+    },
+    {
+      "seed": 900002,
+      "arm": "1e3pd",
+      "attempt_ordinal": 3,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 21.3,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.15
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 300
+      }
+    },
+    {
+      "seed": 900002,
+      "arm": "2e2pd",
+      "attempt_ordinal": 4,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 20.8,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.125
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 250
+      }
+    },
+    {
+      "seed": 900003,
+      "arm": "1e3pd",
+      "attempt_ordinal": 5,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 21.6,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.18
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 360
+      }
+    },
+    {
+      "seed": 900003,
+      "arm": "2e2pd",
+      "attempt_ordinal": 6,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 22.6,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.155
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 310
+      }
+    },
+    {
+      "seed": 900004,
+      "arm": "1e3pd",
+      "attempt_ordinal": 7,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 21.9,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.21
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 420
+      }
+    },
+    {
+      "seed": 900004,
+      "arm": "2e2pd",
+      "attempt_ordinal": 8,
+      "runner_execution": "completed",
+      "complete_for_pairing": true,
+      "metrics": {
+        "completion_time_window_throughput_rps": 21.4,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.185
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 370
+      }
+    },
+    {
+      "seed": 900005,
+      "arm": "1e3pd",
+      "attempt_ordinal": 9,
+      "runner_execution": "completed",
+      "complete_for_pairing": false,
+      "metrics": {
+        "completion_time_window_throughput_rps": 22.2,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.24
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 480
+      }
+    },
+    {
+      "seed": 900005,
+      "arm": "2e2pd",
+      "attempt_ordinal": 10,
+      "runner_execution": "completed",
+      "complete_for_pairing": false,
+      "metrics": {
+        "completion_time_window_throughput_rps": 23.2,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.215
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 430
+      }
+    },
+    {
+      "seed": 900005,
+      "arm": "2e2pd",
+      "attempt_ordinal": 11,
+      "runner_execution": "completed",
+      "complete_for_pairing": false,
+      "metrics": {
+        "completion_time_window_throughput_rps": 23.3,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.215
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 430
+      }
+    },
+    {
+      "seed": 900006,
+      "arm": "1e3pd",
+      "attempt_ordinal": 12,
+      "runner_execution": "completed",
+      "complete_for_pairing": false,
+      "metrics": {
+        "completion_time_window_throughput_rps": 22.5,
+        "arrival_cohort_completed_including_drain_per_window_second": 999,
+        "primary_joint_violation_fraction_actual_dispatch": 0.27
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 2000,
+        "joint_violations_actual_dispatch": 540
+      }
+    }
+  ],
+  "unplanned_or_malformed_run_records": []
+}
