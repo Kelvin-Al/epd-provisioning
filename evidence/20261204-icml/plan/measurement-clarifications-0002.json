@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-12-03T22:18:00Z",
+  "kind": "Correction of an auxiliary static-review assumption; no executed experiment or scientific estimator changed",
+  "supersedes": "The assertion of an extra native ready-check probe in measurement-clarifications.json and the v1 supplementary audit expectation.",
+  "actual_runtime": {
+    "ready_check_timeout_sec": 0,
+    "num_warmups": 0,
+    "probe_request_rate": 0.0,
+    "log_message": "Skipping endpoint ready check.",
+    "serial_main_requests": 24,
+    "serial_actual_native_requests": 24,
+    "serial_actual_visual_forwards": 24,
+    "generated_JPEG_records_equal_planned_main_requests_all_14_training_waves": true,
+    "native_requests_and_successful_physical_forwards_equal_planned_main_requests_all_14_training_waves": true
+  },
+  "source_provenance": {
+    "actual_container_benchmark_sha256": "ad1f21c13d5094cc115c005f312489032b7e001c872930de7f734fcf05806bf0",
+    "actual_container_dataset_sha256": "6f2239d9d27fe439f255bef3bc8df1f484608fdd31b316fd21c32dd2d3f769f7",
+    "training_capture_commit": "1f3c54bd03029e2aa19502ce75badda78fbae4b5"
+  },
+  "audit_disposition": "Keep the v1 auxiliary audit and its false-positive findings as provenance. A separate v2 audit checks the actual per-wave run parameters. No estimator refit, sample exclusion, window shift, seed change or rate retuning is authorized by this correction.",
+  "heldout_status_when_corrected": "No held-out inference has started. All method predictions are already frozen with SHA256 a94e9d974f4a15f91b901f7c69358922ca85594de12f246513fc1b76edb82c30."
+}
