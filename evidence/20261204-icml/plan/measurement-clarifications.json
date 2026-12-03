@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-12-03T22:11:00Z",
+  "kind": "Static implementation/provenance clarification; no change to executed code, inputs, fitting rules, windows or rates",
+  "native_probe": {
+    "main_serial_requests": 24,
+    "ready_check": "Native vLLM bench sends a separate ready-check probe before the main benchmark. The probe reuses the first generated image payload but has a distinct HTTP request identity and request-scoped E/PD media UUID.",
+    "accounting": "Report generated JPEG count separately from main requests, probes, successful encoder requests and physical visual forwards. The frozen native all-wave serial reducer includes the probe; do not relabel its output as exactly 24 physical forwards.",
+    "window_policy": "Keep the original frozen first-ingress and native central-window definitions; do not select a different window after observing results."
+  },
+  "supplementary_integrity_audit": {
+    "reason": "Static author recheck found that the frozen P0 reducer defaults missing queue series to zero and checks nonempty unique generated-image hashes without checking their expected total count.",
+    "action": "Audit raw queue/counter field presence, sampling intervals, JPEG generated counts, probe/main accounting and actual forwards separately. Preserve the original fit and its eligibility decisions. Missing evidence makes the supplementary qualification INCONCLUSIVE; never discard an unfavorable point or retune offered rates.",
+    "threshold_policy": "No additional numerical performance, sampling-density or win threshold is introduced."
+  },
+  "scope": "This clarification concerns the native P0 client. P1 uses the separately frozen append-only SSE client, complete arrival manifests, and independent audit v1.0.4."
+}
