@@ -1,0 +1,89 @@
+{
+  "review_kind": "independent_static_and_CPU_Linux_safety_review",
+  "reviewer_relation": "Not the author of the followup controller, wrappers, input generator or service_pool.",
+  "review_status": "no_open_blockers_in_reviewed_source",
+  "campaign_verdict": "INCONCLUSIVE",
+  "reviewed_sha256": {
+    "controller.py": "36d401edea4dbd55edfbfd8bfb0a6502ce6a75ee864d1e4a36fca2c100c53163",
+    "followup.sbatch": "fbeed7bd90b2c9f4bd0c6076cc3c03b8ff4209ce5d5033622aa49ff2b11a7caa",
+    "run_inside.sh": "685ae96db901dd8c8077ddae7eba274b6214d735cfb71aec5d8109df5bd2b540",
+    "test_controller.py": "8c5b68bb0cc7c172a684977181f32ae0786b5320c6e6e499964f27448ec0b1da"
+  },
+  "bound_input_identities": {
+    "P2_prepared_manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0",
+    "serving_overlay_manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "original_service_pool_sha256": "45861cae85fc608b9224c69835f1b80619c776b9aca0a5b39c1ef823ef1039f8"
+  },
+  "checks": {
+    "dependency_after_original_allocation_845063": true,
+    "four_H800_and_32_CPU_requalified_before_serving": true,
+    "exact_EXECUTE_SHA_and_freeze_commit_and_source_allocation_binding": true,
+    "original_code_and_prepared_and_new_prepared_hashes_verified": true,
+    "runtime_exact_leaf_set_kinds_contents_or_link_strings_verified_before_workers": true,
+    "external_original_proxy_SHA_bound_to_frozen_prepared_protocol": true,
+    "model_revision_and_original_dependency_versions_verified": true,
+    "task_owned_paths_resolve_inside_root_and_output_exact_results_followup": true,
+    "new_results_and_arm_logs_refuse_overwrite": true,
+    "inside_does_not_precreate_controller_output": true,
+    "old_attempted_or_partial_P1_pair_never_repeated": true,
+    "P2_requires_twelve_unique_actual_terminal_P1_attempt_slots": true,
+    "not_run_disposition_never_counted_as_actual_attempt": true,
+    "entire_pair_budget_reserved_before_first_arm": true,
+    "two_ready_timeouts_300_each_match_total_startup_allowance_600": true,
+    "second_arm_last_arrival_bounded_by_0345Z": true,
+    "cleanup_and_outer_watchdog_finish_before_0358Z": true,
+    "pre_container_signal_exits_without_starting_work": true,
+    "ordinary_failures_retained_and_forced_interruption_stops_remaining_work": true,
+    "P2_explicit_8GiB_512_context8192_and_manifest300s_60_240": true,
+    "PID_birth_registry_and_pre_signal_revalidation_prevent_stale_PID_PGID_adoption": true,
+    "GPU_idle_check_never_kills_unowned_GPU_processes": true
+  },
+  "resolved_findings": [
+    "Host source /etc/profile with nounset enabled failed a real read-only SSH probe; enabling nounset only after profile/module setup now succeeds.",
+    "The mutable external original proxy was not covered by the vllm-package leaf manifest; it is now checked against the already-frozen prepared source hash.",
+    "The token previously accepted arbitrary digit source allocations and nonempty commits; independently pinned token/commit and exact source allocation are now compared.",
+    "A stale PID-only registry could adopt a reused PID; start ticks and member revalidation now bind ownership before signaling.",
+    "Output parent aliases previously could escape the task root; resolved path containment and the exact new output location are now enforced.",
+    "Two independent ready stages previously allowed twice the stated startup allowance; each future stage now has a 300-second operational timeout."
+  ],
+  "validation": {
+    "controller_unittest_independently_rerun": {
+      "tests": 19,
+      "passed": 19
+    },
+    "P2_input_unittest_independently_rerun": {
+      "tests": 4,
+      "passed": 4
+    },
+    "service_pool_mock_interface_splits": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "isolated_Linux_cleanup": {
+      "test_kind": "isolated_Linux_owned_process_tree",
+      "controller_sha256": "36d401edea4dbd55edfbfd8bfb0a6502ce6a75ee864d1e4a36fca2c100c53163",
+      "cross_setsid_descendant_stopped": true,
+      "parent_reaped": true,
+      "unrelated_sentinel_preserved": true,
+      "forced_interrupt_stops_remaining_work": true,
+      "GPU_query_mocked": true,
+      "actual_GPU_or_existing_task_processes_touched": false
+    },
+    "Linux_host_profile_and_module_order": true,
+    "both_final_shell_wrappers_bash_n": true,
+    "all_reviewed_script_EOLs_LF": true
+  },
+  "scope_limits": [
+    "No P1 scientific outcome or P0 heldout result was read; no original fit, gate, seed, rate, source or historical result was modified.",
+    "The real Linux smoke created only its own short-lived sessions and an unrelated sentinel, and mocked GPU-idle queries. It did not start GPU workloads or signal current campaign processes.",
+    "Runtime requalification and 5802-leaf verification on the new allocation remain mandatory runtime checks; this review does not claim they have already passed on that future node.",
+    "The final publication token and exact input freeze must be issued before execution. This source review is not a scientific campaign PASS.",
+    "P2 is the predeclared configuration sensitivity; the new P0 calibration is not presented as driving P1 or P2."
+  ]
+}

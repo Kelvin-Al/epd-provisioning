@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-12-03T22:45:00Z",
+  "kind": "Operational continuation and implementation of the existing optional sensitivity phase; no P1 serving outcome has been inspected",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/2",
+  "source_allocation": "845063",
+  "new_allocation": {
+    "dependency": "afterany:845063",
+    "gpus": 4,
+    "required_gpu_family": "H800",
+    "cpu_affinity_slots": 32,
+    "memory_gib": 96,
+    "maximum_minutes": 140,
+    "hard_stop_utc": "2026-12-04T03:58:00Z",
+    "new_dispatch_cutoff_utc": "2026-12-04T03:45:00Z"
+  },
+  "primary_continuation": {
+    "scope": "Only pairs with neither arm previously attempted may continue, in the original seed and alternating arm order. Failed, interrupted, partial or duplicated old attempts remain visible and are never repeated.",
+    "total_primary_budget_minutes": 240,
+    "budget_accounting": "Carry prior primary arm elapsed time and a conservative per-attempt outer-cleanup allowance into the remaining primary budget. Unknown/nonterminal prior duration cannot expand the budget. Reserve both arms before beginning either.",
+    "scientific_parameters": "All existing primary inputs, rates, duration, window, model/engine settings and analysis rules remain unchanged."
+  },
+  "optional_sensitivity": {
+    "source": "protocol.json.optional_configuration_sensitivity",
+    "prepared_manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0",
+    "orders": [[1, 2], [2, 1]],
+    "enable_condition": "All twelve unique actual primary arm attempts have terminal execution records. Missing, duplicated or stale-running records block this phase.",
+    "scope": "Two seed/deployment pairs provide descriptive configuration sensitivity, without PD recalibration, a scientific win threshold or an allocation-optimality claim."
+  },
+  "qualification": {
+    "serving_overlay_manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "runtime_leaf_count": 5802,
+    "materialized_overlay_files": 17,
+    "requirements": "Recheck every runtime leaf, original proxy source, frozen code/input manifest, checkpoint bytes, container identity, dependencies, four H800 GPUs and 32 CPU slots before inference."
+  },
+  "launch_tolerance": "The unchanged service pool receives a 300-second timeout for each of its two ready stages, retaining a total 600-second startup allowance. This changes launch tolerance only; measured request/model/scheduler parameters are unchanged.",
+  "preservation": "Write separate results-followup artifacts, allocation identity and original-status hashes. Never overwrite the original harness, prepared inputs, serving overlay or results. Forced interruption stops the remaining phases."
+}

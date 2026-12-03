@@ -1,0 +1,118 @@
+{
+  "review_kind": "independent_static_and_CPU_Linux_safety_review",
+  "reviewer_relation": "Not the author of the followup controller, wrappers, input generator or service_pool.",
+  "review_status": "no_open_blockers_in_reviewed_source",
+  "campaign_verdict": "INCONCLUSIVE",
+  "reviewed_sha256": {
+    "controller.py": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+    "followup.sbatch": "fbeed7bd90b2c9f4bd0c6076cc3c03b8ff4209ce5d5033622aa49ff2b11a7caa",
+    "run_inside.sh": "685ae96db901dd8c8077ddae7eba274b6214d735cfb71aec5d8109df5bd2b540",
+    "test_controller.py": "80c0c550aff15d53e7a6a6e4745b9aa133df16b7c5b6f31488edd1e072dc7d03"
+  },
+  "bound_input_identities": {
+    "P2_prepared_manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0",
+    "serving_overlay_manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "original_service_pool_sha256": "45861cae85fc608b9224c69835f1b80619c776b9aca0a5b39c1ef823ef1039f8"
+  },
+  "checks": {
+    "dependency_after_original_allocation_845063": true,
+    "four_H800_and_32_CPU_requalified_before_serving": true,
+    "exact_EXECUTE_SHA_and_freeze_commit_and_source_allocation_binding": true,
+    "original_code_and_prepared_and_new_prepared_hashes_verified": true,
+    "runtime_exact_leaf_set_kinds_contents_or_link_strings_verified_before_workers": true,
+    "external_original_proxy_SHA_bound_to_frozen_prepared_protocol": true,
+    "model_revision_and_original_dependency_versions_verified": true,
+    "task_owned_paths_resolve_inside_root_and_output_exact_results_followup": true,
+    "new_results_and_arm_logs_refuse_overwrite": true,
+    "inside_does_not_precreate_controller_output": true,
+    "old_attempted_or_partial_P1_pair_never_repeated": true,
+    "P2_requires_twelve_unique_actual_terminal_P1_attempt_slots": true,
+    "not_run_disposition_never_counted_as_actual_attempt": true,
+    "entire_pair_budget_reserved_before_first_arm": true,
+    "two_ready_timeouts_300_each_match_total_startup_allowance_600": true,
+    "second_arm_last_arrival_bounded_by_0345Z": true,
+    "cleanup_and_outer_watchdog_finish_before_0358Z": true,
+    "pre_container_signal_exits_without_starting_work": true,
+    "ordinary_failures_retained_and_forced_interruption_stops_remaining_work": true,
+    "P2_explicit_8GiB_512_context8192_and_manifest300s_60_240": true,
+    "PID_birth_registry_and_pre_signal_revalidation_prevent_stale_PID_PGID_adoption": true,
+    "GPU_idle_check_never_kills_unowned_GPU_processes": true,
+    "original_240_minute_primary_budget_not_reset_across_allocations": true,
+    "all_original_P1_attempts_elapsed_plus_60_seconds_charged_regardless_of_outcome": true,
+    "unknown_nonterminal_or_invalid_timing_has_zero_additional_primary_budget": true,
+    "missing_or_malformed_attempts_schema_is_unknown_not_empty_history": true,
+    "explicit_empty_attempt_list_can_have_zero_original_charge": true,
+    "primary_admission_and_actual_executor_use_cumulative_phase_end": true,
+    "sensitivity_restores_global_allocation_deadline": true,
+    "actual_primary_continuation_elapsed_persisted_even_on_interruption": true,
+    "prior_17_safety_AST_definitions_unchanged": true
+  },
+  "resolved_findings": [
+    "Host source /etc/profile with nounset enabled failed a real read-only SSH probe; enabling nounset only after profile/module setup now succeeds.",
+    "The mutable external original proxy was not covered by the vllm-package leaf manifest; it is now checked against the already-frozen prepared source hash.",
+    "The token previously accepted arbitrary digit source allocations and nonempty commits; independently pinned token/commit and exact source allocation are now compared.",
+    "A stale PID-only registry could adopt a reused PID; start ticks and member revalidation now bind ownership before signaling.",
+    "Output parent aliases previously could escape the task root; resolved path containment and the exact new output location are now enforced.",
+    "Two independent ready stages previously allowed twice the stated startup allowance; each future stage now has a 300-second operational timeout.",
+    "The original followup draft gave P1 a fresh phase budget across allocations. It now deducts all old P1 attempt elapsed intervals plus a conservative 60-second allowance per attempt; invalid evidence admits no further primary work. Pair admission and actual execution both use the remaining phase deadline, and P2 then restores the global allocation boundary."
+  ],
+  "validation": {
+    "controller_unittest_independently_rerun": {
+      "tests": 24,
+      "passed": 24
+    },
+    "P2_input_unittest_independently_rerun": {
+      "tests": 4,
+      "passed": 4
+    },
+    "service_pool_mock_interface_splits": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "isolated_Linux_cleanup": {
+      "test_kind": "isolated_Linux_owned_process_tree",
+      "controller_sha256": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+      "cross_setsid_descendant_stopped": true,
+      "parent_reaped": true,
+      "unrelated_sentinel_preserved": true,
+      "forced_interrupt_stops_remaining_work": true,
+      "GPU_query_mocked": true,
+      "actual_GPU_or_existing_task_processes_touched": false
+    },
+    "Linux_host_profile_and_module_order": true,
+    "both_final_shell_wrappers_bash_n": true,
+    "all_reviewed_script_EOLs_LF": true,
+    "budget_safety_regression_report_sha256": "1ca23b4007b61c12c9bebf7a555b6007e3026055f457cee58385e3bc6afd05ed"
+  },
+  "scope_limits": [
+    "No P1 scientific outcome or P0 heldout result was read; no original fit, gate, seed, rate, source or historical result was modified.",
+    "The real Linux smoke created only its own short-lived sessions and an unrelated sentinel, and mocked GPU-idle queries. It did not start GPU workloads or signal current campaign processes.",
+    "Runtime requalification and 5802-leaf verification on the new allocation remain mandatory runtime checks; this review does not claim they have already passed on that future node.",
+    "The final publication token and exact input freeze must be issued before execution. This source review is not a scientific campaign PASS.",
+    "P2 is the predeclared configuration sensitivity; the new P0 calibration is not presented as driving P1 or P2."
+  ],
+  "review_revision": 2,
+  "controller_version": "1.0.1",
+  "supersedes_review": {
+    "file": "controller-review-before-cumulative-budget.json",
+    "sha256": "63c5d0368f523583c93d636b9acd2a272ef7e89018019bbc7fbe2558e9f94905",
+    "reason": "The prior review omitted cumulative P1 budget accounting across allocations. This revision covers the correction without resetting the original 240-minute budget."
+  },
+  "cumulative_primary_budget": {
+    "declared_seconds": 14400,
+    "original_charge_rule": "sum(finished_utc-started_utc for every actual original P1 attempt) + 60 * original P1 attempt count",
+    "outcome_selection": false,
+    "unknown_policy": "known=false; remaining_seconds=0 for missing/malformed attempt schema, missing/invalid/naive/reversed timing, or nonterminal attempts",
+    "continuation_deadline": "min(allocation/global deadline, continuation start + remaining primary seconds)",
+    "actual_executor_phase_cap": true,
+    "P2_deadline": "global allocation deadline restored",
+    "interrupted_consumption_persisted": true,
+    "new_scientific_threshold_added": false
+  }
+}
