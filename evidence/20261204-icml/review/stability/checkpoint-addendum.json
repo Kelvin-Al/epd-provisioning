@@ -1,0 +1,58 @@
+{
+  "review_kind": "independent_incremental_checkpoint_review",
+  "review_status": "no_open_blockers_in_reviewed_source",
+  "campaign_verdict": "INCONCLUSIVE",
+  "adds_to_review": {
+    "file": "stability-review.json",
+    "sha256": "a2fd1e36f8b971621fc3e79adfca807d278e4020e8a985646724c6f01f21f466",
+    "prior_driver_sha256": "7dcc1a5322563e45f33a9c6f693555b241fba1da6573da48908a7a75a9d40e16"
+  },
+  "final_source_sha256": {
+    "stability_driver.py": "3efca97a688ba2f0520b2ab65a026d0224c64a453bb3b3739bd854f3e4b9ea13",
+    "stability.sbatch": "ff763463176399d0b27a1e1c50a85fd48a32fdd184741405d8acb5eb6a272191",
+    "sequence_inside.sh": "5d630a8f6b58bd239cd1d9aacf88f301fff7fb422436561e11de5875d5e77cce",
+    "test_stability.py": "ec0afa846d027ae38ade3700ffa9105051a7eda27b6b3ae4c8ec5dd9f7fe1db0",
+    "unchanged_old_controller.py": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686"
+  },
+  "incremental_scope": "CPU-only current checkpoint file-set, byte-size and SHA-256 recheck before the already-declared exploratory arm.",
+  "checks": {
+    "actual_qualification_model_manifest_schema_14_files_matches": true,
+    "existing_HF_snapshot_location_uses_frozen_repository_and_revision": true,
+    "exact_snapshot_regular_file_and_resolved_leaf_file_set_checked": true,
+    "each_file_size_and_streaming_SHA256_checked": true,
+    "HF_leaf_symlinks_into_blobs_intentionally_allowed": true,
+    "hash_failure_prevents_stability_command": true,
+    "no_GPU_probe_download_or_install_added": true,
+    "checkpoint_recheck_after_planned_phase_gate_and_before_budget_admission": true,
+    "budget_admission_takes_fresh_current_time_after_hashing": true,
+    "all_existing_safety_functions_AST_unchanged": true,
+    "host_and_inside_sources_unchanged": true,
+    "old_67bc_and_cumulative_P1_budget_unchanged": true
+  },
+  "unchanged_AST_definitions": [
+    "digest",
+    "read",
+    "load_old",
+    "verify_paths",
+    "verify_inputs",
+    "prerequisites",
+    "validate_plan",
+    "budget_fits",
+    "command"
+  ],
+  "source_diff_identity_proof": "Removing only the new verify_checkpoint definition and reversing its three isolated main wiring changes in memory reproduces the exact previously reviewed 7dcc source hash. No source file was changed by this review.",
+  "validation": {
+    "new_driver_unittest_independently_rerun": {
+      "tests": 19,
+      "passed": 19
+    },
+    "new_test_checks_unchanged_bytes_then_rejects_modified_checkpoint": true,
+    "actual_qualification_schema_checked_without_loading_weights": true,
+    "no_GPU_or_current_study_process_touched": true
+  },
+  "limits": [
+    "The reviewer inspected metadata and CPU tests, not the 6-GB real checkpoint bytes. The new runtime guard performs that check before any stability worker starts.",
+    "The prior independent report and input freeze remain preserved; this addendum records the final 3efca driver identity.",
+    "No new scientific threshold, original source, score, fit, gate, seed, window or P1 outcome was changed or read."
+  ]
+}

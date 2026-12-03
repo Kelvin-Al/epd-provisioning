@@ -1,0 +1,98 @@
+{
+  "review_kind": "independent_static_CPU_and_isolated_Linux_sequence_review",
+  "reviewer_relation": "Not the author of the stability input preparer, new driver, host wrapper or old frozen controller.",
+  "review_status": "no_open_blockers_in_reviewed_source",
+  "campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "stability_driver.py": "7dcc1a5322563e45f33a9c6f693555b241fba1da6573da48908a7a75a9d40e16",
+    "stability.sbatch": "ff763463176399d0b27a1e1c50a85fd48a32fdd184741405d8acb5eb6a272191",
+    "sequence_inside.sh": "5d630a8f6b58bd239cd1d9aacf88f301fff7fb422436561e11de5875d5e77cce",
+    "test_stability.py": "8dc54cacf0384e6a6aa879fea9874b92cb7b59a768e2e70329b6bc2171620c0d"
+  },
+  "old_controller_sha256_unchanged": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+  "old_service_pool_sha256_unchanged": "45861cae85fc608b9224c69835f1b80619c776b9aca0a5b39c1ef823ef1039f8",
+  "new_prepared_manifest_sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2",
+  "input_source_files_sha256": {
+    "README.md": "7fa5f7c759d3fb6d66947410f9460279dfa7bbe77de190e267ddcc66e25c3983",
+    "freeze_inventory.py": "83333db94ae18ce609392cba4188b7d740b8252d18c09d0b7d0e5734a7de1d4a",
+    "prepare_stability.py": "85860502055d1f080f751b6934f5f00ef522fa512306eb3aff62b16a128db0a9",
+    "test_stability.py": "33ad86e9c47a0add66f5917ddc73f50625c7621786726eeba6df59db5c0e8ab4"
+  },
+  "input_review": {
+    "six_prepared_files_and_four_source_hashes_verified": true,
+    "source_P2_helper_hash_verified": true,
+    "source_entities_byte_exact_reuse": true,
+    "entities_sha256": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+    "new_request_count": 30053,
+    "new_schedule_sha256": "c4ba40333ba4b683d9cd04af62bf36351f94f4e7ea2cd0a1cf6f9cb393a009e6",
+    "canonical_frozen_benchmark_loop_byte_equality_test_passed": true,
+    "old_JPEG_payload_and_generation_identities_inherited": true,
+    "no_images_decoded_or_reencoded_by_preparation": true,
+    "draft_prepared_not_normative": "Use prepared-v2 manifest 1c0455ee..., not the preserved earlier prepared/ draft."
+  },
+  "runtime_review": {
+    "host_has_single_flock_and_single_container": true,
+    "same_container_runs_old_inside_before_new_driver": true,
+    "old_inside_failure_prevents_extension": true,
+    "old_controller_loaded_only_after_exact_67bc_hash_check": true,
+    "old_Executor_and_constants_not_monkeypatched": true,
+    "old_P1_cumulative_240_minute_budget_preserved": true,
+    "original_six_pairs_and_P2_inputs_not_replaced": true,
+    "old_and_new_tokens_and_commits_bound_independently": true,
+    "old_code_prepared_SIF_runtime_leaves_and_proxy_hash_checks_reused": true,
+    "new_code_and_prepared_hashes_checked": true,
+    "source_CAMPAIGN_FINISHED_marker_matches_original_finished_utc": true,
+    "followup_status_same_current_allocation_and_original_status_digest": true,
+    "followup_finished_not_stopped_and_cleanup_verified_required": true,
+    "twelve_unique_actual_P1_terminal_and_four_unique_actual_P2_terminal_records_required": true,
+    "missing_duplicate_half_or_skipped_records_do_not_satisfy_gate": true,
+    "terminal_failure_allowed_without_performance_selection": true,
+    "all_new_task_paths_resolve_under_root_and_output_exact_results_stability": true,
+    "existing_results_and_arm_attempt_refuse_overwrite": true,
+    "single_explicit_2E2PD_one_GiB_512_8192_arm": true,
+    "whole_arm_2040_plus_separate_60_seconds_cleanup_reserved": true,
+    "complete_1200_second_dispatch_fit_before_0345Z": true,
+    "old_HARD_STOP_0358Z_and_outer_watchdog_unchanged": true,
+    "not_run_and_interrupted_attempts_preserved_without_retry": true
+  },
+  "resolved_findings": [
+    {
+      "finding": "The first draft read require_P1_actual_attempt_count at the top level, while the real frozen input stores it inside scheduling_requirements.",
+      "resolution": "Driver now checks the nested P1=12/P2=4 fields and passes the actual prepared-v2 plan and manifest interface test; the frozen input was not changed for this driver fix."
+    }
+  ],
+  "tests": {
+    "input_unittest_independently_rerun": {
+      "passed": 4,
+      "tests": 4
+    },
+    "driver_unittest_independently_rerun": {
+      "passed": 18,
+      "tests": 18
+    },
+    "actual_prepared_v2_plan_manifest_validate_plan": true,
+    "new_shell_scripts_Linux_bash_n": true,
+    "isolated_Linux_sequence_success_order_old_then_new": true,
+    "isolated_Linux_old_failure_prevents_new": true,
+    "no_real_controller_GPU_or_existing_processes_started_or_signalled": true
+  },
+  "scientific_scope": {
+    "post_planned": true,
+    "disclosed_prior_observations": "Owner observed P0 and the first 1E:3PD arm before this exploratory addition.",
+    "selection_basis": "Previously frozen 2E:2PD recommendation in the original P1 configuration.",
+    "seed": 8120401,
+    "rate_rps": 24.95,
+    "duration_s": 1200,
+    "primary_offsets_s": [
+      60,
+      1140
+    ],
+    "inference_limits": "Single-seed exploratory finite-window observation; no paired inference, answer quality, preregistered-primary status or general long-horizon SLO guarantee."
+  },
+  "limits": [
+    "No original source, fit, gate, window, seed, rate or earlier result was modified.",
+    "No additional P1 outcome or scientific result was inspected during this review.",
+    "This source readiness review does not certify future runtime requalification, actual window completeness or scientific superiority.",
+    "The exact new publication token and prepared identities must be frozen before executing the extension; runtime budget/prerequisite guards may correctly skip it."
+  ]
+}
