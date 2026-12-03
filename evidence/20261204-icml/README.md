@@ -13,6 +13,7 @@ qualification have been assessed. An execution check or fitted model is not a se
 | Executed harness and explicit seed amendment | `3af3f4b2f4cb0418f85304ac9254491be8b8c847` |
 | Actual inputs, model-byte manifest and independent validator v1.0.4 | `0f9852f05815a1881f8a90db7a52933616f17bf7` |
 | All seven training anchors and fixed predictions, before held-out inference | `1f3c54bd03029e2aa19502ce75badda78fbae4b5` |
+| Complete held-out capture and independent arithmetic replay | `c12197d202d28ef74a9add5145df9fda3599f47f` |
 
 The initial protocol is retained unchanged. `plan/amendment-0001.json` explicitly
 supersedes its preliminary seed lists with the actual deterministic config and waves,
@@ -28,10 +29,13 @@ The controller verified publication tokens before training and again before held
   interpolation anchors, three extrapolation anchors, two held-out repeats. Mechanistic
   lanes, free quadratic X, quadratic G, adapted ModServe RF-X/RF-G, and direct saturation
   fitting share calibration observations. All seven training anchors passed the original
-  frozen eligibility checks. Held-out capture is running; no estimator ordering is claimed here.
+  frozen eligibility checks. All twelve held-out rows are complete and eligible, with
+  all three anchors qualified in each regime. Complete data and independent arithmetic
+  replay are retained under `results/p0-complete/` and `results/p0-root-independent-replay.json`.
 - **P1 long cold-cache serving:** six predeclared Poisson schedules, fresh 1E:3PD and
   2E:2PD deployments in alternating order, 480-second arrivals and a fixed 360-second
-  primary window. These runs are pending. Request/deployment failures remain part of
+  primary window. These runs are ongoing; terminal-arm captures and independent audits
+  are retained. Request/deployment failures remain part of
   accounting; partial pairs cannot support paired inference.
 - **Historical evidence:** `historical/` and `prior_work/` preserve the unfavorable
   CPU-inclusive RF and direct-saturation comparisons. They are retrospective analyses,
@@ -40,6 +44,36 @@ The controller verified publication tokens before training and again before held
 The four-H800 allocation activates two GPUs during P0. Allocated GPU-hours and active
 experimental GPU-hours must be reported separately. The qualified host may be shared;
 these measurements do not establish host-independent performance.
+
+## P0 descriptive results
+
+MAPE first averages the two observed rates at each anchor, then weights the three
+anchors in each regime equally. These are scoped point estimates, without a new
+superiority threshold.
+
+| Estimator | Interpolation MAPE, 3/3 anchors | Extrapolation MAPE, 3/3 anchors |
+| --- | ---: | ---: |
+| Components | 6.2095% | 3.1207% |
+| Frozen X only | 6.2095% | 3.1207% |
+| Free quadratic X | 6.2051% | 3.1126% |
+| Quadratic G | 34.9446% | 22.6180% |
+| Direct saturation | 1.9684% | 2.1450% |
+| Adapted RF X | 8.7991% | 70.4074% |
+| Adapted RF G | 38.3267% | 107.4127% |
+
+The mechanism-guided curve has lower extrapolation error than the adapted forests in
+this setting. Direct saturation has the lowest point error in both regimes, and free
+quadratic X is slightly more accurate than components. The full model and its frozen
+X curve coincide on all six held-out predictions. This experiment does not establish
+an accuracy benefit from decomposing the additional lanes, or from sharing GPU/CPU
+curvature over a direct CPU-inclusive quadratic. The compact two-moment arithmetic
+also applies to the CPU-inclusive quadratic baseline under the same dominant-lane
+assumptions. Preserve these comparisons in any manuscript revision.
+
+Across all 38 training/held-out waves, 15,632 generated JPEGs, native successful
+requests and physical visual forwards reconcile exactly. No generated training/test
+JPEG hash overlaps, counter resets or missing queue fields were detected. Capture
+completeness and prediction arithmetic remain distinct from scientific superiority.
 
 ## Reproduction and qualifications
 
