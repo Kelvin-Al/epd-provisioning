@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "R4_safe_projection_publisher_author_source_CPU_validation",
+  "source_sha256": {
+    "private/publish_projection_r4.py": "4f9c66cc77f30a8d2f4239bbd44d62d18aa014ea817476489a3cf87cf144c6ec",
+    "private/test_publish_projection_r4.py": "a72eedf0c51f97111b8123b6fff8542f0106581505e8e21cc30fd6670e89d5dd",
+    "private/publish_projection_r4.README.md": "db36f8969f2974c19d72be2df04b7257362d5149f3b890c667bd095538d95e9f"
+  },
+  "CPU_tests": {
+    "command": "python -B -X utf8 private/test_publish_projection_r4.py",
+    "declared": 30,
+    "passed": 29,
+    "failed": 0,
+    "skipped": 1,
+    "elapsed_seconds": 4.087,
+    "skip_scope": "Actual symlink creation denied by local Windows account; all other tests use synthetic temporary data only.",
+    "real_storage_thresholds_asserted": {
+      "gzip_if_raw_bytes_gt": 33554432,
+      "fail_if_stored_gzip_bytes_gt": 94371840
+    },
+    "gzip_roundtrip_mtime0_and_raw_stored_hash_tests": "PASS"
+  },
+  "source_status": "PAUSED final corrected candidate for incremental independent review; no more edits planned",
+  "source_review_scope": "Source, synthetic privacy/namespace/fixed-identity/closed-ledger/output-boundary/exact-compression behavior only. No actual safe-publication certification.",
+  "runtime_canaries": "Only real CLI calls remote.connection()/remote-state and closed environment metadata at operator execution; import and tests never call actual profile/state. Synthetic canaries are passed directly to project().",
+  "actual_publication_writes": 0,
+  "Git_remote_GPU_or_auth_actions": 0,
+  "active_new_main_S2_R4_outcomes_read": false,
+  "original_frozen_sources_inputs_results_and_old_publisher_unchanged": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "verified_boundaries": [
+    "Fixed7f/b414/d343/8082/521e/core/plan/input identity graph and exact known published source receipt.",
+    "Final ledger binds exactly old3 IDs plus actual captured new R4 allocation and allterminal40cap without recomputing resource or scientific arithmetic.",
+    "Only R4native1 decoder off4/on_e2m1 plus preparedmetadata/windows; images/entities/models/configs/sourcecaptures/serverlogs excluded.",
+    "Raw and decoded canaries/body/credential/explicit compute-identity fields fail closed whole-file with original SHA; generic DAG node and loopback/placeholders remain allowed.",
+    "Missing/failed/partial source qualification and10original audit statuses remain visible with off8/on2 separate, never a gain or scientificPASS.",
+    "Fresh disjoint exclusive output; private stable snapshots avoid copying unscanned changing bytes, Windows binary and per-API before/after stability preserved.",
+    "Optional external creation metadata has exact original SHA and remote-relative origin, never falsely marked archived; local reconstruction derivatives similarly separate.",
+    "Exact gzip mtime0 records raw/stored hashes and stops oversized compressed files pending explicit chunking."
+  ],
+  "authorship_limit": "Author also wrote upstream client/auditor/evaluator code; this source/CPU author note is not independent certification of those measurements. Peer/root review and actual closed-data privacy scan are still required.",
+  "bounded_peer_corrections": [
+    "Explicit identity fields accept only loopback/placeholder strings or a flat list thereof (null means unknown); nested/nonstring unknown shapes whole-file withhold.",
+    "JSON parse_float plus recursive finite check rejects ordinary numeric overflow such as1e999 as well as NaN/Infinity.",
+    "Generic Windows drive-absolute and UNC paths whole-file withhold without requiring a known canary, preserving URL and explicit placeholder exceptions."
+  ],
+  "preserved_preview_author_sha256": "7a4fa0b48783c7b653f1d86f0ec879348190e1d5e7277a9c30c21e9f380dfe75"
+}
