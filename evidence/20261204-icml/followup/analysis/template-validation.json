@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "scope": "Frozen input/plan and empty-index CPU contract check only; no P2/P3 result read.",
+  "p2_seeds": [
+    7120401,
+    7120402
+  ],
+  "duration_s": 300,
+  "primary_window_s": 180,
+  "pd_kv_cache_bytes": 8589934592,
+  "inventory_leaf_counts_verified": {
+    "followup_inputs/prepared": 9,
+    "stability_inputs/prepared-v2": 6
+  },
+  "input_manifests": {
+    "7120401": {
+      "manifest_sha256": "7534e09325b3114b7b0a2464eda21c73492d59c0e35af12eae8c340bbbfb22da",
+      "planned_request_count": 7483,
+      "primary_planned_request_count": 4478
+    },
+    "7120402": {
+      "manifest_sha256": "ffcea7139b510f795b6373a13000d54d43dffcf326830cd8475b76e771d2169a",
+      "planned_request_count": 7406,
+      "primary_planned_request_count": 4489
+    }
+  },
+  "frozen_summarizer_design_validation": "PASS",
+  "empty_index_smoke": {
+    "planned_pair_count": 2,
+    "recorded_attempt_count": 0,
+    "complete_pair_count": 0,
+    "all_missing_slots_retained": true
+  },
+  "two_nonzero_pair_sign_test": {
+    "method": "exact_two_sided_paired_sign_test",
+    "paired_units": 2,
+    "nonzero_pairs": 2,
+    "positive": 2,
+    "negative": 0,
+    "zero_differences_excluded": 0,
+    "p_value": 0.5,
+    "minimum_attainable_two_sided_p": 0.5,
+    "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+    "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+  },
+  "p3_primary_window_s": 1080,
+  "p3_full_bins": 20,
+  "p3_primary_bins": 18
+}

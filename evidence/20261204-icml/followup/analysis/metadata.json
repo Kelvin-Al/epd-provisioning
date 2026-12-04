@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "prepared_utc": "2026-12-04T01:06:53.978822+00:00",
+  "scope": "Prepare P2 optional sensitivity index and P3 single-arm checklist from immutable plans/inputs, without reading actual P2/P3 results. P1 results were already known. No new scientific threshold, parameter choice, run selection or validator change.",
+  "campaign_verdict": "INCONCLUSIVE",
+  "p2_phase": "P2_optional_configuration_sensitivity",
+  "p2_claim_scope": "Measured sensitivity only; no frozen-model accuracy claim without separate PD calibration",
+  "expected_p2_configuration": {
+    "allocated_gpus": 4,
+    "pd_kv_cache_bytes": 8589934592,
+    "pd_chunk_tokens": 512,
+    "max_model_len": 8192,
+    "encoder_max_seqs": 1
+  },
+  "planned_analysis_directories": {
+    "p2_audit": "serving_audit/p2_final",
+    "p2_analysis": "serving_analysis/p2_final",
+    "p3_audit": "serving_audit/p3_final",
+    "p3_analysis": "serving_analysis/p3_final"
+  },
+  "input_sources_sha256": {
+    "publication/evidence/20261204-icml/plan/protocol.json": "4e0c1366cd13ae6bc14cb47f460316d49698d81cf92a9e7eb5bdf5ef171ca131",
+    "followup_inputs/prepared/prepared-manifest.json": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0",
+    "followup_inputs/prepared/plan.json": "40580ae91157505986369eb4804b392e32569cf0dcfa11070aa9bfb808ce036d",
+    "stability_inputs/prepared-v2/prepared-manifest.json": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2",
+    "stability_inputs/prepared-v2/plan.json": "e16631db1b642b596aa2461a5e1733839f4919c508573850275e728137ffc3d6",
+    "publication/evidence/20261204-icml/validator/validator-freeze.json": "8d334e0c633ce13b02bd08c2272626b4f87187e51e5906a3c14ff6b9558aeb9a",
+    "publication/evidence/20261204-icml/validator/pair_summary/metadata.json": "348affbeca955d8a2c2feedcf5cacdd380049db2e0776df2b5a7cffcdb9442e5",
+    "publication/evidence/20261204-icml/validator/pair_summary/summarize_pairs.py": "9d6f3077daf4c8946172fc759b4a9ec11bed31a3d34e622f70088d77a8b52e53"
+  },
+  "files_sha256": {
+    "index-template.json": "c67d7e94ced9a9752a825abefbb9504be28c170abbc10d2c536c676f52a3941b",
+    "p3-audit-checklist.md": "fb1b359c567dd07889df18e4bc46fc36295b3a24b352179e01409c1b5a2e1274",
+    "README.md": "2b3ad2fc595821835274417028d25c16df48e07a5af4e2b6769dc28232e7aa32",
+    "template-validation.json": "91ff837be1148f1a3da101a58b58d6da2ea7a19731df462438faf2ed42b95830"
+  }
+}
