@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-04T20:02:55.692430+00:00",
+  "kind": "independent_source_and_synthetic_CPU_review",
+  "audit_verdict": "PASS",
+  "static_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_analysis_version": "independent-decoder-R4-descriptive-1.0.1",
+  "reviewed_source_sha256": {
+    "supplement-decoder-r4/analysis/evaluate_supplement.py": "03eaca0cdedbc4dfeab15a8072beac0694626c69f92bb39147886fcc9f48bc00",
+    "supplement-decoder-r4/analysis/test_evaluate_supplement.py": "e1cb9eda756b57e58eb60d6dc79c23bab9e9f5aee718d93189f7f349a6a48035",
+    "supplement-decoder-r4/analysis/diagnostic_support.py": "9101c314d702c6a7822600d1d93e04c02977f124ba5e2c210abe961df612fbd8",
+    "supplement-decoder-r4/analysis/README.md": "2a551791ad23e1a207eb198447971f4320c98b1e6730899e61602b7f0a466ea3",
+    "supplement-decoder-r4/analysis/author-validation.json": "f3fb749b9243199290507ba3705dabc615d9797022e1db48d4d5d6c1cb92112f",
+    "supplement-decoder-r4/execution/admission.py": "240dc7dfd78042afa20ad1d6d17c2da1ebde62b71b21ba5683e6013eb35dc3d6"
+  },
+  "independent_replay": {
+    "command_label": "python -B -X utf8 supplement-decoder-r4/analysis/test_evaluate_supplement.py",
+    "tests": 21,
+    "passed": 21,
+    "failed": 0,
+    "exit_code": 0,
+    "observed_wall_seconds": 0.129,
+    "fixtures": "synthetic metadata and utility only; no real supplemental outcomes"
+  },
+  "scope": [
+    "Read-only review of evaluator, tests, descriptive support and frozen admission dependency.",
+    "Independently reran all21 synthetic tests and inspected the source implementing provenance, missing-data, timing, oracle and diagnostic separation.",
+    "No remote command, GPU action, new primary outcome inspection, model fitting, source/input modification or supplemental runtime certification."
+  ],
+  "resolved_pre_freeze_findings": [
+    {
+      "finding": "NOT_RUN path could previously bypass complete source/header and real closed-ledger validation.",
+      "resolution": "source_header executes before NOT_RUN. Exact external control/approval/prior-ledger hashes and forecast publication are bound. The pinned admission ledger replays all three terminal costs and arithmetic; only its final remaining-below7.05 denial can be accepted for non-admission. Partial sampled result trees cannot be erased.",
+      "evidence_functions": [
+        "source_header",
+        "closed_prior_ledger",
+        "not_run_proof",
+        "evaluate"
+      ]
+    },
+    {
+      "finding": "Whole Controller attempt span was not previously capped independently of inner Pool span.",
+      "resolution": "Actual inclusive Controller finish-start must be at most900e9 ns and contain the Pool interval. Overlong attempts stay unqualified.",
+      "evidence_functions": [
+        "attempt_order"
+      ]
+    },
+    {
+      "finding": "A merely syntactically valid publication commit could previously substitute for the original forecast commit.",
+      "resolution": "Exact51054e809fd19a7d06c03f91a0a4049ff99f1563 required in evaluator and current pinned admission source.",
+      "evidence_functions": [
+        "source_header"
+      ]
+    },
+    {
+      "finding": "Diagnostic-only metadata/timing failure must not remove otherwise qualified four-OFF descriptive selection.",
+      "resolution": "OFF order, diagnostic order and explicit cross-overlap are reported separately. Missing/malformed/overlong fifth diagnostic cannot crash or null valid OFF4 solely for that reason. Explicit actual overlap remains shared contamination.",
+      "evidence_functions": [
+        "attempt_order",
+        "evaluate"
+      ]
+    }
+  ],
+  "checked_contracts": {
+    "source_graph": "Externally pinned auxiliary manifest/control/approval; original core manifest/control/policy and exact M/T bytes; executing evaluator SHA in auxiliary manifest; prepared inventory and original32 decoder entities; exact forecast-publication commit.",
+    "admission": "Three authoritative prior sacct-terminal allocations, failed-attempt charges retained, arithmetic and nonoverlap; remaining>=7.05 for sampling; new4GPU/32CPU, fresh runtime907 overlay/model/SIF and2+30 CPU partition; approval aware and earlier than actual allocation; latest01:45UTC/hard03:30UTC/6300s retained.",
+    "actual_order": "Isolated logical4/native1 namespace, OFF e2m4/e1m1/e1m4/e2m1 followed by ON e2m1; full Controller900 cap, actual status containment and sequential order.",
+    "window_qualification": "Original clientd153/auditorcc8 identity and frozen raw-input/source/mode/cache/generation/drain/cleanup gates preserved through immutable legacy01e3 and pinned support9101. Per-window unknown/missing/failed observations remain unqualified and readable descriptive values are retained.",
+    "arithmetic": "Unchanged legacy four-method recommendations, equal low/high mean,1e-12 tie convention, all-four-qualified oracle requirement, abstention coverage and undefined zero-denominator ratios/regret; no missing-oracle or zero imputation.",
+    "diagnostic": "ON pair qualifies independently with matching R4 inputs and order; no diagnostic fallback changes OFF selection; diagnostic source/timing failure is retained separately.",
+    "claim_scope": "Scientific verdict always INCONCLUSIVE. One postplanned block on the same32 images, not new-image generalization, original completeness repair, pooled inference, p-value, confidence interval, quality or production/gain PASS."
+  },
+  "immutable_dependencies": {
+    "original_legacy_evaluator_sha256": "01e3e4d35c63a4d74bbdf3bcdec22dfa3fbe67bb114473e5edd7db9523bee971",
+    "original_core_manifest_sha256": "0eaaa5f125f6de7ea19b1901c32c753027eb9f1e7ca36a5c5261eaaf2dc62b7c",
+    "original_core_control_sha256": "1a9966eaf720373d33df299df7ddb3bbc1844a52b4d11b23ac7d5e86c2dad836",
+    "original_policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+    "locked_plan_sha256": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+    "locked_prepared_manifest_sha256": "8e46f4cce48763b224c749ab53c7ee37f5d066af90b1d2893dd64f6f9e2f9497",
+    "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+    "forecast_public_commit": "51054e809fd19a7d06c03f91a0a4049ff99f1563"
+  },
+  "limitations": [
+    "This PASS covers only the reviewed source revision and synthetic CPU checks. Actual R4 source/input/runtime/allocation binding and closed captures still need a separate audit.",
+    "The upstream client, auditor and descriptive support share this evaluator author; this review is independent of that author but does not create a new independent client implementation.",
+    "Original C1 INCONCLUSIVE windows and every original gate remain unchanged. No actual performance or gain is certified."
+  ],
+  "blocking_findings_remaining": []
+}

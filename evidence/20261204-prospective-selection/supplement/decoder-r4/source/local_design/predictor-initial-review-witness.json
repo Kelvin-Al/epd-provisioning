@@ -1,0 +1,30 @@
+{
+  "scope": "Synthetic metadata-only counterexamples, no performance data; authors notified for fixes",
+  "reviewed_source_sha256": {
+    "predictor/reduce_empirical.py": "0c75f1d776c32251458ad8269d70e8e012567e76e45f8964b8b81ee20340a51a",
+    "predictor/reduce_common.py": "bd81e8d7d3c7ddb01f314fe3995c54fa386a10eb61a0d4558b169e993951da25"
+  },
+  "witnesses": [
+    {
+      "case": "same_low_window_used_twice",
+      "qualified": true,
+      "labels": [
+        "low",
+        "high"
+      ],
+      "same_resolved_directory": true
+    },
+    {
+      "case": "mislabeled_config_and_timing_mode",
+      "qualified": true,
+      "actual_config": "e1m1",
+      "actual_mode": "on",
+      "reported_config": "e2m4",
+      "reported_mode": "all_heavy_off"
+    },
+    {
+      "case": "unrecognized_sidecar_checker_version",
+      "common_qualification_complete": true
+    }
+  ]
+}

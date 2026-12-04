@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scope": "Independent postplanned decoder logical replicate4; not a replacement for original R3 b1 or a complete original3-block campaign",
+  "source_layout": {
+    "code_root": "ROOT/code",
+    "protected_C1_manifest": "ROOT/code/freeze-manifest.json",
+    "protected_C1_control": "ROOT/code/execution/frozen-identities.json",
+    "aux_manifest": "ROOT/code/aux-code-manifest.json",
+    "aux_control": "ROOT/code/aux-frozen-identities.json",
+    "aux_manifest_exclusions": ["aux-code-manifest.json", "aux-frozen-identities.json"],
+    "aux_plan": "ROOT/code/supplement-decoder-r4/plan.json",
+    "protected_C1_policy": "ROOT/code/plan/campaign-policy.json",
+    "source_input_approval": "ROOT/r4-approval.json",
+    "original_forecasts": ["ROOT/forecasts/candidate-freeze.json", "ROOT/forecasts/all-methods-freeze.json"]
+  },
+  "control": {
+    "kind": "decoder_r4_frozen_execution_control",
+    "keys": ["aux_manifest_sha256", "core_manifest_sha256", "core_control_sha256", "prepared_manifest_sha256", "plan_sha256", "approval_sha256", "policy_sha256", "candidate_sha256", "all_methods_sha256"],
+    "external_pin": "EPD_R4_CONTROL_SHA; root operator verifies before submission, host verifies before executing any C1 process",
+    "core_manifest_sha256": "0eaaa5f125f6de7ea19b1901c32c753027eb9f1e7ca36a5c5261eaaf2dc62b7c",
+    "core_control_sha256": "1a9966eaf720373d33df299df7ddb3bbc1844a52b4d11b23ac7d5e86c2dad836",
+    "policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+    "prepared_manifest_sha256": "8e46f4cce48763b224c749ab53c7ee37f5d066af90b1d2893dd64f6f9e2f9497",
+    "plan_sha256": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+    "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991"
+  },
+  "approval": {
+    "kind": "decoder_r4_source_input_approval",
+    "audit_verdict": "PASS",
+    "same_name_bound_control_keys": ["aux_manifest_sha256", "plan_sha256", "prepared_manifest_sha256", "core_manifest_sha256", "core_control_sha256", "policy_sha256", "candidate_sha256", "all_methods_sha256"],
+    "approved_utc": "Aware UTC, strictly before actual new allocation start",
+    "forecast_public_commit": "51054e809fd19a7d06c03f91a0a4049ff99f1563",
+    "no_cycle": "Approval does not include aux_control SHA because aux_control includes approval SHA"
+  },
+  "runtime": {
+    "qualification": "ROOT/qualification/preflight/runtime.json",
+    "qualified_code_manifest": "New aux manifest, not original0eaaa",
+    "unchanged_overlay_manifest_sha256": "90772fea7415d8b796dde0d20acf79b79cbf010d879cc3a36732e894d49b21dc",
+    "fresh_record_SHA": "New actual runtime.json SHA bound in allocation and every deployment source qualification",
+    "class": "Fresh4H800/32logical CPUs, same9f SIF/model/source/module bytes,2client+30server/controller, no exclusive physical-core or independent-hardware replication claim"
+  },
+  "result_layout": {
+    "prepared": "ROOT/prepared-decoder-r4",
+    "output": "ROOT/results-decoder-r4",
+    "status": "ROOT/results-decoder-r4/status.json",
+    "off": "ROOT/results-decoder-r4/off/b1/decoder_jpeg_o64/CONFIG/{low,high}",
+    "on": "ROOT/results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/{low,high}",
+    "native_block": 1,
+    "logical_block": 4,
+    "per_window_audit": "DEP/low-audit.json and DEP/high-audit.json; exact frozen cc8 auditor, no new science gates",
+    "phase_failure": "Attempted rows retained; later cases not started and never retried. Missing/incomplete qualifications remain INCONCLUSIVE. Completed execution is not a scientific PASS."
+  },
+  "execution": {
+    "prior_full_ledger": "ROOT/execution/prior-resource-ledger.json; exact three normalized sacct rows plus whole40GPUh summary",
+    "allocation": "ROOT/execution/allocation.json",
+    "admission": "ROOT/execution/allocation-admission.json",
+    "qualification_deadline": "ROOT/execution/qualification-deadline.json",
+    "container_closure": "ROOT/execution/container-finished.json",
+    "host_closure": "ROOT/execution/host-finished.json",
+    "minimum_prior_remaining_GPUh": 7.05,
+    "requested_reservation_seconds": 6300,
+    "requested_reserved_GPUh": 7,
+    "unrequested_margin_GPUh": 0.05,
+    "latest_actual_start_utc": "2026-12-05T01:45:00Z",
+    "hard_GPU_release_utc": "2026-12-05T03:30:00Z",
+    "phases_seconds_max": {"qualification_including_host_startup": 600, "five_fresh_deployments": 4500, "offline_audits_and_bookkeeping": 600, "postflight_cleanup": 600},
+    "scheduler_clock": "Fixed TimeLimit105min required; whole-second Start/End display variation at most1second tightens preflight only. All scientific900s/300s caps remain unchanged. No new grant, no old17:30 guard and no old534-minute parse_allocation call.",
+    "CPU_affinity": "Both host and container move to30server logical IDs only after qualification; clients use original2 reserved IDs. Container restores32 only after scientific owned descendants stop for comparable postflight metadata.",
+    "watchdog": "Host independent TERM at resource end minus30s, KILL by end; source-bound birth-time-owned groups only",
+    "runner_CLI": "python -B CODE/supplement-decoder-r4/harness/run.py --root ROOT --code-root ROOT/code --prepared ROOT/prepared-decoder-r4 --output ROOT/results-decoder-r4 --control-sha256 EXTERNAL_CONTROL_SHA --execution-deadline-utc RESOURCE_END_MINUS600",
+    "host_entry": "CODE/supplement-decoder-r4/execution/campaign.sbatch; root alone submits105min normal4GPU/32CPU/96GiB after authoritative actual prior ledger closes",
+    "required_env": ["EPD_CAMPAIGN_ROOT", "EPD_R4_CONTROL_SHA", "EPD_SIF", "EPD_SOURCE", "EPD_PRIOR_ROOT", "EPD_MECHANISM_ROOT", "EPD_HF_CACHE", "SLURM_JOB_ID"]
+  },
+  "NOT_RUN": {
+    "writer": "Root sole operator, before sampling and only when result directory does not exist",
+    "proof": "ROOT/execution/not-run.json",
+    "fields": {"status": "NOT_RUN", "logical_block": 4, "plan_sha256": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3", "sampling_started": false, "reason": "Actual budget/calendar/admission condition", "source_control_sha256": "Exact externally pinned auxiliary control hash", "source_approval_sha256": "Exact source/input approval hash", "prior_ledger_sha256": "Root supplied authoritative closed source ledger hash"},
+    "verification_before_NOT_RUN": "Caller must externally pin the whole aux/core/control/approval/plan/prediction graph and replay the authoritative actual three-job ledger. A missing/stale proof remains INCONCLUSIVE. The final remaining<7.05 admission denial is distinct from malformed accounting.",
+    "attempted_outputs": "Never relabeled NOT_RUN; allocated/preflight failures and all costs remain recorded separately"
+  },
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

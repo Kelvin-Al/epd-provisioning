@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "revision": "r3",
+  "scope": "Author local source/CPU continuity validation only",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "harness/driver.py": "bb7487d3c0ac523adf28e8e2b511ecff406560b5c471f61576945a8e77728cf1",
+    "harness/resume.py": "cf3b907d7a3d4243f697909321af703aef9035adac940b57e58454580c1dc2c2",
+    "harness/test_resume_r3.py": "9fa3d3cee7410f9e373e7f58f766e2b0baf2aaa15709a1f81b3d7ed92d703dbf"
+  },
+  "tests": {
+    "new_resume_tests_passed": 10,
+    "existing_contract_and_connector_tests_passed": 31,
+    "failed": 0,
+    "skipped": 0,
+    "commands": [
+      "python -B revisions/r3/harness/test_resume_r3.py",
+      "python -B revisions/r3/harness/test_runtime_adapter_r2.py"
+    ],
+    "actual_closed_R2_source_contract_readonly": "PASS"
+  },
+  "coverage": [
+    "Original candidate and ready bytes preserved; no approval written to old R2 capture",
+    "Exact full closed-source leaf identities and original allocation/code/runtime/environment chain",
+    "Empty heldout markers, previous approvals and source-leaf changes rejected",
+    "Approval must bind old/new drivers and precede the fresh allocation",
+    "Fresh environment/hardware-class/CPU partition checked; prior resource charges cannot reset",
+    "Actual Controller.main skips common, seeds two baseline empirical summaries, executes six remaining empirical slots and reaches only the new all-methods gate before any heldout path",
+    "Remaining mandatory budget reflects imported common work without shortening any new900second deployment"
+  ],
+  "unchanged": ["policy", "prepared inputs and rates", "predictor and rules", "client and core auditor", "runtime hooks and pool", "legacy utility evaluator"],
+  "no_new_GPU_or_remote_actions": true,
+  "original_failed_or_timedout_allocations_preserved": true,
+  "new_source_freeze_independent_review_and_fresh_runtime_still_required": true
+}

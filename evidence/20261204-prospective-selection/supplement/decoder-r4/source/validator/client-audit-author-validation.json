@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "kind": "author_client_audit_CPU_validation",
+  "source_status": "Author candidate complete and paused for independent review; not a GPU qualification or scientific PASS",
+  "source_sha256": {
+    "harness/client.py": "e6ba71f4e4090ee1640dcafc36ad2ef1d2c22fca2ef3e23dae05262a8fe0f03d",
+    "harness/wire.py": "48f66fc2a769e0871db30dd2cd79e0c45b122b7e8dfc6aee96935aa7fcd90ea2",
+    "validator/selection_audit.py": "008c9007ebb925e814996f2cd083cfccf8fb83637ecb4e8fdedc32c0b83930b8",
+    "validator/test_selection.py": "44260cfca25ce7f531b84837474b0922a16334f0821a5a872e1a88e4587eeac9",
+    "validator/CLIENT-AUDIT.md": "aa171d6dc2711c0a12e5a5a36da95aaff7a1111d239bc6f4b5212a83427302f7"
+  },
+  "synthetic_and_loopback_tests": {
+    "count": 22,
+    "failures": 0,
+    "remote_or_GPU": false,
+    "coverage": [
+      "fragmented UTF8/SSE",
+      "multiline SSE JSON",
+      "multiple choices",
+      "malformed event",
+      "usage after finish before DONE",
+      "missing DONE",
+      "event after DONE",
+      "content after finish",
+      "inconsistent usage",
+      "one-token undefined TPOT",
+      "offer-clock dispatch penalty",
+      "complete milestone/hash seal replay",
+      "DONE primary boundary",
+      "terminal clock mutation",
+      "missing milestone INCONCLUSIVE",
+      "missing physical capture INCONCLUSIVE",
+      "cold hit FAIL",
+      "wire mismatch FAIL",
+      "strict7of8 generation retained but ranking INCONCLUSIVE",
+      "external artifact path separation",
+      "unknown usage transport INCONCLUSIVE",
+      "guard failure retained",
+      "absolute burst overflow explicit rather than queued"
+    ]
+  },
+  "actual_prepared_interface": {
+    "input_manifest_sha256": "855f40fff21a034eb1b75cddd1ea40c409868c1bb153775587beca1e2375c417",
+    "workloads": [
+      "vision5184_o8",
+      "decode1600_o64"
+    ],
+    "profiles_per_workload": [
+      "warm8",
+      "serial24",
+      "backlog8192reserved"
+    ],
+    "six_manifests_exact_JPEG_and_body_SHA_verified": true,
+    "wire_source_identity_matches_preparation": true,
+    "actual_GPU_visual_tokens_not_claimed": true
+  },
+  "reference_contract": {
+    "TTFT": "first nonempty content minus planned arrival; dispatch clock separately retained",
+    "TPOT": "last nonempty minus first nonempty divided by reported output count minus one; count<2 undefined",
+    "completion_clock": "SSE DONE, EOF tail separate",
+    "generation": "Expected8/64 count and full generation hash frozen per request; successful unknown/nonconforming usage makes ranking INCONCLUSIVE",
+    "window_policy": "Two independently frozen300second open-arrival windows per deployment; full0..300 and primary60..240 per window",
+    "overflow": "Explicit rejection at manifest max-inflight; no waiting for capacity",
+    "source": "Per-role config/mode, hook source identity and runtime-ready coverage; no encoder-ready/span fabrication"
+  },
+  "independent_review_pending": true,
+  "frozen_old_roots_modified": false,
+  "external_service_or_remote_commands": false,
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

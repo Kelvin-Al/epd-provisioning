@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "independent_resource_guard_source_review",
+  "reviewer": "delegated_evidence_auditor",
+  "review_disposition": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "execution/resource_guard.py": "892a281a65c8126095f383beec99d0a94c947be9b801c5027f4d69400946a1ca",
+    "execution/test_resource_guard.py": "418743c55d3ceb36828d52102db619639a09a1c4e8959bc2680d6005a4d64464"
+  },
+  "tests": {
+    "author_tests_independently_rerun": 15,
+    "failures": 0,
+    "additional_previous_blocker_replays": [
+      {
+        "case": "contradictory_gpu_TRES",
+        "rejected": true
+      },
+      {
+        "case": "NaN_requested_seconds",
+        "rejected": true
+      },
+      {
+        "case": "NaN_required_stage_seconds",
+        "rejected": true
+      }
+    ],
+    "allocated_subsecond_failure_minimum1second_and_peak4_rechecked": true
+  },
+  "scope": "Pure local helper source and synthetic accounting, not actual scheduler ledger or host wrapper. No network/window/GPU.",
+  "resolved_findings": [
+    "Contradictory generic/typed GPU counts now reject.",
+    "Nonfinite/bool allocation controls reject; reservation and stage seconds require whole values."
+  ],
+  "verified_behavior": [
+    "Top-level exact-known-job rows only; duplicates/steps/missing rows reject.",
+    "Actual interval vs ElapsedRaw maximum retained, including failed/cancelled jobs.",
+    "Four allocated GPUs required for nonzero attempts; conservative1second floor for subsecond failures.",
+    "Peak4 cap and terminal-only replacement enforced; forty-hour ledger conservation and calendar budget checked."
+  ],
+  "remaining_integration_requirements": [
+    "Host/operator must supply the complete task-owned top-level job set and current sacct facts.",
+    "Wrapper hard stop and task-owned process cleanup still need their own review; pure helper PASS is not live resource qualification."
+  ],
+  "blockers": []
+}

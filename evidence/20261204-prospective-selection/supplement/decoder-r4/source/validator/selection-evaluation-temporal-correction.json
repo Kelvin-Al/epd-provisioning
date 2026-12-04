@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "author_offline_selection_evaluation_temporal_correction",
+  "supersedes_source_review_only": "validator/selection-evaluation-author-validation.json",
+  "previous_source_sha256": "eb870e5e7f89e43324d7e692180ea10203c54c49ed5f5edae604ae0ad65b5241",
+  "version": "selection-evaluation-1.0.1",
+  "source_sha256": {
+    "validator/evaluate_selection.py": "01e3e4d35c63a4d74bbdf3bcdec22dfa3fbe67bb114473e5edd7db9523bee971",
+    "validator/SELECTION-EVALUATION.md": "04aaa542754399786a3a846ae34805f31acf4b36893b53518ab906bdf433bdc9",
+    "validator/test_evaluate_selection.py": "aac4a3a23185a1bb6ffcd7ccdeca173c741a99357ff5c0611c9cebd22409bcd3"
+  },
+  "finding": "Independent reviewer reproduced a stale pre-window empty drain falsely qualifying a complete synthetic deployment. The earlier positive fixture also placed low drain before its own admission cutoff.",
+  "correction": "Require deployment start <= warm drain; each low/high drain >= max(admission cutoff, client end, last terminal), and before next window or cleanup; existing upper drain deadline and 900-second deployment cap unchanged.",
+  "tests": {
+    "synthetic_only": true,
+    "new_mutations": [
+      "stale low and high drain before own window end",
+      "deployment start after warm drain"
+    ],
+    "count": 13,
+    "failures": 0
+  },
+  "no_actual_validation_data_read": true,
+  "no_remote_or_GPU": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "independent_review_pending": true
+}

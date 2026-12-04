@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "prospective_profile_cost_reporting_contract",
+  "planned_caps_not_measurements": {"new_grant_reserved_GPU_hours": 40, "all_profiles_seconds_global": 3840, "common_seconds_each_workload": 960, "other_empirical_seconds_each_config": 300, "per_method_seconds_each_workload": 1920},
+  "physical_capture_records": {
+    "required_fields": ["capture_id", "parent_deployment_id", "workload_id", "configuration_id", "phase", "timing_mode", "job_id", "start_monotonic_ns", "end_monotonic_ns", "allocated_GPU_count", "actual_reserved_GPU_seconds", "terminal_state", "artifact_SHA256"],
+    "phase_examples": ["setup_and_warm", "E_serial24", "E_auxiliary_backlog", "PD_cached_C32", "PD_cached_C64", "common_cold_backlog20", "calibration_open_low30", "calibration_open_high30", "verified_backend_drain", "cleanup", "allocated_review_idle"],
+    "global_accounting": "Use nonoverlapping capture intervals or interval-union per allocation. Never add both parent deployment and overlapping child phase charges. Physical shared capture charged once globally. ReservedGPUtime includes setup, warmup, drain, cleanup, failed/idle/review time; no activeGPUutilization substitution."
+  },
+  "per_method_records": {
+    "required_fields": ["method_id", "workload_id", "prediction_freeze_SHA256", "consumed_subcapture_ids", "available_at_freeze_subcapture_ids", "actual_consumed_subcapture_seconds", "actual_available_exposure_seconds", "shared_startup_cleanup_attribution_rule", "declared_cap_seconds", "missing_or_unknown_cost_fields"],
+    "method_ids": ["components_joint", "classic_same_information_joint", "X_only_joint", "empirical_short_goodput"],
+    "candidate_firewall": "components/classic/X consume only commonA/B data before other6empirical probes. Pureempirical need not consume commonA resource/PD data merely because available.",
+    "shared_overhead_rule": "Disclose actual deployment startup/warm/drain/cleanup attributed to every method consuming any part of that deployment; separately list method-used sampling phases and shared overhead. Per-method overlapping attributions are not additive global resource costs.",
+    "fairness": "Report same declared cap, actual artifact consumption, and available information exposure separately. Do not charge a method for data it did not use as its measured minimal requirement. Do not hide common E+PD or shared overhead costs."
+  },
+  "counterfactual_standalone_cost": {"measured_minimum_standalone_cost": null, "scope": "No independently executed standalone minimum-cost experiment is promised. Removing unneeded phases or reusing alternative setup is hypothetical accounting, not a measured cost advantage."},
+  "reporting_limits": ["Planned16/31/32minute quantities are bounds/exposure choices, not observed elapsed costs", "Different method predictions may legitimately use different amounts of the same allowed budget", "No lowercost winner is predeclared", "Final globalreservedGPUcost follows scheduler top-level allocation accounting and is separate from method attribution", "Previous grants accounted separately"]
+}

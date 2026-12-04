@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "scope": "Independent read-only source and synthetic CPU review of the R3 provenance adapter only",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "revisions/r3/validator/evaluate_selection_migrated.py": "e7ec4e5b642a04b4e28a935fe177bbec13ccc91768a11910988b3c626bcb0015",
+    "revisions/r3/validator/test_evaluate_selection_migrated.py": "7056af0bea128fdf82e413e3d7e56c673439118e4031684ec77e86480a1828c2",
+    "revisions/r3/validator/MIGRATION-EVALUATION.md": "aeb6891023649931bafd93604c0ebdb77da6d53c5dca768635380d9927320803"
+  },
+  "legacy_source_sha256": "01e3e4d35c63a4d74bbdf3bcdec22dfa3fbe67bb114473e5edd7db9523bee971",
+  "tests": {
+    "independently_executed_command": "python -B revisions/r3/validator/test_evaluate_selection_migrated.py -v",
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks": {
+    "legacy_scoring_and_data_gates_byte_pinned_and_unchanged": true,
+    "default_without_migration_keeps_legacy_driver_binding": true,
+    "only_exact_old_candidate_driver_may_use_approved_migration": true,
+    "allmethods_ready_requires_actual_current_R3_driver": true,
+    "new_approval_precedes_fresh_allocation_and_old_R2_history_stays_unapproved": true,
+    "candidate_ready_inputs_policy_common_imports_and_source_identities_bound": true,
+    "entire_imported_common_leaf_set_and_original_status_code_identity_rehashed": true,
+    "new_controller_resume_and_approved_freeze_records_match": true,
+    "prior_resource_charge_uses_exact_integer_seconds_derived_float": true,
+    "legacy_and_adapter_must_both_be_manifest_pinned": true,
+    "no_new_native_observer_forecast_refit_or_scoring_threshold": true
+  },
+  "limits": [
+    "Original full source capture is bound by the published migration and approval; final utility evaluation independently reads imported common leaves without requiring a duplicate original source tree",
+    "Native and service qualification remain the immutable legacy evaluator's scope and its separately qualified source-bound audit",
+    "No actual heldout outcome, GPU, model, remote service or author file mutation was used for this review",
+    "This is source/CPU readiness, not a scientific gain, data-completeness or actual-R3-runtime verdict"
+  ],
+  "outstanding_blockers": []
+}
