@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "calibration_open_goodput",
+  "workload_id": "frontend_png_o8",
+  "config_id": "e1m1",
+  "deployment_directory": "results/profiles/frontend_png_o8/common/B",
+  "static_input_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+  "uses_heldout_images": false,
+  "qualified": true,
+  "issues": [],
+  "source_program_sha256": "13066e5720f313586de174d03823d678c14271f00353299d039461f00b4bacf7",
+  "source_sha256": {
+    "open-low-audit.json": "86e6d1217b99b63671ff0ce8cb24d793e497a8b5feb0259b5110f3d9cde54a85",
+    "ec-audit-encoder-1.jsonl": "08cf88607f8c5280706fb7f5c604ca2378ec23764933f0225ab80cca13eb375c",
+    "ec-audit-pd-1.jsonl": "62b430d5a837b3fd01438d7a7cfc01927083421eb5741f6f5cfad7a88aaea362",
+    "ec-audit-pd-2.jsonl": "c835addc6a6d804c41f535577769b545699986271cc26e7a696d505add00923a",
+    "ec-audit-pd-3.jsonl": "c6dec487da819ac717b2ad2e253b4e85e288b1b3da04bba30598f8aaeb972bcd",
+    "open-low/events.jsonl": "51b20bf8ac20525fc65feabba8fd865eab2117d5a4ab1777583b03ba48a62d1a",
+    "open-low/run.json": "d951aa2e3071320a2d0d563f05b706b67cbd3780ef6272693a50fadf65549c45",
+    "source-qualification.json": "dfa07835e6bad9b822000d357b27db4fe287586ba92c498fb49ec048f07436ee",
+    "traces/encoder-1/selection-2632956.jsonl": "65cb03b60e373a143ebeef50fc3c44b3f184c111a64ef8be69addfa486b9256e",
+    "traces/encoder-1/selection-2634087.jsonl": "fd5b312ba170f598974edfc20049325be92eda61c56ce433610f71ca9fce777f",
+    "traces/pd-1/selection-2632957.jsonl": "b5974e23ebe0d7a5eba74a0c991ad8cfd4af5d357b3fa37f985c79aa426b7ea3",
+    "traces/pd-1/selection-2634124.jsonl": "84066ecc1536cf9b53d31cd2847ae74990933ddf8debf3c1d6bd65cb71fc5eef",
+    "traces/pd-2/selection-2632958.jsonl": "5f7b65e90015bcd2f53a491c60504824b3b12792db41dcd8788ca4a1acb413ac",
+    "traces/pd-2/selection-2634079.jsonl": "be08b360baea4259b2ea5c053128f188d9c4f8fee1328b4ff0aad78e76d0da67",
+    "traces/pd-3/selection-2632960.jsonl": "c7543e08df27af2545d3e22a6d97b7a602d79f3f9ea141c76136b8eb8ec18699",
+    "traces/pd-3/selection-2634070.jsonl": "2136e3583a7d69cdaa9daa2b2be6650684de15d424e17505814465220d3c327c",
+    "open-high-audit.json": "4691c5383e0d477662359515e0f0d9c63c1bcf42a4e36158263c01c97b13968c",
+    "open-high/events.jsonl": "18dc4819b266e4062ffe95827f8c6429b94abbb5b37e628a39ae0e05806f4584",
+    "open-high/run.json": "fff2b5c2f4ff9bdea6778c3db35e3eb384c259bfee20168447521314794227ed"
+  },
+  "windows": [
+    {
+      "load_id": "low",
+      "seconds": 30,
+      "interval_s": [
+        0,
+        30
+      ],
+      "SLO_good_completion_count": 267,
+      "SSE_success_completion_count": 267,
+      "planned_count": 268,
+      "terminal_status_counts": {
+        "success": 268
+      },
+      "reference": "Fixed done-clock SSE goodput; all planned terminal states retained, not after-drain cohort throughput"
+    },
+    {
+      "load_id": "high",
+      "seconds": 30,
+      "interval_s": [
+        0,
+        30
+      ],
+      "SLO_good_completion_count": 53,
+      "SSE_success_completion_count": 347,
+      "planned_count": 379,
+      "terminal_status_counts": {
+        "success": 379
+      },
+      "reference": "Fixed done-clock SSE goodput; all planned terminal states retained, not after-drain cohort throughput"
+    }
+  ],
+  "timing_mode": "all_heavy_off"
+}

@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "kind": "common_baseline_profile",
+  "reducer_version": "selection-common-reducer-1.0.0",
+  "workload_id": "decoder_jpeg_o64",
+  "baseline_config_id": "e1m1",
+  "deployment_directory": "results/profiles/decoder_jpeg_o64/common",
+  "static_input_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+  "calibration_entities_sha256": "10b591611dd3bb4c86bc6776c46a48bd66e5e001928afa85fdb35a5f78374fe6",
+  "source_program_sha256": "d79e08bbc749a4fda0907a7e5ef9561d3fae446766ac20660b75f48ead1f6207",
+  "source_sha256": {
+    "A/traces/encoder-1/selection-2638463.jsonl": "30ec3f799feb705c05e447cdbb9d9d769e8adc062fdfdfeefd455194d0c3d251",
+    "A/traces/encoder-1/selection-2639231.jsonl": "5381f93a045318aebc6bed8de0f67c107d1a78d0e24b2cc8260d8ef6bf50dd1b",
+    "A/traces/pd-1/selection-2638466.jsonl": "d905189d1f0fb3dc6ae4d525071a17382cb1d46e80bf0a30c830ce8c8bd49429",
+    "A/traces/pd-1/selection-2639241.jsonl": "57d307d5545e5f7c27d9705108bf106110ae61fba33588ecdc2ddc07240b8e63",
+    "A/traces/pd-2/selection-2638469.jsonl": "b2b8546acc70a74d397efbafbff02ba5588c453c53f0a4e88eff34335b7808d4",
+    "A/traces/pd-2/selection-2639297.jsonl": "a27b3316467cb35f1aa39f32343950f1f5a9ea3e0229c1f7f2ac579827224846",
+    "A/traces/pd-3/selection-2638471.jsonl": "c92e84b2a471572dca2b3e98aa2bcc38c0e2b346248f3a2e746f8b06961c9e0b",
+    "A/traces/pd-3/selection-2639379.jsonl": "3a09aa1fd6b69dc40d38b19a3c5fecf5e9b82aaf3670ada7f000b976030491af",
+    "A/epd-profile/encoder-1/epd-2638463.jsonl": "a3c5f2eefa9e3008f5014ff6239e0be25345328e8069fadcc0468a833ba5f463",
+    "A/epd-profile/encoder-1/epd-2639231.jsonl": "6b9865a429f4f2bda1a5ca258d10da19601be4534fce22f849018e1754f607f6",
+    "A/profile_serial/run.json": "f0ca46c5443b73b21abff29e961a6bcffd5d94d5a942f9858ec91fbeb9c32621",
+    "A/profile_serial/events.jsonl": "255c4d1766e2b588ab0294c4a52b57e5df49a8c8f98a968efc5ab59236b0515e",
+    "B/profile_backlog/run.json": "778facd2cc9a41d120f4c4eda72e120edbe8deda5cd99dcbeff517d5d675afe2",
+    "B/profile_backlog/events.jsonl": "d36a32db3d87abec1d0333404f9744b6031188d24b5edd4058c49b396c96c629",
+    "A/serial-audit.json": "0aab16ccfa710deecbda81e5b5866b97ae257dcfeefa98dd2a6a10181815f15c",
+    "A/ec-audit-encoder-1.jsonl": "d364377b2317b7f01b6ce6fddc47fce343e6aa57f34440ce2d707a4bb91c7755",
+    "A/ec-audit-pd-1.jsonl": "c2f065916fdc143106f008bc8ea01417d963db081d76c565a5f77f1715220ca4",
+    "A/ec-audit-pd-2.jsonl": "c6f9bbb6dc3c863511a249916e1c89dc1a86dcaabcddf4d32b50f505e225270c",
+    "A/ec-audit-pd-3.jsonl": "0e332497a0324aa2cbe55d87953ef73edcd6aa50e469bb2f0530fb97074d2a8f",
+    "A/source-qualification.json": "e81896eb4dad7659e175acdeb63dcb56c14c136439eb8c5d16feebbb8971cc09",
+    "B/backlog-audit.json": "1dbc18bd8a74019760c581257718840dbe0aede47db2298a8dc11bb9e6e71f1b",
+    "B/ec-audit-encoder-1.jsonl": "d0d746ef0660b10548f7237fb2150d3af9838005fe5d35b0c3e3ec2c3a3f2bec",
+    "B/ec-audit-pd-1.jsonl": "9f764654a463403f6add2f8a44b4326454489c092fad5de125e5bcbb58220a03",
+    "B/ec-audit-pd-2.jsonl": "52aaaa4ee9aaca43229ada7cf94cbe578a811254b7bc32966ff312da47d399f4",
+    "B/ec-audit-pd-3.jsonl": "2034ad3b992dad03d18dc03028a3cd99d1c262ec62d953badc5d179f9ed7d7c0",
+    "B/source-qualification.json": "ce7844c4bc057db4fad92efda4ffdeddf721a356930d4fb6abd20f2fdeb44514",
+    "B/traces/encoder-1/selection-2643819.jsonl": "f379a0daa2f4c3ecd67dde8c27061d366c53b063154a48a4d096ac5cbc4ddbed",
+    "B/traces/encoder-1/selection-2644337.jsonl": "58aaac0f96f3397e14cfdacec8d480b30bfbe5ed4037214db5ef457ad71ce5d0",
+    "B/traces/pd-1/selection-2643820.jsonl": "d14d91dcd4fd31e81d1ed48fbae6253eeed227f1e84f7248f1cc66dfa93cb453",
+    "B/traces/pd-1/selection-2644320.jsonl": "970c18247e0e98b15da89f7de75c6a42c6102300d48844f2d48575f2aba0698c",
+    "B/traces/pd-2/selection-2643821.jsonl": "b41316916c5929376a8aee59f767cf25f9b4503e6c5622fd700531eabf8142fe",
+    "B/traces/pd-2/selection-2644329.jsonl": "fd3a72eeec1e8977e3399d923ed051d2c05f2f455962c59df7cf691ef9f1cebf",
+    "B/traces/pd-3/selection-2643822.jsonl": "dd7dbe3be4edbb4293fc7f1b7be26977971c7e875dac37487554b6a961e28592",
+    "B/traces/pd-3/selection-2644312.jsonl": "d4c0d13119c6fc07cd38e2da2c744056827ccd84e031bf3b21e490c9b2e37a78",
+    "B/profile_backlog/rate.json": "36f7e13338f6bc9924c1b09a9519935612064983cec717c0dbbc80d34d21be6c",
+    "A/pd_isolation/pdprofile.json": "8d5fc0a8674c4170f45b5a01e832705a5758f4c857955cb29756523a25155ccd"
+  },
+  "common_rate_artifact_sha256": "36f7e13338f6bc9924c1b09a9519935612064983cec717c0dbbc80d34d21be6c",
+  "qualification": {
+    "complete": true,
+    "issues": [],
+    "independent_profile_audits": {
+      "serial": {
+        "report_sha256": "0aab16ccfa710deecbda81e5b5866b97ae257dcfeefa98dd2a6a10181815f15c",
+        "qualified": true,
+        "qualification_checks": {
+          "actual_tokens": true,
+          "cold_cache": true,
+          "complete_capture": true,
+          "input_identity": true,
+          "physical_forward": true,
+          "source_runtime_identity": true
+        },
+        "expected_audit_version": "selection-audit-2.0.1",
+        "expected_auditor_source_sha256": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc"
+      },
+      "backlog": {
+        "report_sha256": "1dbc18bd8a74019760c581257718840dbe0aede47db2298a8dc11bb9e6e71f1b",
+        "qualified": true,
+        "qualification_checks": {
+          "actual_tokens": true,
+          "cold_cache": true,
+          "complete_capture": true,
+          "input_identity": true,
+          "physical_forward": true,
+          "source_runtime_identity": true
+        },
+        "expected_audit_version": "selection-audit-2.0.1",
+        "expected_auditor_source_sha256": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc"
+      }
+    }
+  },
+  "E": {
+    "serial_expected_requests": 24,
+    "qualified_samples": 24,
+    "mean_demands_ms": {
+      "media_pool": 1.13969353125,
+      "processor_slot": 3.38623884375,
+      "worker_slot": 25.68085671875,
+      "gpu": 18.27341914176941
+    },
+    "samples": [
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000000",
+        "entity_id": "decoder_jpeg_o64-calibration-000",
+        "actual_visual_tokens": 784,
+        "demands_ms": {
+          "media_pool": 2.644472,
+          "processor_slot": 7.413928,
+          "worker_slot": 40.00781,
+          "gpu": 16.287328720092773
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000001",
+        "entity_id": "decoder_jpeg_o64-calibration-007",
+        "actual_visual_tokens": 252,
+        "demands_ms": {
+          "media_pool": 1.325544,
+          "processor_slot": 3.549999,
+          "worker_slot": 19.428488,
+          "gpu": 13.395936012268066
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000002",
+        "entity_id": "decoder_jpeg_o64-calibration-013",
+        "actual_visual_tokens": 80,
+        "demands_ms": {
+          "media_pool": 0.482867,
+          "processor_slot": 1.909753,
+          "worker_slot": 19.497225,
+          "gpu": 13.755488395690918
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000003",
+        "entity_id": "decoder_jpeg_o64-calibration-004",
+        "actual_visual_tokens": 361,
+        "demands_ms": {
+          "media_pool": 1.595538,
+          "processor_slot": 4.0441,
+          "worker_slot": 20.068623,
+          "gpu": 13.279359817504883
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000004",
+        "entity_id": "decoder_jpeg_o64-calibration-010",
+        "actual_visual_tokens": 120,
+        "demands_ms": {
+          "media_pool": 0.625979,
+          "processor_slot": 2.25865,
+          "worker_slot": 18.787032,
+          "gpu": 13.272831916809082
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000005",
+        "entity_id": "decoder_jpeg_o64-calibration-008",
+        "actual_visual_tokens": 228,
+        "demands_ms": {
+          "media_pool": 1.037223,
+          "processor_slot": 2.815306,
+          "worker_slot": 19.746502,
+          "gpu": 13.603424072265625
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000006",
+        "entity_id": "decoder_jpeg_o64-calibration-015",
+        "actual_visual_tokens": 25,
+        "demands_ms": {
+          "media_pool": 0.418552,
+          "processor_slot": 1.491197,
+          "worker_slot": 18.413081,
+          "gpu": 13.004032135009766
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000007",
+        "entity_id": "decoder_jpeg_o64-calibration-006",
+        "actual_visual_tokens": 266,
+        "demands_ms": {
+          "media_pool": 1.324466,
+          "processor_slot": 3.375356,
+          "worker_slot": 19.84821,
+          "gpu": 13.495840072631836
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000008",
+        "entity_id": "decoder_jpeg_o64-calibration-005",
+        "actual_visual_tokens": 312,
+        "demands_ms": {
+          "media_pool": 1.153187,
+          "processor_slot": 3.333666,
+          "worker_slot": 35.153094,
+          "gpu": 27.76723289489746
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000009",
+        "entity_id": "decoder_jpeg_o64-calibration-003",
+        "actual_visual_tokens": 414,
+        "demands_ms": {
+          "media_pool": 1.510068,
+          "processor_slot": 4.395901,
+          "worker_slot": 33.742157,
+          "gpu": 26.202016830444336
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000010",
+        "entity_id": "decoder_jpeg_o64-calibration-014",
+        "actual_visual_tokens": 36,
+        "demands_ms": {
+          "media_pool": 0.484229,
+          "processor_slot": 1.692129,
+          "worker_slot": 30.145695,
+          "gpu": 24.506847381591797
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000011",
+        "entity_id": "decoder_jpeg_o64-calibration-012",
+        "actual_visual_tokens": 88,
+        "demands_ms": {
+          "media_pool": 0.679489,
+          "processor_slot": 2.437279,
+          "worker_slot": 28.965711,
+          "gpu": 23.371871948242188
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000012",
+        "entity_id": "decoder_jpeg_o64-calibration-009",
+        "actual_visual_tokens": 150,
+        "demands_ms": {
+          "media_pool": 0.701284,
+          "processor_slot": 2.649491,
+          "worker_slot": 30.728642,
+          "gpu": 25.0982723236084
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000013",
+        "entity_id": "decoder_jpeg_o64-calibration-001",
+        "actual_visual_tokens": 575,
+        "demands_ms": {
+          "media_pool": 2.188476,
+          "processor_slot": 5.734442,
+          "worker_slot": 35.018402,
+          "gpu": 27.345184326171875
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000014",
+        "entity_id": "decoder_jpeg_o64-calibration-011",
+        "actual_visual_tokens": 112,
+        "demands_ms": {
+          "media_pool": 0.746115,
+          "processor_slot": 2.496254,
+          "worker_slot": 29.528365,
+          "gpu": 23.755807876586914
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000015",
+        "entity_id": "decoder_jpeg_o64-calibration-002",
+        "actual_visual_tokens": 420,
+        "demands_ms": {
+          "media_pool": 1.594876,
+          "processor_slot": 4.503405,
+          "worker_slot": 30.548888,
+          "gpu": 22.976608276367188
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000016",
+        "entity_id": "decoder_jpeg_o64-calibration-015",
+        "actual_visual_tokens": 25,
+        "demands_ms": {
+          "media_pool": 0.475122,
+          "processor_slot": 1.805201,
+          "worker_slot": 18.641953,
+          "gpu": 13.312031745910645
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000017",
+        "entity_id": "decoder_jpeg_o64-calibration-009",
+        "actual_visual_tokens": 150,
+        "demands_ms": {
+          "media_pool": 0.776884,
+          "processor_slot": 2.669057,
+          "worker_slot": 19.351009,
+          "gpu": 13.678624153137207
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000018",
+        "entity_id": "decoder_jpeg_o64-calibration-005",
+        "actual_visual_tokens": 312,
+        "demands_ms": {
+          "media_pool": 1.241659,
+          "processor_slot": 3.72322,
+          "worker_slot": 20.246827,
+          "gpu": 13.319007873535156
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000019",
+        "entity_id": "decoder_jpeg_o64-calibration-004",
+        "actual_visual_tokens": 361,
+        "demands_ms": {
+          "media_pool": 1.333236,
+          "processor_slot": 3.999395,
+          "worker_slot": 20.264801,
+          "gpu": 13.446208000183105
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000020",
+        "entity_id": "decoder_jpeg_o64-calibration-003",
+        "actual_visual_tokens": 414,
+        "demands_ms": {
+          "media_pool": 1.472279,
+          "processor_slot": 4.408989,
+          "worker_slot": 20.370867,
+          "gpu": 13.547072410583496
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000021",
+        "entity_id": "decoder_jpeg_o64-calibration-008",
+        "actual_visual_tokens": 228,
+        "demands_ms": {
+          "media_pool": 0.863497,
+          "processor_slot": 2.869348,
+          "worker_slot": 19.862599,
+          "gpu": 13.735456466674805
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000022",
+        "entity_id": "decoder_jpeg_o64-calibration-007",
+        "actual_visual_tokens": 252,
+        "demands_ms": {
+          "media_pool": 1.260189,
+          "processor_slot": 3.008084,
+          "worker_slot": 20.304187,
+          "gpu": 13.775199890136719
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      },
+      {
+        "request_id": "sel4-profile-decoder_jpeg_o64-serial-000023",
+        "entity_id": "decoder_jpeg_o64-calibration-006",
+        "actual_visual_tokens": 266,
+        "demands_ms": {
+          "media_pool": 1.088459,
+          "processor_slot": 3.329653,
+          "worker_slot": 20.618119,
+          "gpu": 13.545760154724121
+        },
+        "binding": "API/worker/media and CUDA request IDs; unbound processor paired only by unique serial API-pid containment"
+      }
+    ],
+    "aggregation": "Mean repeats within each entity, then16entities equally weighted; extra8 serial repeats do not overweight their images",
+    "observed_visual_tokens_by_calibration_entity": {
+      "decoder_jpeg_o64-calibration-000": 784,
+      "decoder_jpeg_o64-calibration-007": 252,
+      "decoder_jpeg_o64-calibration-013": 80,
+      "decoder_jpeg_o64-calibration-004": 361,
+      "decoder_jpeg_o64-calibration-010": 120,
+      "decoder_jpeg_o64-calibration-008": 228,
+      "decoder_jpeg_o64-calibration-015": 25,
+      "decoder_jpeg_o64-calibration-006": 266,
+      "decoder_jpeg_o64-calibration-005": 312,
+      "decoder_jpeg_o64-calibration-003": 414,
+      "decoder_jpeg_o64-calibration-014": 36,
+      "decoder_jpeg_o64-calibration-012": 88,
+      "decoder_jpeg_o64-calibration-009": 150,
+      "decoder_jpeg_o64-calibration-001": 575,
+      "decoder_jpeg_o64-calibration-011": 112,
+      "decoder_jpeg_o64-calibration-002": 420
+    },
+    "timing_mode": "E_heavy_on_PD_heavy_off",
+    "nested_GPU_not_added_to_worker": true,
+    "union_order": "within actual instance, then sum; never cross-instance union"
+  },
+  "common_cold_backlog": {
+    "interval_s": [
+      0,
+      20
+    ],
+    "seconds": 20,
+    "admitted_requests": 594,
+    "success_completion_count": 562,
+    "sse_rps": 28.1,
+    "timing_mode": "all_heavy_off_fresh_deployment",
+    "reference": "Finite20s client SSE fixed completion clock, not stationary physical capacity; unused reserved tail not admitted"
+  },
+  "PD_profile_file": "A/pd_isolation/pdprofile.json",
+  "PD_profile_sha256": "8d5fc0a8674c4170f45b5a01e832705a5758f4c857955cb29756523a25155ccd",
+  "validation_outcome_access": false,
+  "old_calibration_imported": false
+}

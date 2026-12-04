@@ -1,6 +1,14 @@
 # Prospective selection: execution status
 
-Scientific selection/service verdict: **INCONCLUSIVE**. Common calibration has now been independently replayed and a conditional recommendation is frozen; no heldout comparison or service gain exists yet under this grant.
+Scientific selection/service verdict: **INCONCLUSIVE**. All recommendations are frozen and independently replayed before heldout execution; no heldout comparison or service gain exists yet under this grant.
+
+## R3 continuation: all-methods review gate
+
+The reviewed R3 harness imports exact original common data and forecast without refit or retroactive R2 approval. Job850989 started at2026-12-04T16:40:34Z with4GPUs/32logicalCPUs, passed fresh source/runtime qualification, and completed all6 remaining empirical short probes. Old PRs and frozen evidence remain unchanged. Both previous allocation costs remain charged to the original40GPU-hour grant; the new9h22m maximum request makes the nominal three-attempt maximum39.95GPU-hours, subject to actual accounting.
+
+See [all-methods forecasts and limits](freezes/r3-all-methods/FORECAST.json), [independent raw review](freezes/r3-all-methods/reviews/r3-all-methods-independent-review.md), [exact safe artifacts](freezes/r3-all-methods/public-artifact-manifest.json), and [governing acceptance issue](https://github.com/Kelvin-Al/epd-provisioning/issues/4). Components/classic recommend frontend e2m4 and decoder e2m1; X recommends e2m1 for both. The budgeted fixed-rate empirical short-probe method recommends frontend e2m1 and decoder e1m1. It is not a global saturation baseline. Frontend empirical first and second differ by one good completion; no stable or significant ranking claim.
+
+All8 empirical summaries/16calibration windows match independent arithmetic;12 new client audits exactly replay.9084 offered requests were terminal-successful, but only8745 completed inside the declared windows and8433 met reference SLOs.312 within-window SLO violations and339 after-cutoff completions remain visible. These are calibration qualifications, not independent validation gains. The actual all-methods artifact SHA256 is b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991. Its new approval must bind the exact ready object before validation starts. The original24main+6diagnostic protocol and separately preregistered optional S2 remain unchanged.
 
 ## Completed calibration and preserved candidate-review timeout
 

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "LOCAL_PREPARATION_COMPLETE_ACTUAL_R3_REVIEW_NOT_RUN",
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "independent_allmethods_r3.py": "6bf51625daabdbc59281a224816abf9c0ea476fa94459772c7b5c30b41e1730d",
+    "test_independent_allmethods_r3.py": "5a7df1b1534cf13bd0429c03b0b1a7ebc46d63073aaff0dcefa69a33b49c0461",
+    "ALLMETHODS-R3-REVIEW.md": "f63779d706a8e4639500dd63eb918eb73b2359232ae3f3347353c41a4327111f"
+  },
+  "tests": {
+    "synthetic_CPU_tests": 14,
+    "passed": 14,
+    "command": "python -B -X utf8 analysis/test_independent_allmethods_r3.py",
+    "CLI_help": "PASS",
+    "already_unsealed_R2_baseline_interface_checks": {
+      "workloads": 2,
+      "fixed_30s_windows": 4,
+      "consumed_source_files": 75,
+      "scope": "Adapter schema and independent SSE count replay only; does not represent an R3 all-methods result"
+    }
+  },
+  "actual_R3_snapshot_read": false,
+  "heldout_outcomes_read": false,
+  "remote_calls": 0,
+  "GPU_or_scheduler_calls": 0,
+  "campaign_frozen_sources_modified": false,
+  "calibration_rule": "All8 empirical profile summaries; two fixed30s offered-rate probes per cell, score=sum(low/high good completions)/60s, declared1e-12 tie order, ABSTAIN preserved. The original common-only candidate is SHA-bound, not refit.",
+  "interpretation": "Budgeted fixed-rate short-probe reference-SLO baseline; may be demand-limited. No global-saturation, stationary-capacity, heldout-gain, quality or production guarantee.",
+  "trust_boundary": "No author predictor/reducer/client/native auditor is imported. Raw wire milestone arithmetic is independently replayed. Native/cache qualification is upstream frozen evidence with program/input/current-raw bindings verified.",
+  "pre_data_changes_after_initial_notice": [
+    "Retain every unqualified summary and distinguish rule replay from independently qualified raw counts",
+    "Bind new empirical deployments to current allocation fresh qualification",
+    "Expose and check cumulative allocation grant accounting and resource/calendar constraints",
+    "Add an exact50ms reported-token TPOT boundary regression"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "pre_validation_all_method_recommendations",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+  "all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+  "ready_sha256": "8f8b3b48ee15e30587818b03327af6e9db04317d9271f33aff1ac791e099c35c",
+  "independent_review_sha256": "cb76e58f4ffd8830b2088e2ebe2438319f9e5d03533f971ea11faa9c1a5fb117",
+  "workloads": [
+    {
+      "workload_id": "frontend_png_o8",
+      "common_only_methods": {
+        "components_joint": {
+          "status": "conditional_recommendation",
+          "recommended_config": "e2m4"
+        },
+        "classic_same_information_joint": {
+          "status": "conditional_recommendation",
+          "recommended_config": "e2m4"
+        },
+        "X_only_joint": {
+          "status": "conditional_recommendation",
+          "recommended_config": "e2m1"
+        }
+      },
+      "empirical_short_goodput": {
+        "workload_id": "frontend_png_o8",
+        "method_id": "empirical_short_goodput",
+        "status": "frozen_calibration_recommendation",
+        "recommended_config": "e2m1",
+        "ranking": [
+          {
+            "config_id": "e2m1",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 10.7,
+            "profile_sha256": "c9b82acfa5f0c5c13ae1b74f4197888687fa8ba71df4afac64eccbc22388ea85"
+          },
+          {
+            "config_id": "e1m4",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 10.683333333333334,
+            "profile_sha256": "a5ef149fd5da47035e152fa2301ee277dceebf48e1905dcee8a11c706dac73b6"
+          },
+          {
+            "config_id": "e2m4",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 10.55,
+            "profile_sha256": "2c6a2afc84d2cb206cfa1e5b7d7129824c113f7bee6c04eaa3e2ec8ed8dc6591"
+          },
+          {
+            "config_id": "e1m1",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 5.333333333333334,
+            "profile_sha256": "a8591da589c0da1df66a580ee1b5a9c1e7659d41c48f7d78301307ebd6302a87"
+          }
+        ],
+        "reasons": []
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "common_only_methods": {
+        "components_joint": {
+          "status": "conditional_recommendation",
+          "recommended_config": "e2m1"
+        },
+        "classic_same_information_joint": {
+          "status": "conditional_recommendation",
+          "recommended_config": "e2m1"
+        },
+        "X_only_joint": {
+          "status": "conditional_recommendation",
+          "recommended_config": "e2m1"
+        }
+      },
+      "empirical_short_goodput": {
+        "workload_id": "decoder_jpeg_o64",
+        "method_id": "empirical_short_goodput",
+        "status": "frozen_calibration_recommendation",
+        "recommended_config": "e1m1",
+        "ranking": [
+          {
+            "config_id": "e1m1",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 26.05,
+            "profile_sha256": "8f49e5a72562691427a00d2ec027bf274b91fd03aafcced79f97e8b60a87a910"
+          },
+          {
+            "config_id": "e1m4",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 25.933333333333334,
+            "profile_sha256": "50aeafa4341288a1d33489cdbc1d14c7bad68c4402f3a3f4dea140807b000e71"
+          },
+          {
+            "config_id": "e2m1",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 25.9,
+            "profile_sha256": "6308eaf56d7f2d0cef73233f813046086f6af0be8aa277c80fcec0a87cf6a785"
+          },
+          {
+            "config_id": "e2m4",
+            "mean_two_load_fixed_window_SLO_goodput_rps": 25.4,
+            "profile_sha256": "cbfb4ae73ce68600c267d13d2fd5ffdf275ad960c48eb6c356c1ab264efe4d7b"
+          }
+        ],
+        "reasons": []
+      }
+    }
+  ],
+  "heldout_outcome_access": false,
+  "qualification": "Original common forecast and all8 empirical profiles/16 fixed30s windows independently checked;12 new client audits exactly replayed. Artifact/arithmetic PASS only.",
+  "limits": [
+    "Same-information classic and components are equivalent; no new-formula superiority.",
+    "Empirical short probes use fixed offered rates and may be demand-limited; not a global saturation baseline.",
+    "Frontend empirical first and second scores differ by one good completion, not evidence of significant or stable ordering.",
+    "9084 offered requests all terminal-successful, but only8745 have DONE in the fixed calibration windows, of which8433 meet SLO.312 within-window SLO violations and339 after-cutoff completions are preserved.",
+    "No heldout utility, answer-quality, attainable-capacity or performance PASS claim. Original main rates and S2 preregistration remain unchanged."
+  ]
+}
