@@ -90,6 +90,13 @@ is 0.25; requests are not independent experimental replicates. Deterministic
 alternating order is not randomized assignment. Final inference must retain
 all six planned seeds and every attempted arm.
 
+A later progress capture, `results/serving-analysis-progress04/`, contains
+four complete pairs plus one unpaired arm. The fourth pair has lower TPOT p90
+for 2E2PD, so the three-pair direction does not generalize to every pair. Its
+mean four-pair fixed-window throughput difference is +1.49375 requests/s;
+the descriptive sign-test p-value is 0.125. All planned seeds remain listed.
+These progress snapshots remain distinct from the eventual complete result.
+
 ## Reproduction and qualifications
 
 `harness/` is the executed code freeze, `prepared/` contains the exact prepared inputs,
@@ -99,7 +106,11 @@ identities are in `qualification/` and `prepared/runtime-qualification.json`.
 `3af3f4b2f4cb0418f85304ac9254491be8b8c847`; it is not a rolling inventory of
 later validators, metadata or analysis added to this evidence branch. Verify
 those original entries against that Git revision and use subsequent frozen
-manifests for their respective extensions.
+manifests for their respective extensions. The independent replay found five
+CRLF/LF-only publication variants; all executed harness bytes match. Exact
+original variants and an explicit hash mapping are retained under
+`qualification/source-inventory-replay/`, without rewriting the original
+manifest or normalizing away its byte differences.
 The historical cohort recipe and its remaining reconstruction gaps are
 documented in `qualification/input-provenance/cohort-reconstruction/`.
 The original 720-row cohort is verified; its upstream selection manifest and

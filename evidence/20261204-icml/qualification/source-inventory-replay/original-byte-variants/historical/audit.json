@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "analysis_kind": "retrospective_historical_evidence_audit",
+  "historical_campaign_verdict": "INCONCLUSIVE",
+  "new_gpu_execution": false,
+  "computational_replay_matches_stored_numbers": true,
+  "frozen_model_sha256": "91e22357828838743e77796a0eae05bb0e9cc0ed54fb46eaf06e04e2a63025ec",
+  "public_plan_links": [
+    {
+      "plan": "mmmu-plan.json",
+      "model_sha256": "91e22357828838743e77796a0eae05bb0e9cc0ed54fb46eaf06e04e2a63025ec",
+      "identity_matches": true
+    },
+    {
+      "plan": "synthetic-plan.json",
+      "model_sha256": "91e22357828838743e77796a0eae05bb0e9cc0ed54fb46eaf06e04e2a63025ec",
+      "identity_matches": true
+    },
+    {
+      "plan": "cold-plan.json",
+      "model_sha256": "91e22357828838743e77796a0eae05bb0e9cc0ed54fb46eaf06e04e2a63025ec",
+      "identity_matches": true
+    }
+  ],
+  "archived_source_identity": {
+    "status": "identities_match",
+    "verified_files": 13,
+    "archives": [
+      {
+        "artifact": "epd-sizing-67204-reproducer.tar.gz",
+        "matches_pinned_git_blob": true,
+        "sha256": "6dfde91a45150412ad6c991e16a8230ef06bca9d8a6f2c51661b9bb53584bf4d",
+        "bytes": 36630
+      },
+      {
+        "artifact": "epd-sizing-783695-results.tar.gz",
+        "matches_pinned_git_blob": true,
+        "sha256": "b7bdc63bd80a5b4e4dd2166444328e6689a138356c5ef15244f16b3c1c8d4cd3",
+        "bytes": 11444620
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "anchor_protocol": {
+    "training_visual_tokens": [
+      64,
+      144,
+      256,
+      400,
+      576,
+      1600,
+      3136,
+      4096,
+      5184,
+      6400,
+      7744
+    ],
+    "heldout_visual_tokens": [
+      100,
+      1156,
+      2500,
+      3844,
+      5476,
+      7396
+    ],
+    "training_windows_per_anchor": 1,
+    "heldout_windows_per_anchor": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "saturation_wave_seconds": 14,
+    "central_fraction": 0.6,
+    "central_seconds": 8.4,
+    "serial_requests_per_anchor_window": 24,
+    "input_tokens": 64,
+    "output_tokens": 8,
+    "training_shape_shuffle_seed": 417,
+    "heldout_second_load_multiplier": 1.25,
+    "aggregation_unit": "held-out anchor after averaging two load-rung windows",
+    "bootstrap": {
+      "seed": 327,
+      "replicates": 10000,
+      "unit": "held-out token anchor",
+      "quantiles": [
+        0.025,
+        0.975
+      ]
+    }
+  },
+  "baseline_definition": {
+    "direct_saturation_fit": "Unweighted quadratic least squares of 1000/observed_E_rps on training token counts; invert predicted milliseconds.",
+    "direct_serial_total": "Unweighted quadratic least squares of measured serial wall milliseconds on the same training token counts.",
+    "components": "Archived mechanism-guided fitter: quadratic G plus affine CPU-exclusive X-G; X shares G curvature; per-lane mean demand with endpoint nonnegativity for affine fits."
+  },
+  "e_rate_errors": {
+    "components": {
+      "mae": 2.7601163380156724,
+      "rmse": 5.568731525585416,
+      "bias": 2.2762364869267695,
+      "mape_pct": 8.932241359355801
+    },
+    "gpu_only": {
+      "mae": 10.854774332261863,
+      "rmse": 18.026114906694986,
+      "bias": 10.854774332261863,
+      "mape_pct": 43.46690532112545,
+      "baseline_minus_component_mae_bootstrap_95pct": [
+        2.4277375305075926,
+        16.75149666833457
+      ]
+    },
+    "serial_components_as_demand": {
+      "mae": 4.778772839133475,
+      "rmse": 6.166575643316827,
+      "bias": -4.614853652071577,
+      "mape_pct": 33.492011906303595,
+      "baseline_minus_component_mae_bootstrap_95pct": [
+        -4.743030076639677,
+        7.159600828265418
+      ]
+    },
+    "direct_serial_total_as_demand": {
+      "mae": 5.444632172900906,
+      "rmse": 6.283911254426251,
+      "bias": -5.444632172900906,
+      "mape_pct": 33.962393504558136,
+      "baseline_minus_component_mae_bootstrap_95pct": [
+        -1.7722824267392951,
+        6.491401382464351
+      ]
+    },
+    "direct_saturation_fit": {
+      "mae": 1.5824164109149754,
+      "rmse": 2.583426024638778,
+      "bias": 0.15107575247285698,
+      "mape_pct": 5.270050162075045,
+      "baseline_minus_component_mae_bootstrap_95pct": [
+        -4.317656267234245,
+        0.9800337310834408
+      ]
+    }
+  },
+  "serial_wall_errors": {
+    "components": {
+      "mae": 5.643785814834717,
+      "rmse": 6.504136079332007,
+      "bias": 4.002186120094964,
+      "mape_pct": 6.012924462453128
+    },
+    "direct_total": {
+      "mae": 6.116079512793334,
+      "rmse": 9.407961907360482,
+      "bias": 1.9738188553924487,
+      "mape_pct": 3.1446626048858866,
+      "baseline_minus_component_mae_bootstrap_95pct": [
+        -3.8751135070183147,
+        5.31683038300763
+      ]
+    },
+    "gpu_only": {
+      "mae": 72.27624064282968,
+      "rmse": 83.87030046355878,
+      "bias": -72.27624064282968,
+      "mape_pct": 54.658264104410435,
+      "baseline_minus_component_mae_bootstrap_95pct": [
+        35.67145497097196,
+        99.81314392336701
+      ]
+    }
+  },
+  "interpretation": {
+    "direct_saturation_has_lower_point_estimate_mae_and_mape": true,
+    "direct_minus_components_mae_interval_contains_zero": true,
+    "component_superiority_over_direct_saturation_demonstrated": false,
+    "limits": "Six held-out anchors with two short load windows each. This is computational replay of historical aggregates, not an independent GPU rerun, a model-quality evaluation, or a long-horizon SLO qualification."
+  },
+  "retained_prior_failure": {
+    "execution_status": "FAILED",
+    "exit_code": "1:0",
+    "elapsed": "00:07:23",
+    "complete_comparison": false,
+    "campaign_verdict": "INCONCLUSIVE",
+    "failed_wave": "round-1-1e",
+    "failure": "PD worker exited after receiving a metadata reference whose EC key did not match the encoder-produced embedding.",
+    "worker_exception": "AssertionError: Expected number of multimodal embeddings to match number of input items: 1, but got len(mm_embeddings)=0 instead.",
+    "remedy": "Assign the request-scoped media UUID before constructing both the encoder request and the rewritten PD request.",
+    "rerun_evidence": "../cold/results.json"
+  },
+  "identity_limits": [
+    "Model weight byte identity was not established by this retrospective audit.",
+    "Hardware/runtime are historical reported identities; no independent target qualification is implied.",
+    "The component study used two GPUs (1E+1PD), 4 GiB PD KV and 2048-token chunking; the frozen-plan serving study used four GPUs, 1 GiB PD KV and 512-token chunking.",
+    "Private raw worker captures are hashed, not republished or re-reduced by this pack."
+  ]
+}

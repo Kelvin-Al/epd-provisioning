@@ -1,0 +1,107 @@
+{
+  "review_kind": "independent_read_only_source_inventory_mapping_review",
+  "reviewer_relation": "Not the author of the root inventory replay scripts or source-byte mapping.",
+  "review_status": "no_open_issues_after_public_helper_path_fix",
+  "campaign_verdict": "INCONCLUSIVE",
+  "reviewed_file_sha256": {
+    "README.md": "ccb7a3255c68a4a361a61bb8f3e36a6c58da73cb17265682fe2ea187aab0389c",
+    "source-freeze-replay.json": "3508bd09f06562e6246763aef78fa1e03f570f78590d41e1c9205ebbdbfc12dc",
+    "inventory-differences.json": "4b2cb08f16ad040e6dcabd54c5f3d093edf5d3de8011a7fa17c45b4fe90704ea",
+    "inspect-private-capsule.py": "e13307683a1e65e355229470d42359bcc9ea59e0c33dbb2a2b1cf1276ac40249"
+  },
+  "independent_replay": [
+    {
+      "name": "original",
+      "revision": "3af3f4b2f4cb0418f85304ac9254491be8b8c847",
+      "entries": 127,
+      "byte_mismatches": [
+        "historical/audit.json",
+        "historical/provenance.json",
+        "historical/reference/LICENSE",
+        "historical/SHA256SUMS.json",
+        "plan/protocol.json"
+      ]
+    },
+    {
+      "name": "followup",
+      "revision": "7d08515fa1a1715f8d9ab778d73712437fb4337e",
+      "entries": 8,
+      "byte_mismatches": []
+    },
+    {
+      "name": "stability",
+      "revision": "f2f44a1b018d6857844649647d048fed78e2c81c",
+      "entries": 8,
+      "byte_mismatches": []
+    }
+  ],
+  "original_capsule": {
+    "archive_sha256": "6a9062bf9b8a3a70a21e990d20673f5c0a7125abe166302a344558063fa3320a",
+    "inventory_entries_exact_hash_and_size": 127,
+    "file_members_including_manifest": 128,
+    "capsule_manifest_identical_to_immutable_Git_manifest": true
+  },
+  "public_reconstruction": {
+    "entries_exact_hash_and_size_using_Git_plus_five_variants": 127,
+    "unchanged_original_Git_entries": 122,
+    "harness_entries_all_exact": 79,
+    "JSON_variant_pairs_semantically_equal": 4,
+    "license_variant_LF_only": true,
+    "variant_details": [
+      {
+        "path": "historical/audit.json",
+        "original_sha256": "9aca1b9627c555bfcb3743ee6274680996c760a011b9223c4be08662d0fed5ee",
+        "git_sha256": "b08c959e1b0cedf94061584ea5d36ed20c8e2ee4b32a99d48ad9dea468a36b2e",
+        "original_bytes": 6879,
+        "git_bytes": 6677,
+        "LF_normalized_equal": true,
+        "parsed_JSON_equal": true
+      },
+      {
+        "path": "historical/provenance.json",
+        "original_sha256": "e16f1e4a44f76eaeb0ebe9cc9431d2d95b86dda459d08dfb25c3e0e7c676cc1c",
+        "git_sha256": "fad1b8f589271214ac773c84b9c89dfeef1a0638adb65ea52d107631fb9e4e78",
+        "original_bytes": 8144,
+        "git_bytes": 7944,
+        "LF_normalized_equal": true,
+        "parsed_JSON_equal": true
+      },
+      {
+        "path": "historical/reference/LICENSE",
+        "original_sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+        "git_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "original_bytes": 11558,
+        "git_bytes": 11357,
+        "LF_normalized_equal": true,
+        "parsed_JSON_equal": null
+      },
+      {
+        "path": "historical/SHA256SUMS.json",
+        "original_sha256": "36b2d04c33535c5a7e9ea845eec7ebca85ebe0470e1ed07a3f59b6cbcf1d7c2d",
+        "git_sha256": "936a77044b01655b53089f4ecfb257fcad38bb4007c26f141d27570bee0d0d0a",
+        "original_bytes": 2201,
+        "git_bytes": 2130,
+        "LF_normalized_equal": true,
+        "parsed_JSON_equal": true
+      },
+      {
+        "path": "plan/protocol.json",
+        "original_sha256": "4e0c1366cd13ae6bc14cb47f460316d49698d81cf92a9e7eb5bdf5ef171ca131",
+        "git_sha256": "41e6ffc52509bbee9ad54c6c0a4abf24914555e1f7ddcaaf2d81092a96054e64",
+        "original_bytes": 9757,
+        "git_bytes": 9444,
+        "LF_normalized_equal": true,
+        "parsed_JSON_equal": true
+      }
+    ]
+  },
+  "privacy": {
+    "runtime_account_host_or_private_path_matches": []
+  },
+  "resolved_issue": "The initial public private-capsule helper derived nonexistent workspace paths from its packaged location. It now accepts explicit repository/capsule/output arguments, reads the original manifest from immutable 3af Git bytes, and refuses to overwrite output. The root private historical helper remains separate.",
+  "limits": [
+    "This review checks source bytes and preserved newline variants, not whether a particular source/spooled wrapper executed at runtime.",
+    "No original manifest, code, experiment, result, gate or historical PR was modified.",
+    "No P1 scientific outcome or large experimental dataset was read."
+  ]
+}
