@@ -2,6 +2,15 @@
 
 This document is an editorial plan, not an experimental verdict. It is based on the submitted manuscript, the retained historical captures, and the primary-source audit in [the prior-work note](../prior_work/README.md). Every new experimental result is a `{{PLACEHOLDER}}` until the independent validator accepts its measurement and provenance. Protocol constants describe planned experiments, not completed evidence. Preserve failed, interrupted, and ineligible trials.
 
+The [original-claim boundary check](original-claim-boundaries.md) takes priority
+over any reading of the anticipated concerns below as accusations. The supplied
+manuscript already treats forecasting as an input, dynamic switching as future
+work, hysteresis as analysis, and answer-quality qualification separately. It
+also distinguishes tested SLO rungs from an exact stationary boundary. Preserve
+that credit. The central new questions are incremental contribution and the
+matched-budget CPU-inclusive estimator comparison; unclaimed future capabilities
+are not additional acceptance requirements.
+
 ## 1. Revised thesis and contribution boundary
 
 The strongest defensible thesis is an auditable procedure for measuring encoder demand and translating calibrated stage rates into fixed-budget deployment decisions. The two-pool allocation objective is elementary and overlaps restricted prior-work objectives. The contribution must therefore rest on the measurement boundary, the compact representation under explicit conditions, and the evidence connecting a frozen estimate to measured deployments.
@@ -67,7 +76,12 @@ The two-moment expression applies to a frozen quadratic demand curve under a com
 
 When X remains dominant, the full frozen lane maximum equals its own frozen X curve. Decomposition can audit and diagnose this regime; it does not provide an independent prediction gain over that identical curve. Separate this equivalence from comparing a new unrestricted quadratic X fit with the shared-curvature component fit. The latter imposes a different regularizer because G is quadratic and X−G is affine; its empirical benefit must be tested.
 
-Move cost-amortized hysteresis to an explicitly unevaluated analytical extension, or retain it with that label. The inequality assumes a declared window, known candidate capacities, and the specified loss of service during switching. The current experiments do not measure forecasting error, backlog carried across windows, controller stability, handoff behavior, or realized switching savings.
+Retain cost-amortized hysteresis as the analytical result that the manuscript
+already presents. The inequality assumes a declared window, known candidate
+capacities, and the specified loss of service during switching. Do not imply
+measured switching savings. Forecasting, backlog carried across windows and
+controller integration remain future deployment questions, not unfulfilled
+central empirical claims.
 
 Keep TTFT inheritance conditional on valid stage-tail bounds for the actual arrival processes. External Poisson arrivals do not make downstream arrivals automatically Poisson. Single-server M/G/1 or heavy-traffic approximations are not general tail guarantees for continuously batched vLLM execution. Capacity optimality and finite-wave SLO observations must remain separate claims.
 
@@ -167,13 +181,13 @@ These are anticipated concerns, not quotations from an actual review. Replace ea
 
 > The serving comparison binds transmitted image/payload hashes to stable request identities and uses request-scoped media keys consistently across E and PD. Cold qualification additionally requires actual server forward counts and processor/encoder-cache events; a client UUID alone is insufficient. The observed qualification is {{CACHE_FORWARD_AUDIT}}. If these checks fail, we label the result cache-qualified only to the observed extent and do not call it an all-cold encoding experiment.
 
-### R9. The paper promises forecasting, hysteresis, or predictive control
+### R9. Clarify analytical planning versus future controller integration
 
-> We have removed experimental-control language. Our measured studies select static deployments from a frozen model and declared traffic features. They do not test a time-varying forecast, controller handoff, online switching, or realized downtime savings. The hysteresis condition remains an analytical extension with explicit assumptions, identified as unevaluated. We changed “closed-loop” and “automatic tracking” wording in {{SECTION_LINES}} accordingly.
+> The manuscript treats forecasts as supplied inputs and explicitly identifies dynamic switching and closed-loop handoff as future work. Our measured studies select static deployments from a frozen model and declared traffic features. The hysteresis result is analytical under its stated switching-cost assumptions. We preserve these distinctions and clarify the calibration-to-allocation heading in {{SECTION_LINES}} to avoid suggesting an online-controller evaluation.
 
-### R10. SLO or answer-quality claims exceed the evidence
+### R10. Preserve the stated SLO and answer-quality boundaries
 
-> We distinguish capacity, finite-window reference-SLO observations, and semantic answer quality. The queueing inheritance statement is conditional, not a continuous-batching tail theorem. Fixed output settings and unchanged model weights do not establish quality preservation; we have no validated comparative answer-quality result. We removed general quality and long-term SLO claims and report {{OBSERVED_SLO_SCOPE}} only for the tested configuration.
+> The manuscript already distinguishes the highest tested compliant rungs from exact stationary boundaries, gives conditional queueing assumptions, and separates answer-quality qualification. We preserve those qualifications while adding {{OBSERVED_SLO_SCOPE}} for the new finite-window replays. New output-text disagreements are reported without assigning a quality direction; fixed output settings and unchanged weights are not comparative semantic-quality evidence.
 
 ### R11. No full comparison with EPD-Serve or other complete systems
 

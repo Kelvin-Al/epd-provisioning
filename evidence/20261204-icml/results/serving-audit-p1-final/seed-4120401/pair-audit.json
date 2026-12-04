@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "validator_version": "1.0.0",
+  "validator_sha256": "b54f5dbc9b8f1e65d9e77eb3360c7f6689fa27f6d81fb8b8f8045a559249a32a",
+  "campaign_verdict": "INCONCLUSIVE",
+  "audit_verdict": "PASS",
+  "checks": [
+    {
+      "id": "arm_0_independent_audit",
+      "verdict": "PASS",
+      "detail": "Each arm is independently validated before comparing paired observations.",
+      "observed": {}
+    },
+    {
+      "id": "arm_1_independent_audit",
+      "verdict": "PASS",
+      "detail": "Each arm is independently validated before comparing paired observations.",
+      "observed": {}
+    },
+    {
+      "id": "paired_frozen_manifest",
+      "verdict": "PASS",
+      "detail": "Paired arms must use byte-identical frozen manifests, including arrival schedule and generation contract.",
+      "observed": {}
+    },
+    {
+      "id": "paired_request_schedule",
+      "verdict": "PASS",
+      "detail": "Stable IDs bind the same intended arrivals, primary membership, entity and payload irrespective of concurrent execution order.",
+      "observed": {
+        "planned_requests": [
+          12040,
+          12040
+        ],
+        "mismatched_schedule_rows": 0
+      }
+    },
+    {
+      "id": "paired_executed_payload",
+      "verdict": "PASS",
+      "detail": "Executed payloads are matched by stable request ID; missing dispatch cannot silently reduce the paired cohort.",
+      "observed": {
+        "common_dispatches": 12040,
+        "missing_dispatches": [
+          0,
+          0
+        ],
+        "unequal_payloads": 0
+      }
+    },
+    {
+      "id": "paired_actual_token_lengths",
+      "verdict": "PASS",
+      "detail": "Input/output usage is compared for shared successful requests with known usage; failures remain in the original scheduled cohort and each arm's SLO accounting.",
+      "observed": {
+        "comparable_requests": 12040,
+        "unavailable_requests": 0,
+        "unequal_input_tokens": 0,
+        "unequal_output_tokens": 0
+      }
+    }
+  ],
+  "scope": "Input/accounting comparison only; paired seed-level inference and prospectively frozen scientific acceptance remain external.",
+  "arm_a_source_sha256": {
+    "manifest.json": "0753c8b0b34ee6dedb64ed93e79f2d5cd264fd7cd454e8b70c99abfd35b3f9a2",
+    "requests.jsonl": "025c389c40c9241c52cde413d5103617a5e0ed56174fc28e99f723f0682d23cd",
+    "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+    "events.jsonl": "a736339dfbea34f9f3aa5725dbae7658ac2032208f482340ef933d568aaef59d",
+    "run-config.json": "986b0a74bc1cedda8deda30b545c6eedd9f113c876e58fe3aeff82566ff5f4c0",
+    "summary.json": "b7c739c2b16cf4403285763f57d632f3bb80bb9ca1213cb689b9a64e1b5748b5",
+    "runner-status.json": "a86e3b91335b1f6e9d98c297fa119986dc8c2a4f40864f9612c8ab60c38f2d76",
+    "metrics.jsonl": "71fbe478eff5d9aef6f4e7bf822c17547eeacb0d3104c95183fff9fa1181b55f",
+    "cache-events-1": "ecc6518506e871c10b6f0267b2278259c0e90fde4b526a29828e9509dced2966"
+  },
+  "arm_b_source_sha256": {
+    "manifest.json": "0753c8b0b34ee6dedb64ed93e79f2d5cd264fd7cd454e8b70c99abfd35b3f9a2",
+    "requests.jsonl": "025c389c40c9241c52cde413d5103617a5e0ed56174fc28e99f723f0682d23cd",
+    "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+    "events.jsonl": "a507866d46cbf30adc1329349f045851c4adc02bb2011e25c35ed648ab99c847",
+    "run-config.json": "81a223eb3de901de2163fe834155028379e936f3e932f35cf4c0f5a7ebf5ae92",
+    "summary.json": "46f1611d6dbd142b58666e112b4417c62027a255b006901f9e6701b265e6e36d",
+    "runner-status.json": "59e4f2998a40596f8b0a9ed0d4ac865f0b8e3dfa795e4bf696f2064e4d2e8771",
+    "metrics.jsonl": "468596af766c0525b1cdb8c109d211f6ec6e81790d75cef63f202e3199a79997",
+    "cache-events-1": "cb781dae95da6f2f073b8e69bfba0f1cf83a3b81e40202eed57891fb06bdcde5",
+    "cache-events-2": "f04f55e2b8b7d22cdd7bf5dea687289a1c58efce1798cbb0e2bfb7f6df32047d"
+  },
+  "arm_a_validator_components_sha256": {
+    "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+    "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+    "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+  },
+  "arm_b_validator_components_sha256": {
+    "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+    "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+    "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+  },
+  "observed_paired_differences": {
+    "primary_arrival_slo_violation_fraction": {
+      "arm_a": 0.9750443655723159,
+      "arm_b": 0.034826974267968054,
+      "b_minus_a": -0.9402173913043478
+    },
+    "completion_window_throughput_rps": {
+      "arm_a": 23.31111111111111,
+      "arm_b": 25.069444444444443,
+      "b_minus_a": 1.7583333333333329
+    },
+    "primary_arrival_completed_per_window_second": {
+      "arm_a": 25.044444444444444,
+      "arm_b": 25.044444444444444,
+      "b_minus_a": 0.0
+    }
+  },
+  "arm_a_check_counts": {
+    "PASS": 32
+  },
+  "arm_b_check_counts": {
+    "PASS": 32
+  }
+}

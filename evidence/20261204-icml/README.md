@@ -75,27 +75,48 @@ requests and physical visual forwards reconcile exactly. No generated training/t
 JPEG hash overlaps, counter resets or missing queue fields were detected. Capture
 completeness and prediction arithmetic remain distinct from scientific superiority.
 
-## P1 interim paired observations
+## P1 complete six-pair observations
 
-The first three of six planned seed/deployment pairs are audited in
-`results/serving-audit-progress03/` and summarized without changing the frozen
-design in `results/serving-analysis-progress03/`. They are an interim capture,
-not the final six-pair result. Fixed completion-window throughput averages
-23.4667 requests/s for 1E3PD and 25.0343 for 2E2PD; the mean paired ratio is
-1.06683. TPOT p90 increases in all three pairs. Primary-window exact response
-text agreement is approximately 82-83%, despite matching fixed token counts
-and request payloads. This is not evidence of preserved answer quality.
-With three independent seed/deployment pairs the two-sided sign-test p-value
-is 0.25; requests are not independent experimental replicates. Deterministic
-alternating order is not randomized assignment. Final inference must retain
-all six planned seeds and every attempted arm.
+All six predeclared seed/deployment pairs and twelve arms completed. The final
+raw derivative is `results/serving-p1-complete/`; final independent audits,
+the unchanged six-seed summary and figures are under
+`results/serving-audit-p1-final/`, `results/serving-analysis-p1-final/` and
+`results/p1-figures/`. Earlier progress captures remain historical snapshots.
 
-A later progress capture, `results/serving-analysis-progress04/`, contains
-four complete pairs plus one unpaired arm. The fourth pair has lower TPOT p90
-for 2E2PD, so the three-pair direction does not generalize to every pair. Its
-mean four-pair fixed-window throughput difference is +1.49375 requests/s;
-the descriptive sign-test p-value is 0.125. All planned seeds remain listed.
-These progress snapshots remain distinct from the eventual complete result.
+At the declared 24.95 requests/s offered load, each arm has 480 seconds of
+arrivals and a fixed [60,420) measurement interval. The table gives equally
+weighted deployment/seed-pair observations, not pooled-request inference.
+
+| Metric | 1E3PD mean | 2E2PD mean | Mean paired difference | Descriptive exact sign p |
+| --- | ---: | ---: | ---: | ---: |
+| Fixed completion-window throughput | 23.65185 req/s | 24.93333 req/s | +1.28148 req/s | 0.03125 |
+| Primary actual-dispatch joint-reference violations | 97.92871% | 1.39156% | -96.53714 percentage points | 0.03125 |
+| All-wave successful TPOT p50 | 15.92293 ms | 16.50828 ms | +0.58536 ms | 0.03125 |
+| All-wave successful TPOT p90 | 16.97187 ms | 17.51741 ms | +0.54553 ms | 0.68750 |
+
+The mean within-pair throughput ratio is 1.054309, with all six differences
+positive. TPOT p50 increases in all six pairs; p90 worsens in four and improves
+in two. All 143,364 planned requests have successful terminal records and known
+usage; failed/timed-out/unfinished/never-dispatched counts are explicitly zero.
+Each layout retains all 53,845 primary arrivals in its violation denominators.
+The operational references are TTFT 2 seconds and TPOT 50 milliseconds.
+
+All 420 frozen consistency checks pass. This is evidence consistency, not a
+scientific superiority gate. Exact p-values are unadjusted descriptive results
+conditional on independent pair signs; deterministic alternating order is not
+random assignment. Fixed-window throughput is distinct from primary-arrival
+completions including drain. These are finite-window observations at one load,
+not estimates of maximum capacity or a long-horizon guarantee.
+
+Primary exact-text agreement ranges from 82.3549% to 83.2290%, despite matched
+payloads and 64-token outputs. This audit does not assign a semantic-quality
+direction. The original manuscript already separates answer-quality checks
+and future controller integration; see `review/original-claim-boundaries.md`.
+An independent root arithmetic replay verifies all thirteen summary metrics.
+
+The main allocation completed naturally after the measurement driver finished;
+the explicit release check found it already COMPLETED and issued no cancellation.
+P2 and P3 remain separately scoped extensions rather than additional P1 pairs.
 
 ## Reproduction and qualifications
 
@@ -107,7 +128,8 @@ identities are in `qualification/` and `prepared/runtime-qualification.json`.
 later validators, metadata or analysis added to this evidence branch. Verify
 those original entries against that Git revision and use subsequent frozen
 manifests for their respective extensions. The independent replay found five
-CRLF/LF-only publication variants; all executed harness bytes match. Exact
+CRLF/LF-only publication variants; all staged harness inventory bytes match.
+The actual spooled outer wrapper is mapped separately below. Exact
 original variants and an explicit hash mapping are retained under
 `qualification/source-inventory-replay/`, without rewriting the original
 manifest or normalizing away its byte differences.

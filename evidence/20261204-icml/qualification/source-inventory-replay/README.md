@@ -4,7 +4,9 @@ The immutable Git replay deliberately reports five original-inventory byte
 mismatches at the original publication commit. All five are CRLF/LF-only
 differences: four historical records/license files and plan/protocol.json.
 Their parsed JSON values are unchanged. All 122 other original entries,
-including every executed harness source, match exactly at that Git revision.
+including every harness entry in the staged source inventory, match exactly
+at that Git revision. The actual spooled outer wrapper is retained separately;
+the source inventory alone does not prove its runtime byte identity.
 Both later controller inventories match completely at their declared freezes.
 
 The privately retained original stage-code archive matches all 127 original

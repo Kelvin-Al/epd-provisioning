@@ -1,0 +1,75 @@
+{
+  "review_kind": "read_only_documentation_CLI_and_offline_replay_review",
+  "review_status": "no_open_issues_after_two_wording_fixes",
+  "reviewer_relation": "Did not author this reproduction draft or the replay/validator/plot utilities. Author of the underlying P0 capture harness; this is documentation and CLI verification, not independent external scientific review.",
+  "draft_sha256": "ec628f9b3a7e9eb84ba5a6ff79118afe4fb149cf1bc8bf413e98b40e2de3dc6f",
+  "draft_modified_by_reviewer": false,
+  "runtime_python": "3.14.6",
+  "resolved_wording": [
+    {
+      "topic": "overwrite protection",
+      "resolution": "The draft now requires new output paths and states that not every analysis tool enforces overwrite protection."
+    },
+    {
+      "topic": "source inventory versus executed spool",
+      "resolution": "The draft now limits the Git-byte statement to staged inventory entries and treats the actual spooled wrapper separately."
+    }
+  ],
+  "actual_offline_runs": {
+    "P0_arithmetic_replay": {
+      "returncode": 0,
+      "heldout_rows": 12,
+      "frozen_predictions_match": true,
+      "completion_rate_arithmetic_matches": true,
+      "reported_summary_arithmetic_matches": true
+    },
+    "progress04_pair_summary": {
+      "returncode": 0,
+      "recomputed_JSON_deeply_equal_to_published_summary": true,
+      "recomputed_Markdown_text_equal": true
+    }
+  },
+  "CLI_help_checks": {
+    "SSE-audit": {
+      "returncode": 0,
+      "all_draft_options_present": true
+    },
+    "SSE-pair": {
+      "returncode": 0,
+      "all_draft_options_present": true
+    },
+    "P0-plot": {
+      "returncode": 0,
+      "all_draft_options_present": true
+    },
+    "pair-plot": {
+      "returncode": 0,
+      "all_draft_options_present": true
+    },
+    "P3-plot": {
+      "returncode": 0,
+      "all_draft_options_present": true
+    }
+  },
+  "path_and_scope_checks": {
+    "all_documented_script_paths_exist": true,
+    "P1_P2_P3_manifest_layouts_match_public_tree": true,
+    "P0_interpolation_extrapolation_separate": true,
+    "SSE_count_denominators_and_all_wave_latency_scope_described": true,
+    "P3_command_options_match_parser": true,
+    "post_planned_P3_and_no_quality_long_horizon_claim_retained": true
+  },
+  "source_identities": {
+    "P0_replay_script_sha256": "37a95287889ac33404ed478dd59e48afe2e06600549998934b4106e32353ba66",
+    "pair_summary_script_sha256": "9d6f3077daf4c8946172fc759b4a9ec11bed31a3d34e622f70088d77a8b52e53",
+    "progress04_index_sha256": "ffe58d4e0dbdd58542f94650ba764cc1e0e1ec0fa06aca4efc359fd5b94c148e",
+    "P0_result_sha256": "5b046e2469702f7d553e8a7944a486971515d2906094f864111fa7a12deeeacc"
+  },
+  "limits": [
+    "All replay output was written to fresh private paths. No draft, frozen source, previous output, experiment or PR was modified.",
+    "SSE and figure commands were checked by their actual --help parsers; figures were not regenerated and P3 was not run against future/missing capture data.",
+    "No GPU experiment or old test suite was run.",
+    "The owner will insert final published result/index directories; this check used the immutable progress04 snapshot.",
+    "Python 3.10 was not separately executed; this review used the recorded local runtime."
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "validator_version": "1.0.4",
+  "validator_sha256": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+  "run_label": "client",
+  "validator_components_sha256": {
+    "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+    "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+    "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+  },
+  "checks": [
+    {
+      "id": "jsonl_schema",
+      "verdict": "PASS",
+      "detail": "Malformed JSONL records are counted without copying raw lines.",
+      "observed": {
+        "malformed_schedule": 0,
+        "malformed_entities": 0,
+        "malformed_events": 0
+      }
+    },
+    {
+      "id": "frozen_input_hashes",
+      "verdict": "PASS",
+      "detail": "Manifest checksum, frozen schedule/entities and executed run configuration must agree byte-for-byte.",
+      "observed": {}
+    },
+    {
+      "id": "event_digest",
+      "verdict": "PASS",
+      "detail": "The summary must bind the complete append-only event journal.",
+      "observed": {}
+    },
+    {
+      "id": "time_and_count_schema",
+      "verdict": "PASS",
+      "detail": "Frozen request count, monotonic boundaries and primary interval must be valid.",
+      "observed": {}
+    },
+    {
+      "id": "frozen_request_schedule",
+      "verdict": "PASS",
+      "detail": "Requests need unique stable IDs, ordered bounded arrivals, typed primary membership and input/payload digests.",
+      "observed": {}
+    },
+    {
+      "id": "entity_schedule_binding",
+      "verdict": "PASS",
+      "detail": "Every scheduled prompt/image/payload digest must match its frozen entity.",
+      "observed": {}
+    },
+    {
+      "id": "event_identity_schema",
+      "verdict": "PASS",
+      "detail": "Journal events must name scheduled requests and known lifecycle stages.",
+      "observed": {
+        "unknown_request_events": 0,
+        "unknown_event_types": 0
+      }
+    },
+    {
+      "id": "terminal_coverage",
+      "verdict": "PASS",
+      "detail": "Every frozen request needs exactly one terminal record; terminal omissions are never silently dropped.",
+      "observed": {
+        "scheduled": 11863,
+        "terminals": 11863,
+        "missing": 0,
+        "duplicate_lifecycles": 0
+      }
+    },
+    {
+      "id": "lifecycle_consistency",
+      "verdict": "PASS",
+      "detail": "Dispatch, first-token and terminal order/status must agree.",
+      "observed": {
+        "inconsistent_records": 0
+      }
+    },
+    {
+      "id": "executed_input_binding",
+      "verdict": "PASS",
+      "detail": "Executed payload bytes and copied frozen input fields must match the planned request.",
+      "observed": {
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "timestamp_consistency",
+      "verdict": "PASS",
+      "detail": "All available monotonic lifecycle times and planned dispatch timestamps are reconciled.",
+      "observed": {
+        "inconsistent_records": 0
+      }
+    },
+    {
+      "id": "authorization_dispatch_boundary",
+      "verdict": "PASS",
+      "detail": "No request may begin after the frozen authorization deadline.",
+      "observed": {
+        "after_deadline_dispatches": 0
+      }
+    },
+    {
+      "id": "latency_recomputation",
+      "verdict": "PASS",
+      "detail": "TTFT/E2E/TPOT are recomputed from monotonic timestamps and actual usage, never character or SSE-event counts.",
+      "observed": {
+        "mismatches": 0,
+        "successful_requests_with_unknown_usage": 0
+      }
+    },
+    {
+      "id": "nonempty_primary_cohort",
+      "verdict": "PASS",
+      "detail": "An empty arrival cohort cannot establish a service or latency observation.",
+      "observed": {
+        "count": 8876
+      }
+    },
+    {
+      "id": "independent_summary_reconciliation",
+      "verdict": "PASS",
+      "detail": "Summary fields must match independently derived lifecycle accounting and the two distinct throughput denominators.",
+      "observed": {
+        "mismatched_fields": []
+      }
+    },
+    {
+      "id": "full_primary_wave",
+      "verdict": "PASS",
+      "detail": "Reaching the end while draining does not replace dispatching the complete planned primary cohort.",
+      "observed": {
+        "observation_reached_end": true,
+        "planned_primary_all_dispatched": true
+      }
+    },
+    {
+      "id": "pool_manifest_binding",
+      "verdict": "PASS",
+      "detail": "The service pool and client name the same frozen manifest.",
+      "observed": {}
+    },
+    {
+      "id": "telemetry_schema",
+      "verdict": "PASS",
+      "detail": "Required numeric series and per-worker timestamps are checked without sorting away resets.",
+      "observed": {
+        "invalid_records_or_values": 0,
+        "duplicate_series": 0,
+        "nonmonotone_timestamps": 0,
+        "incomplete_snapshots": 0
+      }
+    },
+    {
+      "id": "counter_resets",
+      "verdict": "PASS",
+      "detail": "Every selected counter series is checked in capture order.",
+      "observed": {
+        "resets": 0
+      }
+    },
+    {
+      "id": "scrape_errors",
+      "verdict": "PASS",
+      "detail": "Raw scrape error text is not copied into the report.",
+      "observed": {
+        "count": 0
+      }
+    },
+    {
+      "id": "worker_coverage",
+      "verdict": "PASS",
+      "detail": "Observed workers must match the declared role counts.",
+      "observed": {
+        "expected": 4,
+        "observed": 4
+      }
+    },
+    {
+      "id": "telemetry_series",
+      "verdict": "PASS",
+      "detail": "Success, waiting and running series must actually be captured.",
+      "observed": {
+        "missing_required_series": 0
+      }
+    },
+    {
+      "id": "telemetry_window_coverage",
+      "verdict": "PASS",
+      "detail": "Counters must bracket both endpoints; queue telemetry needs at least three in-window samples.",
+      "observed": {}
+    },
+    {
+      "id": "counter_observation_intervals",
+      "verdict": "PASS",
+      "detail": "Strict endpoint bounds require both HTTP scrape start and end; a timestamp taken before GET alone leaves observation time uncertain.",
+      "observed": {}
+    },
+    {
+      "id": "client_worker_completion_reconciliation",
+      "verdict": "PASS",
+      "detail": "Exact client counts use conservative counter bounds when scrape start/end intervals are recorded; otherwise point-timestamp estimates remain inconclusive. Abort/error series are excluded.",
+      "observed": {
+        "client_count": 8872,
+        "counter_bounds": [
+          8843.0,
+          8890.0
+        ]
+      }
+    },
+    {
+      "id": "pool_cleanup",
+      "verdict": "PASS",
+      "detail": "The runner must retain explicit task-child and EC-directory cleanup status.",
+      "observed": {
+        "children_reaped": true,
+        "ec_directory_removed": true
+      }
+    },
+    {
+      "id": "server_cache_event_schema",
+      "verdict": "PASS",
+      "detail": "Actual stage/time_ns/request/image/items records are parsed; no raw identifiers are copied.",
+      "observed": {
+        "malformed_records": 0
+      }
+    },
+    {
+      "id": "server_cache_request_mapping",
+      "verdict": "PASS",
+      "detail": "The inspected mapping anchors chatcmpl-<client ID>:<image index>:<6hex> with the optional engine -8hex suffix and must resolve to a frozen client ID.",
+      "observed": {
+        "unmapped_in_wave_decisions": 0
+      }
+    },
+    {
+      "id": "server_cache_success_coverage",
+      "verdict": "PASS",
+      "detail": "Each successful request needs one initial encoder decision per frozen image; missing evidence is never upgraded to a cold result.",
+      "observed": {
+        "successful_requests": 11863,
+        "missing_success_image_decisions": 0,
+        "extra_success_image_decisions": 0
+      }
+    },
+    {
+      "id": "cold_first_decisions",
+      "verdict": "PASS",
+      "detail": "Only the first decision for each engine request/image determines cross-request reuse; later resident use within the same request is not misclassified.",
+      "observed": {
+        "ec_hits": 0,
+        "resident_hits": 0,
+        "ec_misses": 11863
+      }
+    },
+    {
+      "id": "visual_work_aggregate",
+      "verdict": "PASS",
+      "detail": "Visual-forward events contain only aggregate items. Complete dispatched-cohort first-miss/item totals can reconcile independently of later PD failures, but cannot claim a per-request forward binding.",
+      "observed": {
+        "forward_calls": 11863,
+        "forwarded_items": 11863,
+        "successful_frozen_images": 11863,
+        "dispatched_frozen_images": 11863,
+        "dispatched_image_decisions_complete": true,
+        "first_image_decisions": 11863
+      }
+    },
+    {
+      "id": "fixed_output_budget",
+      "verdict": "PASS",
+      "detail": "When the frozen generation contract ignores EOS, successful known-usage requests must produce the declared output budget.",
+      "observed": {
+        "known_usage_successes": 11863,
+        "successes_with_unknown_usage": 0,
+        "unequal_output_budget": 0
+      }
+    }
+  ],
+  "campaign_verdict": "INCONCLUSIVE",
+  "scope": "Consistency audit, not campaign acceptance, a stationary guarantee, model-weight verification or answer-quality qualification.",
+  "audit_verdict": "PASS",
+  "source_sha256": {
+    "manifest.json": "9484a1521002ed29a857bf07509f71af6282da8851f1973923d67c1e797559a7",
+    "requests.jsonl": "5d1393d34674eaf9cde589a05484312135992ed2bb2f21762d9daae9dee42c49",
+    "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+    "events.jsonl": "8cbe572a8448574427593001ad3d194fbf7a566c6163b1ffd1cc320296a4fad7",
+    "run-config.json": "afacf312e6799343c075e71d4b373c84dcbabee8f8096a3ebd6d72baed80fb28",
+    "summary.json": "4e46693247fa947d82bc6c135137280ac78477202103b3ef25ef2346d603f7db",
+    "runner-status.json": "9f754f6a9952a349d69c1d0014653bcbe31a0e2ffaf0a97e3f44b24403200a94",
+    "metrics.jsonl": "bb5b0d63d80c25563bccd6ec3d53b151d09df6a9ada9a24b01041e777011fb54",
+    "cache-events-1": "0b6051641910284066fc2b79e50dc861dce2f7143032c6670b49d86b73e10e03",
+    "cache-events-2": "6e1ca333089eb559fd6a7b9397937d64cec80ebbb074ac1e837fa057bbe44f51"
+  },
+  "request_schedule_sha256": "5d1393d34674eaf9cde589a05484312135992ed2bb2f21762d9daae9dee42c49",
+  "entities_sha256": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+  "seed": 4120406,
+  "planned_rate_rps": 24.95,
+  "primary_window_s": 360,
+  "independently_recomputed": {
+    "terminal_request_count": 11863,
+    "status_counts": {
+      "success": 11863
+    },
+    "primary_arrival_count": 8876,
+    "primary_arrival_status_counts": {
+      "success": 8876
+    },
+    "observation_reached_measurement_end": true,
+    "primary_arrivals_fully_dispatched": true,
+    "measurement_window_fully_observed": true,
+    "completion_window_count": 8872,
+    "completion_window_throughput_rps": 24.644444444444446,
+    "primary_arrival_completed_per_window_second": 24.655555555555555,
+    "primary_arrival_slo_violations": 0,
+    "primary_arrival_slo_violation_fraction": 0.0
+  },
+  "reference_slo_observation": {
+    "limits_ms": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50
+    },
+    "actual_dispatch_joint_violations": 0,
+    "planned_arrival_joint_violations": 0,
+    "primary_requests": 8876,
+    "note": "Failures, timeouts, unfinished/not-dispatched requests and unknown usage remain violations; this reference is not a scientific victory gate."
+  },
+  "timing_ms": {
+    "dispatch_lateness": {
+      "count": 11863,
+      "p50": 0.667242,
+      "p90": 1.1345606,
+      "p99": 2.0053132399999996,
+      "minimum": 0.077902,
+      "maximum": 8.397108
+    },
+    "completed_actual_dispatch_ttft": {
+      "count": 11863,
+      "p50": 261.963084,
+      "p90": 777.8561882000002,
+      "p99": 1383.8751692399987,
+      "minimum": 127.993089,
+      "maximum": 1874.198116
+    },
+    "completed_planned_arrival_ttft": {
+      "count": 11863,
+      "p50": 262.639632,
+      "p90": 778.654591,
+      "p99": 1384.2069955999987,
+      "minimum": 128.340848,
+      "maximum": 1874.375961
+    },
+    "completed_tpot": {
+      "count": 11863,
+      "p50": 16.40447103174603,
+      "p90": 17.012568082539683,
+      "p99": 17.76562512,
+      "minimum": 14.48823773015873,
+      "maximum": 19.352808190476193
+    }
+  },
+  "length_observation": {
+    "known_usage_successes": 11863,
+    "input_output_sequence_sha256": "bef7b368174c3c8359e4bd22d6ed91d913485d85dd909da0ab4a454ecc5414c2",
+    "minimum_output_tokens": 64,
+    "maximum_output_tokens": 64
+  },
+  "server_cache": {
+    "audit_verdict": "PASS",
+    "checks": [
+      {
+        "id": "server_cache_event_schema",
+        "verdict": "PASS",
+        "detail": "Actual stage/time_ns/request/image/items records are parsed; no raw identifiers are copied.",
+        "observed": {
+          "malformed_records": 0
+        }
+      },
+      {
+        "id": "server_cache_request_mapping",
+        "verdict": "PASS",
+        "detail": "The inspected mapping anchors chatcmpl-<client ID>:<image index>:<6hex> with the optional engine -8hex suffix and must resolve to a frozen client ID.",
+        "observed": {
+          "unmapped_in_wave_decisions": 0
+        }
+      },
+      {
+        "id": "server_cache_success_coverage",
+        "verdict": "PASS",
+        "detail": "Each successful request needs one initial encoder decision per frozen image; missing evidence is never upgraded to a cold result.",
+        "observed": {
+          "successful_requests": 11863,
+          "missing_success_image_decisions": 0,
+          "extra_success_image_decisions": 0
+        }
+      },
+      {
+        "id": "cold_first_decisions",
+        "verdict": "PASS",
+        "detail": "Only the first decision for each engine request/image determines cross-request reuse; later resident use within the same request is not misclassified.",
+        "observed": {
+          "ec_hits": 0,
+          "resident_hits": 0,
+          "ec_misses": 11863
+        }
+      },
+      {
+        "id": "visual_work_aggregate",
+        "verdict": "PASS",
+        "detail": "Visual-forward events contain only aggregate items. Complete dispatched-cohort first-miss/item totals can reconcile independently of later PD failures, but cannot claim a per-request forward binding.",
+        "observed": {
+          "forward_calls": 11863,
+          "forwarded_items": 11863,
+          "successful_frozen_images": 11863,
+          "dispatched_frozen_images": 11863,
+          "dispatched_image_decisions_complete": true,
+          "first_image_decisions": 11863
+        }
+      }
+    ],
+    "source_sha256": {
+      "cache-events-1": "0b6051641910284066fc2b79e50dc861dce2f7143032c6670b49d86b73e10e03",
+      "cache-events-2": "6e1ca333089eb559fd6a7b9397937d64cec80ebbb074ac1e837fa057bbe44f51"
+    },
+    "full_wave_first_decisions": {
+      "ec_miss": 11863
+    },
+    "primary_time_window_first_decisions": {
+      "ec_miss": 8878
+    },
+    "primary_arrival_cohort_first_decisions": {
+      "ec_miss": 8876
+    },
+    "full_wave_visual_forward_calls": 11863,
+    "full_wave_visual_items": 11863,
+    "primary_time_window_visual_forward_calls": 8878,
+    "primary_time_window_visual_items": 8878,
+    "limitation": "Visual-forward events have no request ID. Their counts are aggregate evidence only; queueing/unfinished requests can prevent exact full-wave reconciliation."
+  },
+  "worker_telemetry": {
+    "workers": [
+      {
+        "worker_ordinal": 0,
+        "role": "encoder",
+        "snapshots": 479,
+        "scrape_gap_median_s": 1.0216252155369148,
+        "scrape_gap_max_s": 1.1064352381508797,
+        "queue_peak": 2.0,
+        "queue_slope_requests_per_s": 0.00036633868036857085,
+        "queue_first": 0.0,
+        "queue_last": 0.0,
+        "running_mean": 0.005681818181818182,
+        "running_peak": 1.0,
+        "counter_endpoint_bounds_qualified": true,
+        "interval_covered": true,
+        "completed_delta_interpolated": 4438.056071770083,
+        "completed_delta_lower_bound": 4420.0,
+        "completed_delta_upper_bound": 4447.0,
+        "completion_rate_rps": 12.327933532694674
+      },
+      {
+        "worker_ordinal": 1,
+        "role": "encoder",
+        "snapshots": 479,
+        "scrape_gap_median_s": 1.0215761869912967,
+        "scrape_gap_max_s": 1.0762164669577032,
+        "queue_peak": 3.0,
+        "queue_slope_requests_per_s": 8.0996864439574e-05,
+        "queue_first": 0.0,
+        "queue_last": 0.0,
+        "running_mean": 0.002840909090909091,
+        "running_peak": 1.0,
+        "counter_endpoint_bounds_qualified": true,
+        "interval_covered": true,
+        "completed_delta_interpolated": 4438.6694163265265,
+        "completed_delta_lower_bound": 4420.0,
+        "completed_delta_upper_bound": 4448.0,
+        "completion_rate_rps": 12.329637267573684
+      },
+      {
+        "worker_ordinal": 2,
+        "role": "pd",
+        "snapshots": 479,
+        "scrape_gap_median_s": 1.021660425583832,
+        "scrape_gap_max_s": 1.108897526981309,
+        "queue_peak": 20.0,
+        "queue_slope_requests_per_s": -0.0055015267919411096,
+        "queue_first": 1.0,
+        "queue_last": 2.0,
+        "running_mean": 13.369318181818182,
+        "running_peak": 16.0,
+        "counter_endpoint_bounds_qualified": true,
+        "interval_covered": true,
+        "completed_delta_interpolated": 4427.70081610819,
+        "completed_delta_lower_bound": 4412.0,
+        "completed_delta_upper_bound": 4435.0,
+        "completion_rate_rps": 12.299168933633862
+      },
+      {
+        "worker_ordinal": 3,
+        "role": "pd",
+        "snapshots": 479,
+        "scrape_gap_median_s": 1.0216394944582134,
+        "scrape_gap_max_s": 1.1087356160860509,
+        "queue_peak": 18.0,
+        "queue_slope_requests_per_s": 0.0061529519021557575,
+        "queue_first": 1.0,
+        "queue_last": 5.0,
+        "running_mean": 13.394886363636363,
+        "running_peak": 16.0,
+        "counter_endpoint_bounds_qualified": true,
+        "interval_covered": true,
+        "completed_delta_interpolated": 4446.885191585201,
+        "completed_delta_lower_bound": 4431.0,
+        "completed_delta_upper_bound": 4455.0,
+        "completion_rate_rps": 12.352458865514448
+      }
+    ],
+    "pool": {
+      "encoder": {
+        "completion_rate_rps": 24.657570800268363,
+        "completed_delta_lower_bound": 8840.0,
+        "completed_delta_upper_bound": 8895.0,
+        "counter_endpoint_bounds_qualified": true
+      },
+      "pd": {
+        "completion_rate_rps": 24.651627799148308,
+        "completed_delta_lower_bound": 8843.0,
+        "completed_delta_upper_bound": 8890.0,
+        "counter_endpoint_bounds_qualified": true
+      }
+    },
+    "host_load": {
+      "in_window_samples": 352,
+      "mean_1_5_15_min": [
+        8.139825994318182,
+        8.876040371981533,
+        8.372209028764205
+      ]
+    },
+    "cache_note": "mm_cache counters do not establish encoder-output EC or resident-cache misses."
+  }
+}
