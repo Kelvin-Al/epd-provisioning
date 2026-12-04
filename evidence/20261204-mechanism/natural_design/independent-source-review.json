@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "kind": "independent_natural_source_and_CPU_review",
+  "verdict": "PASS",
+  "review_disposition": "PASS",
+  "reviewed_at_utc": "2026-12-04T08:17:11.297961+00:00",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/3",
+  "scope": "Exact source revisions and protocol alignment only. This is not admission, actual-runtime qualification, or a performance/campaign PASS.",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "natural_experiment/driver.py": "25a6e47f3e8f67c84e027ee86bd7900b57b9b235d68532446f540e017be03e18",
+    "natural_experiment/inputs.py": "28a2289c8eee28336e71599832f15f232a0e1901d43b423e24e7da50d61d6b06",
+    "natural_experiment/pool.py": "93d638c7827862dd464f7695dcd58bae52097095ff6343016df5491cc73d8c3d",
+    "natural_experiment/predictor.py": "514f3c20a3492d3a409ad0c4c2638dccdfb708edd588b8d24abf43c328ac14fb",
+    "natural_experiment/run_inside.sh": "6745a4f3bf1ac8808d89768f2e3a29b5c9c456ccbdfd9b83683b015ed0506a8c",
+    "natural_experiment/test_natural_experiment.py": "fb3899941c0813c222a22870adbb4ad5d166ba82a9f440737f5442fbf695f0ef",
+    "natural_experiment/test_predictor_validator.py": "af98dfd47c0777b909ad4d57e68c719ecb6b112c30b387806cd0859249b9f830",
+    "natural_experiment/validator.py": "bd02a5c5478acc5e2b63f0bb268c48467cb5c55319a6d0917dece34f69e6bc41",
+    "natural_design/protocol-v3.json": "d8da104789743eb177a7d4d58dc9b27ff351de7f1fc01dc2b0048ca32bc188d8"
+  },
+  "checks": [
+    {
+      "id": "locked_native_input",
+      "disposition": "cleared",
+      "evidence": "8 distinct Random(10120400+i).randbytes(3) solid5600 RGB images, JPEG85/subsampling2, exact byte/RGB hashes, indices0..3cal and4..7heldout; no source-size/entropy selection from main outcomes."
+    },
+    {
+      "id": "new_processing_configuration",
+      "disposition": "cleared",
+      "evidence": "Pinned main Pool and source inventory, structured replacement of only MM min/max to1806336 on all4roles; actualV2304 checked from native tokens, not inferred from geometry."
+    },
+    {
+      "id": "N_zero_aux",
+      "disposition": "cleared",
+      "evidence": "N1/N4 only; deployment-wide auxiliary events/counters must be0, including warm/unmapped events; unknown counters INCONCLUSIVE."
+    },
+    {
+      "id": "admission_lifecycle",
+      "disposition": "cleared",
+      "evidence": "Exactly original12 completed unique main seed/cell slots, source-health approval, task children reaped and allocated GPUs idle; no gain/latency/output value enters admission."
+    },
+    {
+      "id": "accounting_calendar",
+      "disposition": "cleared",
+      "evidence": "SHA-bound authoritative sacct ledger12-used=remaining>=3; all main allocations terminal; actual start<=09:05UTC, max45min4GPU,09:45 dispatch guard, global end/cleanup reserve."
+    },
+    {
+      "id": "source_review_version_binding",
+      "disposition": "cleared_after_fix",
+      "evidence": "reviewed_source_sha256 must match every required bundle source/protocol path in current code manifest; stale PASS cannot approve changed code. All current natural.py/.sh files included."
+    },
+    {
+      "id": "absolute_execution_cleanup_budget",
+      "disposition": "cleared_after_fix",
+      "evidence": "Calibration absolute start+150 with science/setup cutoff+120; arm start+360 with setup+120; Runner shutdown and Pool cleanup share absolute remaining deadlines. Expired cleanup still signals task-owned groups but does not restart waits."
+    },
+    {
+      "id": "ownership_paths",
+      "disposition": "cleared",
+      "evidence": "Task-relative resolved-path containment, fresh deployment directories, output-write root checks, PID/starttick-bound process groups, bounded cleanup/idle proof; no kill of unrelated processes."
+    },
+    {
+      "id": "failure_status",
+      "disposition": "cleared",
+      "evidence": "Sampled/started failures retained as failed_qualification/interrupted with INCONCLUSIVE; later planned arms NOT_RUN, no retry; pre-scientific preflight failure may be NOT_RUN with costs retained."
+    },
+    {
+      "id": "freeze_before_sampling",
+      "disposition": "cleared",
+      "evidence": "Entry verifies code/protocol/review/main/input-byte identities before preflight and execution; both fixed-point cell profiles and exact-hash review token precede all natural service arms."
+    },
+    {
+      "id": "fixed_point_not_curve_transfer",
+      "disposition": "cleared",
+      "evidence": "Fresh serial24+backlog20 atV2304 in two cells. Mean resource demand/capacity then maximum; no regression or old main V-curve import. Missing/failed cells INCONCLUSIVE with refs retained."
+    },
+    {
+      "id": "baseline_semantics",
+      "disposition": "cleared",
+      "evidence": "Same-observation classic trace algebra explicitly equal; simple-X is a partial bound, not point-MAPE; empirical direct saturation targets SSE20s and preserves zero; isolated inverse diagnostic separate."
+    },
+    {
+      "id": "explicit_new_validator",
+      "disposition": "cleared",
+      "evidence": "Own natural-1.0.0 version/hash with parent provenance, serial2304/backlog2304 and service180/[30,150) accepted, main300 rejected, literalURLonly2ab payload reconstruction."
+    },
+    {
+      "id": "limits",
+      "disposition": "retained",
+      "evidence": "H/proxy/PD/sharedCPU/memory and actual attainability remain conditional; no unique bottleneck, production gain, quality, zero-shot transfer or formula novelty claim."
+    }
+  ],
+  "validation": {
+    "orchestration_input_tests": {
+      "command": "python -B -m unittest -v test_natural_experiment",
+      "run": 17,
+      "passed": 16,
+      "failed": 0,
+      "skipped": 1,
+      "skip_reason": "Local Windows did not permit creating a directory symlink; explicit parent traversal/outside-output negatives passed."
+    },
+    "predictor_validator_tests": {
+      "command": "python -B -m unittest -v test_predictor_validator",
+      "run": 11,
+      "passed": 11,
+      "failed": 0,
+      "scope": "Generated local JPEGs and mock events/timings only; no remote/model/GPU."
+    },
+    "shell_syntax": {
+      "command": "Git Bash -n natural_experiment/run_inside.sh",
+      "exit_code": 0
+    },
+    "python_AST": "All reviewed.py files parse."
+  },
+  "operational_requirements_not_satisfied_by_this_source_PASS": [
+    "Root must still obtain final main12 lifecycle/sourcehealth/cleanup and authoritative resource accounting before admission.",
+    "Actual8JPEG/input+source+validator identities must be frozen/published before any natural scientific GPU sampling.",
+    "Actual runtime role/source/module/token/cache/physical-forward/processor coverage and cleanup must qualify; this review did not run the runtime.",
+    "Natural reporting must use full180/primary120 and preserve raw statuses/unknowns. Do not apply the old300s attainment reducer; E-ready aggregate coverage needs its own correctly scoped audit.",
+    "Retained EC cache and unknown host/PD/H/memory effects must not be mislabeled as GPU busy time, complete bottleneck proof or measured production saving."
+  ],
+  "outcome_access_disclosure": {
+    "main_completed_arms_explicitly_unsealed_to_reviewer": [
+      "9120401-X4",
+      "9120401-P1",
+      "9120401-X1"
+    ],
+    "other_main_or_active_arm_outcomes_opened": false,
+    "natural_outcomes_opened": false,
+    "design_input_admission_locked_before_these_reviews": true,
+    "source_fixes_selected_using_outcomes": false,
+    "source_fixes_scope": [
+      "absolute budget/cleanup deadlines",
+      "owned output containment",
+      "review-to-code version binding"
+    ]
+  },
+  "author_files_modified_by_reviewer": false,
+  "remote_operations": 0,
+  "gpu_operations": 0
+}
