@@ -34,16 +34,23 @@ The controller verified publication tokens before training and again before held
   replay are retained under `results/p0-complete/` and `results/p0-root-independent-replay.json`.
 - **P1 long cold-cache serving:** six predeclared Poisson schedules, fresh 1E:3PD and
   2E:2PD deployments in alternating order, 480-second arrivals and a fixed 360-second
-  primary window. These runs are ongoing; terminal-arm captures and independent audits
-  are retained. Request/deployment failures remain part of
-  accounting; partial pairs cannot support paired inference.
+  primary window. All six pairs / twelve arms are complete and independently
+  audited; final results and every earlier progress capture are retained.
+  All planned requests and deployment attempts remain in the accounting.
+- **P2 configuration sensitivity:** both predeclared pairs / four arms completed
+  at 8-GiB PD KV memory with 300-second arrivals and a 180-second primary window.
+  They are reported separately from P1, including unfavorable TPOT observations.
+- **P3 post-planned observation:** one 1200-second 2E2PD arm with a fixed
+  1080-second primary window is running. This exploratory extension has no
+  paired inference and does not replace P1 or P2.
 - **Historical evidence:** `historical/` and `prior_work/` preserve the unfavorable
   CPU-inclusive RF and direct-saturation comparisons. They are retrospective analyses,
   separate from P0 and P1.
 
-The four-H800 allocation activates two GPUs during P0. Allocated GPU-hours and active
-experimental GPU-hours must be reported separately. The qualified host may be shared;
-these measurements do not establish host-independent performance.
+P0 uses two deployed GPU roles inside a four-H800 reservation; P1/P2/P3
+use four deployed roles. Allocation GPU-hours include idle reserved devices and
+preparation/teardown; they are not kernel busy time. The qualified host may be
+shared, and these measurements do not establish host-independent performance.
 
 ## P0 descriptive results
 
@@ -118,9 +125,40 @@ The main allocation completed naturally after the measurement driver finished;
 the explicit release check found it already COMPLETED and issued no cancellation.
 P2 and P3 remain separately scoped extensions rather than additional P1 pairs.
 
+## P2 complete configuration-sensitivity observations
+
+Both predeclared P2 seed/deployment pairs completed with 8-GiB PD KV memory,
+512-token chunks, context 8192 and 300-second arrival waves. The primary
+window is [60,240), lasting 180 seconds. Final raw derivatives, audits,
+two-seed summary and figures are under `results/serving-p2-complete/`,
+`results/serving-audit-p2-final/`, `results/serving-analysis-p2-final/` and
+`results/p2-figures/`. All 29,778 planned requests succeeded with known usage
+and 64 output tokens. Every one of 8,967 primary arrivals per layout remains
+in its joint-reference denominator. All 140 frozen consistency checks pass.
+
+| Metric | 1E3PD mean | 2E2PD mean | Mean paired difference |
+| --- | ---: | ---: | ---: |
+| Fixed completion-window throughput | 23.66111 req/s | 24.84722 req/s | +1.18611 req/s |
+| Primary joint-reference violation fraction | 93.81822% | 0% | -93.81822 percentage points |
+| All-wave successful TPOT p50 | 15.99111 ms | 16.45575 ms | +0.46463 ms |
+| All-wave successful TPOT p90 | 17.02289 ms | 17.52510 ms | +0.50220 ms |
+
+The mean within-pair throughput ratio is 1.050240. Throughput is higher and
+joint-reference violations lower in both pairs; TPOT p50/p90 are higher in
+both pairs. With n=2, the descriptive two-sided sign-test value for each of
+these common directions is 0.5, the minimum attainable value. Primary exact
+text agreement is 82.5592% and 83.1588%; no semantic-quality direction is
+assigned. The independent root arithmetic replay matches all thirteen metrics.
+
+This is separately reported configuration sensitivity. P1 and P2 also differ
+in seeds and wave/window lengths, so their between-study differences do not
+isolate a causal KV-memory effect. No new PD calibration, global-optimality
+proof, cross-configuration prediction accuracy or full-prior-system comparison
+is supplied. The appended P3 observation remains a single post-planned arm.
+
 ## Reproduction and qualifications
 
-`harness/` is the executed code freeze, `prepared/` contains the exact prepared inputs,
+`harness/` holds the original staged source freeze, `prepared/` contains the exact prepared inputs,
 and `validator/` contains independent consistency checks. Runtime/checkpoint/container
 identities are in `qualification/` and `prepared/runtime-qualification.json`.
 `code-manifest.json` inventories the original executed capsule at commit

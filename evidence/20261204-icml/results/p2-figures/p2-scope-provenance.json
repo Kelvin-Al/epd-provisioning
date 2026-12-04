@@ -1,0 +1,34 @@
+{
+  "phase": "P2_configuration_sensitivity",
+  "actual_configuration": {
+    "pd_kv_cache_bytes": 8589934592,
+    "pd_chunk_tokens": 512,
+    "max_model_len": 8192,
+    "encoder_max_seqs": 1,
+    "allocated_gpus": 4,
+    "seeds": [
+      7120401,
+      7120402
+    ],
+    "arrival_duration_s": 300,
+    "primary_interval_offsets_seconds": [
+      60,
+      240
+    ],
+    "primary_window_s": 180,
+    "planned_rate_rps": 24.95
+  },
+  "frozen_generated_context_role": "The unmodified caption/provenance P0/P1 boundary is earlier-study background, not the P2 deployment identity",
+  "original_generated_caption_sha256": "b2cbfffd8c9c9723cb7a545ceddd1f929623ec5ad175dd8780e7d97b842ed432",
+  "original_generated_provenance_sha256": "71289527e7bd9d4c2e089f10531044f0a0f99f3a6ada7080fc96699b86587d26",
+  "actual_scope_caption_sha256": "03bd776be3c9f41e170f3767a8c3b51f9617ba8daf6d8a192bfee9ad185977af",
+  "summary_sha256": "36202390678d77173eb6f47ed4331425818ed7d95c8a8b9ba8440c1747e925d2",
+  "audit_sources_sha256": {
+    "review.md": "64b845e48de54670ef3176dfc4a0e3096efef73d063cb60cb477bd0843cc1b7b",
+    "metadata.json": "02e4a5e1865a22408e0837de7f47258d549ffe2d6d84065bfa463e5c7f879baa",
+    "provenance-and-text-audit.json": "2f6636f5c6f1602c8ece44e45dea1e0d517cb5c20770ef4610cd2cf56edde557",
+    "environment-and-prerequisites-audit.json": "5a04ccbcae947ba3a1e8270f2077951dcd1b2bf8ad7e5737fa2646194162f763"
+  },
+  "no_pure_cross_phase_KV_causal_effect_claim": true,
+  "no_calibration_transfer_or_optimizer_accuracy_claim": true
+}

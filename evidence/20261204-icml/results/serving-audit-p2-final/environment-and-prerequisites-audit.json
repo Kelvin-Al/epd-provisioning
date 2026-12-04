@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "scope": "Reuse byte-identical fresh-allocation environment/source records and independently check completed P1/P2 phase prerequisites. No P3 active status or scientific outcome parsed. This is not a repeat live checkpoint/runtime filesystem audit.",
+  "source_allocation": "845063",
+  "allocation": "846049",
+  "prior_environment_identity_report": {
+    "path": "serving_audit/p2_progress01/environment-identity-audit.json",
+    "sha256": "4560af78724e40513a533b4cb24581c4bec3bf6f81b62504f6d519d35d61867b"
+  },
+  "unchanged_source_record_paths": [
+    "results/status.json",
+    "results-followup/environment.json",
+    "qualification/serving-overlay-manifest.json",
+    "followup/controller/EXECUTE",
+    "followup/controller/code-manifest.json",
+    "followup/controller/container-observed.sha256",
+    "stability/controller/EXECUTE",
+    "stability/controller/code-manifest.json",
+    "runtime-container.sha256",
+    "CAMPAIGN_FINISHED",
+    "qualification/executed-sbatch-846049.sh"
+  ],
+  "fresh_environment_identity_reused": {
+    "expected_environment_comparisons": {
+      "model_repository": true,
+      "model_revision": true,
+      "model_manifest": true,
+      "source_manifest": true,
+      "torch": true,
+      "vllm": true,
+      "cuda_runtime": true,
+      "python": true
+    },
+    "model_manifest_entries": 14,
+    "source_manifest_entries": 20,
+    "fresh_gpu_count": 4,
+    "gpu_names": [
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800"
+    ],
+    "cpu_affinity_count": 32,
+    "python": "3.12.3",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.33.0",
+    "cuda_runtime": "13.0",
+    "container_sha256": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0",
+    "recorded_runtime_leaves": {
+      "manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+      "leaves_verified": 5802,
+      "kinds": {
+        "overlay_file": 17,
+        "container_symlink": 5785
+      }
+    },
+    "recorded_startup_verification": {
+      "followup_code": {
+        "files_verified": 8,
+        "manifest_sha256": "2ef8e3cd6768ac0abc6844a6d036290f766592ab3b2d202352d4952d4275b8f9"
+      },
+      "original_code": {
+        "files_verified": 127,
+        "manifest_sha256": "06b619fb2bfe6632551608efe99afc1de31d719e590d92d44db43de4c897f937"
+      },
+      "original_prepared": {
+        "files_verified": 32,
+        "manifest_sha256": "9e97b2ea828323237a4d049f807944b318a1649fe09f682c9e62c881744f8e44"
+      },
+      "sensitivity_prepared": {
+        "files_verified": 9,
+        "manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0"
+      },
+      "runtime": {
+        "manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+        "leaves_verified": 5802,
+        "kinds": {
+          "overlay_file": 17,
+          "container_symlink": 5785
+        }
+      },
+      "original_proxy_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2"
+    },
+    "dependency_versions": {
+      "numpy": "2.2.6",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.16.3",
+      "joblib": "1.5.2",
+      "aiohttp": "3.14.5",
+      "Pillow": "13.0.0",
+      "vllm": "0.33.0",
+      "torch": "2.14.0+cu130"
+    }
+  },
+  "P2_completed_phase": {
+    "phase": "finished",
+    "stopped": false,
+    "finished_utc": "2026-12-04T01:22:46.494176+00:00",
+    "unique_actual_terminal_P2_attempts": 4,
+    "actual_orders_by_seed": {
+      "7120401": [
+        1,
+        2
+      ],
+      "7120402": [
+        2,
+        1
+      ]
+    },
+    "exit_codes": {
+      "0": 4
+    },
+    "final_cleanup_verified": true,
+    "cleanup_checks_recorded": 6,
+    "all_recorded_allocated_gpu_absence_checks_true": true,
+    "interpretation": "Cleanup verified at the end of the old followup phase; no assertion about GPU idleness after a later P3 launch."
+  },
+  "P3_source_and_count_prerequisites": {
+    "unique_actual_terminal_P1_attempts": 12,
+    "unique_actual_terminal_P2_attempts": 4,
+    "original_terminal_marker_matches": true,
+    "same_allocation_old_token_controller_source_status_bindings": true,
+    "old_followup_normally_finished_with_verified_cleanup": true,
+    "new_token_equals_canonical_published_token": true,
+    "new_code_manifest_original_sha256": "6a2b3ca743555d21419e9c08c5f7256fa8b75ea9fb200426b6b2419ed876ada8",
+    "new_prepared_manifest_sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2",
+    "new_prepared_manifest_source": "publication/evidence/20261204-icml/stability/input_preparation/prepared-v2/prepared-manifest.json",
+    "old_token_sha256": "a0ab192c5dad5ffb564cc3f3cf5caa52bb7116a8c70d1b56ed42e1d9c76d8493",
+    "post_planned": true,
+    "dynamic_P3_budget_or_actual_result": "Not evaluated in this P2 audit."
+  },
+  "P3_active_status_handling": "results-stability/status.json hash/size verified only as an archived file; JSON content not parsed or used for scientific inference.",
+  "all_P2_deployments_match_predeclared_8GiB_512_8192": true
+}

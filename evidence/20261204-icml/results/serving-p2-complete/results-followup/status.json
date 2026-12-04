@@ -1,0 +1,372 @@
+{
+  "controller_version": "1.0.1",
+  "controller_sha256": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+  "source_allocation": "845063",
+  "allocation": "846049",
+  "original_status_sha256": "d2162fc2a18e68c60ff65e99e5c63953458fb5e36a8598edb8347e3d3d45b525",
+  "token": {
+    "source_allocation": "845063",
+    "freeze_commit": "7d08515fa1a1715f8d9ab778d73712437fb4337e",
+    "code_manifest_sha256": "2ef8e3cd6768ac0abc6844a6d036290f766592ab3b2d202352d4952d4275b8f9",
+    "original_code_manifest_sha256": "06b619fb2bfe6632551608efe99afc1de31d719e590d92d44db43de4c897f937",
+    "prepared_manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0",
+    "original_prepared_manifest_sha256": "9e97b2ea828323237a4d049f807944b318a1649fe09f682c9e62c881744f8e44",
+    "runtime_leaf_manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "protocol_sha256": "4e0c1366cd13ae6bc14cb47f460316d49698d81cf92a9e7eb5bdf5ef171ca131",
+    "expected_environment_sha256": "9e43e8ba707473d6d7687a2058793955b3607e052ddbc8c493ef7252b832be1f",
+    "container_sha256": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0"
+  },
+  "verification": {
+    "followup_code": {
+      "files_verified": 8,
+      "manifest_sha256": "2ef8e3cd6768ac0abc6844a6d036290f766592ab3b2d202352d4952d4275b8f9"
+    },
+    "original_code": {
+      "files_verified": 127,
+      "manifest_sha256": "06b619fb2bfe6632551608efe99afc1de31d719e590d92d44db43de4c897f937"
+    },
+    "original_prepared": {
+      "files_verified": 32,
+      "manifest_sha256": "9e97b2ea828323237a4d049f807944b318a1649fe09f682c9e62c881744f8e44"
+    },
+    "sensitivity_prepared": {
+      "files_verified": 9,
+      "manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0"
+    },
+    "runtime": {
+      "manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+      "leaves_verified": 5802,
+      "kinds": {
+        "overlay_file": 17,
+        "container_symlink": 5785
+      }
+    },
+    "original_proxy_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2"
+  },
+  "p1_cumulative_budget": {
+    "declared_budget_seconds": 14400,
+    "original_attempts_seen": 12,
+    "status_attempts_schema_known": true,
+    "original_known_elapsed_seconds": 7105.611817999999,
+    "original_reserved_overhead_seconds": 720,
+    "original_known_charged_seconds": 7825.611817999999,
+    "known": true,
+    "invalid_or_nonterminal_attempt_labels": [],
+    "remaining_seconds": 6574.388182000001,
+    "policy": "Every original actual P1 attempt consumes its elapsed time plus 60 seconds regardless of outcome. Unknown timing or nonterminal evidence leaves no additional primary budget.",
+    "continuation_started_utc": "2026-12-04T00:56:29.994428+00:00",
+    "continuation_phase_end_utc": "2026-12-04T02:46:04.382610+00:00",
+    "continuation_actual_elapsed_seconds": 0.001779317855834961,
+    "known_cumulative_charged_seconds": 7825.613597317855,
+    "remaining_after_continuation_seconds": 6574.386402682145
+  },
+  "started_utc": "2026-12-04T00:56:20.032798+00:00",
+  "phase": "finished",
+  "attempts": [
+    {
+      "label": "qualification",
+      "execution": "completed",
+      "started_utc": "2026-12-04T00:56:20.117398+00:00",
+      "phase": "qualification",
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T00:56:29.704972+00:00"
+    },
+    {
+      "label": "p2-pair-1-seed-7120401-1e",
+      "execution": "completed",
+      "started_utc": "2026-12-04T00:56:30.000201+00:00",
+      "phase": "p2",
+      "seed": 7120401,
+      "encoders": 1,
+      "pd": 3,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T01:03:20.072147+00:00"
+    },
+    {
+      "label": "p2-pair-1-seed-7120401-2e",
+      "execution": "completed",
+      "started_utc": "2026-12-04T01:03:20.328026+00:00",
+      "phase": "p2",
+      "seed": 7120401,
+      "encoders": 2,
+      "pd": 2,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T01:09:45.878179+00:00"
+    },
+    {
+      "label": "p2-pair-2-seed-7120402-2e",
+      "execution": "completed",
+      "started_utc": "2026-12-04T01:09:46.124445+00:00",
+      "phase": "p2",
+      "seed": 7120402,
+      "encoders": 2,
+      "pd": 2,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T01:16:11.265371+00:00"
+    },
+    {
+      "label": "p2-pair-2-seed-7120402-1e",
+      "execution": "completed",
+      "started_utc": "2026-12-04T01:16:11.574921+00:00",
+      "phase": "p2",
+      "seed": 7120402,
+      "encoders": 1,
+      "pd": 3,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T01:22:46.174256+00:00"
+    }
+  ],
+  "stopped": false,
+  "pair_dispositions": [
+    {
+      "phase": "p1",
+      "seed": 4120401,
+      "disposition": "not_repeated_previous_attempt_exists"
+    },
+    {
+      "phase": "p1",
+      "seed": 4120402,
+      "disposition": "not_repeated_previous_attempt_exists"
+    },
+    {
+      "phase": "p1",
+      "seed": 4120403,
+      "disposition": "not_repeated_previous_attempt_exists"
+    },
+    {
+      "phase": "p1",
+      "seed": 4120404,
+      "disposition": "not_repeated_previous_attempt_exists"
+    },
+    {
+      "phase": "p1",
+      "seed": 4120405,
+      "disposition": "not_repeated_previous_attempt_exists"
+    },
+    {
+      "phase": "p1",
+      "seed": 4120406,
+      "disposition": "not_repeated_previous_attempt_exists"
+    },
+    {
+      "phase": "p2",
+      "seed": 7120401,
+      "disposition": "reserved_complete_pair_before_either_arm"
+    },
+    {
+      "phase": "p2",
+      "seed": 7120402,
+      "disposition": "reserved_complete_pair_before_either_arm"
+    }
+  ],
+  "hard_stop_utc": "2026-12-04T03:13:46+00:00",
+  "scientific_scope": "Continue never-attempted primary pairs; optional 8-GiB sensitivity only, without recalibration or a new win gate.",
+  "startup_policy": "Two existing ready stages receive timeout=300s each; aggregate startup allowance remains 600s. This changes launch tolerance only, not measured request/model/scheduling parameters.",
+  "cleanup": [
+    {
+      "owned_process_groups": [
+        985324
+      ],
+      "allocated_gpu_processes_absent": true
+    },
+    {
+      "owned_process_groups": [
+        985628,
+        985629,
+        985630,
+        985631,
+        985632,
+        988496,
+        988526
+      ],
+      "allocated_gpu_processes_absent": true
+    },
+    {
+      "owned_process_groups": [
+        998816,
+        998817,
+        998818,
+        998819,
+        998820,
+        1001842,
+        1001910
+      ],
+      "allocated_gpu_processes_absent": true
+    },
+    {
+      "owned_process_groups": [
+        1011470,
+        1011473,
+        1011474,
+        1011476,
+        1011477,
+        1014810,
+        1014831
+      ],
+      "allocated_gpu_processes_absent": true
+    },
+    {
+      "owned_process_groups": [
+        1024154,
+        1024182,
+        1024183,
+        1024184,
+        1024185,
+        1027089,
+        1027127
+      ],
+      "allocated_gpu_processes_absent": true
+    },
+    {
+      "owned_process_groups": [],
+      "allocated_gpu_processes_absent": true
+    }
+  ],
+  "dependency_versions": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "joblib": "1.5.2",
+    "aiohttp": "3.14.5",
+    "Pillow": "13.0.0",
+    "vllm": "0.33.0",
+    "torch": "2.14.0+cu130"
+  },
+  "primary_slots": [
+    {
+      "seed": 4120401,
+      "encoders": 1,
+      "attempts": [
+        {
+          "label": "p1-pair-1-seed-4120401-1e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120401,
+      "encoders": 2,
+      "attempts": [
+        {
+          "label": "p1-pair-1-seed-4120401-2e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120402,
+      "encoders": 1,
+      "attempts": [
+        {
+          "label": "p1-pair-2-seed-4120402-1e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120402,
+      "encoders": 2,
+      "attempts": [
+        {
+          "label": "p1-pair-2-seed-4120402-2e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120403,
+      "encoders": 1,
+      "attempts": [
+        {
+          "label": "p1-pair-3-seed-4120403-1e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120403,
+      "encoders": 2,
+      "attempts": [
+        {
+          "label": "p1-pair-3-seed-4120403-2e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120404,
+      "encoders": 1,
+      "attempts": [
+        {
+          "label": "p1-pair-4-seed-4120404-1e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120404,
+      "encoders": 2,
+      "attempts": [
+        {
+          "label": "p1-pair-4-seed-4120404-2e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120405,
+      "encoders": 1,
+      "attempts": [
+        {
+          "label": "p1-pair-5-seed-4120405-1e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120405,
+      "encoders": 2,
+      "attempts": [
+        {
+          "label": "p1-pair-5-seed-4120405-2e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120406,
+      "encoders": 1,
+      "attempts": [
+        {
+          "label": "p1-pair-6-seed-4120406-1e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "seed": 4120406,
+      "encoders": 2,
+      "attempts": [
+        {
+          "label": "p1-pair-6-seed-4120406-2e",
+          "execution": "completed",
+          "source": "original"
+        }
+      ]
+    }
+  ],
+  "primary_all_twelve_actual_attempts_terminal": true,
+  "final_cleanup_verified": true,
+  "finished_utc": "2026-12-04T01:22:46.494176+00:00"
+}

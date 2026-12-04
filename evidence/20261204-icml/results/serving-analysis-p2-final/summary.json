@@ -1,0 +1,1530 @@
+{
+  "schema_version": 1,
+  "summarizer_version": "1.0.0",
+  "summarizer_sha256": "9d6f3077daf4c8946172fc759b4a9ec11bed31a3d34e622f70088d77a8b52e53",
+  "campaign_verdict": "INCONCLUSIVE",
+  "design": {
+    "source_plan_sha256": "4e0c1366cd13ae6bc14cb47f460316d49698d81cf92a9e7eb5bdf5ef171ca131",
+    "statistics_source": "Paired wave effects, all seed results, exact two-sided paired sign/randomization test where supported; independent seed/deployment pair is the unit. No within-wave pseudo-replication.",
+    "seeds": [
+      7120401,
+      7120402
+    ],
+    "arms": [
+      {
+        "id": "1e3pd",
+        "encoders": 1,
+        "pd": 3
+      },
+      {
+        "id": "2e2pd",
+        "encoders": 2,
+        "pd": 2
+      }
+    ],
+    "orders": [
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ]
+    ],
+    "assignment": "deterministic_alternating_order",
+    "primary_window_s": 180,
+    "planned_rate_rps": 24.95,
+    "reference_slo_ms": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50
+    }
+  },
+  "input_source_sha256": {
+    "index": "a75aabb4c8d9435780bd233449bbece284e610fd90a46246bb4412444a458ca8",
+    "run-1-audit": "983e67328885625cbe963633add31f4a5bc1516dd4939b40cdcdaf0ae568aac6",
+    "run-1-runner": "25e3e2a110d8d7f06be4b64b1cc33111fcc38eb0f85c89d1803677ec659c2ebf",
+    "run-2-audit": "c3ae1d503fe23ff7fe168212f447ff33a010033a5e9d83e12ae17780211c0a89",
+    "run-2-runner": "4256ae51e3400e578eec226e35ef41eefe19cce1fd9d9c656aab9d049d133a82",
+    "run-3-audit": "9eb7c75c8d9e62481f0e1e5400bbec0723c11a401e006cff0f022f277f63f20b",
+    "run-3-runner": "87de2a3379230c896461b2215baa6f9497eb7218c3c363b3cfa98c5d25a4e868",
+    "run-4-audit": "1dc0e52ea9af122081931b6017a72973ba7cd24415f51664e71a44e2e69ccf46",
+    "run-4-runner": "549ccbe50343ada9cb7ce0010cfa26e383e26f5fbb6fec3abcc19e5f496227de",
+    "seed-7120401-pair": "a436757f11f4a5b982302e45cc56a6f73b279ea70adafcb079cfd6e0904a03a0",
+    "seed-7120402-pair": "78350d55477fd0b17adf0311a3559636e342bb611bebb5e4e0f510bcda951d19"
+  },
+  "all_recorded_attempts": [
+    {
+      "seed": 7120401,
+      "arm": "1e3pd",
+      "attempt_ordinal": 1,
+      "runner_execution": "completed",
+      "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "deployment": {
+        "encoders": 1,
+        "pd": 3,
+        "encoder_max_seqs": 1,
+        "pd_kv_cache_bytes": 8589934592,
+        "pd_chunk_tokens": 512,
+        "max_model_len": 8192,
+        "cpu_affinity_count": 32
+      },
+      "runner_cleanup": {
+        "children_reaped": true,
+        "ec_directory_removed": true
+      },
+      "audit_verdict": "PASS",
+      "audit_check_counts": {
+        "PASS": 32
+      },
+      "audit_inconclusive_checks": [],
+      "full_primary_window": true,
+      "primary_window_s": 180,
+      "metrics": {
+        "completion_time_window_throughput_rps": 23.416666666666668,
+        "arrival_cohort_completed_including_drain_per_window_second": 24.877777777777776,
+        "primary_joint_violation_fraction_actual_dispatch": 1.0,
+        "primary_compliant_arrivals_including_drain_per_window_second": 0.0,
+        "all_wave_successful_actual_ttft_p50_ms": 12529.15,
+        "all_wave_successful_actual_ttft_p90_ms": 19139.2904972,
+        "all_wave_successful_actual_ttft_p99_ms": 20138.35660628,
+        "all_wave_successful_planned_ttft_p50_ms": 12529.692356,
+        "all_wave_successful_planned_ttft_p90_ms": 19140.2109864,
+        "all_wave_successful_planned_ttft_p99_ms": 20139.3077667,
+        "all_wave_successful_tpot_p50_ms": 16.03885623809524,
+        "all_wave_successful_tpot_p90_ms": 17.17901911111111,
+        "all_wave_successful_tpot_p99_ms": 18.36402043904762
+      },
+      "all_wave_successful_timing_ms": {
+        "all_wave_successful_actual_ttft": {
+          "count": 7483,
+          "p50": 12529.15,
+          "p90": 19139.2904972,
+          "p99": 20138.35660628,
+          "minimum": 138.027187,
+          "maximum": 20296.629193
+        },
+        "all_wave_successful_planned_ttft": {
+          "count": 7483,
+          "p50": 12529.692356,
+          "p90": 19140.2109864,
+          "p99": 20139.3077667,
+          "minimum": 138.624295,
+          "maximum": 20297.482417
+        },
+        "all_wave_successful_tpot": {
+          "count": 7483,
+          "p50": 16.03885623809524,
+          "p90": 17.17901911111111,
+          "p99": 18.36402043904762,
+          "minimum": 14.48670488888889,
+          "maximum": 19.324869984126984
+        }
+      },
+      "outcomes": {
+        "status_counts": {
+          "success": 7483,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        },
+        "primary_arrival_status_counts": {
+          "success": 4478,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        }
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 4478,
+        "joint_violations_actual_dispatch": 4478,
+        "joint_violations_planned_arrival": 4478,
+        "limits_ms": {
+          "ttft_ms": 2000,
+          "tpot_ms": 50
+        },
+        "ttft_only_violations": null,
+        "tpot_only_violations": null,
+        "component_rate_unavailable_reason": "Frozen audit reports retain joint violations, not separate TTFT/TPOT component counts; quantiles cannot recover them."
+      },
+      "unknown_usage": {
+        "all_wave_successful_requests": 0,
+        "primary_cohort_requests": null,
+        "primary_unavailable_reason": "Frozen audit reports retain a whole-wave successful unknown-usage count only."
+      },
+      "complete_for_pairing": true,
+      "pairing_exclusion_reasons": [],
+      "audit_source_sha256": {
+        "manifest.json": "7534e09325b3114b7b0a2464eda21c73492d59c0e35af12eae8c340bbbfb22da",
+        "requests.jsonl": "3b0c7407b0db1916121b67f23c64bc29f3d9b290b7c00d59528ee2049acde413",
+        "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+        "events.jsonl": "82231ca23144a1897cdcbf5b5b82c1895906ef5b6d19d8b096ac6af44081b3fb",
+        "run-config.json": "fb1792308cee9286226e3abd26e2c83ce5dd2186453455b676264eb8e8fdae2e",
+        "summary.json": "49e0c868e7d94ffef9816d5f8f8c3878ecac548325a6d135d7fd71cdb3835529",
+        "runner-status.json": "25e3e2a110d8d7f06be4b64b1cc33111fcc38eb0f85c89d1803677ec659c2ebf",
+        "metrics.jsonl": "070d8954b074a8a41818659297bb644eab27f68bd649e44c3801fc1ee0f8e252",
+        "cache-events-1": "80a9e904e5b159c752a71fe196217fa8c4c35239a6e6d6c824a18b1f3394f202"
+      },
+      "validator_components_sha256": {
+        "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+        "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+        "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+      }
+    },
+    {
+      "seed": 7120401,
+      "arm": "2e2pd",
+      "attempt_ordinal": 2,
+      "runner_execution": "completed",
+      "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "deployment": {
+        "encoders": 2,
+        "pd": 2,
+        "encoder_max_seqs": 1,
+        "pd_kv_cache_bytes": 8589934592,
+        "pd_chunk_tokens": 512,
+        "max_model_len": 8192,
+        "cpu_affinity_count": 32
+      },
+      "runner_cleanup": {
+        "children_reaped": true,
+        "ec_directory_removed": true
+      },
+      "audit_verdict": "PASS",
+      "audit_check_counts": {
+        "PASS": 32
+      },
+      "audit_inconclusive_checks": [],
+      "full_primary_window": true,
+      "primary_window_s": 180,
+      "metrics": {
+        "completion_time_window_throughput_rps": 24.844444444444445,
+        "arrival_cohort_completed_including_drain_per_window_second": 24.877777777777776,
+        "primary_joint_violation_fraction_actual_dispatch": 0.0,
+        "primary_compliant_arrivals_including_drain_per_window_second": 24.877777777777776,
+        "all_wave_successful_actual_ttft_p50_ms": 204.470977,
+        "all_wave_successful_actual_ttft_p90_ms": 370.5261894,
+        "all_wave_successful_actual_ttft_p99_ms": 554.0348079200006,
+        "all_wave_successful_planned_ttft_p50_ms": 205.161562,
+        "all_wave_successful_planned_ttft_p90_ms": 371.21693280000005,
+        "all_wave_successful_planned_ttft_p99_ms": 555.0541291800007,
+        "all_wave_successful_tpot_p50_ms": 16.385520793650795,
+        "all_wave_successful_tpot_p90_ms": 17.343936698412698,
+        "all_wave_successful_tpot_p99_ms": 18.76702204952381
+      },
+      "all_wave_successful_timing_ms": {
+        "all_wave_successful_actual_ttft": {
+          "count": 7483,
+          "p50": 204.470977,
+          "p90": 370.5261894,
+          "p99": 554.0348079200006,
+          "minimum": 129.400503,
+          "maximum": 835.469717
+        },
+        "all_wave_successful_planned_ttft": {
+          "count": 7483,
+          "p50": 205.161562,
+          "p90": 371.21693280000005,
+          "p99": 555.0541291800007,
+          "minimum": 129.611688,
+          "maximum": 836.556208
+        },
+        "all_wave_successful_tpot": {
+          "count": 7483,
+          "p50": 16.385520793650795,
+          "p90": 17.343936698412698,
+          "p99": 18.76702204952381,
+          "minimum": 14.124921285714287,
+          "maximum": 19.789986063492062
+        }
+      },
+      "outcomes": {
+        "status_counts": {
+          "success": 7483,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        },
+        "primary_arrival_status_counts": {
+          "success": 4478,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        }
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 4478,
+        "joint_violations_actual_dispatch": 0,
+        "joint_violations_planned_arrival": 0,
+        "limits_ms": {
+          "ttft_ms": 2000,
+          "tpot_ms": 50
+        },
+        "ttft_only_violations": null,
+        "tpot_only_violations": null,
+        "component_rate_unavailable_reason": "Frozen audit reports retain joint violations, not separate TTFT/TPOT component counts; quantiles cannot recover them."
+      },
+      "unknown_usage": {
+        "all_wave_successful_requests": 0,
+        "primary_cohort_requests": null,
+        "primary_unavailable_reason": "Frozen audit reports retain a whole-wave successful unknown-usage count only."
+      },
+      "complete_for_pairing": true,
+      "pairing_exclusion_reasons": [],
+      "audit_source_sha256": {
+        "manifest.json": "7534e09325b3114b7b0a2464eda21c73492d59c0e35af12eae8c340bbbfb22da",
+        "requests.jsonl": "3b0c7407b0db1916121b67f23c64bc29f3d9b290b7c00d59528ee2049acde413",
+        "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+        "events.jsonl": "486f8a15c694fb262adfefdb052508207e771e2ae0655a7347a0820568fa2f28",
+        "run-config.json": "46dacc1369ca92101590cbf79bff9ce309e5f4bdc539f4c4db97c0acf043a152",
+        "summary.json": "b4762fe0e70b96ce8decd23413417c2dc998c95808f0eebba5aa872e135bf269",
+        "runner-status.json": "4256ae51e3400e578eec226e35ef41eefe19cce1fd9d9c656aab9d049d133a82",
+        "metrics.jsonl": "522100f78309b96656b889032723bc8a12878ee3611218a670fa277e8e0107bf",
+        "cache-events-1": "6b1079b059415516a5d57bbee364d40f5c26996e0e5c6c56f06f55e050b8087c",
+        "cache-events-2": "fe75e031d597b6ffa5186328a3a908dfc32e00e0081a10919f5ba4db3c1666f5"
+      },
+      "validator_components_sha256": {
+        "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+        "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+        "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+      }
+    },
+    {
+      "seed": 7120402,
+      "arm": "1e3pd",
+      "attempt_ordinal": 3,
+      "runner_execution": "completed",
+      "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "deployment": {
+        "encoders": 1,
+        "pd": 3,
+        "encoder_max_seqs": 1,
+        "pd_kv_cache_bytes": 8589934592,
+        "pd_chunk_tokens": 512,
+        "max_model_len": 8192,
+        "cpu_affinity_count": 32
+      },
+      "runner_cleanup": {
+        "children_reaped": true,
+        "ec_directory_removed": true
+      },
+      "audit_verdict": "PASS",
+      "audit_check_counts": {
+        "PASS": 32
+      },
+      "audit_inconclusive_checks": [],
+      "full_primary_window": true,
+      "primary_window_s": 180,
+      "metrics": {
+        "completion_time_window_throughput_rps": 23.905555555555555,
+        "arrival_cohort_completed_including_drain_per_window_second": 24.93888888888889,
+        "primary_joint_violation_fraction_actual_dispatch": 0.8763644464245934,
+        "primary_compliant_arrivals_including_drain_per_window_second": 3.0833333333333335,
+        "all_wave_successful_actual_ttft_p50_ms": 5861.844274,
+        "all_wave_successful_actual_ttft_p90_ms": 9470.6646685,
+        "all_wave_successful_actual_ttft_p99_ms": 10718.072072199999,
+        "all_wave_successful_planned_ttft_p50_ms": 5862.6005669999995,
+        "all_wave_successful_planned_ttft_p90_ms": 9471.295407,
+        "all_wave_successful_planned_ttft_p99_ms": 10718.45137965,
+        "all_wave_successful_tpot_p50_ms": 15.943369523809523,
+        "all_wave_successful_tpot_p90_ms": 16.86677057142857,
+        "all_wave_successful_tpot_p99_ms": 17.8002431031746
+      },
+      "all_wave_successful_timing_ms": {
+        "all_wave_successful_actual_ttft": {
+          "count": 7406,
+          "p50": 5861.844274,
+          "p90": 9470.6646685,
+          "p99": 10718.072072199999,
+          "minimum": 135.819595,
+          "maximum": 11302.556198
+        },
+        "all_wave_successful_planned_ttft": {
+          "count": 7406,
+          "p50": 5862.6005669999995,
+          "p90": 9471.295407,
+          "p99": 10718.45137965,
+          "minimum": 136.201743,
+          "maximum": 11302.847613
+        },
+        "all_wave_successful_tpot": {
+          "count": 7406,
+          "p50": 15.943369523809523,
+          "p90": 16.86677057142857,
+          "p99": 17.8002431031746,
+          "minimum": 14.435280904761905,
+          "maximum": 18.792223984126984
+        }
+      },
+      "outcomes": {
+        "status_counts": {
+          "success": 7406,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        },
+        "primary_arrival_status_counts": {
+          "success": 4489,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        }
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 4489,
+        "joint_violations_actual_dispatch": 3934,
+        "joint_violations_planned_arrival": 3934,
+        "limits_ms": {
+          "ttft_ms": 2000,
+          "tpot_ms": 50
+        },
+        "ttft_only_violations": null,
+        "tpot_only_violations": null,
+        "component_rate_unavailable_reason": "Frozen audit reports retain joint violations, not separate TTFT/TPOT component counts; quantiles cannot recover them."
+      },
+      "unknown_usage": {
+        "all_wave_successful_requests": 0,
+        "primary_cohort_requests": null,
+        "primary_unavailable_reason": "Frozen audit reports retain a whole-wave successful unknown-usage count only."
+      },
+      "complete_for_pairing": true,
+      "pairing_exclusion_reasons": [],
+      "audit_source_sha256": {
+        "manifest.json": "ffcea7139b510f795b6373a13000d54d43dffcf326830cd8475b76e771d2169a",
+        "requests.jsonl": "d2d443bc68be8f1242cf196e79aed7c115cc2252d0ea88d90776146eebab9162",
+        "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+        "events.jsonl": "7a322480b94c66e8ae3c0c9d1ee226dc4b9788ec0338f32ed861aeafe954f834",
+        "run-config.json": "51a12d0bf908f979a7253d35e9d678846adc9b1984793a4ad2591880653265ca",
+        "summary.json": "ec0223f3627872c29edfe3aeb03b2baf36d0bdb516f8076c26332e3403db03b7",
+        "runner-status.json": "87de2a3379230c896461b2215baa6f9497eb7218c3c363b3cfa98c5d25a4e868",
+        "metrics.jsonl": "e11da1cd9369b356b6aaa195c840760de37b8e26d4b78d448c803ddafec1b405",
+        "cache-events-1": "459baab9be01101cd9628354070732a44a64649f39e11fb04758f28f2008e237"
+      },
+      "validator_components_sha256": {
+        "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+        "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+        "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+      }
+    },
+    {
+      "seed": 7120402,
+      "arm": "2e2pd",
+      "attempt_ordinal": 4,
+      "runner_execution": "completed",
+      "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "deployment": {
+        "encoders": 2,
+        "pd": 2,
+        "encoder_max_seqs": 1,
+        "pd_kv_cache_bytes": 8589934592,
+        "pd_chunk_tokens": 512,
+        "max_model_len": 8192,
+        "cpu_affinity_count": 32
+      },
+      "runner_cleanup": {
+        "children_reaped": true,
+        "ec_directory_removed": true
+      },
+      "audit_verdict": "PASS",
+      "audit_check_counts": {
+        "PASS": 32
+      },
+      "audit_inconclusive_checks": [],
+      "full_primary_window": true,
+      "primary_window_s": 180,
+      "metrics": {
+        "completion_time_window_throughput_rps": 24.85,
+        "arrival_cohort_completed_including_drain_per_window_second": 24.93888888888889,
+        "primary_joint_violation_fraction_actual_dispatch": 0.0,
+        "primary_compliant_arrivals_including_drain_per_window_second": 24.93888888888889,
+        "all_wave_successful_actual_ttft_p50_ms": 211.043937,
+        "all_wave_successful_actual_ttft_p90_ms": 420.068562,
+        "all_wave_successful_actual_ttft_p99_ms": 773.0042328999998,
+        "all_wave_successful_planned_ttft_p50_ms": 211.606195,
+        "all_wave_successful_planned_ttft_p90_ms": 421.034792,
+        "all_wave_successful_planned_ttft_p99_ms": 774.1154025999997,
+        "all_wave_successful_tpot_p50_ms": 16.525974761904763,
+        "all_wave_successful_tpot_p90_ms": 17.706257015873014,
+        "all_wave_successful_tpot_p99_ms": 18.614280607142856
+      },
+      "all_wave_successful_timing_ms": {
+        "all_wave_successful_actual_ttft": {
+          "count": 7406,
+          "p50": 211.043937,
+          "p90": 420.068562,
+          "p99": 773.0042328999998,
+          "minimum": 126.473922,
+          "maximum": 1073.096631
+        },
+        "all_wave_successful_planned_ttft": {
+          "count": 7406,
+          "p50": 211.606195,
+          "p90": 421.034792,
+          "p99": 774.1154025999997,
+          "minimum": 127.208954,
+          "maximum": 1073.365964
+        },
+        "all_wave_successful_tpot": {
+          "count": 7406,
+          "p50": 16.525974761904763,
+          "p90": 17.706257015873014,
+          "p99": 18.614280607142856,
+          "minimum": 14.592150936507936,
+          "maximum": 22.622237285714288
+        }
+      },
+      "outcomes": {
+        "status_counts": {
+          "success": 7406,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        },
+        "primary_arrival_status_counts": {
+          "success": 4489,
+          "failed": 0,
+          "timeout": 0,
+          "unfinished": 0,
+          "not_dispatched": 0
+        }
+      },
+      "primary_slo": {
+        "denominator_all_planned_primary_arrivals": 4489,
+        "joint_violations_actual_dispatch": 0,
+        "joint_violations_planned_arrival": 0,
+        "limits_ms": {
+          "ttft_ms": 2000,
+          "tpot_ms": 50
+        },
+        "ttft_only_violations": null,
+        "tpot_only_violations": null,
+        "component_rate_unavailable_reason": "Frozen audit reports retain joint violations, not separate TTFT/TPOT component counts; quantiles cannot recover them."
+      },
+      "unknown_usage": {
+        "all_wave_successful_requests": 0,
+        "primary_cohort_requests": null,
+        "primary_unavailable_reason": "Frozen audit reports retain a whole-wave successful unknown-usage count only."
+      },
+      "complete_for_pairing": true,
+      "pairing_exclusion_reasons": [],
+      "audit_source_sha256": {
+        "manifest.json": "ffcea7139b510f795b6373a13000d54d43dffcf326830cd8475b76e771d2169a",
+        "requests.jsonl": "d2d443bc68be8f1242cf196e79aed7c115cc2252d0ea88d90776146eebab9162",
+        "entities.jsonl": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+        "events.jsonl": "f2d643f7a18a37aac5c77783aa41a2a9a0375939dee32decf08f3e15504d67c2",
+        "run-config.json": "61e6256bd0cd77ed1441ab3f0e2d7d61793bd936391ebb0d855eae281e6a6f71",
+        "summary.json": "6d381697d802d99b82303f7f8a38021b73b8cd22a7aed4a3b90a072d0ea3452d",
+        "runner-status.json": "549ccbe50343ada9cb7ce0010cfa26e383e26f5fbb6fec3abcc19e5f496227de",
+        "metrics.jsonl": "54f7775250d4c6e96a7c11f8f0968c859c890ba9492c0cfd854278681221ea4d",
+        "cache-events-1": "652cfd41e8af7e0ee7787d865d1db2f53f3b49e8ef9813ebe9e147ce667e3266",
+        "cache-events-2": "2730ae7a59e0f32a3807934b2e60a759363c9183a84674e04cc390124b6d05b8"
+      },
+      "validator_components_sha256": {
+        "audit_sse.py": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+        "audit_evidence.py": "5f51b7e4d0af50980530c76c5edff15d9b2bfab94c4cc0256d6bec54fcfecdd9",
+        "cache_events.py": "bbaf76e345014aec44c5df5d907ddc72e73f765195a6745bf2d9f54adac1f825"
+      }
+    }
+  ],
+  "unplanned_or_malformed_run_records": [],
+  "pairs": [
+    {
+      "seed": 7120401,
+      "planned_execution_order": [
+        "1e3pd",
+        "2e2pd"
+      ],
+      "assignment": "deterministic_alternating_order",
+      "attempt_counts": {
+        "1e3pd": 1,
+        "2e2pd": 1
+      },
+      "complete_identity_matched_pair": true,
+      "pairing_exclusion_reasons": [],
+      "pair_identity": {
+        "identity_matched": true,
+        "reasons": [],
+        "orientation": "reference_then_comparison"
+      },
+      "effects": {
+        "all_wave_successful_actual_ttft_p50_ms": {
+          "reference": 12529.15,
+          "comparison": 204.470977,
+          "comparison_minus_reference": -12324.679022999999,
+          "comparison_over_reference": 0.01631962080428441,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_actual_ttft_p90_ms": {
+          "reference": 19139.2904972,
+          "comparison": 370.5261894,
+          "comparison_minus_reference": -18768.7643078,
+          "comparison_over_reference": 0.019359452716087175,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_actual_ttft_p99_ms": {
+          "reference": 20138.35660628,
+          "comparison": 554.0348079200006,
+          "comparison_minus_reference": -19584.321798359997,
+          "comparison_over_reference": 0.027511421053455224,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_planned_ttft_p50_ms": {
+          "reference": 12529.692356,
+          "comparison": 205.161562,
+          "comparison_minus_reference": -12324.530794,
+          "comparison_over_reference": 0.016374030277108587,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_planned_ttft_p90_ms": {
+          "reference": 19140.2109864,
+          "comparison": 371.21693280000005,
+          "comparison_minus_reference": -18768.9940536,
+          "comparison_over_reference": 0.019394610282183762,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_planned_ttft_p99_ms": {
+          "reference": 20139.3077667,
+          "comparison": 555.0541291800007,
+          "comparison_minus_reference": -19584.25363752,
+          "comparison_over_reference": 0.027560735235288136,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_tpot_p50_ms": {
+          "reference": 16.03885623809524,
+          "comparison": 16.385520793650795,
+          "comparison_minus_reference": 0.34666455555555586,
+          "comparison_over_reference": 1.0216140446930475,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_tpot_p90_ms": {
+          "reference": 17.17901911111111,
+          "comparison": 17.343936698412698,
+          "comparison_minus_reference": 0.1649175873015878,
+          "comparison_over_reference": 1.0095999420126915,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_tpot_p99_ms": {
+          "reference": 18.36402043904762,
+          "comparison": 18.76702204952381,
+          "comparison_minus_reference": 0.40300161047618843,
+          "comparison_over_reference": 1.0219451732704066,
+          "ratio_unavailable_reason": null
+        },
+        "arrival_cohort_completed_including_drain_per_window_second": {
+          "reference": 24.877777777777776,
+          "comparison": 24.877777777777776,
+          "comparison_minus_reference": 0.0,
+          "comparison_over_reference": 1.0,
+          "ratio_unavailable_reason": null
+        },
+        "completion_time_window_throughput_rps": {
+          "reference": 23.416666666666668,
+          "comparison": 24.844444444444445,
+          "comparison_minus_reference": 1.4277777777777771,
+          "comparison_over_reference": 1.0609727164887306,
+          "ratio_unavailable_reason": null
+        },
+        "primary_compliant_arrivals_including_drain_per_window_second": {
+          "reference": 0.0,
+          "comparison": 24.877777777777776,
+          "comparison_minus_reference": 24.877777777777776,
+          "comparison_over_reference": null,
+          "ratio_unavailable_reason": "zero_reference"
+        },
+        "primary_joint_violation_fraction_actual_dispatch": {
+          "reference": 1.0,
+          "comparison": 0.0,
+          "comparison_minus_reference": -1.0,
+          "comparison_over_reference": 0.0,
+          "ratio_unavailable_reason": null
+        }
+      }
+    },
+    {
+      "seed": 7120402,
+      "planned_execution_order": [
+        "2e2pd",
+        "1e3pd"
+      ],
+      "assignment": "deterministic_alternating_order",
+      "attempt_counts": {
+        "1e3pd": 1,
+        "2e2pd": 1
+      },
+      "complete_identity_matched_pair": true,
+      "pairing_exclusion_reasons": [],
+      "pair_identity": {
+        "identity_matched": true,
+        "reasons": [],
+        "orientation": "reference_then_comparison"
+      },
+      "effects": {
+        "all_wave_successful_actual_ttft_p50_ms": {
+          "reference": 5861.844274,
+          "comparison": 211.043937,
+          "comparison_minus_reference": -5650.800337,
+          "comparison_over_reference": 0.03600299276732372,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_actual_ttft_p90_ms": {
+          "reference": 9470.6646685,
+          "comparison": 420.068562,
+          "comparison_minus_reference": -9050.5961065,
+          "comparison_over_reference": 0.04435470758427054,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_actual_ttft_p99_ms": {
+          "reference": 10718.072072199999,
+          "comparison": 773.0042328999998,
+          "comparison_minus_reference": -9945.067839299998,
+          "comparison_over_reference": 0.07212157444854095,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_planned_ttft_p50_ms": {
+          "reference": 5862.6005669999995,
+          "comparison": 211.606195,
+          "comparison_minus_reference": -5650.994371999999,
+          "comparison_over_reference": 0.03609425417639919,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_planned_ttft_p90_ms": {
+          "reference": 9471.295407,
+          "comparison": 421.034792,
+          "comparison_minus_reference": -9050.260615,
+          "comparison_over_reference": 0.04445377046193952,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_planned_ttft_p99_ms": {
+          "reference": 10718.45137965,
+          "comparison": 774.1154025999997,
+          "comparison_minus_reference": -9944.33597705,
+          "comparison_over_reference": 0.07222269105681922,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_tpot_p50_ms": {
+          "reference": 15.943369523809523,
+          "comparison": 16.525974761904763,
+          "comparison_minus_reference": 0.5826052380952405,
+          "comparison_over_reference": 1.0365421648933866,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_tpot_p90_ms": {
+          "reference": 16.86677057142857,
+          "comparison": 17.706257015873014,
+          "comparison_minus_reference": 0.839486444444443,
+          "comparison_over_reference": 1.0497716169725158,
+          "ratio_unavailable_reason": null
+        },
+        "all_wave_successful_tpot_p99_ms": {
+          "reference": 17.8002431031746,
+          "comparison": 18.614280607142856,
+          "comparison_minus_reference": 0.8140375039682546,
+          "comparison_over_reference": 1.045731819461672,
+          "ratio_unavailable_reason": null
+        },
+        "arrival_cohort_completed_including_drain_per_window_second": {
+          "reference": 24.93888888888889,
+          "comparison": 24.93888888888889,
+          "comparison_minus_reference": 0.0,
+          "comparison_over_reference": 1.0,
+          "ratio_unavailable_reason": null
+        },
+        "completion_time_window_throughput_rps": {
+          "reference": 23.905555555555555,
+          "comparison": 24.85,
+          "comparison_minus_reference": 0.9444444444444464,
+          "comparison_over_reference": 1.039507320474088,
+          "ratio_unavailable_reason": null
+        },
+        "primary_compliant_arrivals_including_drain_per_window_second": {
+          "reference": 3.0833333333333335,
+          "comparison": 24.93888888888889,
+          "comparison_minus_reference": 21.855555555555558,
+          "comparison_over_reference": 8.088288288288288,
+          "ratio_unavailable_reason": null
+        },
+        "primary_joint_violation_fraction_actual_dispatch": {
+          "reference": 0.8763644464245934,
+          "comparison": 0.0,
+          "comparison_minus_reference": -0.8763644464245934,
+          "comparison_over_reference": 0.0,
+          "ratio_unavailable_reason": null
+        }
+      }
+    }
+  ],
+  "planned_pair_count": 2,
+  "indexed_run_record_count": 4,
+  "recorded_attempt_count": 4,
+  "complete_identity_matched_pair_count": 2,
+  "paired_aggregates": {
+    "all_wave_successful_actual_ttft_p50_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 9195.497137,
+        "median": 9195.497137,
+        "minimum": 5861.844274,
+        "maximum": 12529.15
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 207.757457,
+        "median": 207.757457,
+        "minimum": 204.470977,
+        "maximum": 211.043937
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -8987.739679999999,
+        "median": -8987.739679999999,
+        "minimum": -12324.679022999999,
+        "maximum": -5650.800337
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.026161306785804066,
+        "median": 0.026161306785804066,
+        "minimum": 0.01631962080428441,
+        "maximum": 0.03600299276732372
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_actual_ttft_p90_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 14304.977582849999,
+        "median": 14304.977582849999,
+        "minimum": 9470.6646685,
+        "maximum": 19139.2904972
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 395.2973757,
+        "median": 395.2973757,
+        "minimum": 370.5261894,
+        "maximum": 420.068562
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -13909.680207149999,
+        "median": -13909.680207149999,
+        "minimum": -18768.7643078,
+        "maximum": -9050.5961065
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.03185708015017886,
+        "median": 0.03185708015017886,
+        "minimum": 0.019359452716087175,
+        "maximum": 0.04435470758427054
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_actual_ttft_p99_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 15428.21433924,
+        "median": 15428.21433924,
+        "minimum": 10718.072072199999,
+        "maximum": 20138.35660628
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 663.5195204100003,
+        "median": 663.5195204100003,
+        "minimum": 554.0348079200006,
+        "maximum": 773.0042328999998
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -14764.694818829998,
+        "median": -14764.694818829998,
+        "minimum": -19584.321798359997,
+        "maximum": -9945.067839299998
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.049816497750998084,
+        "median": 0.049816497750998084,
+        "minimum": 0.027511421053455224,
+        "maximum": 0.07212157444854095
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_planned_ttft_p50_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 9196.1464615,
+        "median": 9196.1464615,
+        "minimum": 5862.6005669999995,
+        "maximum": 12529.692356
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 208.3838785,
+        "median": 208.3838785,
+        "minimum": 205.161562,
+        "maximum": 211.606195
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -8987.762583,
+        "median": -8987.762583,
+        "minimum": -12324.530794,
+        "maximum": -5650.994371999999
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.02623414222675389,
+        "median": 0.02623414222675389,
+        "minimum": 0.016374030277108587,
+        "maximum": 0.03609425417639919
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_planned_ttft_p90_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 14305.7531967,
+        "median": 14305.7531967,
+        "minimum": 9471.295407,
+        "maximum": 19140.2109864
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 396.1258624,
+        "median": 396.1258624,
+        "minimum": 371.21693280000005,
+        "maximum": 421.034792
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -13909.6273343,
+        "median": -13909.6273343,
+        "minimum": -18768.9940536,
+        "maximum": -9050.260615
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.03192419037206164,
+        "median": 0.03192419037206164,
+        "minimum": 0.019394610282183762,
+        "maximum": 0.04445377046193952
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_planned_ttft_p99_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 15428.879573175,
+        "median": 15428.879573175,
+        "minimum": 10718.45137965,
+        "maximum": 20139.3077667
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 664.5847658900002,
+        "median": 664.5847658900002,
+        "minimum": 555.0541291800007,
+        "maximum": 774.1154025999997
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -14764.294807285,
+        "median": -14764.294807285,
+        "minimum": -19584.25363752,
+        "maximum": -9944.33597705
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.04989171314605368,
+        "median": 0.04989171314605368,
+        "minimum": 0.027560735235288136,
+        "maximum": 0.07222269105681922
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_tpot_p50_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 15.99111288095238,
+        "median": 15.99111288095238,
+        "minimum": 15.943369523809523,
+        "maximum": 16.03885623809524
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 16.45574777777778,
+        "median": 16.45574777777778,
+        "minimum": 16.385520793650795,
+        "maximum": 16.525974761904763
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": 0.46463489682539816,
+        "median": 0.46463489682539816,
+        "minimum": 0.34666455555555586,
+        "maximum": 0.5826052380952405
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 1.029078104793217,
+        "median": 1.029078104793217,
+        "minimum": 1.0216140446930475,
+        "maximum": 1.0365421648933866
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 2,
+        "negative": 0,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_tpot_p90_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 17.02289484126984,
+        "median": 17.02289484126984,
+        "minimum": 16.86677057142857,
+        "maximum": 17.17901911111111
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 17.525096857142856,
+        "median": 17.525096857142856,
+        "minimum": 17.343936698412698,
+        "maximum": 17.706257015873014
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": 0.5022020158730154,
+        "median": 0.5022020158730154,
+        "minimum": 0.1649175873015878,
+        "maximum": 0.839486444444443
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 1.0296857794926035,
+        "median": 1.0296857794926035,
+        "minimum": 1.0095999420126915,
+        "maximum": 1.0497716169725158
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 2,
+        "negative": 0,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "all_wave_successful_tpot_p99_ms": {
+      "reference": {
+        "n": 2,
+        "mean": 18.08213177111111,
+        "median": 18.08213177111111,
+        "minimum": 17.8002431031746,
+        "maximum": 18.36402043904762
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 18.69065132833333,
+        "median": 18.69065132833333,
+        "minimum": 18.614280607142856,
+        "maximum": 18.76702204952381
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": 0.6085195572222215,
+        "median": 0.6085195572222215,
+        "minimum": 0.40300161047618843,
+        "maximum": 0.8140375039682546
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 1.0338384963660392,
+        "median": 1.0338384963660392,
+        "minimum": 1.0219451732704066,
+        "maximum": 1.045731819461672
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 2,
+        "negative": 0,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "arrival_cohort_completed_including_drain_per_window_second": {
+      "reference": {
+        "n": 2,
+        "mean": 24.90833333333333,
+        "median": 24.90833333333333,
+        "minimum": 24.877777777777776,
+        "maximum": 24.93888888888889
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 24.90833333333333,
+        "median": 24.90833333333333,
+        "minimum": 24.877777777777776,
+        "maximum": 24.93888888888889
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 1.0,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero_differences_excluded": 2,
+        "p_value": 1.0,
+        "minimum_attainable_two_sided_p": 1.0,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "completion_time_window_throughput_rps": {
+      "reference": {
+        "n": 2,
+        "mean": 23.66111111111111,
+        "median": 23.66111111111111,
+        "minimum": 23.416666666666668,
+        "maximum": 23.905555555555555
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 24.84722222222222,
+        "median": 24.84722222222222,
+        "minimum": 24.844444444444445,
+        "maximum": 24.85
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": 1.1861111111111118,
+        "median": 1.1861111111111118,
+        "minimum": 0.9444444444444464,
+        "maximum": 1.4277777777777771
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 1.0502400184814094,
+        "median": 1.0502400184814094,
+        "minimum": 1.039507320474088,
+        "maximum": 1.0609727164887306
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 2,
+        "negative": 0,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "primary_compliant_arrivals_including_drain_per_window_second": {
+      "reference": {
+        "n": 2,
+        "mean": 1.5416666666666667,
+        "median": 1.5416666666666667,
+        "minimum": 0.0,
+        "maximum": 3.0833333333333335
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 24.90833333333333,
+        "median": 24.90833333333333,
+        "minimum": 24.877777777777776,
+        "maximum": 24.93888888888889
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": 23.366666666666667,
+        "median": 23.366666666666667,
+        "minimum": 21.855555555555558,
+        "maximum": 24.877777777777776
+      },
+      "paired_ratio": {
+        "n": 1,
+        "mean": 8.088288288288288,
+        "median": 8.088288288288288,
+        "minimum": 8.088288288288288,
+        "maximum": 8.088288288288288
+      },
+      "undefined_ratio_pairs": 1,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 2,
+        "negative": 0,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    },
+    "primary_joint_violation_fraction_actual_dispatch": {
+      "reference": {
+        "n": 2,
+        "mean": 0.9381822232122967,
+        "median": 0.9381822232122967,
+        "minimum": 0.8763644464245934,
+        "maximum": 1.0
+      },
+      "comparison": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "paired_delta": {
+        "n": 2,
+        "mean": -0.9381822232122967,
+        "median": -0.9381822232122967,
+        "minimum": -1.0,
+        "maximum": -0.8763644464245934
+      },
+      "paired_ratio": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "undefined_ratio_pairs": 0,
+      "sign_test": {
+        "method": "exact_two_sided_paired_sign_test",
+        "paired_units": 2,
+        "nonzero_pairs": 2,
+        "positive": 0,
+        "negative": 2,
+        "zero_differences_excluded": 0,
+        "p_value": 0.5,
+        "minimum_attainable_two_sided_p": 0.5,
+        "null": "Independent deployment/seed-pair signs have probability 1/2 in each direction, conditional on nonzero differences.",
+        "limitation": "This is a sign test, not randomization inference. Deterministic alternating execution order is not randomized assignment. P values are unadjusted descriptive results; no acceptance threshold is applied."
+      }
+    }
+  },
+  "all_recorded_arms_descriptive": {
+    "1e3pd": {
+      "all_wave_successful_actual_ttft_p50_ms": {
+        "n": 2,
+        "mean": 9195.497137,
+        "median": 9195.497137,
+        "minimum": 5861.844274,
+        "maximum": 12529.15
+      },
+      "all_wave_successful_actual_ttft_p90_ms": {
+        "n": 2,
+        "mean": 14304.977582849999,
+        "median": 14304.977582849999,
+        "minimum": 9470.6646685,
+        "maximum": 19139.2904972
+      },
+      "all_wave_successful_actual_ttft_p99_ms": {
+        "n": 2,
+        "mean": 15428.21433924,
+        "median": 15428.21433924,
+        "minimum": 10718.072072199999,
+        "maximum": 20138.35660628
+      },
+      "all_wave_successful_planned_ttft_p50_ms": {
+        "n": 2,
+        "mean": 9196.1464615,
+        "median": 9196.1464615,
+        "minimum": 5862.6005669999995,
+        "maximum": 12529.692356
+      },
+      "all_wave_successful_planned_ttft_p90_ms": {
+        "n": 2,
+        "mean": 14305.7531967,
+        "median": 14305.7531967,
+        "minimum": 9471.295407,
+        "maximum": 19140.2109864
+      },
+      "all_wave_successful_planned_ttft_p99_ms": {
+        "n": 2,
+        "mean": 15428.879573175,
+        "median": 15428.879573175,
+        "minimum": 10718.45137965,
+        "maximum": 20139.3077667
+      },
+      "all_wave_successful_tpot_p50_ms": {
+        "n": 2,
+        "mean": 15.99111288095238,
+        "median": 15.99111288095238,
+        "minimum": 15.943369523809523,
+        "maximum": 16.03885623809524
+      },
+      "all_wave_successful_tpot_p90_ms": {
+        "n": 2,
+        "mean": 17.02289484126984,
+        "median": 17.02289484126984,
+        "minimum": 16.86677057142857,
+        "maximum": 17.17901911111111
+      },
+      "all_wave_successful_tpot_p99_ms": {
+        "n": 2,
+        "mean": 18.08213177111111,
+        "median": 18.08213177111111,
+        "minimum": 17.8002431031746,
+        "maximum": 18.36402043904762
+      },
+      "arrival_cohort_completed_including_drain_per_window_second": {
+        "n": 2,
+        "mean": 24.90833333333333,
+        "median": 24.90833333333333,
+        "minimum": 24.877777777777776,
+        "maximum": 24.93888888888889
+      },
+      "completion_time_window_throughput_rps": {
+        "n": 2,
+        "mean": 23.66111111111111,
+        "median": 23.66111111111111,
+        "minimum": 23.416666666666668,
+        "maximum": 23.905555555555555
+      },
+      "primary_compliant_arrivals_including_drain_per_window_second": {
+        "n": 2,
+        "mean": 1.5416666666666667,
+        "median": 1.5416666666666667,
+        "minimum": 0.0,
+        "maximum": 3.0833333333333335
+      },
+      "primary_joint_violation_fraction_actual_dispatch": {
+        "n": 2,
+        "mean": 0.9381822232122967,
+        "median": 0.9381822232122967,
+        "minimum": 0.8763644464245934,
+        "maximum": 1.0
+      }
+    },
+    "2e2pd": {
+      "all_wave_successful_actual_ttft_p50_ms": {
+        "n": 2,
+        "mean": 207.757457,
+        "median": 207.757457,
+        "minimum": 204.470977,
+        "maximum": 211.043937
+      },
+      "all_wave_successful_actual_ttft_p90_ms": {
+        "n": 2,
+        "mean": 395.2973757,
+        "median": 395.2973757,
+        "minimum": 370.5261894,
+        "maximum": 420.068562
+      },
+      "all_wave_successful_actual_ttft_p99_ms": {
+        "n": 2,
+        "mean": 663.5195204100003,
+        "median": 663.5195204100003,
+        "minimum": 554.0348079200006,
+        "maximum": 773.0042328999998
+      },
+      "all_wave_successful_planned_ttft_p50_ms": {
+        "n": 2,
+        "mean": 208.3838785,
+        "median": 208.3838785,
+        "minimum": 205.161562,
+        "maximum": 211.606195
+      },
+      "all_wave_successful_planned_ttft_p90_ms": {
+        "n": 2,
+        "mean": 396.1258624,
+        "median": 396.1258624,
+        "minimum": 371.21693280000005,
+        "maximum": 421.034792
+      },
+      "all_wave_successful_planned_ttft_p99_ms": {
+        "n": 2,
+        "mean": 664.5847658900002,
+        "median": 664.5847658900002,
+        "minimum": 555.0541291800007,
+        "maximum": 774.1154025999997
+      },
+      "all_wave_successful_tpot_p50_ms": {
+        "n": 2,
+        "mean": 16.45574777777778,
+        "median": 16.45574777777778,
+        "minimum": 16.385520793650795,
+        "maximum": 16.525974761904763
+      },
+      "all_wave_successful_tpot_p90_ms": {
+        "n": 2,
+        "mean": 17.525096857142856,
+        "median": 17.525096857142856,
+        "minimum": 17.343936698412698,
+        "maximum": 17.706257015873014
+      },
+      "all_wave_successful_tpot_p99_ms": {
+        "n": 2,
+        "mean": 18.69065132833333,
+        "median": 18.69065132833333,
+        "minimum": 18.614280607142856,
+        "maximum": 18.76702204952381
+      },
+      "arrival_cohort_completed_including_drain_per_window_second": {
+        "n": 2,
+        "mean": 24.90833333333333,
+        "median": 24.90833333333333,
+        "minimum": 24.877777777777776,
+        "maximum": 24.93888888888889
+      },
+      "completion_time_window_throughput_rps": {
+        "n": 2,
+        "mean": 24.84722222222222,
+        "median": 24.84722222222222,
+        "minimum": 24.844444444444445,
+        "maximum": 24.85
+      },
+      "primary_compliant_arrivals_including_drain_per_window_second": {
+        "n": 2,
+        "mean": 24.90833333333333,
+        "median": 24.90833333333333,
+        "minimum": 24.877777777777776,
+        "maximum": 24.93888888888889
+      },
+      "primary_joint_violation_fraction_actual_dispatch": {
+        "n": 2,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      }
+    }
+  },
+  "interpretation_limits": [
+    "No scientific superiority or campaign acceptance gate is applied. Every planned seed is listed, and missing/duplicate/failed/incomplete attempts are retained.",
+    "Inference uses complete identity-matched deployment/seed pairs. Request failures and unknown usage do not themselves exclude a fully observed pair; their violations remain in the full planned primary denominator.",
+    "Nonfailing INCONCLUSIVE cache/counter/output-budget checks are retained explicitly. A sign-test result does not upgrade missing cold-cache, deployment-provenance or quality evidence.",
+    "Completion-time-window throughput and arrival-cohort completion including drain have distinct numerators; both use the declared primary-window seconds.",
+    "TTFT/TPOT quantiles cover all-wave successful requests having the respective measurement, not the primary-only cohort and not failures. Percentiles are never pooled or averaged into a purported request-level percentile.",
+    "Separate primary TTFT/TPOT component-violation rates and primary unknown-usage counts are unavailable in the frozen reports; nulls are not zeros.",
+    "All per-metric p values are unadjusted descriptive sign tests. Deterministic alternating order can remain confounded by time or deployment effects; no randomized assignment is claimed.",
+    "Text hashes are absent from the frozen reports. No response-equality or semantic answer-quality claim is made."
+  ]
+}

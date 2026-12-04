@@ -1,0 +1,88 @@
+{
+  "driver_version": "1.0.0",
+  "driver_sha256": "3efca97a688ba2f0520b2ab65a026d0224c64a453bb3b3739bd854f3e4b9ea13",
+  "phase": "exploratory_stability",
+  "allocation": "846049",
+  "source_allocation": "845063",
+  "old_controller_sha256": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+  "token": {
+    "source_allocation": "845063",
+    "post_planned": true,
+    "freeze_commit": "f2f44a1b018d6857844649647d048fed78e2c81c",
+    "code_manifest_sha256": "6a2b3ca743555d21419e9c08c5f7256fa8b75ea9fb200426b6b2419ed876ada8",
+    "prepared_manifest_sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2",
+    "old_execute_token_sha256": "a0ab192c5dad5ffb564cc3f3cf5caa52bb7116a8c70d1b56ed42e1d9c76d8493",
+    "old_freeze_commit": "7d08515fa1a1715f8d9ab778d73712437fb4337e",
+    "old_controller_sha256": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+    "protocol_sha256": "4e0c1366cd13ae6bc14cb47f460316d49698d81cf92a9e7eb5bdf5ef171ca131",
+    "runtime_leaf_manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "container_sha256": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0"
+  },
+  "verification": {
+    "old_followup": {
+      "followup_code": {
+        "files_verified": 8,
+        "manifest_sha256": "2ef8e3cd6768ac0abc6844a6d036290f766592ab3b2d202352d4952d4275b8f9"
+      },
+      "original_code": {
+        "files_verified": 127,
+        "manifest_sha256": "06b619fb2bfe6632551608efe99afc1de31d719e590d92d44db43de4c897f937"
+      },
+      "original_prepared": {
+        "files_verified": 32,
+        "manifest_sha256": "9e97b2ea828323237a4d049f807944b318a1649fe09f682c9e62c881744f8e44"
+      },
+      "sensitivity_prepared": {
+        "files_verified": 9,
+        "manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0"
+      },
+      "runtime": {
+        "manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+        "leaves_verified": 5802,
+        "kinds": {
+          "overlay_file": 17,
+          "container_symlink": 5785
+        }
+      },
+      "original_proxy_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2"
+    },
+    "new_code": {
+      "files_verified": 8,
+      "manifest_sha256": "6a2b3ca743555d21419e9c08c5f7256fa8b75ea9fb200426b6b2419ed876ada8"
+    },
+    "new_prepared": {
+      "files_verified": 6,
+      "manifest_sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2"
+    }
+  },
+  "original_status_sha256": "d2162fc2a18e68c60ff65e99e5c63953458fb5e36a8598edb8347e3d3d45b525",
+  "followup_status_sha256": "0d28be9365da517e22048922ba0cb0e69be1080e4770a6ce7ca94908a9cb8193",
+  "original_terminal_marker_sha256": "5bb710fd62e7f225ef33f825ae048550940a6b62d87893363403ed7f516b4c4c",
+  "post_planned": true,
+  "prerequisites": {
+    "eligible": true,
+    "reasons": [],
+    "actual_primary_attempt_records": 12,
+    "actual_sensitivity_attempt_records": 4,
+    "count_policy": "Actual records only, regardless of success or failure. Missing/skipped/duplicate slots do not satisfy the gate."
+  },
+  "attempts": [
+    {
+      "label": "p3-exploratory-seed-8120401-2e",
+      "execution": "running",
+      "started_utc": "2026-12-04T01:22:52.844418+00:00",
+      "phase": "p3_exploratory",
+      "seed": 8120401,
+      "encoders": 2,
+      "pd": 2
+    }
+  ],
+  "stopped": false,
+  "started_utc": "2026-12-04T01:22:47.557320+00:00",
+  "scientific_scope": "Exploratory duration observation added after P0 and the first 1E/3PD arm were seen. Configuration selected from the old frozen recommendation, not new-result optimization. No replacement for primary pairs/P2, paired inference, answer-quality or general long-horizon SLO claim.",
+  "checkpoint_reverification": {
+    "files_verified": 14,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "manifest_identity": "8e1168c9066966df4850e40d67802dddf71a5d67941affa2a747cbee579a4ca5"
+  }
+}
