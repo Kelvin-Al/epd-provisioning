@@ -75,11 +75,36 @@ requests and physical visual forwards reconcile exactly. No generated training/t
 JPEG hash overlaps, counter resets or missing queue fields were detected. Capture
 completeness and prediction arithmetic remain distinct from scientific superiority.
 
+## P1 interim paired observations
+
+The first three of six planned seed/deployment pairs are audited in
+`results/serving-audit-progress03/` and summarized without changing the frozen
+design in `results/serving-analysis-progress03/`. They are an interim capture,
+not the final six-pair result. Fixed completion-window throughput averages
+23.4667 requests/s for 1E3PD and 25.0343 for 2E2PD; the mean paired ratio is
+1.06683. TPOT p90 increases in all three pairs. Primary-window exact response
+text agreement is approximately 82-83%, despite matching fixed token counts
+and request payloads. This is not evidence of preserved answer quality.
+With three independent seed/deployment pairs the two-sided sign-test p-value
+is 0.25; requests are not independent experimental replicates. Deterministic
+alternating order is not randomized assignment. Final inference must retain
+all six planned seeds and every attempted arm.
+
 ## Reproduction and qualifications
 
 `harness/` is the executed code freeze, `prepared/` contains the exact prepared inputs,
 and `validator/` contains independent consistency checks. Runtime/checkpoint/container
 identities are in `qualification/` and `prepared/runtime-qualification.json`.
+`code-manifest.json` inventories the original executed capsule at commit
+`3af3f4b2f4cb0418f85304ac9254491be8b8c847`; it is not a rolling inventory of
+later validators, metadata or analysis added to this evidence branch. Verify
+those original entries against that Git revision and use subsequent frozen
+manifests for their respective extensions.
+The historical cohort recipe and its remaining reconstruction gaps are
+documented in `qualification/input-provenance/cohort-reconstruction/`.
+The original 720-row cohort is verified; its upstream selection manifest and
+original image-library versions remain unverified. Persisted JPEG identity
+does not establish historical HTTP wire-payload identity.
 The actual spooled batch script is retained in the training snapshot under
 `results/p0-training-frozen/qualification/`. It predates the later launch-template
 flock correction; that correction is explicitly separate under `patch/future-template-lock/`

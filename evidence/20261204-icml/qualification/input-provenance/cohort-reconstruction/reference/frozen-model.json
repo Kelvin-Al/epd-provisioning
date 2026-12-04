@@ -1,0 +1,371 @@
+{
+  "encoder": {
+    "visual_token_range": [
+      1600,
+      7744
+    ],
+    "serial_ms": {
+      "H": [
+        0.33516572119652954,
+        0.0007969909196669331
+      ],
+      "M": [
+        -8.82531719163638,
+        0.013632597062315998
+      ],
+      "C": [
+        1.0158654041565836,
+        0.0029871204483331157
+      ],
+      "X": [
+        2.972891368844806,
+        0.016841773870225347,
+        6.236657163464519e-07
+      ],
+      "G": [
+        2.5419576939688966,
+        0.015331386296664912,
+        6.236657163464519e-07
+      ],
+      "R": [
+        3.5992543467514206,
+        0.0026633630653228524
+      ]
+    },
+    "saturated_ms": {
+      "H": [
+        16.190241214180805
+      ],
+      "M": [
+        -22.24086661230845,
+        0.02292664853178896
+      ],
+      "C": [
+        0.0
+      ],
+      "X": [
+        6.937709597189361,
+        0.01933916202590656,
+        5.446384532947071e-07
+      ],
+      "G": [
+        2.03139402906244,
+        0.01569424526870249,
+        5.446384532947071e-07
+      ],
+      "R": [
+        14.57831524797489
+      ],
+      "media_decode": [
+        -22.513361295819337,
+        0.026875412394530677
+      ]
+    },
+    "parallelism": {
+      "H": 1,
+      "M": 1,
+      "C": 1,
+      "X": 1,
+      "G": 1,
+      "R": 1,
+      "media_decode": 1
+    },
+    "fit_diagnostics": {
+      "serial": {
+        "H": {
+          "r_squared": 0.9942958461447767,
+          "leave_one_anchor_out_mae_ms": 0.1775607737266339
+        },
+        "M": {
+          "r_squared": 0.9628211785987603,
+          "leave_one_anchor_out_mae_ms": 8.184292662817361
+        },
+        "C": {
+          "r_squared": 0.7403906396862232,
+          "leave_one_anchor_out_mae_ms": 4.993983112885842
+        },
+        "X": {
+          "r_squared": 0.9996595433020341,
+          "leave_one_anchor_out_mae_ms": 1.5489099830272721
+        },
+        "G": {
+          "r_squared": 0.9994770970493457,
+          "leave_one_anchor_out_mae_ms": 1.455790221327722
+        },
+        "R": {
+          "r_squared": 0.9869367493504787,
+          "leave_one_anchor_out_mae_ms": 0.8437726956537749
+        }
+      },
+      "saturated": {
+        "H": {
+          "r_squared": 0.0,
+          "leave_one_anchor_out_mae_ms": 9.900032985528675
+        },
+        "M": {
+          "r_squared": 0.9583862984568291,
+          "leave_one_anchor_out_mae_ms": 13.897567113527375
+        },
+        "C": {
+          "r_squared": null,
+          "leave_one_anchor_out_mae_ms": 0.0
+        },
+        "X": {
+          "r_squared": 0.9991908336029767,
+          "leave_one_anchor_out_mae_ms": 1.6199809771025073
+        },
+        "G": {
+          "r_squared": 0.9995849121016489,
+          "leave_one_anchor_out_mae_ms": 1.1481856891925588
+        },
+        "R": {
+          "r_squared": 0.0,
+          "leave_one_anchor_out_mae_ms": 5.19804889826347
+        },
+        "media_decode": {
+          "r_squared": 0.9837626245762714,
+          "leave_one_anchor_out_mae_ms": 9.051406755503702
+        }
+      }
+    }
+  },
+  "measurements": {
+    "anchors": [
+      {
+        "visual_tokens": 1600,
+        "serial_ms": {
+          "H": 1.508206875,
+          "M": 17.460302791666667,
+          "C": 7.342680125,
+          "X": 31.880332791666664,
+          "G": 28.787126859029133,
+          "R": 7.521098166666667
+        },
+        "saturated_ms": {
+          "H": 4.577640722222222,
+          "M": 21.658496883838385,
+          "media_decode": 27.019925535353536,
+          "C": 0.0,
+          "X": 39.25837638888889,
+          "G": 28.681909676754113,
+          "R": 7.0246724040404045
+        },
+        "diagnostics": {
+          "serial": {
+            "completions": 24,
+            "worker_batches": 24,
+            "serial_unattributed_ms": 9.473903143468002e-15,
+            "serial_wall_ms": 65.71262075
+          },
+          "saturated": {
+            "completions": 198,
+            "worker_batches": 197,
+            "serial_unattributed_ms": null,
+            "serial_wall_ms": null,
+            "completion_rps": 23.57142857142857,
+            "offered_rps": 55
+          }
+        }
+      },
+      {
+        "visual_tokens": 3136,
+        "serial_ms": {
+          "H": 2.855555875,
+          "M": 34.65305008333333,
+          "C": 10.176370958333333,
+          "X": 61.92423841666667,
+          "G": 56.66431760787964,
+          "R": 12.172560458333335
+        },
+        "saturated_ms": {
+          "H": 10.350269550458714,
+          "M": 57.14070223853211,
+          "media_decode": 65.54962622018348,
+          "C": 0.0,
+          "X": 72.96296457798165,
+          "G": 56.62181602268044,
+          "R": 10.743639541284404
+        },
+        "diagnostics": {
+          "serial": {
+            "completions": 24,
+            "worker_batches": 24,
+            "serial_unattributed_ms": 0.0,
+            "serial_wall_ms": 121.78177579166666
+          },
+          "saturated": {
+            "completions": 109,
+            "worker_batches": 108,
+            "serial_unattributed_ms": null,
+            "serial_wall_ms": null,
+            "completion_rps": 12.976190476190476,
+            "offered_rps": 35
+          }
+        }
+      },
+      {
+        "visual_tokens": 4096,
+        "serial_ms": {
+          "H": 3.5955755833333334,
+          "M": 44.573930625,
+          "C": 15.369846875,
+          "X": 81.45747833333333,
+          "G": 74.86441739400227,
+          "R": 15.528718083333333
+        },
+        "saturated_ms": {
+          "H": 10.558876776470589,
+          "M": 59.01079556470589,
+          "media_decode": 73.61819577647059,
+          "C": 0.0,
+          "X": 93.96576436470589,
+          "G": 74.31101711497587,
+          "R": 12.971511552941175
+        },
+        "diagnostics": {
+          "serial": {
+            "completions": 24,
+            "worker_batches": 24,
+            "serial_unattributed_ms": 0.0,
+            "serial_wall_ms": 160.5255495
+          },
+          "saturated": {
+            "completions": 85,
+            "worker_batches": 84,
+            "serial_unattributed_ms": null,
+            "serial_wall_ms": null,
+            "completion_rps": 10.119047619047619,
+            "offered_rps": 24
+          }
+        }
+      },
+      {
+        "visual_tokens": 5184,
+        "serial_ms": {
+          "H": 4.6021604583333335,
+          "M": 56.80750320833334,
+          "C": 12.942866458333334,
+          "X": 108.18387474999999,
+          "G": 100.62845198313396,
+          "R": 16.72124704166667
+        },
+        "saturated_ms": {
+          "H": 14.52409534375,
+          "M": 82.395113,
+          "media_decode": 113.805734890625,
+          "C": 0.0,
+          "X": 124.575030484375,
+          "G": 99.64881837368011,
+          "R": 15.62090265625
+        },
+        "diagnostics": {
+          "serial": {
+            "completions": 24,
+            "worker_batches": 24,
+            "serial_unattributed_ms": 3.789561257387201e-14,
+            "serial_wall_ms": 199.25765191666667
+          },
+          "saturated": {
+            "completions": 64,
+            "worker_batches": 63,
+            "serial_unattributed_ms": null,
+            "serial_wall_ms": null,
+            "completion_rps": 7.619047619047619,
+            "offered_rps": 22
+          }
+        }
+      },
+      {
+        "visual_tokens": 6400,
+        "serial_ms": {
+          "H": 5.583902208333334,
+          "M": 71.70194158333334,
+          "C": 14.796306916666666,
+          "X": 135.07030833333332,
+          "G": 125.00288899739583,
+          "R": 19.97430745833333
+        },
+        "saturated_ms": {
+          "H": 21.069710320754716,
+          "M": 127.27023560377359,
+          "media_decode": 150.24475509433964,
+          "C": 0.0,
+          "X": 151.37627816981131,
+          "G": 124.06872155531397,
+          "R": 18.597484
+        },
+        "diagnostics": {
+          "serial": {
+            "completions": 24,
+            "worker_batches": 24,
+            "serial_unattributed_ms": 0.0,
+            "serial_wall_ms": 247.1267665
+          },
+          "saturated": {
+            "completions": 53,
+            "worker_batches": 52,
+            "serial_unattributed_ms": null,
+            "serial_wall_ms": null,
+            "completion_rps": 6.309523809523809,
+            "offered_rps": 20
+          }
+        }
+      },
+      {
+        "visual_tokens": 7744,
+        "serial_ms": {
+          "H": 6.308857625000001,
+          "M": 105.74530183333333,
+          "C": 29.584432916666668,
+          "X": 171.48545845833334,
+          "G": 158.93637212117514,
+          "R": 24.677898791666667
+        },
+        "saturated_ms": {
+          "H": 36.06085457142857,
+          "M": 164.6938796904762,
+          "media_decode": 191.49320773809524,
+          "C": 0.0,
+          "X": 189.5733240952381,
+          "G": 156.30070604596818,
+          "R": 22.511681333333335
+        },
+        "diagnostics": {
+          "serial": {
+            "completions": 24,
+            "worker_batches": 24,
+            "serial_unattributed_ms": 0.0,
+            "serial_wall_ms": 337.801949625
+          },
+          "saturated": {
+            "completions": 42,
+            "worker_batches": 41,
+            "serial_unattributed_ms": null,
+            "serial_wall_ms": null,
+            "completion_rps": 5.0,
+            "offered_rps": 18
+          }
+        }
+      }
+    ],
+    "parallelism": {
+      "H": 1,
+      "M": 1,
+      "media_decode": 1,
+      "C": 1,
+      "X": 1,
+      "G": 1,
+      "R": 1
+    }
+  },
+  "pd": {
+    "kv_tokens": 29120,
+    "chunk_tokens": 512,
+    "step_seconds": 0.01618081578313253,
+    "measured_steps": 1328
+  },
+  "deployment": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "kv_cache_memory_bytes": 1073741824
+  }
+}
