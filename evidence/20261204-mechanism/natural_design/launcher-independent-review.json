@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-04T08:34:54.088622+00:00",
+  "verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "scope": "Read-only host launcher and its composition with the previously independently reviewed frozen natural controller. Synthetic metadata only; no Slurm, SSH, allocation, GPU or experimental-outcome access.",
+  "reviewed_source_sha256": {
+    "natural-launch.sbatch": "7598c78fabbd59d968b53eb309a860e29447aed2997b7394e9340d6f4467987e",
+    "natural_experiment/driver.py": "25a6e47f3e8f67c84e027ee86bd7900b57b9b235d68532446f540e017be03e18",
+    "natural_experiment/run_inside.sh": "6745a4f3bf1ac8808d89768f2e3a29b5c9c456ccbdfd9b83683b015ed0506a8c"
+  },
+  "prior_controller_independent_review": {
+    "file": "natural_design/independent-source-review.json",
+    "sha256": "d3d5a6bbe45d6683efa2786febd300dbb4c7333950bbe33a75eb5ee0823e984e"
+  },
+  "host_guards": {
+    "actual_allocation": "Reads scontrol for the current numeric Slurm job in UTC; requires RUNNING, exactly2700seconds, actual start no later than09:05UTC and EndTime no later than09:58UTC. allocation.json uses exclusive creation; existing progress/allocation or missing admission is rejected.",
+    "lock": "A dedicated natural/allocation.flock is held once by host fd9 across container execution; the inside entry takes no second lock.",
+    "identity": "The actual SIF is freshly hashed before apptainer and required to equal the frozen9f digest. Old EPD_SOURCE and EPD_PRIOR_ROOT bind readonly; model HF_HOME binds from EPD_HF_CACHE; main root remains the task workspace. EPD_MAIN_ROOT, EPD_NATURAL_ROOT and EPD_NATURAL_BUNDLE exactly match the reviewed inside entry.",
+    "cleanup_and_time": "Host INT timeout uses floor(EndTime-now-20), with KILL-after20. The controller separately reserves180seconds before the global end and bounds each deployment cleanup by its absolute deadline. If outer forced kill is needed, this is interruption, not proof of graceful cleanup; final Slurm/GPU-idle evidence remains required.",
+    "admission_composition": "Launcher does not submit jobs. Root must create the SHA-bound reviewed admission only after twelve original main slots completed, all main allocations terminal, source healthy and authoritative remaining budget>=3reservedGPUh. The frozen driver independently verifies those lifecycle/cleanup/source/accounting facts before fresh qualification or model-serving workers. Host presence check alone is not the complete admission check.",
+    "scope_limits": "Actual resource request4H800/CPU32/45minutes is supplied by the root submitter and freshly checked by runtime qualification; this source review does not certify an actual allocation or accounting ledger."
+  },
+  "resolved_finding": {
+    "id": "HOST1",
+    "original_source_sha256": "7de9b01cb237629526f2c10306ee3dcd54efb1e18bb4f1141c7f804996b2b7ad",
+    "original_problem": "Host safety guards used assert, which disappears under inherited PYTHONOPTIMIZE. A synthetic optimized helper accepted PENDING and missing admission and created allocation.json.",
+    "correction": "Root replaced all four safety assertions by explicit if/raise in7598. The old source is retained separately; no frozen controller, scientific configuration or measured result was changed.",
+    "status": "Resolved by explicit guards, independently retested under optimization0and1."
+  },
+  "independent_checks": {
+    "Git_Bash_syntax": "PASS",
+    "metadata_cases_per_optimization": 9,
+    "optimization_levels": [
+      0,
+      1
+    ],
+    "total_synthetic_cases": 18,
+    "cases": [
+      "valid_running_45minutes",
+      "PENDING",
+      "duration_one_second_short",
+      "duration_one_second_long",
+      "start_after09:05",
+      "missing_admission",
+      "existing_progress",
+      "existing_allocation_preserved",
+      "unknown_StartTime"
+    ],
+    "unexpected_acceptances": 0,
+    "Slurm_or_GPU_calls": 0,
+    "actual_main_validation_files_read": 0
+  },
+  "blocking_findings": []
+}

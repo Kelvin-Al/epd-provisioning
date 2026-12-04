@@ -1,0 +1,1 @@
+The earlier host helper used Python assertions for admission boundaries. Static review reproduced their removal under optimized Python; explicit exceptions replaced them before any optional job was submitted. Original source retained for this review trail. The frozen natural controller separately uses explicit checks.\n
