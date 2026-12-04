@@ -1,0 +1,21 @@
+{
+  "kind": "author_r3_evaluator_resource_floor_representation_correction",
+  "prior_source_sha256": "427b03e7290f415cdaf66950bc68191241a918569da4762460301feb876dd352",
+  "finding": "Root independent review found handwritten floor2.483333333333333 differed from authoritative elapsed-seconds arithmetic. Earlier synthetic fixture inherited the same rounded value.",
+  "correction": "Constant and fixture derive (231+2004)*4/3600=2.4833333333333334; positive actual-float assertion added. Exact lower bound/source binding remains strict; scoring/data gates unchanged.",
+  "source_sha256": {
+    "evaluate_selection_migrated.py": "e7ec4e5b642a04b4e28a935fe177bbec13ccc91768a11910988b3c626bcb0015",
+    "test_evaluate_selection_migrated.py": "7056af0bea128fdf82e413e3d7e56c673439118e4031684ec77e86480a1828c2",
+    "MIGRATION-EVALUATION.md": "aeb6891023649931bafd93604c0ebdb77da6d53c5dca768635380d9927320803"
+  },
+  "legacy_sha256": "01e3e4d35c63a4d74bbdf3bcdec22dfa3fbe67bb114473e5edd7db9523bee971",
+  "tests": {
+    "count": 8,
+    "failed": 0,
+    "synthetic_only": true
+  },
+  "prior_author_report_retained": "migration-evaluation-author-validation.json",
+  "no_remote_GPU_or_actual_validation": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "independent_review_pending": true
+}

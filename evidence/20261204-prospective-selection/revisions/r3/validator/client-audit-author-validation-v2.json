@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "author_client_audit_v2_bounded_amendment_validation",
+  "source_status": "Author candidate complete and paused for independent review before scientific freeze or new performance observations",
+  "source_sha256": {
+    "harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "harness/client_v2.py": "88614d373f02089fb5b158967d0b9eaf612598b2ff98d4aae66705dc5762841a",
+    "validator/selection_audit_v2.py": "73d13f4600e4bccedbd7868598421208fc7e3fc1fb8ce9a379a9ae387209fdf9",
+    "validator/test_selection_v2.py": "efd2684a58036247e2eead3327e275f6871d1e51c56cb69c5d24945d2e699303",
+    "validator/CLIENT-AUDIT-v2.md": "c321e6dead10ed91513e94761f78617094b95203cbe0464d0bb7324c5d349136"
+  },
+  "change_scope": [
+    "Generic declared PNG/JPEG MIME and exact image_sha256; no reencode in wire/client.",
+    "Explicit calibration_open30/0..30/block0 and service300/60..240/blocks1..3; namespace and duration mutations rejected."
+  ],
+  "unchanged_v1_source_sha256": {
+    "harness/wire.py": "48f66fc2a769e0871db30dd2cd79e0c45b122b7e8dfc6aee96935aa7fcd90ea2",
+    "harness/client.py": "e6ba71f4e4090ee1640dcafc36ad2ef1d2c22fca2ef3e23dae05262a8fe0f03d",
+    "validator/selection_audit.py": "008c9007ebb925e814996f2cd083cfccf8fb83637ecb4e8fdedc32c0b83930b8"
+  },
+  "CPU_tests": {
+    "count": 27,
+    "failures": 0,
+    "no_remote_or_GPU": true
+  },
+  "actual_prepared_v2_interface": {
+    "input_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+    "workloads": [
+      "frontend_png_o8",
+      "decoder_jpeg_o64"
+    ],
+    "six_profile_manifests_checked": true,
+    "per_workload_reserved_counts": {
+      "warm": 8,
+      "serial": 24,
+      "backlog": 8192
+    },
+    "all_exact_image_SHA_and_body_SHA_checks_passed": true,
+    "actual_visual_tokens_not_inferred": true
+  },
+  "strict_generation_and_SLO_policies_unchanged": true,
+  "no_new_performance_observations": true,
+  "independent_review_pending": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "independent_r3_container_entry_source_review",
+  "review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "review_scope": "Read-only R3 run_container/test delta against frozenR2; author did not write these entry sources. No remote, login, allocation, GPU or actual inference performed.",
+  "source_sha256": {
+    "execution/run_container.py": "e80efe6473b37413f5bba0312a36d902f7e8fd38e749eac66597908c9d91b918",
+    "execution/test_r3_host_context.py": "4d4b2f906a6abf9a03990f7259c27d0dd4ff4064c446a1474850474214f3f087",
+    "execution/allocation.py": "0c773d433ce063686ce9eeb54549b38221f05bfcedc888c52d9c4c071b491174",
+    "execution/resource_guard.py": "892a281a65c8126095f383beec99d0a94c947be9b801c5027f4d69400946a1ca",
+    "execution/host.py": "d4f8adc2266c6c84563b40b2dddc6b202c7d2a829f530e53e984cf9934978008",
+    "execution/campaign.sbatch": "72d511ebbe4c59c198b01ced230e8fa4300aef475fc89b6aae5030b41b36ea6e",
+    "execution/test_allocation.py": "2d25b5d87a4bf01f9128aedbd4f46813d7306f60acc0f8c3ac84fff35169f754",
+    "execution/test_resource_guard.py": "418743c55d3ceb36828d52102db619639a09a1c4e8959bc2680d6005a4d64464",
+    "harness/driver.py": "bb7487d3c0ac523adf28e8e2b511ecff406560b5c471f61576945a8e77728cf1",
+    "harness/resume.py": "cf3b907d7a3d4243f697909321af703aef9035adac940b57e58454580c1dc2c2",
+    "secondary-s2/run.py": "fbc8ee096cb67bcbd1a1a7c37d113cda245ffb6b3de00d1e36096f7257438f70"
+  },
+  "baseline_run_container_sha256": "001bd5122e0ff43c3f35812afa776ee5adde20adcd935a9d520a155fd29b87f5",
+  "unchanged_owned_process_and_write_function_AST": {
+    "sha": true,
+    "write_record": true,
+    "command": true
+  },
+  "unchanged_baseline_execution_files": {
+    "execution/allocation.py": true,
+    "execution/resource_guard.py": true,
+    "execution/host.py": true,
+    "execution/campaign.sbatch": true,
+    "execution/test_allocation.py": true,
+    "execution/test_resource_guard.py": true
+  },
+  "tests": {
+    "new_r3_host_context": {
+      "count": 5,
+      "failures": 0,
+      "cases": [
+        "missingprimary rejects",
+        "deployments alone insufficient",
+        "4860inclusive",
+        "1secondshort rejects",
+        "surplus doesnotexpand"
+      ]
+    },
+    "original_allocation_and_resource_guard": {
+      "count": 31,
+      "failures": 0
+    },
+    "actual_SSH_container_GPURuntime": "NOT_PERFORMED"
+  },
+  "findings": [],
+  "reviewed_contract": {
+    "migration": "Frozen M/T SHA checks precede driver invocation; both paths and both digests passed explicitly. R3 Controller checks quartet and frozen-manifest inclusion; default resume-source stays task-owned.",
+    "secondary_prerequisite": "Primary command must return0; separately source-verified primary_completed requires execution completed/phase finished and exactly24 unique expected off-mode main deployments plus6 on-mode diagnostics. No gain/performance value admission gate.",
+    "secondary_deadline": "Only whole4860s (4*900+1200audit+60margin) admitted before hard_end-600. The same computed secondary_end is passed as execution deadline and outer command timeout; no shortened windows.",
+    "secondary_output": "ROOT/results-s2, matching the S2 runner fixed fresh independent output guard. Original ROOT/results retained.",
+    "global_bound": "hard_end comes from allocation record constrained by actual scheduler/calendar/cumulative remaining grant. Primary and S2 resource_deadline guards recheck40GPUh/4GPU and inclusive limits. Host allocation/calendar watchdog and birth-identity-owned cleanup are unchanged.",
+    "failure_and_cleanup": "Exception phase is retained separately; primary failed prevents S2. Container finally keeps owned-group cleanup, restores originalCPUset and bounds postflight; scientific verdict remains INCONCLUSIVE."
+  },
+  "conservative_admission_note": "Unchanged allocation.parse_allocation still requires the original534-minute full experiment maximum even when resuming. This can conservatively reject a shorter resumed allocation; it does not loosen budget or deadline. Operator informed.",
+  "limitations": [
+    "Five new tests exercise pure admission arithmetic, not full real container execution. M/T wiring and stage/output ownership were statically cross-checked against current driver/resume/S2 source.",
+    "Existing31 allocation/resource tests do not establish real Slurm state or actual process/GPU cleanup.",
+    "Postflight identity PASS and source/CPU review PASS never imply scientific gain or complete runtime qualification."
+  ],
+  "no_source_modifications_by_reviewer": true
+}

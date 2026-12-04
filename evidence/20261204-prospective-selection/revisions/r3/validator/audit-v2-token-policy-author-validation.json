@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "author_auditor_actual_token_policy_amendment",
+  "new_version": "selection-audit-2.0.1",
+  "source_sha256": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+  "test_sha256": "d4b1523813e01b858cdf8ae5552fa09ac23bbda708ff9d798835186b80ea0e3a",
+  "prior_source_preserved_sha256": "73d13f4600e4bccedbd7868598421208fc7e3fc1fb8ce9a379a9ae387209fdf9",
+  "policy": "Existing central policy actual native positiveV<=1600 with sameentity consistency; no geometry substitution or equality-to1600 assumption. Successful E forward remains checked when later SSE fails.",
+  "tests": {
+    "total": 33,
+    "failures": 0,
+    "new_mutations": [
+      "1601 rejected",
+      "784 accepted",
+      "sameentity1599vs1600 rejected"
+    ]
+  },
+  "no_new_performance_data_or_GPU": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "independent_root_review_required": true
+}

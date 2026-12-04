@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "author_client_v2_completion_dispatch_contract_fix",
+  "version": "selection-client-2.0.1",
+  "source_sha256": {
+    "harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "validator/test_selection_v2.py": "c581547aa66c58df4cfa56d6eb9d6bf57bb21b3e7883be6645cbab3fdd2691e2"
+  },
+  "prior_client_source_sha256": "88614d373f02089fb5b158967d0b9eaf612598b2ff98d4aae66705dc5762841a",
+  "unchanged_audit_v2_sha256": "73d13f4600e4bccedbd7868598421208fc7e3fc1fb8ce9a379a9ae387209fdf9",
+  "changes": [
+    "Stop consuming and close response immediately at SSE DONE, preserving DONE clock independent of delayed EOF.",
+    "Compute payload hash before actual-dispatch stamp; final send-coroutine cutoff guard emits an offered-but-not-dispatched terminal rather than HTTP."
+  ],
+  "tests": {
+    "count": 30,
+    "failures": 0,
+    "new_regressions": [
+      "Loopback server sends valid DONE then holds EOF beyond drain; success retained at DONE.",
+      "Coroutine deliberately released after cutoff never invokes HTTP.",
+      "Payload hashing crosses cutoff before dispatch stamp; no HTTP sent."
+    ]
+  },
+  "no_new_performance_data": true,
+  "no_remote_auth_or_GPU": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "independent_review_pending": true
+}

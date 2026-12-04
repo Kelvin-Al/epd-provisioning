@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "kind": "independent_runtime_controller_PD_source_review",
+  "acceptance_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/4",
+  "review_scope": "Read-only review of other author runtime/pool/controller/PD route; no review of own predictor as independent proof. No remote/GPU/model execution or newscientificoutcomes read.",
+  "source_consistency": [
+    {
+      "path": "harness/driver.py",
+      "sha256": "3183c2dd3b5bcacca25cf539e639d1f0605b6faf0427f04e6c596e65013a2c4e",
+      "expected_sha256": "3183c2dd3b5bcacca25cf539e639d1f0605b6faf0427f04e6c596e65013a2c4e",
+      "matches": true
+    },
+    {
+      "path": "harness/pool.py",
+      "sha256": "a887fee7326183c3af0866c3a9e53375eccb40dfd9b3021fcb7df535938d6468",
+      "expected_sha256": "a887fee7326183c3af0866c3a9e53375eccb40dfd9b3021fcb7df535938d6468",
+      "matches": true
+    },
+    {
+      "path": "harness/runtime_hook.py",
+      "sha256": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+      "expected_sha256": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+      "matches": true
+    },
+    {
+      "path": "harness/runtime_adapter.py",
+      "sha256": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19",
+      "expected_sha256": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19",
+      "matches": true
+    },
+    {
+      "path": "harness/qualification.py",
+      "sha256": "eab44688d4d6a575cfe69df5a76b7d47620077f61fbd72a40dfb524ad1a13234",
+      "expected_sha256": "eab44688d4d6a575cfe69df5a76b7d47620077f61fbd72a40dfb524ad1a13234",
+      "matches": true
+    },
+    {
+      "path": "harness/pd_profile.py",
+      "sha256": "56ceae3f2f9fb2961da37656146c3b4e087db51013306aa8bec1053e29009815",
+      "expected_sha256": "56ceae3f2f9fb2961da37656146c3b4e087db51013306aa8bec1053e29009815",
+      "matches": true
+    },
+    {
+      "path": "harness/proxy_observer.py",
+      "sha256": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+      "expected_sha256": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+      "matches": true
+    },
+    {
+      "path": "harness/exec_affinity.py",
+      "sha256": "6dd7c6a99ffcd5439c46c1039b9d34c1d4d8b2463a101008a2550baef0d9fea1",
+      "expected_sha256": "6dd7c6a99ffcd5439c46c1039b9d34c1d4d8b2463a101008a2550baef0d9fea1",
+      "matches": true
+    },
+    {
+      "path": "harness/cache_cleanup.py",
+      "sha256": "e5d3806539ed648e8836e26d3bdb77ddef656903b502149cd74d4a2b1851da73",
+      "expected_sha256": "e5d3806539ed648e8836e26d3bdb77ddef656903b502149cd74d4a2b1851da73",
+      "matches": true
+    },
+    {
+      "path": "harness/ownership.py",
+      "sha256": "c901ee151da4a17d570abce322682ed178fe5f932ffa8943286767b1e78bfdd4",
+      "expected_sha256": "c901ee151da4a17d570abce322682ed178fe5f932ffa8943286767b1e78bfdd4",
+      "matches": true
+    },
+    {
+      "path": "harness/collect_environment.py",
+      "sha256": "5f2d46e0e6ecb08c23c20eea84e619ee001b737af80dd2b3887181ee257b6006",
+      "expected_sha256": "5f2d46e0e6ecb08c23c20eea84e619ee001b737af80dd2b3887181ee257b6006",
+      "matches": true
+    },
+    {
+      "path": "harness/test_selection_harness.py",
+      "sha256": "9c5fffdd366e7f51bbcf374ccc44b56b7925780b10bfc7c24d53bfa729a905e1",
+      "expected_sha256": "9c5fffdd366e7f51bbcf374ccc44b56b7925780b10bfc7c24d53bfa729a905e1",
+      "matches": true
+    },
+    {
+      "path": "harness/README.md",
+      "sha256": "7bce52e5db9d4824c986635b0b2fc6c6f247ef54756a3330a00c31a797da7dd0",
+      "expected_sha256": "7bce52e5db9d4824c986635b0b2fc6c6f247ef54756a3330a00c31a797da7dd0",
+      "matches": true
+    }
+  ],
+  "source_consistency_mismatches": 0,
+  "author_report_sha256": "f8fa74ef20414987cc030916def8eeb50eab805dc51efa62626340a3f6e0882b",
+  "central_policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+  "reviewer_CPU_test_execution": {
+    "command": "python -B -m unittest discover -s harness -p test_selection_harness.py -v",
+    "tests_run": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "SyntheticCPU and actualcapturedsource compile guards, not actualCUDA/model/runtimequalification"
+  },
+  "findings_resolved": [
+    "Actual Prometheus num_preemptions_total family is parsed, zero/positivepreemption retained",
+    "PD generatedindexcount separated from actualofferedjournalcount",
+    "KV/waiting/running and actualinflight observations retained without saturatedcapacity gate",
+    "Absolute300s and30s manifests checked againstpolicy maxinflight256 andSLO/phase",
+    "Prospective reviewer tokens bound toartifact+readyhashes, bounded1200s andfollowingmandatoryworkreservation",
+    "Independent static A/B capture separation and candidate beforeothercandidateprobes beforeheldout order"
+  ],
+  "PD_route_review": {
+    "sixteen_calibration_entities": "Fixedfirstsource occurrence, neverlatencyselected",
+    "encoder_source": "Actualencoder returnedec_transfer_params, cache_save and actualV; safetensorsshape checked",
+    "raw_fallback": "Metadataonly rewrite explicitlyrejects rawdata fallback",
+    "dynamic_key": "FreshrequestUUID ->actualrender mm_hash ->registered route ->actualconnector cachequery callback",
+    "identifier_source_anchor": {
+      "file": "source/container-base/v1/engine/input_processor.py",
+      "get_mm_identifier_line": 297,
+      "feature_identifier_line": 529,
+      "meaning": "WithoutLoRA, renderedmm_hash is returnedunchanged asrequest featureidentifier; hook rejectsLoRA",
+      "file_sha256": "97f66659814177d3f7b72b959f09201cbdd1794de21ec1542fe8970f18a1a2b6"
+    },
+    "cache_bytes": "VerifiedsourceSHA/bytes and sameinode hardlink, retainedseedanchorspre/posthashed",
+    "reference": "Fixed20sC64 finiteSSE observation; C32 sensitivity notfallback; noEorPDvision; 8GiB perPD fixed",
+    "source_chain": "RawPDclient lifecycle/SSEmilestones, returnedmetadata, cache/hash/alias events, metrics/drains andseedfiles hashed",
+    "runtime_compatibility_proven": false
+  },
+  "deadline_and_isolation_review": {
+    "CPU": "32logicalaffinity,2client/30server; noexclusivephysicalcoreclaim",
+    "GPU": "Exactlyfourassigned atlaunch, idleprobes andbirthtickbound ownedcleanup",
+    "two_windows": "Fixed300s windows with30sbackendverifiedemptydrains and900swholedeploymentcap; refusalonmissingdrain",
+    "failure": "Failed/partial outputs retained; cleanup failure stopsfollowingwork; nooutcomedependentretry",
+    "grant": "Explicitresource/outerexecutiondeadline andsource/authorization/ledgerbinding; capturesreservedtimeincludingidle/failure"
+  },
+  "H_risk_assessment": {
+    "risk": "OriginalPNG up to9.15MB can exposeproxyJSON/forwardserialization/client andsharedCPU constraints unrepresented by4Eresources+PD score",
+    "current_observations": "ProxyASGIbyte/lifecycle, planneddispatchlag, host/logicalCPU counters arediagnostic signals, notcompleteH attribution",
+    "threadCPU_envelope_limit": "Acrossawait, evenstrictscienceinflight1 mayincludehealth/metrics/background on sameeventloopthread; existingapi_scope startsafterFastAPI parse/validation",
+    "qualified_future_subset": "Actual synchronousparse/rewrite/serialization CPU withrequestcontext andguardedsource couldsupportdescriptivepartialH; no completeHbound withoutcoverage",
+    "decision": "No newH ranking/instrumentation; retainprimarymisses anddeclaredconditionalassumptions; optionalqualifiedsubsetdescriptive orunknown only"
+  },
+  "limitations": [
+    "StaticCPU/source review PASS doesnot qualify actualruntime or scientificperformance",
+    "FreshSIF/model/patchorigins, Linuxprocesscleanup andGPUidle remainruntimechecks",
+    "Actual16image dynamicmetadata/cache/shape compatibility mustqualify orPDref remainsunknown/ABSTAIN",
+    "Timingon diagnostic includesEandPD observers; notisolatedEonly calibrationobserveroverhead",
+    "No automaticopaquegraphdiscovery, stationarycapacity, SLO orquality guarantee"
+  ],
+  "blocking_findings_remaining": [],
+  "static_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "remote_operations": 0,
+  "GPU_operations": 0
+}

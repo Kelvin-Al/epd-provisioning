@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "kind": "incremental_independent_runtime_review_addendum",
+  "prior_review_file": "independent-runtime-controller-PD-review.json",
+  "prior_review_sha256": "ccdeadc0695fbf89a6b25b457bac1ec9d45d953c7f0c743d901b4a0b159a7f48",
+  "prior_source_facts_preserved": true,
+  "new_author_report_sha256": "ae4bbcd74208b5225cf96a83f1e55c9374661586edfd87d5b508cf95179c0a3b",
+  "new_approved_driver_sha256": "03f4b379f5ac5bf91141bfd48db24f871207ac6110112b71ef8cdf41d9b53da4",
+  "changed_files": [
+    {
+      "file": "harness/driver.py",
+      "previous_review_sha256": "3183c2dd3b5bcacca25cf539e639d1f0605b6faf0427f04e6c596e65013a2c4e",
+      "new_sha256": "03f4b379f5ac5bf91141bfd48db24f871207ac6110112b71ef8cdf41d9b53da4"
+    },
+    {
+      "file": "harness/test_selection_harness.py",
+      "previous_review_sha256": "9c5fffdd366e7f51bbcf374ccc44b56b7925780b10bfc7c24d53bfa729a905e1",
+      "new_sha256": "7d12f68145cf6a384d36ed0a34eac085234b3c79c55dadb5f149bd61216bacc0"
+    },
+    {
+      "file": "harness/README.md",
+      "previous_review_sha256": "7bce52e5db9d4824c986635b0b2fc6c6f247ef54756a3330a00c31a797da7dd0",
+      "new_sha256": "a767bbdf0b918186eef8be90d2a2d9ff892058ca5c728ab17cac344484109673"
+    }
+  ],
+  "unchanged_previously_reviewed_sources": {
+    "harness/pool.py": "a887fee7326183c3af0866c3a9e53375eccb40dfd9b3021fcb7df535938d6468",
+    "harness/runtime_hook.py": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+    "harness/runtime_adapter.py": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19",
+    "harness/qualification.py": "eab44688d4d6a575cfe69df5a76b7d47620077f61fbd72a40dfb524ad1a13234",
+    "harness/pd_profile.py": "56ceae3f2f9fb2961da37656146c3b4e087db51013306aa8bec1053e29009815",
+    "harness/proxy_observer.py": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+    "harness/exec_affinity.py": "6dd7c6a99ffcd5439c46c1039b9d34c1d4d8b2463a101008a2550baef0d9fea1",
+    "harness/cache_cleanup.py": "e5d3806539ed648e8836e26d3bdb77ddef656903b502149cd74d4a2b1851da73",
+    "harness/ownership.py": "c901ee151da4a17d570abce322682ed178fe5f932ffa8943286767b1e78bfdd4",
+    "harness/collect_environment.py": "5f2d46e0e6ecb08c23c20eea84e619ee001b737af80dd2b3887181ee257b6006"
+  },
+  "all_current_sources_match_new_author_record": true,
+  "mismatches": [],
+  "new_guard_review": [
+    {
+      "guard": "Preprofilecodepinned12leafinventory",
+      "conclusion": "profile_inputs_check comparespreparedprofile inventory withcode/input-identities/profile-schedules-manifest.json; bindsstaticinputSHA; verifiesall12warm/serial/backlogleaves beforeprofiling",
+      "source_anchor": "harness/driver.py:108"
+    },
+    {
+      "guard": "Postcandidateempiricalalsofinalmanifestpinned",
+      "conclusion": "inputs_check upgradesfinal=True wheneverfrozen_prepared_sha256 exists; soempirical andheldout deploysboth recheckcandidateboundcompletedynamicinventory",
+      "source_anchor": "harness/driver.py:207"
+    }
+  ],
+  "packaging_prerequisite": {
+    "code_mirror_file": "input-identities/profile-schedules-manifest.json",
+    "expected_bytes_sha256": "78135192ada29eb6ef3a96b5ee88d59d9e5eaced01c39ba0fb595be8f9ed51be",
+    "scope": "Must be includedinmanifestfrozencodepackage; absence/mutationfailsclosed beforeprofiling, notclaimedruntimeverifiedbythislocalreview"
+  },
+  "independent_CPU_execution": {
+    "command": "python -B -m unittest discover -s harness -p test_selection_harness.py -v",
+    "tests_run": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0,
+    "new_negative_tests": [
+      "actualserialscheduleonebytemutationrefused",
+      "postcandidateempiricaldynamicmanifestmutationrefused"
+    ]
+  },
+  "current_policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+  "blocking_findings_remaining": [],
+  "static_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "scope": "Onlythetwonewguardchanges andchangedtests/README reviewed; previousruntime/PDsourceapprovalretainsoldexacthashes. Noownpredictorindependentreview, noactualruntimequalification.",
+  "remote_operations": 0,
+  "GPU_operations": 0,
+  "new_performance_outcomes_accessed": false
+}

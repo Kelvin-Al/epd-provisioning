@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "kind": "independent_r3_resume_harness_incremental_review",
+  "reviewed_at_utc": "2026-12-04T16:14:56.612101+00:00",
+  "static_review_verdict": "PASS",
+  "scientific_runtime_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "harness/driver.py": "bb7487d3c0ac523adf28e8e2b511ecff406560b5c471f61576945a8e77728cf1",
+    "harness/resume.py": "cf3b907d7a3d4243f697909321af703aef9035adac940b57e58454580c1dc2c2",
+    "harness/test_resume_r3.py": "9fa3d3cee7410f9e373e7f58f766e2b0baf2aaa15709a1f81b3d7ed92d703dbf"
+  },
+  "reviewed_documents_sha256": {
+    "RESUME.md": "c69ea7373d9005af8bab87eb11c3a10860cf93e5789ae16564427bc7f4f8b981",
+    "resume-author-validation.json": "bd2aeca63b8b6b4fd5c3f9a0119af48fdb15bbe26b9c2e2963742fbbc4f19473"
+  },
+  "scope": "Bounded source/CPU review of the r3 continuity path only. No remote, scheduler or GPU action. Separately authored migration-aware evaluator and S2 implementation are outside this independent review.",
+  "parent_delta": {
+    "only_changed_existing_R2_leaf": "harness/driver.py",
+    "all_other_existing_R2_leaves_byte_identical": true,
+    "native_pool_client_auditor_predictor_policy_and_inputs_unchanged": true
+  },
+  "independently_executed_checks": {
+    "resume_synthetic_and_actual_controller_flow_tests": 10,
+    "existing_contract_and_actual_allocation_method_regressions": 31,
+    "failures": 0,
+    "errors": 0,
+    "actual_closed_R2_source_contract": "PASS",
+    "actual_common_profiles": 2,
+    "actual_baseline_empirical_profiles": 2,
+    "actual_candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a"
+  },
+  "findings": [
+    {
+      "name": "closed common-only source and chronology",
+      "verdict": "PASS",
+      "detail": "Exact original R2 code/runtime/environment/allocation chain; four unique completed and cleaned common A/B attempts only. Existing heldout/diagnostic/other-config/old-approval markers reject import. Whole extracted source tree and import leaves are inventoried and rehashed."
+    },
+    {
+      "name": "original forecast bytes and new prospective approval",
+      "verdict": "PASS",
+      "detail": "Candidate and ready bytes are copied without refit or backfilled R2 approval. New approval binds exact original/new driver, ready, candidate, source allocation and migration SHA, and must have explicit-offset UTC strictly before fresh allocation start. Migration manifest must be an inventoried leaf of newly qualified code. Original capture is never overwritten."
+    },
+    {
+      "name": "fresh environment and cumulative resource constraints",
+      "verdict": "PASS",
+      "detail": "Fresh PASS model/source/software/CUDA/SIF/runtime-patch and four-H800 hardware-class checks; fresh32 logical2-client+30-server disjoint partition. New prior ledger must retain at least the approval minimum. Existing whole-grant/calendar/deployment guards remain active."
+    },
+    {
+      "name": "remaining stages and true review gate",
+      "verdict": "PASS",
+      "detail": "Resume skips common measurement, new arrivals, candidate fit and expired original candidate waiting; seeds the exact2 common empirical baselines. Six fixed300-second other-config probes run before the newly frozen all-methods artifact and its genuine1200-second review gate. No heldout branch bypass is added; all24 original main and6 diagnostic900-second caps remain."
+    }
+  ],
+  "remaining_budget": {
+    "profile_cap_seconds": 1920,
+    "remaining_mandatory_seconds": 28980,
+    "comment": "1920 remaining profile cap plus30*900 complete deployments plus60 cleanup; previously consumed common work is imported rather than repeated, while prior reservations remain charged."
+  },
+  "external_operator_responsibilities": [
+    "Verify the source archive transport hash before extraction; resume.py binds the consumed extracted tree and treats archive SHA as owner-supplied provenance.",
+    "Publish/audit the migration and forecast chronology before allocation; forecast_public_commit is provenance metadata, not a network publication check in this local helper.",
+    "Use authoritative complete sacct charges in the approval and fresh prior ledger. The helper historical elapsed-time floor is not a replacement for full reserved-allocation accounting.",
+    "Fresh allocation/runtime admission must actually pass; same hardware class and software identity do not prove identical timing across allocations."
+  ],
+  "limits": [
+    "This source/CPU PASS neither qualifies r3 actual serving nor establishes recommendation accuracy, SLO/quality gain or stationary capacity.",
+    "The source-qualified common timing data transfer across allocations remains an explicit conditional assumption; logical/device identities may differ."
+  ],
+  "blocking_findings": []
+}

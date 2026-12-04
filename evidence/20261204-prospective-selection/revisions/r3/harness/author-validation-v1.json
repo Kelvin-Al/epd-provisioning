@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "scope": "Author validation of new local source and CPU contracts only; not scientific or actual-runtime qualification",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "recorded_utc": "2026-12-04T12:05:39.402471+00:00",
+  "test_command": "python -B -m unittest discover -s harness -p test_selection_harness.py -v",
+  "tests": {
+    "run": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0
+  },
+  "source_sha256": {
+    "harness/driver.py": "3183c2dd3b5bcacca25cf539e639d1f0605b6faf0427f04e6c596e65013a2c4e",
+    "harness/pool.py": "a887fee7326183c3af0866c3a9e53375eccb40dfd9b3021fcb7df535938d6468",
+    "harness/runtime_hook.py": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+    "harness/runtime_adapter.py": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19",
+    "harness/qualification.py": "eab44688d4d6a575cfe69df5a76b7d47620077f61fbd72a40dfb524ad1a13234",
+    "harness/pd_profile.py": "56ceae3f2f9fb2961da37656146c3b4e087db51013306aa8bec1053e29009815",
+    "harness/proxy_observer.py": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+    "harness/exec_affinity.py": "6dd7c6a99ffcd5439c46c1039b9d34c1d4d8b2463a101008a2550baef0d9fea1",
+    "harness/cache_cleanup.py": "e5d3806539ed648e8836e26d3bdb77ddef656903b502149cd74d4a2b1851da73",
+    "harness/ownership.py": "c901ee151da4a17d570abce322682ed178fe5f932ffa8943286767b1e78bfdd4",
+    "harness/collect_environment.py": "5f2d46e0e6ecb08c23c20eea84e619ee001b737af80dd2b3887181ee257b6006",
+    "harness/test_selection_harness.py": "9c5fffdd366e7f51bbcf374ccc44b56b7925780b10bfc7c24d53bfa729a905e1",
+    "harness/README.md": "7bce52e5db9d4824c986635b0b2fc6c6f247ef54756a3330a00c31a797da7dd0"
+  },
+  "captured_source_verification": {
+    "compiled_patches": 8,
+    "verified_source_captures": 35,
+    "manifests": {
+      "source-overlay-manifest.json": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+      "source-base-manifest.json": "850834ea871aabd9f97e81ee74521c89568e566158f3a762b75639049e70dcad",
+      "source-extra-manifest.json": "58cb09195f13d32086cecf732ba9b849fcf266ed280ffdc7ddda8189fda14203",
+      "serving-overlay-manifest.json": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5"
+    }
+  },
+  "no_remote_calls": true,
+  "no_GPU_calls": true,
+  "no_model_execution": true,
+  "old_source_trees_modified": false,
+  "review_fixes": [
+    "Actual num_preemptions_total family",
+    "Explicit UTF8 source loading",
+    "36000 seconds is a cap, not exact minimum",
+    "Two prospective SHA review gates bounded1200seconds and complete-following-work reservation",
+    "Outer driver/postflight deadline explicitly shared",
+    "SSE milestone replay for PD completions",
+    "PD waiting0, positive preemption, lower observed inflight and zero in-window completions retained"
+  ],
+  "outstanding_actual_runtime_checks": [
+    "Authorized allocation and cumulative resource ledger",
+    "Fresh SIF/checkpoint/source/torch/vllm/runtime leaf and patched module identities",
+    "Linux birth-bound process cleanup and allocated-GPU idle observations",
+    "Actual16-entity metadata/render-hash/embedding route compatibility",
+    "Independent per-phase audits and frozen prediction review approvals"
+  ]
+}

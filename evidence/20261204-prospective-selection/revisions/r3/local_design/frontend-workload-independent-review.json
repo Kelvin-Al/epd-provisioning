@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "independent_pre_freeze_workload_design_review",
+  "reviewer": "delegated_evidence_auditor",
+  "scientific_verdict": "INCONCLUSIVE",
+  "no_performance_measurements": true,
+  "metadata_statistics": [
+    {
+      "workload": "vision5184_o8",
+      "n": 48,
+      "source_pixels_min_median_max": [
+        20083,
+        219818.0,
+        4915200
+      ],
+      "wire_pixels_min_median_max": [
+        3986640,
+        4034464.0,
+        4064256
+      ],
+      "upscaled_count": 44,
+      "source_at_least1MP": 14,
+      "source_at_least2MP": 12,
+      "wire_source_area_ratio_median": 18.380051931462546
+    },
+    {
+      "workload": "decode1600_o64",
+      "n": 48,
+      "source_pixels_min_median_max": [
+        28600,
+        381510.0,
+        5460480
+      ],
+      "wire_pixels_min_median_max": [
+        1199520,
+        1241856.0,
+        1254400
+      ],
+      "upscaled_count": 32,
+      "source_at_least1MP": 16,
+      "source_at_least2MP": 14,
+      "wire_source_area_ratio_median": 3.283092811465382
+    }
+  ],
+  "sources": {
+    "prepared_input_plan_sha256": "f744728c81c329aea64f34462c3ecc8df5d1d52950be75c39f7867c65ecc5dd1",
+    "input_builder_sha256": "1aa8b920a73f263511b71be138bd08bb8371a42e7281625209f5d10ba857f277"
+  },
+  "recommendation": "Metadata-selected large natural source dimensions with a shared smaller runtime visual cap; separate decoder-oriented workload retained. No guarantee of binding resource or superiority.",
+  "existing_prepared_or_code_modified": false,
+  "note_sha256": "ae0f3efe98904950cd110b05006cc4299733afc9ebad8e575ef5c33ec218c8a9"
+}
