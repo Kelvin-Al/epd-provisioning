@@ -1,0 +1,35 @@
+{
+  "scope": "Main-allocation reconciliation only; no experiment reruns or scientific-result selection.",
+  "checks": [
+    {
+      "check": "actual_main_exact_partition_and_containment",
+      "result": "verified"
+    },
+    {
+      "check": "wrong_gpu_count",
+      "result": "rejected_as_expected"
+    },
+    {
+      "check": "elapsed_mismatch",
+      "result": "rejected_as_expected"
+    },
+    {
+      "check": "undeclared_timezone",
+      "result": "rejected_as_expected"
+    },
+    {
+      "check": "unfinished_selected_allocation",
+      "result": "rejected_as_expected"
+    },
+    {
+      "check": "duplicate_selected_allocation",
+      "result": "rejected_as_expected"
+    },
+    {
+      "check": "allocation_excluding_controller_start",
+      "result": "INCONCLUSIVE_as_expected"
+    }
+  ],
+  "count": 7,
+  "failures": 0
+}

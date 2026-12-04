@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "scope": "Independent source/token/status continuity and captured qualification/reverification evidence. No live checkpoint/runtime rehash by this Windows auditor, no paired inference or quality claim.",
+  "post_planned": true,
+  "driver_sha256": "3efca97a688ba2f0520b2ab65a026d0224c64a453bb3b3739bd854f3e4b9ea13",
+  "old_controller_sha256": "67bc69b06c52e9da63165c4d3330c4b0bf7eeb5f423ae8eb49447151348a6686",
+  "source_allocation": "845063",
+  "allocation": "846049",
+  "canonical_new_and_old_token_source_bindings_match": true,
+  "new_prepared_manifest_sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2",
+  "new_prepared_inventory_leaves_verified": 6,
+  "prior_independent_P1_P2_prerequisite_report": {
+    "path": "serving_audit/p2_final/environment-and-prerequisites-audit.json",
+    "sha256": "5a04ccbcae947ba3a1e8270f2077951dcd1b2bf8ad7e5737fa2646194162f763"
+  },
+  "recorded_prerequisites": {
+    "eligible": true,
+    "reasons": [],
+    "actual_primary_attempt_records": 12,
+    "actual_sensitivity_attempt_records": 4,
+    "count_policy": "Actual records only, regardless of success or failure. Missing/skipped/duplicate slots do not satisfy the gate."
+  },
+  "original_and_followup_status_and_terminal_marker_hashes_match": true,
+  "fresh_environment_fields_match": {
+    "model_repository": true,
+    "model_revision": true,
+    "model_manifest": true,
+    "source_manifest": true,
+    "torch": true,
+    "vllm": true,
+    "cuda_runtime": true,
+    "python": true
+  },
+  "same_container_checkpoint_reverification": {
+    "recorded": {
+      "files_verified": 14,
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "manifest_identity": "8e1168c9066966df4850e40d67802dddf71a5d67941affa2a747cbee579a4ca5"
+    },
+    "independently_recomputed_expected_manifest_identity": "8e1168c9066966df4850e40d67802dddf71a5d67941affa2a747cbee579a4ca5",
+    "expected_file_count": 14,
+    "expected_manifest_matches": true,
+    "source_method": "Frozen driver checks exact checkpoint file set and per-file SHA256/bytes before entering P3; manifest_identity is SHA256 of json.dumps(expected model_manifest, sort_keys=True).",
+    "limitation": "Actual model bytes are not embedded in this archive. This audit verifies the pinned checker and its captured result, not a second physical rehash."
+  },
+  "recorded_source_runtime_verification": {
+    "old_followup": {
+      "followup_code": {
+        "files_verified": 8,
+        "manifest_sha256": "2ef8e3cd6768ac0abc6844a6d036290f766592ab3b2d202352d4952d4275b8f9"
+      },
+      "original_code": {
+        "files_verified": 127,
+        "manifest_sha256": "06b619fb2bfe6632551608efe99afc1de31d719e590d92d44db43de4c897f937"
+      },
+      "original_prepared": {
+        "files_verified": 32,
+        "manifest_sha256": "9e97b2ea828323237a4d049f807944b318a1649fe09f682c9e62c881744f8e44"
+      },
+      "sensitivity_prepared": {
+        "files_verified": 9,
+        "manifest_sha256": "ac7d3912599f3d45725eb7499270f9d44b8eb8ed4b4db5885a75c5c9a2b962b0"
+      },
+      "runtime": {
+        "manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+        "leaves_verified": 5802,
+        "kinds": {
+          "overlay_file": 17,
+          "container_symlink": 5785
+        }
+      },
+      "original_proxy_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2"
+    },
+    "new_code": {
+      "files_verified": 8,
+      "manifest_sha256": "6a2b3ca743555d21419e9c08c5f7256fa8b75ea9fb200426b6b2419ed876ada8"
+    },
+    "new_prepared": {
+      "files_verified": 6,
+      "manifest_sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2"
+    }
+  },
+  "actual_configuration": {
+    "encoders": 2,
+    "pd": 2,
+    "pd_kv_cache_bytes": 1073741824,
+    "pd_chunk_tokens": 512,
+    "max_model_len": 8192,
+    "encoder_max_seqs": 1,
+    "cpu_affinity_count": 32
+  },
+  "terminal_execution": {
+    "phase": "finished",
+    "stopped": false,
+    "attempts": 1,
+    "execution": "completed",
+    "exit_code": 0,
+    "started_utc": "2026-12-04T01:22:52.844418+00:00",
+    "finished_utc": "2026-12-04T01:45:25.653081+00:00",
+    "final_cleanup_verified": true,
+    "allocated_gpu_absence_checks": 2,
+    "all_allocated_gpu_absence_checks_true": true,
+    "children_reaped": true,
+    "ec_directory_removed": true
+  },
+  "source_and_checkpoint_claim_scope": "Identity and cleanup evidence only. P3 is exploratory, selected from the old frozen recommendation after P0 and the first P1 arm had been observed; no scientific victory gate."
+}

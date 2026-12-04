@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "status": "Audited terminal inputs for descriptive plotting; no pair/sign test.",
+  "path_base": "Published evidence/20261204-icml campaign root, supplied explicitly by the reader.",
+  "post_planned": true,
+  "phase": "P3_exploratory_single_arm",
+  "seed": 8120401,
+  "arm": "2e2pd",
+  "planned_rate_rps": 24.95,
+  "arrival_duration_s": 1200,
+  "primary_interval_offsets_s": [
+    60,
+    1140
+  ],
+  "primary_window_s": 1080,
+  "predeclared_descriptive_bin_design": {
+    "queue_reporting": "Per-role/per-worker mean and peak queue observations separately; no inferred zero for missing scrapes",
+    "reference_violation_denominator": "All requests by planned arrival in each bin, retaining all terminal failures and missing usage",
+    "report_full_interval_offsets_seconds": [
+      0,
+      1200
+    ],
+    "report_primary_interval_offsets_seconds": [
+      60,
+      1140
+    ],
+    "throughput_denominator": "Successful completions by done timestamp in each fixed bin; no arrival-cohort drain substitution",
+    "time_bin_seconds": 60
+  },
+  "fixed_reference_slo_ms": {
+    "ttft_ms": 2000,
+    "tpot_ms": 50
+  },
+  "sources": {
+    "manifest": {
+      "path_relative_to_public_evidence_root": "stability/input_preparation/prepared-v2/seed-8120401/manifest.json",
+      "sha256": "b1a1bddf9c2eb72b1a16d0910a75504fc8a0b8f21ebc851398f9f8c17bf8acb5",
+      "bytes": 1504
+    },
+    "manifest_checksum": {
+      "path_relative_to_public_evidence_root": "stability/input_preparation/prepared-v2/seed-8120401/manifest.sha256",
+      "sha256": "0d5e63d27ac5d92e2c5c7dbc85cb268ee523da544d3cb3f989816a97d55b0add",
+      "bytes": 66
+    },
+    "schedule": {
+      "path_relative_to_public_evidence_root": "stability/input_preparation/prepared-v2/seed-8120401/requests.jsonl",
+      "sha256": "c4ba40333ba4b683d9cd04af62bf36351f94f4e7ea2cd0a1cf6f9cb393a009e6",
+      "bytes": 11070327
+    },
+    "entities": {
+      "path_relative_to_public_evidence_root": "stability/input_preparation/prepared-v2/entities.jsonl",
+      "sha256": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+      "bytes": 586477
+    },
+    "plan": {
+      "path_relative_to_public_evidence_root": "stability/input_preparation/prepared-v2/plan.json",
+      "sha256": "e16631db1b642b596aa2461a5e1733839f4919c508573850275e728137ffc3d6",
+      "bytes": 3752
+    },
+    "prepared_inventory": {
+      "path_relative_to_public_evidence_root": "stability/input_preparation/prepared-v2/prepared-manifest.json",
+      "sha256": "1c0455ee4f40818000ccbb781437f24b47f658d99a5ef3e496a13e6dfcb5a1b2",
+      "bytes": 1760
+    },
+    "events": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/client/events.jsonl",
+      "sha256": "a348f01b127397c6338132cbceb0950c802ae812af181cc8d0ce7eb50b0d817f",
+      "bytes": 50703109
+    },
+    "run_config": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/client/run-config.json",
+      "sha256": "b0ee449e669ab3ea404df3b9d544eeb3dc62b2567b2403b2ecb6a143af1ad1be",
+      "bytes": 556
+    },
+    "client_summary": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/client/summary.json",
+      "sha256": "96f8c7867f78804f1233c25b72147a1305cd62b180c9a1d31b7027e75d49b95d",
+      "bytes": 1399
+    },
+    "runner_status": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/runner-status.json",
+      "sha256": "eb554a3ced935733d2b06527fbfc3596d6663cc57a53c5a8dee339218a5f28d1",
+      "bytes": 1036
+    },
+    "worker_metrics": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/metrics.jsonl",
+      "sha256": "264c8edb9f68f704cc18ea7084d238d610ed503d83585921d8de7d57bb916f50",
+      "bytes": 12705150
+    },
+    "phase_status": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/status.json",
+      "sha256": "4f08b50e9dbe33117de15d5e25835ab4ec578a12b6835994b3b8c8f37eeb6b52",
+      "bytes": 4488
+    },
+    "cache_events_1": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/ec-audit-34026.jsonl",
+      "sha256": "6c9bc36923d7d0c9eefc6f3d95a0f7adac5740bb947aa13794a1b331af6f9c46",
+      "bytes": 2689833
+    },
+    "cache_events_2": {
+      "path_relative_to_public_evidence_root": "results/serving-extensions-complete/results-stability/p3-exploratory-seed-8120401-2e/ec-audit-34027.jsonl",
+      "sha256": "2ba0f9bff52339f8cb96c2e363bcf170040e415749519b5a601ffe787c8076f5",
+      "bytes": 2689654
+    }
+  },
+  "audit_artifacts_relative_to_this_directory": {
+    "audit-sse.json": {
+      "path": "audit-sse.json",
+      "sha256": "edfc4c7cd33c430d15df0a4f920d24d2a02e091ec6423d4949aea1277b9ea8f5"
+    },
+    "provenance-audit.json": {
+      "path": "provenance-audit.json",
+      "sha256": "05d591966cf375c356eb8360bad2deb439d49bf7f937e0be75eeab50a0ef659b"
+    },
+    "full-primary-observations.json": {
+      "path": "full-primary-observations.json",
+      "sha256": "ee0f080b01c00572e8e3240d66ed1a8baeeb8b9bef97ae71a7290ef05fde43e2"
+    },
+    "environment-prerequisites-cleanup-audit.json": {
+      "path": "environment-prerequisites-cleanup-audit.json",
+      "sha256": "7fbbd6a3282fa31763ff52c530854e919b33142963b3d4afdb3df2944562f70f"
+    },
+    "final-metadata-audit.json": {
+      "path": "final-metadata-audit.json",
+      "sha256": "5232beef54f69d7b93f32f4e764232ea973097e41df0b81be843eceec534754a"
+    },
+    "prior-phase-source-reuse.json": {
+      "path": "prior-phase-source-reuse.json",
+      "sha256": "6bfd5a06012c6285e21f65e76d6c0ffaec595c18aa01a701e5dc55fcdbe54a95"
+    }
+  },
+  "frozen_consistency_audit": {
+    "version": "1.0.4",
+    "validator_sha256": "87dae11d43d05f015d3e32fa92c0747f07e575a404d710e95f98ada2cfc7f39a",
+    "checks": 32,
+    "all_checks_pass": true
+  },
+  "limits": [
+    "Use every predeclared bin/cohort and retain full1200 and primary1080 denominators separately.",
+    "Completion-time count includes done timestamps in the fixed bin; arrival-cohort completions including drain are a different numerator.",
+    "Raw known usage and all failures/missing terminal requests stay in planned-arrival reference denominators.",
+    "Timing quantiles are successful-observation summaries; report sample counts and do not treat requests/bins as independent seed replicates.",
+    "Missing worker telemetry is not a zero; retain individual port/sample times.",
+    "One post-planned seed/arm cannot establish paired superiority, semantic quality, stationary capacity or a long-horizon SLO guarantee."
+  ]
+}

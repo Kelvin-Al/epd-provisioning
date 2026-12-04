@@ -37,8 +37,13 @@ checkpoint, prepared inputs, overlay and spooled Slurm scripts.
 The 720-row cohort's original bytes and ordered identities are recorded in
 `qualification/input-provenance/`. The recovered public recipe, missing
 upstream source manifest and image-library-version gap are explained in
-`cohort-reconstruction/`. No successful full dataset-byte reconstruction or
-historical HTTP-payload identity is claimed.
+`cohort-reconstruction/`. A subsequently verified fixed-public-row-ID route is
+provided in `qualification/input-provenance/cohort-public-rebuild/README.md`.
+It regenerates the exact request file, all persisted JPEGs and all new wire
+image representations using only public parquet data and released identities.
+The original sampling manifest and historical HTTP-payload identity remain
+unverified. The root fresh-output replay and independent file/wire checks are
+recorded alongside the recipe.
 
 ## P0 prediction and arithmetic replay
 

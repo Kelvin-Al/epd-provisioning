@@ -1,0 +1,29 @@
+{
+  "check": "root_fresh_row_identity_replay_and_independent_file_verification",
+  "reviewer_relation": "Root did not author the builder or row-identity recovery. The builder was rerun in a fresh directory from verified public parquet files; this separate verifier rereads generated files and independently re-encodes all wire images.",
+  "builder_report_sha256": "58945c7a60ff7c1a1511fe277523717b97346aee3373c3508f4dbed3737d7611",
+  "input_sha256": {
+    "rebuild_public_v2.py": "da37f569b41d44f2c35c614fdf92cfb3fc573b29510c0c2ab3a8adae632b0ac1",
+    "ordered-public-row-identities.json": "0c711fc92eea7de37f7c41168a99ad97df8c3670ff4ec101a855a4fd6790b5aa",
+    "ordered-selection.json": "a11f182ad9b04a9e1446bdd66b8dac42fbb06102fe3415dc0b30eedcc9652859",
+    "expected-image-identities.jsonl": "65bf5306dbd4a28a2c2597d4cc57091ab6abb21da6898dca19bf1d9827076073",
+    "hf-catalog.json": "465d3215715c3c26065f7f3cfb382155c9004aeaed74518f33e82051b3485076",
+    "cluster_data.py": "a80f2691c0e89b181a84c89be57f17be1ac48587c6a8cc6cbeb2f60ba4c9972c"
+  },
+  "verifier_sha256": "4b36ddb39dff8d4c6340f11bae61d5b5c2bb8577fb9d4a29f02f94155b7a5315",
+  "public_rows_scanned": 900,
+  "ordered_slots_verified": 720,
+  "row_id_only_selection_in_all_slots": true,
+  "persisted_file_hashes_verified": 720,
+  "wire_images_independently_reencoded_and_verified": 720,
+  "requests_sha256": "91c1a17aaee82b32a5b06ee6d6afd025d0171a66261a7787f3fce4e2632817e6",
+  "persisted_jpeg_concat_sha256": "f0ea553e03d8e533fda33187c7417b9b79436437ce8166fdaa8d58871a5b701a",
+  "all_verification_checks_passed": true,
+  "gpu_used": false,
+  "ssh_used": false,
+  "limits": [
+    "Verifies the newly published fixed-row reconstruction route, not the missing historical upstream sampling manifest.",
+    "The old HTTP payloads remain unverified. New wire-image identity is distinct from semantic answer quality or performance superiority.",
+    "Images and question text remain private local outputs; only recipes, row identities and hashes are published."
+  ]
+}

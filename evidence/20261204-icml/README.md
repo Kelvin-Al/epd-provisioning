@@ -2,15 +2,22 @@
 
 Governing scope and deadline: [issue 2](https://github.com/Kelvin-Al/epd-provisioning/issues/2).
 This isolated evidence branch leaves earlier PRs, branches and historical captures unchanged.
-The campaign verdict remains **INCONCLUSIVE** until the declared experiments and independent
-qualification have been assessed. An execution check or fitted model is not a service-performance verdict.
+All planned measurements and their consistency audits are complete. Both experimental
+allocations ended normally before the authorized deadline; no campaign jobs remain queued.
+The scientific campaign verdict remains **INCONCLUSIVE** under the declared claim policy:
+these scoped observations do not establish general estimator or full-system superiority.
+Consistency checks and input-byte reproduction are reported separately from that verdict.
+
+Start with the [final evidence index](results/INDEX.md), [reproduction commands](REPRODUCE.md)
+and [validated manuscript inserts](review/validated-result-inserts.md). The supplied PDF is
+unchanged; subjective reviewer scores are not part of this public evidence branch.
 
 ## Evidence chain
 
 | Record | Immutable provenance |
 | --- | --- |
 | Historical audit, qualification and initial protocol | `37b398a604037d94fe60dd88b25dfd437a276012` |
-| Executed harness and explicit seed amendment | `3af3f4b2f4cb0418f85304ac9254491be8b8c847` |
+| Original staged harness and explicit seed amendment | `3af3f4b2f4cb0418f85304ac9254491be8b8c847` |
 | Actual inputs, model-byte manifest and independent validator v1.0.4 | `0f9852f05815a1881f8a90db7a52933616f17bf7` |
 | All seven training anchors and fixed predictions, before held-out inference | `1f3c54bd03029e2aa19502ce75badda78fbae4b5` |
 | Complete held-out capture and independent arithmetic replay | `c12197d202d28ef74a9add5145df9fda3599f47f` |
@@ -40,9 +47,10 @@ The controller verified publication tokens before training and again before held
 - **P2 configuration sensitivity:** both predeclared pairs / four arms completed
   at 8-GiB PD KV memory with 300-second arrivals and a 180-second primary window.
   They are reported separately from P1, including unfavorable TPOT observations.
-- **P3 post-planned observation:** one 1200-second 2E2PD arm with a fixed
-  1080-second primary window is running. This exploratory extension has no
-  paired inference and does not replace P1 or P2.
+- **P3 post-planned observation:** the single 1200-second 2E2PD arm completed,
+  with its fixed 1080-second primary window retained. All 30,053 requests have
+  successful terminal records. This exploratory extension has no paired inference
+  and does not replace P1 or P2; both full and primary observations are reported.
 - **Historical evidence:** `historical/` and `prior_work/` preserve the unfavorable
   CPU-inclusive RF and direct-saturation comparisons. They are retrospective analyses,
   separate from P0 and P1.
@@ -156,6 +164,51 @@ isolate a causal KV-memory effect. No new PD calibration, global-optimality
 proof, cross-configuration prediction accuracy or full-prior-system comparison
 is supplied. The appended P3 observation remains a single post-planned arm.
 
+## P3 completed post-planned observation
+
+The single exploratory 2E2PD arm uses the P1 engine configuration (1-GiB PD KV,
+512-token chunks, context 8192), a separately frozen seed and 1200 seconds of
+arrivals. It was added after earlier outcomes, as explicitly disclosed before
+execution. All 30,053 requests succeeded with known usage and 64 output tokens;
+all 32 frozen SSE consistency checks passed. Cold misses and physical visual
+items both total 30,053, with zero EC/resident hits. This is one observation.
+
+| Fixed interval | Planned arrivals | Completions timestamped inside interval | Fixed-window req/s | Joint-reference violations / all planned arrivals |
+| --- | ---: | ---: | ---: | ---: |
+| Full [0,1200), 1200 seconds | 30,053 | 30,021 | 25.01750 | 199 / 30,053 |
+| Primary [60,1140), 1080 seconds | 27,038 | 27,044 | 25.04074 | 5 / 27,038 |
+
+Both intervals retain every planned arrival in SLO/outcome accounting, including
+drain. The 32 full-cohort successful completions outside the full completion
+window are not unfinished requests. All-wave successful TTFT p90/p99 are
+819.768/1732.177 ms and TPOT p90 is 17.22565 ms. Actual/planned timing conventions
+are retained separately. Every fixed 60-second bin is shown in `results/p3-figures/`,
+including the trimmed edge intervals and their sampled queue peaks. Queue means
+are sampled means; peaks are not population bounds. There is no paired test,
+semantic-quality conclusion, maximum-capacity estimate or production guarantee.
+See `results/serving-audit-p3-final/` for raw-event and provenance verification.
+
+## Public input reconstruction and resource accounting
+
+A new deterministic public-row-ID route reconstructs the same 720-image cohort
+from thirty immutable MMMU validation parquet files (341,234,748 bytes). Requests,
+all persisted JPEGs and all new re-encoded image identities match exactly.
+The root agent reran the published builder in a fresh directory, then independently
+reread all 720 generated JPEGs and re-encoded all 720 wire images. The recipe,
+row identities, hashes, versions and failure history are in
+`qualification/input-provenance/cohort-public-rebuild/`; images and question text
+from this reconstruction are not published. This closes the practical input-byte
+reconstruction gap. The old upstream sampling manifest/invocation and old HTTP
+payload equivalence remain unverified; see `qualification/input-provenance/STATUS.md`.
+
+The eight recorded allocations reserve **16.750556 GPU-hours** in total, including
+qualification, initialization, publication waits and teardown. All are terminal;
+both measurement allocations are COMPLETED. P2 and P3 share one allocation and
+are counted once. `qualification/resource-final.json` and
+`qualification/resource-phase-accounting/FINAL.md` retain all failed/cancelled
+launches and unassigned time. This is reservation cost, not kernel busy time,
+single-estimator calibration cost, monetary saving or a prior-system cost advantage.
+
 ## Reproduction and qualifications
 
 `harness/` holds the original staged source freeze, `prepared/` contains the exact prepared inputs,
@@ -200,5 +253,5 @@ For identical fixed stage rates, the restricted EAServe utilization screen and b
 allocator select the same integer splits. This campaign measures estimator inputs and
 declared deployment behavior rather than claiming a new allocation optimum.
 Finite static replays do not test forecasting, controller hysteresis, answer quality,
-cross-model transfer, or long-term SLO guarantees. The manuscript response outline in
-`review/revision-outline.md` keeps all prospective-result placeholders unresolved.
+cross-model transfer, or long-term SLO guarantees. The initial editorial outline remains in `review/revision-outline.md`; use
+`review/validated-result-inserts.md` for completed numerical observations and scope.

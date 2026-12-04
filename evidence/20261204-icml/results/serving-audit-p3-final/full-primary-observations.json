@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "scope": "Descriptive full/primary fixed-window counts only; no new gate, paired comparison or sign test. Full interval follows the post-planned P3 plan.",
+  "post_planned": true,
+  "seed": 8120401,
+  "fixed_intervals": {
+    "full": {
+      "planned_interval_offsets_s": [
+        0,
+        1200
+      ],
+      "fixed_duration_s": 1200,
+      "all_planned_arrivals": 30053,
+      "cohort_status_counts": {
+        "success": 30053,
+        "failed": 0,
+        "timeout": 0,
+        "unfinished": 0,
+        "not_dispatched": 0,
+        "missing_terminal": 0
+      },
+      "cohort_unknown_usage": 0,
+      "joint_violations_actual_dispatch": 199,
+      "joint_violations_planned_arrival": 199,
+      "actual_joint_violation_fraction": 0.006621635111303364,
+      "successful_completions_by_done_timestamp": 30021,
+      "completion_time_throughput_rps": 25.0175,
+      "arrival_cohort_success_including_drain_per_window_second": 25.044166666666666
+    },
+    "primary": {
+      "planned_interval_offsets_s": [
+        60,
+        1140
+      ],
+      "fixed_duration_s": 1080,
+      "all_planned_arrivals": 27038,
+      "cohort_status_counts": {
+        "success": 27038,
+        "failed": 0,
+        "timeout": 0,
+        "unfinished": 0,
+        "not_dispatched": 0,
+        "missing_terminal": 0
+      },
+      "cohort_unknown_usage": 0,
+      "joint_violations_actual_dispatch": 5,
+      "joint_violations_planned_arrival": 5,
+      "actual_joint_violation_fraction": 0.0001849249204822842,
+      "successful_completions_by_done_timestamp": 27044,
+      "completion_time_throughput_rps": 25.04074074074074,
+      "arrival_cohort_success_including_drain_per_window_second": 25.035185185185185
+    }
+  },
+  "all_wave_terminal_status_counts": {
+    "success": 30053,
+    "failed": 0,
+    "timeout": 0,
+    "unfinished": 0,
+    "not_dispatched": 0
+  },
+  "all_wave_finish_reason_counts": {
+    "length": 30053
+  },
+  "all_wave_known_usage": 30053,
+  "actual_input_tokens": {
+    "minimum": 1644,
+    "maximum": 2785,
+    "mean": 1741.4558613116826,
+    "median": 1716
+  },
+  "actual_output_token_counts": {
+    "64": 30053
+  },
+  "primary_counts_match_frozen_audit": true,
+  "full_window_note": "All [0,1200) planned arrivals are retained for SLO/outcome counts including drain. Completion-time throughput counts only done timestamps in [0,1200), with fixed denominator1200; it does not replace the predeclared primary1080 measure."
+}
