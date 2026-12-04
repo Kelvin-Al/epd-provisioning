@@ -1,0 +1,29 @@
+{
+  "audit_verdict": "PASS",
+  "scope": "Independent stage timing/4GPU multiplication and complete ledger-binding arithmetic only; no minimal standalone cost or performance claim",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "owner_report_sha256": "4a66dc4f92e9a8992254ef1665837369d56537db2ad5e6473cb665a38f730ee6",
+  "reviewer_source_sha256": "495c427ab2811eea855690f28d4aa73f9e4e060884e701babadd96225f31fc1d",
+  "independent_stage_values": [
+    {
+      "allocation_id": "849407",
+      "status_sha256": "b0c0a58849953d8f8aa513ec570dc595fc76041e9eb995a02a0bfa84795d21e8",
+      "deployment_seconds": 615.633895009,
+      "inclusive_controller_to_freeze_seconds": 629.729351786
+    },
+    {
+      "allocation_id": "850989",
+      "status_sha256": "56505503e98ca31a006719ccb7912e261cae72896a0eb3e1806bf3ed9c7efd9a",
+      "deployment_seconds": 910.738527243,
+      "inclusive_controller_to_freeze_seconds": 930.597496335
+    }
+  ],
+  "sum_profile_envelope_minutes": 26.005447468683332,
+  "full_reserved_ledger_snapshot_gpu_hours": 3.777777961889903,
+  "full_ledger_not_final": true,
+  "cross_allocation_monotonic_subtraction": false,
+  "limits": [
+    "Stage sums and inclusive envelopes overlap; neither replaces billing. Shared method attributions cannot be summed.",
+    "Conservative common-input exposure plus additional empiricals is not a measured standalone minimum-cost algorithm comparison."
+  ]
+}

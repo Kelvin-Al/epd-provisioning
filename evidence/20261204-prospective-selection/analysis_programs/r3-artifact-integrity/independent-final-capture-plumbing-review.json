@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "disposition": "PASS",
+  "scope": "Private final capture/reconstruction/replay source and CPU plumbing only",
+  "actual_final_capture_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/reconstruct_final_r3.py": "3f4e72056d43aaa42b3d86bfd74fb8dcdfc7ea964206f0df67e730bc4cfa359f",
+    "private/replay_final_audits_complete.py": "776a70edcf33940d62ab58638597906704536080f8cd8d2bd007be0f8917e55b",
+    "private/replay_client_audits.py": "0aa1decebd0d557c9948c43060a8b8470ca3c9bf32124329869fe4690508d7a9",
+    "private/checkpoint-r3.sh": "f06800e3502905a5400a4e7e49bdbb2fd8a28726438b9894852d3d55a57b36d8",
+    "private/checkpoint-r3-v1-used-allmethods.sh": "1c5f9b1e82d3a989055d80bf49a9fe0b8bfec57a09eb3458971797d7447eaab8",
+    "private/test_checkpoint_r3.py": "6881fa4424c98b5f6274cc8d75e4a32e15cac53bc16644cf8dc399ac0b461ef0",
+    "local_design/test_final_capture_plumbing_review.py": "13f5f1106d6233913f62c74e88b1f8bd19ff18b9251a91e29840eb0d22451b21"
+  },
+  "independence": {
+    "root_owned_reconstructor_and_final_replay_wrapper": "Independently read and tested by this reviewer; their source was not edited by this reviewer.",
+    "checkpoint_v2": "This reviewer authored only the explicitly delegated private safety revision and its tests. Root independently reviewed it and reported actual Linux14/14 CPU tests, zero skips, at2026-12-04T17:47:54UTC on sourcef06800e. This report does not label the author's own checkpoint testing as independent.",
+    "scientific_sources": "All frozen scientific code, client/auditor/predictor/rules, inputs, forecasts and original used archives/identities remained unchanged. The old checkpoint source is preserved byte-exact."
+  },
+  "checks": [
+    {
+      "heading": "Archive reconstruction",
+      "verdict": "PASS",
+      "detail": "Original archive complete:true and final-stage identity are required before source reconstruction; original SHA256 and byte count are checked with8MiB streaming hash. Fresh exclusive output root, safe relative member names, no symlink or other nonregular type, duplicate rejection and exclusively created regular leaves prevent path traversal or overwriting. Internal hardlinks are accepted only through safe in-root regular targets; missing/cyclic chains fail closed. Frozen source0eaaa and control1a9966 match the supplied trusted private bundle identity, followed by per-leaf SHA/size verification. Actual closed container/controller records and required original/S2 input namespaces must exist. Original prepared0eca and S2prepared2316 manifests are verified; original image bytes are restored and every manifest leaf's SHA/size rechecked. Missing prepared namespaces can no longer silently produce input_identities_verified:true."
+    },
+    {
+      "heading": "Capture source safety and closure",
+      "verdict": "PASS",
+      "detail": "Checkpointv2 anchors task-owned paths through directory descriptors and O_NOFOLLOW at each component, rejects source symlinks/nonregular leaves including excluded images, and writes only explicit regular TarInfo members from already-open file descriptors. Source type/device/inode/size/mtime/ctime and directory consistency are checked before/after copying. Final capture requires the frozen container-finally closure record, written atomically only after scientific descendant cleanup and postflight; S2 completion, explicit unattempted status or recorded terminal exception remain distinguished. Exclusive archive/receipt creation preserves existing checkpoints. Errors after archive creation retain it with complete:false metadata. Archive hashing streams8MiB blocks and checks the owned output identity. Root's independent native POSIX test confirms the no-follow/FIFO/receipt behavior; this is transport correctness, not a scientific experiment."
+    },
+    {
+      "heading": "Authoritative final audit replay",
+      "verdict": "PASS",
+      "detail": "Only replay_final_audits_complete.py is authoritative for final coverage. Before any checker execution it verifies exact source/control/publiccommit identities, exact176 source leaves, runtime/reconstruction bindings, and complete original/S2 prepared identities. It pins the unchanged original present-file replay prototype0aa, which invokes the frozen scientific auditor and compares entire captured/replayed JSON objects. The wrapper explicitly enumerates48 headline windows plus12 prescribed diagnostics and conditional8 S2 windows in separate input/result namespaces. Optional S2 is omitted only with matching explicit NOT_RUN admission/container records and no S2 result directory. Missing or unexpected slots, empty reports, child failure, non-equal replay or unqualified captured audits prevent technical PASS. Existing or partial replay outputs are not overwritten. All original per-window verdicts remain retained; scientific output is INCONCLUSIVE."
+    }
+  ],
+  "CPU_evidence": {
+    "reviewer_command": "python -B -X utf8 local_design/test_final_capture_plumbing_review.py",
+    "reviewer_unittest_methods_passed": 11,
+    "reviewer_unittest_failures": 0,
+    "reviewer_wall_seconds": 0.391,
+    "exact_original_tar_AST_subcases": {
+      "count": 9,
+      "passed": 9,
+      "cases": ["internal hardlink forward chain", "symlink", "relative traversal", "absolute member", "escaping hardlink", "missing hardlink", "cyclic hardlink", "duplicate member", "directory member"]
+    },
+    "replay_synthetic_cases": [
+      "empty capture explicitly enumerates68 missing slots",
+      "only dual terminal NOT_RUN plus absent S2 directory omits8",
+      "fixed48+12+8 namespaces and pinned diagnostic targets",
+      "unexpected main/S2 deployment is an integrity issue",
+      "unapproved code is rejected before child execution",
+      "outer empty60-slot fixture remains INCONCLUSIVE and lists every missing audit",
+      "complete qualified exact60-slot fixture yields arithmetic PASS and scientific INCONCLUSIVE",
+      "an unqualified original audit remains INCONCLUSIVE despite exact JSON replay",
+      "child replay failure stays INCONCLUSIVE",
+      "existing partial replay artifacts are immutable"
+    ],
+    "checkpoint_author_local_tests": {"total": 14, "modeled_passed": 12, "native_POSIX_skipped_on_Windows": 2, "failed": 0},
+    "checkpoint_root_independent_native_CPU_attestation": {"total": 14, "passed": 14, "skipped": 0, "failed": 0, "wall_seconds": 0.136, "operator_reported_UTC": "2026-12-04T17:47:54Z", "GPU_or_scheduler_calls": 0},
+    "shell_and_embedded_Python_syntax": "PASS"
+  },
+  "resolved_findings": [
+    {
+      "id": "present_only_empty_tree_PASS",
+      "original_problem": "The original present-file replay silently skipped missing deployment/audit paths. A reviewer tempfile with no results, no container closure and an unapproved dummy checker returned PASS with zero reports.",
+      "resolution": "The original prototype is retained unchanged as an inner present-file equality implementation. The new source-pinned outer wrapper owns explicit60/68 planned-slot coverage, current source trust and actual qualification. Its empty/missing/partial negative tests pass."
+    },
+    {
+      "id": "missing_prepared_namespace_silently_verified",
+      "original_problem": "The old reconstructor skipped absent prepared directories and could label inputs verified without the required namespaces.",
+      "resolution": "Root added complete-checkpoint, closed-record and mandatory original/S2 namespace guards before per-leaf verification."
+    },
+    {
+      "id": "path_based_capture_alias_and_overwrite_boundaries",
+      "original_problem": "The original tar.add/p.is_file traversal could include symlinks or follow aliased source roots and did not exclusively create archive/receipt files.",
+      "resolution": "Checkpointv2 implements descriptor-anchored no-follow regular-only streaming with pre/post-stat checks, exclusive outputs and retained incomplete receipts. Exact previously usedv1 source and original archives remain preserved."
+    }
+  ],
+  "open_blockers": [],
+  "limits": [
+    "No new heldout/live outcome tree or actual final archive was opened by this reviewer. Final reconstruction,60/68 actual checker replay and downstream scientific validation still require the closed actual snapshot.",
+    "The synthetic replay tests mock the child and source-trust success only to isolate outer completeness arithmetic. A separate wrong-source test verifies fail-before-execution; no mock output is represented as an actual scientific auditor result.",
+    "This reviewer made no remote, login, scheduler or GPU calls. Root alone performed the reported native Linux temporary-fixture test.",
+    "Transport/source/JSON consistency PASS cannot establish heldout utility gain, quality, production SLO, stationary capacity or statistical significance."
+  ]
+}

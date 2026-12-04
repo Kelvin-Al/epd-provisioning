@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "private_capture_only_bounded_revision_author_validation",
+  "source_sha256": {
+    "private/checkpoint-r3.sh": "f06800e3502905a5400a4e7e49bdbb2fd8a28726438b9894852d3d55a57b36d8",
+    "private/test_checkpoint_r3.py": "6881fa4424c98b5f6274cc8d75e4a32e15cac53bc16644cf8dc399ac0b461ef0",
+    "private/checkpoint-r3-v1-used-allmethods.sh": "1c5f9b1e82d3a989055d80bf49a9fe0b8bfec57a09eb3458971797d7447eaab8"
+  },
+  "history": "The exact previously used checkpoint source was preserved before editing. Existing archives, identities, frozen scientific source, inputs, candidate predictions and runtime code were not modified.",
+  "changes": [
+    "Task-owned paths opened by no-follow directory descriptors one component at a time; nonregular leaves and symlinks are rejected, including excluded input-image leaves",
+    "Regular tar members streamed from already-open file descriptors with identity/type/size/mtime/ctime checks before and after reading; source directory mutation is rejected",
+    "Frozen source control1a9966 and declared manifest0eaaa identity checked before capture",
+    "Final capture requires closed container/postflight record and terminal secondary proof; an explicitly failed secondary remains failed in receipt instead of being called successful",
+    "Archive and metadata use exclusive no-overwrite creation; capture errors preserve the partial archive and complete:false receipt",
+    "Archive SHA256 is streamed in8MiB blocks and its final owned-file identity checked; no full-archive read_bytes allocation",
+    "Prepared input-image bytes remain excluded from transport, while their filesystem source types are still checked; final reconstruction remains responsible for exact image hashes"
+  ],
+  "CPU_validation": {
+    "command": "python -B -X utf8 private/test_checkpoint_r3.py",
+    "tests_total": 14,
+    "synthetic_openat_model_tests_passed": 12,
+    "native_POSIX_tests_skipped_on_Windows": 2,
+    "failed": 0,
+    "shell_syntax": "Git Bash -n PASS",
+    "Python_embedded_source_compile": "PASS",
+    "native_POSIX_cases_ready": [
+      "Actual dirfd/O_NOFOLLOW complete capture and file/directory symlink rejection",
+      "Actual FIFO rejects promptly and preserves partial archive with complete:false"
+    ],
+    "modeled_cases": [
+      "regular-only tar and excluded images",
+      "immutable archive and receipt",
+      "missing closed-container record",
+      "secondary still running",
+      "terminal secondary failure retained",
+      "directory, file and excluded-image aliases",
+      "nonregular source and retained partial archive",
+      "missing required prepared input directory",
+      "mutation during descriptor copy",
+      "symlink replacement between lstat and open",
+      "streamed17MiB hash with8MiB read contract",
+      "traversal/absolute/drive/backslash labels and wrong source control"
+    ]
+  },
+  "limits": [
+    "This file is author validation, not an independent review of the changed checkpoint script.",
+    "Windows tests use an explicit directory-descriptor/no-follow model over real temporary regular files. Windows creation/change timestamp API differences are normalized only in that model; the actual capture keeps strict native fstat checks.",
+    "The root operator must independently review the source and run native POSIX tests before actual final capture.",
+    "No actual new heldout/live capture was read; no remote, SSH, scheduler or GPU call was made."
+  ],
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}
