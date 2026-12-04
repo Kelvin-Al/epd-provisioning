@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "author_offline_selection_evaluation_validation",
+  "candidate_status": "Complete and paused for independent review before source freeze or GPU sampling",
+  "source_sha256": {
+    "validator/evaluate_selection.py": "eb870e5e7f89e43324d7e692180ea10203c54c49ed5f5edae604ae0ad65b5241",
+    "validator/test_evaluate_selection.py": "31912a9250a3bbb516cc7a34d0e4522052e3cfe592dbcc79ed3f03a01bfdd499",
+    "validator/SELECTION-EVALUATION.md": "b0ffb0a1e480e9b43f5ac0556c6433943fb3fd0109ba4f176740408e1eaf3ace"
+  },
+  "tests": {
+    "count": 11,
+    "failures": 0,
+    "synthetic_only": true,
+    "coverage": [
+      "all24deployments48windows",
+      "missingwindow nulls entireblock/perloadoracle",
+      "ABSTAIN no fallback or zero",
+      "duplicateworkload/unknownstatus rejected",
+      "entireDEP leafset tamper",
+      "rehashing editedPASS count cannot override rawSSE",
+      "onmode/cleanupfail",
+      "backenddrain deadline",
+      "wrongauditorselfSHA",
+      "staleapproval",
+      "zerooracle/baseline denominators"
+    ]
+  },
+  "contract": "Central selection_evaluation: same-block complete4 oracle, equal low/highmean, positive-denominator ratios/regret, all3 pairedblocks, coverage and missing/partial retained; no improvement PASS threshold.",
+  "upstream_scope": "Rechecks frozen audit source/version, all raw leaf hashes and actual headline config/offroles/status/drain metadata; recounts compactSSEgoodput only. Native token/forward/cache arithmetic remains the approved frozen upstream audit responsibility.",
+  "freeze_scope": "Public ready/reviewed SHA args and controller approved_freezes bind candidate/allmethods/policy/driver; publication chronology remains root independent reviewer responsibility.",
+  "source_snapshot": {
+    "auditor_version": "selection-audit-2.0.1",
+    "auditor_source_sha256": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e"
+  },
+  "no_actual_validation_data_read": true,
+  "no_remote_or_GPU": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "independent_review_pending": true
+}

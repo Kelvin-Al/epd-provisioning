@@ -1,0 +1,58 @@
+前瞻配置选型：本地可行性与预算复核（设计建议，未执行）
+
+授权边界
+旧资源授权于2026-12-04 18:00香港时间结束。本次只有本地只读源码检查和本note；没有SSH、登录、Slurm或GPU调用，没有修改旧freeze、科学代码或旧PR。新数额与新截止尚待用户明确授权。后续应使用新接受Issue与独立分支。
+
+已确认矩阵
+2种自然负载 × 4配置 × 3部署block =24个主部署。
+配置为{1E3PD,2E2PD}×{每E media pool1,4}；每配置始终共4GPU、相同CPU/内存预算。
+每部署2个300s开放到达窗口，采用预冻结的公共请求序列；两个load窗口复用同一部署，而不是各重启一次。
+另6个timing-heavy-on诊断部署：每负载×3block各1个，配置在前瞻预测冻结时选定，不依据主验证表现选点。
+
+预算结论
+根代理提出的4H800、最多40 reserved GPUh、单allocation600分钟，算术成立，且包含6个额外诊断：
+  主24部署 ×15min                        360min
+  诊断6部署 ×15min                        90min
+  E/PD/共同短窗口empirical profiles         64min
+  pre/post qualification/accounting        20min
+  failure/freeze/exit buffer               66min
+  合计                                   600min =10h ×4GPU =40GPUh
+其中30×2×300s=300分钟是真正的到达窗口；另30×300s=150分钟是部署开销。该方案不能沿用旧workers-ready和proxy-ready各600秒的默认timeout，也不能每个load窗口重新部署。
+15分钟部署需要冻结一个900秒绝对截止。例如setup/warm150秒、两次drain各60秒、cleanup30秒，刚好占满300秒开销；也可冻结其他分配，但总额必须一致。不能每个子阶段重新获得完整timeout。操作超时保留failed/incomplete；是否允许任何操作性重试须事先写入新protocol，不能根据吞吐挑选重跑。
+64分钟若按8个workload×config短profile单元分配，是每单元8分钟；必须明确每单元确实包括E、PD和相同信息empirical reference所需启动、采样、drain、清理，不能只算20秒短load。平均需求未能识别应保持未知，不可静默借用旧标定。
+
+日历
+拟请求授权至2026-12-05 12:00香港时间，实际硬停11:30，最迟完整600分钟allocation启动01:30。01:30+10h=11:30，计算正确。
+对应UTC：最迟start为2026-12-04 17:30，硬停2026-12-05 03:30，授权结束04:00。
+这给本地实现/复核和排队留时间，但不能保证排队成功；若错过完整预算的最迟start，应按预冻结规则NOT_RUN或只执行预先定义的缩减方案，不能临时放宽预算。40GPUh是新授权独立上限，不沿用上一轮剩余授权。
+
+可复用的实际实现
+1. 旧ICML轮service_pool.py确实支持encoders=1或2，encoders+pd=4；端口role map、EC共享目录、encoder/PD服务器参数、代理多encoder/多PD列表、冷UUID注入、原子新目录可作为新fork起点。旧轮实际已有1E3PD/2E2PD部署路径。
+2. prospective_serving/benchmark.py的冻结实体/Poisson到达计划、实际body SHA、开放到达调度、SSE parser、usage/finish/DONE判定、全planned请求终态、not_dispatched/unfinished、两种吞吐分母可复用。它不是响应完成后才发下一请求的closed-loop客户端。
+3. 机制轮的actualV、实际forward、native media/processor/worker、cache审计、PID出生时间归属、模块/源/模型/SIF资格与独立JSON输出可复用到新版本。原源与旧证据保持不变。
+
+必须新增或显式版本化
+1. 旧service_pool固定media pool1，且硬编码旧03:45/04:00UTC日历和旧PGID清理；原样不能用于新授权。机制Pool又只硬编码1E+3PD，不能只加一个参数便当成2E支持。新fork须动态role map、每E独立日志/config/cache绑定、两个E的共同采样与清理、共享setup deadline及实际GPU-idle复核。
+2. 老开放客户端的ID是epd-*，机制runtime_hook硬钉mech3-*。需要统一新版本命名与解析合同，不能换客户端后假设原机制trace仍完整。两个load窗口必须具有不同科学请求ID；否则复用部署时相同UUID可能制造warm cache。所有配置和timing-on诊断仍应在workload×block×load层共享相同payload与到达序列。
+3. 两窗口之间须观察E/PD都已排空。HTTP客户端cancel不证明后端排空。如果截止后仍有运行/等待请求，应保留第一窗口与未完成记录，停止或标明污染后的窗口未知；不能把残留队列当作第二窗口的自然初态。到达率与load顺序在验证前冻结，不能看验证结果重选“有区分度”的点。
+4. 主体heavy timing off并非closed-loop。应保留独立SSE、全planned请求会计、轻量actual-token/forward/cache审计与基本健康/队列指标；没有native-ready充分覆盖就把主臂的该端点保持未知。不能用另一次timing-on运行补写主臂E-ready证据。
+
+PD是选型结论的关键缺口
+1E→2E同时PD3→2。仅最大化E的resource bound并不能推出SSE最优，输出长度、prefill token、KV、preemption与PD排队都可能翻转配置顺序。
+新profile需要给出PD需求/容量的可审查来源，或者把规则明确限制为E-stage诊断；不能在验证后看到PD瓶颈才做解释性豁免。旧output8机制测量不能替代新自然负载（尤其output64）的PD需求。固定各PD的KV/chunk/context并披露总PD cache随PD数变化；若要固定总cache，则是另一配置定义，应提前说明。
+直接短load empirical reference应获得同一profile预算和同一信息，且它的目标是SSE，不是native E-ready。必要资源上界、empirical点预测、逆isolated延迟诊断要继续分开；上界差并不自动等于可达到容量差。
+
+共享CPU与测量合同
+同一32CPU预算同时供E、PD、代理、client及runtime使用。2E×m4代表最多8个media逻辑线程，不是8个独占CPU核；processor slot也是每E进程一个，不能把局部容量简单外推成独立全局CPU容量。内存带宽、PD/代理CPU和client dispatch lateness仍是共享约束。
+至少记录进程/线程CPU需求、host load、client实际派发延迟与planned-to-first延迟；若隔离client固定核数，所有配置一致，并计入同一CPU预算。重放前预构建payload，防止图片编码/哈希进入测量时钟；natural cohort的压缩大小和内存也需受控并记录。
+SSE goodput应使用预冻结定义、公共300秒或其固定primary分母，失败/超时/未知usage/not_dispatched保留在全offered分母。完成时钟throughput与arrival-cohort including-drain吞吐继续分别列出。延迟分位数只属于成功子集时要明示；不能用它反推全请求违约率。
+三个block的独立单位是新部署，不是数千请求。预冻结配置顺序与load顺序；3个block不能宣称完全平衡4位置，也不能把确定性交替称randomized assignment。
+
+开销诊断
+6个timing-on诊断的配置须在预测冻结时选好。尽可能与同block、同workload、同配置、同arrivals的off臂接近，并预冻结on/off顺序；若所有off在前、on在后，其差同时混有时间/温度/节点环境漂移，只宜作描述诊断。
+轻量审计对所有主配置相同，但它自身也可能有成本。诊断只支持被选定配置/负载的局部观察，不支持“所有配置零observer overhead”或生产性能保证。
+
+本次源检查范围
+旧轮：service_pool.py；prospective_serving/benchmark.py与README。
+机制轮：harness/pool.py、ownership.py；hook_implementation/runtime_hook.py；既有readiness-conservation说明。
+只核源码与本地协议，不把旧SSE表现、取消的自然补测或旧profile当作新负载标定。此note不含新科学阈值、预测胜负或实验PASS。

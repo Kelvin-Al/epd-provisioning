@@ -1,0 +1,33 @@
+{
+  "recorded_at_utc": "2026-12-04T12:14:27.765497+00:00",
+  "review_role": "Independent parent review of delegated client implementation",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "scope": "CPU wire, SSE lifecycle, independent milestone arithmetic and source/phase interfaces; no native GPU capability or performance qualification",
+  "reviewed_source_sha256": {
+    "harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "validator/selection_audit_v2.py": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "validator/test_selection_v2.py": "d4b1523813e01b858cdf8ae5552fa09ac23bbda708ff9d798835186b80ea0e3a"
+  },
+  "command": "python -B -m unittest discover -s validator -p test_selection_v2.py -v",
+  "tests_passed": 33,
+  "blocking_findings_resolved_before_sampling": [
+    "Stop HTTP consumption at valid SSE DONE rather than waiting for EOF past drain. The asynchronous held-open response regression succeeds at DONE.",
+    "Repeat admission cutoff check inside send after potentially expensive PNG body hashing. Delayed send never invokes HTTP past cutoff; synthetic hashing delay regression exercises this boundary.",
+    "Auditor2.0.1 now enforces observed native V positive and <=min(1600, frozen runtime pixel cap/784), and repeat-entity consistency. It accepts784 without requiring equality to1600;1601 and inconsistent repeated values fail. This restores the already-declared measurement contract before any new GPU sampling."
+  ],
+  "reviewed_contracts": [
+    "Declared MIME and exact PNG/JPEG bytes independently reconstructed from frozen inputs",
+    "30second calibration and300second service cannot masquerade as each other",
+    "Absolute scheduled offers remain denominator; inflight overflow is explicit rejection",
+    "Reported generation usage required for strict8/64 output and TPOT; unknown successful transport makes ranking INCONCLUSIVE",
+    "SSE DONE completion boundary and planned-offer TTFT recomputed from sealed milestones",
+    "Native minimal per-request cache/physical/token source qualification remains required"
+  ],
+  "limitations": [
+    "Live four-H800 runtime qualification remains pending at review time.",
+    "Offline replay is an independent arithmetic implementation of the same client observation stream, not a second network observer."
+  ],
+  "previous_pre_freeze_review_sha256": "bd034a1586ab05fc72e27aa3478f8ab13ed05643e0bf230c6ebd317ded87f1a8"
+}
