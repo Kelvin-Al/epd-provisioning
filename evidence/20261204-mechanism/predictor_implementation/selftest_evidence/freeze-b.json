@@ -1,0 +1,1587 @@
+{
+  "freeze": "B",
+  "predictions": [
+    {
+      "case_id": "N1",
+      "placement": "N",
+      "pool_workers": 1,
+      "seed": null,
+      "status": "predicted",
+      "identities": {
+        "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "target_visual_tokens": 2304,
+      "resources": {
+        "media_pool": {
+          "capacity": 1
+        },
+        "processor_slot": {
+          "capacity": 1
+        },
+        "worker_slot": {
+          "capacity": 1
+        },
+        "gpu": {
+          "capacity": 1
+        }
+      },
+      "methods": {
+        "components": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "trace_operational_same_basis": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          },
+          "equivalence_note": "Same resource graph and demand basis; independent inequality reduction, not an independent accuracy win."
+        },
+        "trace_operational_unrestricted": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.0000000000000004,
+              9.999999999999976e-05,
+              -1.2222048709115509e-23
+            ],
+            "processor_slot": [
+              1.0000000000000002,
+              4.999999999999988e-05,
+              -6.1110243545577546e-24
+            ],
+            "worker_slot": [
+              10.000000000000004,
+              9.999999999999668e-05,
+              1.0000000000000033e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "simple_X": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "coefficients_ms": [
+            10.000000000000004,
+            9.999999999999668e-05,
+            1.0000000000000033e-07
+          ],
+          "target_ms": 10.761241599999998,
+          "scope": "Worker-only bound; may omit a newly binding frontend or shared resource."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "predicted",
+          "rate_bound_rps": 70.88758974935963,
+          "coefficients_ms": [
+            13.000000000000009,
+            0.0002499999999999942,
+            1.0000000000000063e-07
+          ],
+          "target_ms": 14.1068416,
+          "scope": "Inverse isolated elapsed time is a diagnostic, not an attainable pipeline-capacity claim."
+        },
+        "direct_saturation": {
+          "status": "predicted",
+          "rate_bound_rps": 99.99999999999999,
+          "coefficients_ms": [
+            10.00000000000001,
+            -5.920178998862612e-18,
+            7.517879570234547e-22
+          ],
+          "target_ms": 10.000000000000002,
+          "scope": "Empirical short-capture inverse completion demand; same calibration exposure, fresh validation withheld."
+        }
+      },
+      "uncertainty": {
+        "status": "descriptive_sampling_sensitivity",
+        "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+        "requested_replicates": 256,
+        "invalid_replicates": 0,
+        "paired_vectors_preserve_covariance": true,
+        "methods": {
+          "components": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_same_basis": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_unrestricted": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "simple_X": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          },
+          "isolated_elapsed_diagnostic": {
+            "rate_percentile_2_5_97_5_rps": [
+              70.88758974935963,
+              70.88758974935963
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          }
+        },
+        "direct_saturation_uncertainty": {
+          "status": "unknown",
+          "reason": "One short backlog window per anchor; no independent deployment interval."
+        }
+      },
+      "same_basis_rate_difference_rps": 0.0,
+      "analysis_cpu_wall_ms": 468.9713
+    },
+    {
+      "case_id": "N4",
+      "placement": "N",
+      "pool_workers": 4,
+      "seed": null,
+      "status": "predicted",
+      "identities": {
+        "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "target_visual_tokens": 2304,
+      "resources": {
+        "media_pool": {
+          "capacity": 4
+        },
+        "processor_slot": {
+          "capacity": 1
+        },
+        "worker_slot": {
+          "capacity": 1
+        },
+        "gpu": {
+          "capacity": 1
+        }
+      },
+      "methods": {
+        "components": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "trace_operational_same_basis": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          },
+          "equivalence_note": "Same resource graph and demand basis; independent inequality reduction, not an independent accuracy win."
+        },
+        "trace_operational_unrestricted": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.0000000000000004,
+              9.999999999999976e-05,
+              -1.2222048709115509e-23
+            ],
+            "processor_slot": [
+              1.0000000000000002,
+              4.999999999999988e-05,
+              -6.1110243545577546e-24
+            ],
+            "worker_slot": [
+              10.000000000000004,
+              9.999999999999668e-05,
+              1.0000000000000033e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "simple_X": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "coefficients_ms": [
+            10.000000000000004,
+            9.999999999999668e-05,
+            1.0000000000000033e-07
+          ],
+          "target_ms": 10.761241599999998,
+          "scope": "Worker-only bound; may omit a newly binding frontend or shared resource."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "predicted",
+          "rate_bound_rps": 70.88758974935963,
+          "coefficients_ms": [
+            13.000000000000009,
+            0.0002499999999999942,
+            1.0000000000000063e-07
+          ],
+          "target_ms": 14.1068416,
+          "scope": "Inverse isolated elapsed time is a diagnostic, not an attainable pipeline-capacity claim."
+        },
+        "direct_saturation": {
+          "status": "predicted",
+          "rate_bound_rps": 99.99999999999999,
+          "coefficients_ms": [
+            10.00000000000001,
+            -5.920178998862612e-18,
+            7.517879570234547e-22
+          ],
+          "target_ms": 10.000000000000002,
+          "scope": "Empirical short-capture inverse completion demand; same calibration exposure, fresh validation withheld."
+        }
+      },
+      "uncertainty": {
+        "status": "descriptive_sampling_sensitivity",
+        "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+        "requested_replicates": 256,
+        "invalid_replicates": 0,
+        "paired_vectors_preserve_covariance": true,
+        "methods": {
+          "components": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_same_basis": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_unrestricted": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "simple_X": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          },
+          "isolated_elapsed_diagnostic": {
+            "rate_percentile_2_5_97_5_rps": [
+              70.88758974935963,
+              70.88758974935963
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          }
+        },
+        "direct_saturation_uncertainty": {
+          "status": "unknown",
+          "reason": "One short backlog window per anchor; no independent deployment interval."
+        }
+      },
+      "same_basis_rate_difference_rps": 0.0,
+      "analysis_cpu_wall_ms": 449.4282
+    },
+    {
+      "case_id": "P1",
+      "placement": "P",
+      "pool_workers": 1,
+      "seed": null,
+      "status": "predicted",
+      "identities": {
+        "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "target_visual_tokens": 2304,
+      "resources": {
+        "media_pool": {
+          "capacity": 1
+        },
+        "processor_slot": {
+          "capacity": 1
+        },
+        "worker_slot": {
+          "capacity": 1
+        },
+        "gpu": {
+          "capacity": 1
+        }
+      },
+      "methods": {
+        "components": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "trace_operational_same_basis": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          },
+          "equivalence_note": "Same resource graph and demand basis; independent inequality reduction, not an independent accuracy win."
+        },
+        "trace_operational_unrestricted": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.0000000000000004,
+              9.999999999999976e-05,
+              -1.2222048709115509e-23
+            ],
+            "processor_slot": [
+              1.0000000000000002,
+              4.999999999999988e-05,
+              -6.1110243545577546e-24
+            ],
+            "worker_slot": [
+              10.000000000000004,
+              9.999999999999668e-05,
+              1.0000000000000033e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "simple_X": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "coefficients_ms": [
+            10.000000000000004,
+            9.999999999999668e-05,
+            1.0000000000000033e-07
+          ],
+          "target_ms": 10.761241599999998,
+          "scope": "Worker-only bound; may omit a newly binding frontend or shared resource."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "predicted",
+          "rate_bound_rps": 70.88758974935963,
+          "coefficients_ms": [
+            13.000000000000009,
+            0.0002499999999999942,
+            1.0000000000000063e-07
+          ],
+          "target_ms": 14.1068416,
+          "scope": "Inverse isolated elapsed time is a diagnostic, not an attainable pipeline-capacity claim."
+        },
+        "direct_saturation": {
+          "status": "predicted",
+          "rate_bound_rps": 99.99999999999999,
+          "coefficients_ms": [
+            10.00000000000001,
+            -5.920178998862612e-18,
+            7.517879570234547e-22
+          ],
+          "target_ms": 10.000000000000002,
+          "scope": "Empirical short-capture inverse completion demand; same calibration exposure, fresh validation withheld."
+        }
+      },
+      "uncertainty": {
+        "status": "descriptive_sampling_sensitivity",
+        "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+        "requested_replicates": 256,
+        "invalid_replicates": 0,
+        "paired_vectors_preserve_covariance": true,
+        "methods": {
+          "components": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_same_basis": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_unrestricted": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "simple_X": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          },
+          "isolated_elapsed_diagnostic": {
+            "rate_percentile_2_5_97_5_rps": [
+              70.88758974935963,
+              70.88758974935963
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          }
+        },
+        "direct_saturation_uncertainty": {
+          "status": "unknown",
+          "reason": "One short backlog window per anchor; no independent deployment interval."
+        }
+      },
+      "same_basis_rate_difference_rps": 0.0,
+      "analysis_cpu_wall_ms": 450.3304
+    },
+    {
+      "case_id": "P4",
+      "placement": "P",
+      "pool_workers": 4,
+      "seed": null,
+      "status": "predicted",
+      "identities": {
+        "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "target_visual_tokens": 2304,
+      "resources": {
+        "media_pool": {
+          "capacity": 4
+        },
+        "processor_slot": {
+          "capacity": 1
+        },
+        "worker_slot": {
+          "capacity": 1
+        },
+        "gpu": {
+          "capacity": 1
+        }
+      },
+      "methods": {
+        "components": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "trace_operational_same_basis": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          },
+          "equivalence_note": "Same resource graph and demand basis; independent inequality reduction, not an independent accuracy win."
+        },
+        "trace_operational_unrestricted": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.0000000000000004,
+              9.999999999999976e-05,
+              -1.2222048709115509e-23
+            ],
+            "processor_slot": [
+              1.0000000000000002,
+              4.999999999999988e-05,
+              -6.1110243545577546e-24
+            ],
+            "worker_slot": [
+              10.000000000000004,
+              9.999999999999668e-05,
+              1.0000000000000033e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "simple_X": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "coefficients_ms": [
+            10.000000000000004,
+            9.999999999999668e-05,
+            1.0000000000000033e-07
+          ],
+          "target_ms": 10.761241599999998,
+          "scope": "Worker-only bound; may omit a newly binding frontend or shared resource."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "predicted",
+          "rate_bound_rps": 70.88758974935963,
+          "coefficients_ms": [
+            13.000000000000009,
+            0.0002499999999999942,
+            1.0000000000000063e-07
+          ],
+          "target_ms": 14.1068416,
+          "scope": "Inverse isolated elapsed time is a diagnostic, not an attainable pipeline-capacity claim."
+        },
+        "direct_saturation": {
+          "status": "predicted",
+          "rate_bound_rps": 99.99999999999999,
+          "coefficients_ms": [
+            10.00000000000001,
+            -5.920178998862612e-18,
+            7.517879570234547e-22
+          ],
+          "target_ms": 10.000000000000002,
+          "scope": "Empirical short-capture inverse completion demand; same calibration exposure, fresh validation withheld."
+        }
+      },
+      "uncertainty": {
+        "status": "descriptive_sampling_sensitivity",
+        "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+        "requested_replicates": 256,
+        "invalid_replicates": 0,
+        "paired_vectors_preserve_covariance": true,
+        "methods": {
+          "components": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_same_basis": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_unrestricted": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "simple_X": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          },
+          "isolated_elapsed_diagnostic": {
+            "rate_percentile_2_5_97_5_rps": [
+              70.88758974935963,
+              70.88758974935963
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          }
+        },
+        "direct_saturation_uncertainty": {
+          "status": "unknown",
+          "reason": "One short backlog window per anchor; no independent deployment interval."
+        }
+      },
+      "same_basis_rate_difference_rps": 0.0,
+      "analysis_cpu_wall_ms": 450.0129
+    },
+    {
+      "case_id": "X1",
+      "placement": "X",
+      "pool_workers": 1,
+      "seed": null,
+      "status": "predicted",
+      "identities": {
+        "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "target_visual_tokens": 2304,
+      "resources": {
+        "media_pool": {
+          "capacity": 1
+        },
+        "processor_slot": {
+          "capacity": 1
+        },
+        "worker_slot": {
+          "capacity": 1
+        },
+        "gpu": {
+          "capacity": 1
+        }
+      },
+      "methods": {
+        "components": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "trace_operational_same_basis": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          },
+          "equivalence_note": "Same resource graph and demand basis; independent inequality reduction, not an independent accuracy win."
+        },
+        "trace_operational_unrestricted": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.0000000000000004,
+              9.999999999999976e-05,
+              -1.2222048709115509e-23
+            ],
+            "processor_slot": [
+              1.0000000000000002,
+              4.999999999999988e-05,
+              -6.1110243545577546e-24
+            ],
+            "worker_slot": [
+              10.000000000000004,
+              9.999999999999668e-05,
+              1.0000000000000033e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "simple_X": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "coefficients_ms": [
+            10.000000000000004,
+            9.999999999999668e-05,
+            1.0000000000000033e-07
+          ],
+          "target_ms": 10.761241599999998,
+          "scope": "Worker-only bound; may omit a newly binding frontend or shared resource."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "predicted",
+          "rate_bound_rps": 70.88758974935963,
+          "coefficients_ms": [
+            13.000000000000009,
+            0.0002499999999999942,
+            1.0000000000000063e-07
+          ],
+          "target_ms": 14.1068416,
+          "scope": "Inverse isolated elapsed time is a diagnostic, not an attainable pipeline-capacity claim."
+        },
+        "direct_saturation": {
+          "status": "predicted",
+          "rate_bound_rps": 99.99999999999999,
+          "coefficients_ms": [
+            10.00000000000001,
+            -5.920178998862612e-18,
+            7.517879570234547e-22
+          ],
+          "target_ms": 10.000000000000002,
+          "scope": "Empirical short-capture inverse completion demand; same calibration exposure, fresh validation withheld."
+        }
+      },
+      "uncertainty": {
+        "status": "descriptive_sampling_sensitivity",
+        "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+        "requested_replicates": 256,
+        "invalid_replicates": 0,
+        "paired_vectors_preserve_covariance": true,
+        "methods": {
+          "components": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_same_basis": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_unrestricted": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "simple_X": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          },
+          "isolated_elapsed_diagnostic": {
+            "rate_percentile_2_5_97_5_rps": [
+              70.88758974935963,
+              70.88758974935963
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          }
+        },
+        "direct_saturation_uncertainty": {
+          "status": "unknown",
+          "reason": "One short backlog window per anchor; no independent deployment interval."
+        }
+      },
+      "same_basis_rate_difference_rps": 0.0,
+      "analysis_cpu_wall_ms": 447.3966
+    },
+    {
+      "case_id": "X4",
+      "placement": "X",
+      "pool_workers": 4,
+      "seed": null,
+      "status": "predicted",
+      "identities": {
+        "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "target_visual_tokens": 2304,
+      "resources": {
+        "media_pool": {
+          "capacity": 4
+        },
+        "processor_slot": {
+          "capacity": 1
+        },
+        "worker_slot": {
+          "capacity": 1
+        },
+        "gpu": {
+          "capacity": 1
+        }
+      },
+      "methods": {
+        "components": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "trace_operational_same_basis": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.000000000000002,
+              9.99999999999995e-05
+            ],
+            "processor_slot": [
+              1.000000000000001,
+              4.999999999999975e-05
+            ],
+            "worker_slot": [
+              10.000000000000018,
+              9.999999999999214e-05,
+              1.0000000000000087e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          },
+          "equivalence_note": "Same resource graph and demand basis; independent inequality reduction, not an independent accuracy win."
+        },
+        "trace_operational_unrestricted": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ],
+          "coefficients_ms": {
+            "media_pool": [
+              2.0000000000000004,
+              9.999999999999976e-05,
+              -1.2222048709115509e-23
+            ],
+            "processor_slot": [
+              1.0000000000000002,
+              4.999999999999988e-05,
+              -6.1110243545577546e-24
+            ],
+            "worker_slot": [
+              10.000000000000004,
+              9.999999999999668e-05,
+              1.0000000000000033e-07
+            ],
+            "gpu": [
+              5.000000000000012,
+              -6.559423143537302e-18,
+              1.0000000000000087e-07
+            ]
+          }
+        },
+        "simple_X": {
+          "status": "predicted",
+          "rate_bound_rps": 92.92608020249264,
+          "coefficients_ms": [
+            10.000000000000004,
+            9.999999999999668e-05,
+            1.0000000000000033e-07
+          ],
+          "target_ms": 10.761241599999998,
+          "scope": "Worker-only bound; may omit a newly binding frontend or shared resource."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "predicted",
+          "rate_bound_rps": 70.88758974935963,
+          "coefficients_ms": [
+            13.000000000000009,
+            0.0002499999999999942,
+            1.0000000000000063e-07
+          ],
+          "target_ms": 14.1068416,
+          "scope": "Inverse isolated elapsed time is a diagnostic, not an attainable pipeline-capacity claim."
+        },
+        "direct_saturation": {
+          "status": "predicted",
+          "rate_bound_rps": 99.99999999999999,
+          "coefficients_ms": [
+            10.00000000000001,
+            -5.920178998862612e-18,
+            7.517879570234547e-22
+          ],
+          "target_ms": 10.000000000000002,
+          "scope": "Empirical short-capture inverse completion demand; same calibration exposure, fresh validation withheld."
+        }
+      },
+      "uncertainty": {
+        "status": "descriptive_sampling_sensitivity",
+        "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+        "requested_replicates": 256,
+        "invalid_replicates": 0,
+        "paired_vectors_preserve_covariance": true,
+        "methods": {
+          "components": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_same_basis": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249259,
+              92.92608020249259
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "trace_operational_unrestricted": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": {
+              "media_pool": 0,
+              "processor_slot": 0,
+              "worker_slot": 256,
+              "gpu": 0
+            },
+            "possible_bottleneck_set": [
+              "worker_slot"
+            ]
+          },
+          "simple_X": {
+            "rate_percentile_2_5_97_5_rps": [
+              92.92608020249264,
+              92.92608020249264
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          },
+          "isolated_elapsed_diagnostic": {
+            "rate_percentile_2_5_97_5_rps": [
+              70.88758974935963,
+              70.88758974935963
+            ],
+            "valid_replicates": 256,
+            "invalid_replicates": 0,
+            "nominal_bottleneck_frequency": null,
+            "possible_bottleneck_set": []
+          }
+        },
+        "direct_saturation_uncertainty": {
+          "status": "unknown",
+          "reason": "One short backlog window per anchor; no independent deployment interval."
+        }
+      },
+      "same_basis_rate_difference_rps": 0.0,
+      "analysis_cpu_wall_ms": 447.3183
+    }
+  ],
+  "input_files": [
+    {
+      "file": "N1.json",
+      "sha256": "9aa8c9938db1d183a44109382474a176d946744f66e4e03d648195d0c876d40b"
+    },
+    {
+      "file": "N4.json",
+      "sha256": "7adfe3ce162fe794aadd4d228698926831b55df06c28d47c24ea9a2fa2dfe561"
+    },
+    {
+      "file": "P1.json",
+      "sha256": "6253682b67fa50d0e70cce727958245e90e4b40044e6802b2a898be69e01e915"
+    },
+    {
+      "file": "P4.json",
+      "sha256": "6ebd641290ba4a8a390a1288338df496acc39a27f86d17054b6059deb1acd812"
+    },
+    {
+      "file": "X1.json",
+      "sha256": "3a2483b4bb06cd8f4e0195a94508a7aef8585147f602ee7b94807080be4c1d66"
+    },
+    {
+      "file": "X4.json",
+      "sha256": "f4a10bf29ec559d0ca45c1ff3fe5775593328553431ecfc4a713e71a39053b6f"
+    }
+  ],
+  "rule_sha256": "c6fb07a233d9d0d20eb8296feb66c8cf27d37b2ff85f67de09ea763a00e19488",
+  "predictor_source_sha256": "59091e44bfdbb8a1065269385a46fe2d74e0e68a7939ec0e9bfb9d34484e8f8e",
+  "reducer_source_sha256": "8bcba2fd4897b2717fddabedaef2307d4e8f1d4a724753c7ed03f3126854dc43",
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "generated_utc": "2026-12-04T06:47:51Z",
+  "resource_operations": {
+    "remote": 0,
+    "gpu": 0
+  },
+  "rule": {
+    "schema_version": 1,
+    "rule_id": "mechanism-resource-predictor-v1",
+    "calibration_visual_tokens": [
+      1600,
+      3136,
+      5184
+    ],
+    "target_visual_tokens": 2304,
+    "serial_target_n": 24,
+    "resource_names": [
+      "media_pool",
+      "processor_slot",
+      "worker_slot",
+      "gpu",
+      "shared_cpu"
+    ],
+    "required_resources": [
+      "media_pool",
+      "worker_slot",
+      "gpu"
+    ],
+    "component_family": "gpu quadratic; worker=gpu+endpoint-nonnegative affine(worker-gpu); other resources endpoint-nonnegative affine",
+    "trace_same_basis": "independently reduce same fitted demand table; equality is expected and disclosed",
+    "trace_unrestricted": "independent unrestricted quadratic per resource",
+    "simple_x": "unrestricted quadratic CPU-inclusive worker slot",
+    "direct_saturation": "unrestricted quadratic milliseconds=1000/short-capture-completion-rps; same captures",
+    "isolated_diagnostic": "unrestricted quadratic ingress-to-durable-E-output elapsed milliseconds; not a strong capacity baseline",
+    "aggregation": "union intervals separately within each serial instance, then sum across instances; divide by capacity once",
+    "capacity_rule": "1000/max_r(mean_demand_ms_r/capacity_r)",
+    "nested_gpu": "GPU is nested in worker_slot; separate constraints, never add full GPU and worker as disjoint time",
+    "freeze_A": {
+      "permitted_inputs": "N pool1 short profile, standalone operation unit costs, qualified static metadata only",
+      "repeat_target_media_to_base_worker_ratio": 1.5,
+      "repeat_min": 1,
+      "repeat_max": 256,
+      "repeat_rounding": "floor(raw+0.5), then clip to frozen min/max",
+      "N": "unchanged resource demand; only media capacity becomes declared pool count",
+      "P": "add repeat_count*unit_wall to media_pool and repeat_count*unit_cpu to shared_cpu if declared",
+      "X": "add repeat_count*unit_wall to worker_slot and repeat_count*unit_cpu to shared_cpu if declared; gpu unchanged",
+      "assumptions": [
+        "Native per-item demands invariant under pool change and added work except declared additive terms",
+        "Pool slot count is nominal capacity; GIL/core/affinity/interference may falsify attainability",
+        "Probe is outside GPU interval and model inputs are identical",
+        "One actual forward and one work item per request; no batching transfer"
+      ]
+    },
+    "bootstrap": {
+      "replicates": 256,
+      "seed": 9120499,
+      "unit": "paired per-request resource/serial vector within each anchor",
+      "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals"
+    },
+    "rate_semantics": "necessary encoder load bound; attainability, E backlog and PD headroom require independent validation",
+    "no_numerical_scientific_win_gate": true
+  },
+  "scope": "All case short profiles frozen before any fresh validation; not unknown-intervention zero-shot evidence.",
+  "all_cases_retained": true
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "status": "FINAL_PROTOCOL_FOR_PREMEASUREMENT_FREEZE",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/3",
+  "scientific_campaign_verdict_default": "INCONCLUSIVE",
+  "grant": {
+    "maximum_H800": 4,
+    "maximum_cumulative_new_reserved_gpu_hours": 12,
+    "authorization_end_utc": "2026-12-04T10:00:00+00:00",
+    "hard_stop_utc": "2026-12-04T09:58:00+00:00"
+  },
+  "system_scope": "Actual source-qualified vLLM0.33 overlay, oneE/threePD, fixed synthetic RGB JPEG workload; all treatments share instrumentation. Systematic observer-off overhead not measured: unknown. No production optimization, complete black-box identification, unique formula, quality or long-horizon claim.",
+  "blinding": "NONE: operator and predictor require placement/pool metadata; cell labels are N/P/X and1/4. The protection is immutable predictions before independent validation, not anonymous labels.",
+  "cases": {
+    "N": "No auxiliary CPUwork.",
+    "P": "Same fixture JPEG decode+RGBdigest work in native media pool before engine submit.",
+    "X": "Same work after one actual forward/handoff but before logical worker release; CPUwork nested in X, outside CUDA G."
+  },
+  "native_axis": {
+    "name": "VLLM_MEDIA_LOADING_THREAD_COUNT",
+    "levels": [
+      1,
+      4
+    ],
+    "scope": "Source-qualified dataURL media pool; nominal concurrency, not a claim of independent CPU cores or perfect scaling."
+  },
+  "model": {
+    "rule": "1000/max_r(mean(resource_owned_demand_ms_r)/capacity_r)",
+    "ownership": "Union nested intervals within each serial instance, sum across distinct instances, divide capacity once; GPU nested in X is separate constraint, never added twice.",
+    "identified_demand_basis": "Strict-serial per-request resource spans; transfer to backlog is an explicit testable assumption.",
+    "trace_baseline_algebraic_equivalence_allowed": true,
+    "possible_bottlenecks": "Report ties and profile sensitivity; no LLM post-hoc replacement of frozen numerical rule.",
+    "strong_baselines": [
+      "unrestricted quadratic CPU-inclusive X",
+      "direct saturation-demand from SAME20s captures",
+      "same-basis trace-demand algebraic equivalent",
+      "unrestricted trace-resource model"
+    ],
+    "isolated_inverse_is_diagnostic_only": true
+  },
+  "inputs": {
+    "generator": "PCG64 iid uint8 RGB; Pillow JPEG quality85; side=28*isqrt(targetV)",
+    "anchor_visual_tokens": [
+      1600,
+      3136,
+      5184
+    ],
+    "heldout_visual_tokens": 2304,
+    "calibration_entity_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "independent_validation_entity_indices": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "generation": {
+      "max_tokens": 8,
+      "ignore_eos": true,
+      "temperature": 0,
+      "seed": 91204
+    },
+    "actual_V": "Must be measured and ID-bound in native hook tokens events; requested geometry is not actual evidence.",
+    "sequence": "Random(seed xor0x5EED) reshuffles4 selected entities each cycle; admitted contiguous prefix only."
+  },
+  "profile_order": [
+    "N1",
+    "X1",
+    "P4",
+    "P1",
+    "N4",
+    "X4"
+  ],
+  "service_order_A": [
+    "X4",
+    "P1",
+    "X1",
+    "N1",
+    "N4",
+    "P4"
+  ],
+  "service_order_B": [
+    "P4",
+    "N4",
+    "N1",
+    "X1",
+    "P1",
+    "X4"
+  ],
+  "seeds": [
+    9120401,
+    9120402
+  ],
+  "service_order_seed": 9120488,
+  "profile_order_seed": 9120487,
+  "warmup": {
+    "count": 8,
+    "prefix": "warm3-",
+    "aux_work": false,
+    "retained": true
+  },
+  "unit_cost": {
+    "warmup": 5,
+    "samples": 20,
+    "mean_basis": "wall_ms and CPU_ms separately",
+    "work_repeat_rule": "floor(((1.5*predicted_base_X_ms-predicted_base_media_ms)/unit_mean_wall_ms)+0.5), clipped1..256",
+    "rule_frozen_before_any_P_X_profile": true
+  },
+  "profile": {
+    "serial": {
+      "phase_format": "serial{V}",
+      "requests": 24,
+      "concurrency": 1,
+      "duration_hard_cap_s": 120,
+      "drain_s": 30
+    },
+    "backlog": {
+      "phase_format": "backlog{V}",
+      "duration_s": 20,
+      "primary_s": [
+        0,
+        20
+      ],
+      "concurrency": 32,
+      "drain_s": 30
+    },
+    "all_methods_same_observations": true,
+    "native_N1_precedes_FreezeA": true,
+    "remaining_5_cells_after_FreezeA": true
+  },
+  "freezes": {
+    "A": "N1 only+standaloneunit+qualified static graph; source/input hashes and all numerical counterfactual predictions before intervention system profiles. Reviewtoken binds artifact SHA.",
+    "B": "All6 common cell profiles and strong baselines before any isolated/service validation. Reviewtoken binds artifact SHA.",
+    "no_refit_from_validation": true
+  },
+  "validation": {
+    "per_deployment": "8warm3 requests, then isolated24 heldoutV2304, then fresh service IDs",
+    "isolated": {
+      "phase": "isolated",
+      "requests": 24,
+      "concurrency": 1,
+      "hard_cap_s": 120,
+      "no_predictor_refit": true
+    },
+    "service": {
+      "phase": "service",
+      "duration_s": 300,
+      "primary_s": [
+        60,
+        240
+      ],
+      "drain_s": 30,
+      "concurrency": 32,
+      "arrival_model": "Bounded closed loop, not Poisson",
+      "request_id": "mech3-{phase}-{cell}-{seed}-{index:06d}",
+      "admit_event_required": true,
+      "unused_generator_tail_not_missing": true
+    },
+    "stop": "No admission at/after run start+duration; in-flight admitted requests drain at most planned30s. Record actual admissions_closed/drain_stop clocks and cancellation/unfinished terminals. Do not delete a timing overshoot or failed attempt.",
+    "completion_throughput": "Successful result done timestamps in fixed full300/primary180 half-open windows divided by300/180.",
+    "cohort": "Every admitted ID by admission clock in corresponding window, including all failures/unknown usage and later drain outcomes.",
+    "latency": "Client dispatch/admission TTFT separate; TPOT=(done-first)/(actualOutput-1). E ingress-to-durable-ready isolated interval separate from full E+PD SSE.",
+    "reference_only_ms": {
+      "ttft": 2000,
+      "tpot": 50
+    },
+    "not_equivalence_gate": "Report P-X isolated matching errors continuously; no numeric equality/performance win gate."
+  },
+  "gates": {
+    "structural_fail": [
+      "malformed/nonconserving admitted IDs",
+      "duplicate terminal",
+      "payload/image/source/config mismatch",
+      "actualV mismatch",
+      "guard_failure",
+      "wrong physicalforward count for successful1image",
+      "wrong P/X work count,digest orownership",
+      "cold first-decision cachehit"
+    ],
+    "missing_evidence": "INCONCLUSIVE; preserve case/attempt, never claim PASS on unknown actualV/cache/source/queue/PD/observer.",
+    "completion": "All started attempts retained, no result-dependent repeats/replacements; application failures counted, not omitted.",
+    "bottleneck_qualification": "P may have no Eworker waiting: use predicted media queue/ownership or actual E backlog, not a universal meanEwaiting>0 filter. Without appropriate queue/PD-headroom evidence, attainment remains INCONCLUSIVE.",
+    "success_claim": "No numeric scientific victory threshold. Comparisons are scoped prediction errors and responses; direct saturation/simpleX may win.",
+    "statistical_unit": "Independent deployment/seed block, same hardware conditional; requests/timebins are not independent replications; no small-n significance claim."
+  },
+  "budget": {
+    "main_jobs": 1,
+    "main_slurm_minutes": 165,
+    "main_max_reserved_gpu_hours": 11,
+    "separate_qualification_job": false,
+    "all_new_actual_reserved_gpu_hours_ceiling": 12,
+    "planned12_main_min": 148,
+    "planned9_main_min": 121,
+    "arm_allowance_s": 540,
+    "setup_warm_isolated_shared_allowance_s": 150,
+    "service_s": 300,
+    "drain_s": 30,
+    "cleanup_s": 60,
+    "last_dispatch_utc": "2026-12-04T09:45:00+00:00",
+    "selection": "Before validation only, choose12 if all worst arm blocks plus finalcleanup fit; else9=A6+B lowpool3 in reversedA order; otherwise record NOT_RUN. Account all failed/new-grant reservations; no hidden extension.",
+    "force_interrupt": "Stop remaining phases; ownedbirth-verified processgroups only; GPUabsence verification."
+  }
+}

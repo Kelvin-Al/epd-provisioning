@@ -1,0 +1,649 @@
+{
+  "freeze": "A",
+  "permitted_data_scope": "N low only + standalone unit costs + static graph",
+  "selected_repeats": 7,
+  "probe_repeat_selection": {
+    "repeat_count": 7,
+    "unclipped_nearest_target": 6.955731200000002,
+    "unit_wall_ms": 2.0,
+    "unit_cpu_ms": 1.0,
+    "target_is_construction_not_win_gate": true,
+    "unit_identities": {
+      "fixture_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "fixture_rgb_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "operation_source_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  },
+  "baseline_identities": {
+    "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "assumptions": [
+    "Native per-item demands invariant under pool change and added work except declared additive terms",
+    "Pool slot count is nominal capacity; GIL/core/affinity/interference may falsify attainability",
+    "Probe is outside GPU interval and model inputs are identical",
+    "One actual forward and one work item per request; no batching transfer"
+  ],
+  "predictions": [
+    {
+      "cell_id": "n-pool1",
+      "placement": "N",
+      "pool_workers": 1,
+      "resource_demands_ms": {
+        "media_pool": 2.2304000000000013,
+        "processor_slot": 1.1152000000000006,
+        "worker_slot": 10.761241600000004,
+        "gpu": 5.530841600000002
+      },
+      "resources": {
+        "media_pool": 1.0,
+        "processor_slot": 1.0,
+        "worker_slot": 1.0,
+        "gpu": 1.0
+      },
+      "methods": {
+        "components": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_same_basis": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_unrestricted": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "simple_X": {
+          "status": "incomplete_resource_bound",
+          "rate_bound_rps": 92.92608020249264,
+          "scope": "Same added-work metadata; cannot rule out an unmodeled frontend constraint."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "diagnostic_prediction",
+          "rate_bound_rps": 70.88758974935963,
+          "scope": "Same added wall-cost metadata, same P/X isolated elapsed prediction; inverse elapsed is not a capacity claim."
+        },
+        "direct_saturation": {
+          "status": "not_point_identified",
+          "rate_bound_rps": null,
+          "reason": "A scalar native capacity alone does not identify post-placement slack. It receives the same knob metadata; no fabricated point or failure score."
+        }
+      }
+    },
+    {
+      "cell_id": "n-pool4",
+      "placement": "N",
+      "pool_workers": 4,
+      "resource_demands_ms": {
+        "media_pool": 2.2304000000000013,
+        "processor_slot": 1.1152000000000006,
+        "worker_slot": 10.761241600000004,
+        "gpu": 5.530841600000002
+      },
+      "resources": {
+        "media_pool": 4.0,
+        "processor_slot": 1.0,
+        "worker_slot": 1.0,
+        "gpu": 1.0
+      },
+      "methods": {
+        "components": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_same_basis": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_unrestricted": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "simple_X": {
+          "status": "incomplete_resource_bound",
+          "rate_bound_rps": 92.92608020249264,
+          "scope": "Same added-work metadata; cannot rule out an unmodeled frontend constraint."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "diagnostic_prediction",
+          "rate_bound_rps": 70.88758974935963,
+          "scope": "Same added wall-cost metadata, same P/X isolated elapsed prediction; inverse elapsed is not a capacity claim."
+        },
+        "direct_saturation": {
+          "status": "not_point_identified",
+          "rate_bound_rps": null,
+          "reason": "A scalar native capacity alone does not identify post-placement slack. It receives the same knob metadata; no fabricated point or failure score."
+        }
+      }
+    },
+    {
+      "cell_id": "p-pool1",
+      "placement": "P",
+      "pool_workers": 1,
+      "resource_demands_ms": {
+        "media_pool": 16.230400000000003,
+        "processor_slot": 1.1152000000000006,
+        "worker_slot": 10.761241600000004,
+        "gpu": 5.530841600000002
+      },
+      "resources": {
+        "media_pool": 1.0,
+        "processor_slot": 1.0,
+        "worker_slot": 1.0,
+        "gpu": 1.0
+      },
+      "methods": {
+        "components": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 61.612776025236585,
+          "normalized_resource_ms": {
+            "media_pool": 16.230400000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "media_pool"
+          ]
+        },
+        "trace_operational_same_basis": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 61.612776025236585,
+          "normalized_resource_ms": {
+            "media_pool": 16.230400000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "media_pool"
+          ]
+        },
+        "trace_operational_unrestricted": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 61.61277602523659,
+          "normalized_resource_ms": {
+            "media_pool": 16.2304,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "media_pool"
+          ]
+        },
+        "simple_X": {
+          "status": "incomplete_resource_bound",
+          "rate_bound_rps": 92.92608020249264,
+          "scope": "Same added-work metadata; cannot rule out an unmodeled frontend constraint."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "diagnostic_prediction",
+          "rate_bound_rps": 35.57852619057703,
+          "scope": "Same added wall-cost metadata, same P/X isolated elapsed prediction; inverse elapsed is not a capacity claim."
+        },
+        "direct_saturation": {
+          "status": "not_point_identified",
+          "rate_bound_rps": null,
+          "reason": "A scalar native capacity alone does not identify post-placement slack. It receives the same knob metadata; no fabricated point or failure score."
+        }
+      }
+    },
+    {
+      "cell_id": "p-pool4",
+      "placement": "P",
+      "pool_workers": 4,
+      "resource_demands_ms": {
+        "media_pool": 16.230400000000003,
+        "processor_slot": 1.1152000000000006,
+        "worker_slot": 10.761241600000004,
+        "gpu": 5.530841600000002
+      },
+      "resources": {
+        "media_pool": 4.0,
+        "processor_slot": 1.0,
+        "worker_slot": 1.0,
+        "gpu": 1.0
+      },
+      "methods": {
+        "components": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 4.057600000000001,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_same_basis": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249259,
+          "normalized_resource_ms": {
+            "media_pool": 4.057600000000001,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 10.761241600000004,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_unrestricted": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 92.92608020249264,
+          "normalized_resource_ms": {
+            "media_pool": 4.0576,
+            "processor_slot": 1.1152,
+            "worker_slot": 10.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "simple_X": {
+          "status": "incomplete_resource_bound",
+          "rate_bound_rps": 92.92608020249264,
+          "scope": "Same added-work metadata; cannot rule out an unmodeled frontend constraint."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "diagnostic_prediction",
+          "rate_bound_rps": 35.57852619057703,
+          "scope": "Same added wall-cost metadata, same P/X isolated elapsed prediction; inverse elapsed is not a capacity claim."
+        },
+        "direct_saturation": {
+          "status": "not_point_identified",
+          "rate_bound_rps": null,
+          "reason": "A scalar native capacity alone does not identify post-placement slack. It receives the same knob metadata; no fabricated point or failure score."
+        }
+      }
+    },
+    {
+      "cell_id": "x-pool1",
+      "placement": "X",
+      "pool_workers": 1,
+      "resource_demands_ms": {
+        "media_pool": 2.2304000000000013,
+        "processor_slot": 1.1152000000000006,
+        "worker_slot": 24.761241600000005,
+        "gpu": 5.530841600000002
+      },
+      "resources": {
+        "media_pool": 1.0,
+        "processor_slot": 1.0,
+        "worker_slot": 1.0,
+        "gpu": 1.0
+      },
+      "methods": {
+        "components": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 40.38569697571223,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 24.761241600000005,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_same_basis": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 40.38569697571223,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304000000000013,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 24.761241600000005,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_unrestricted": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 40.385696975712236,
+          "normalized_resource_ms": {
+            "media_pool": 2.2304,
+            "processor_slot": 1.1152,
+            "worker_slot": 24.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "simple_X": {
+          "status": "incomplete_resource_bound",
+          "rate_bound_rps": 40.385696975712236,
+          "scope": "Same added-work metadata; cannot rule out an unmodeled frontend constraint."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "diagnostic_prediction",
+          "rate_bound_rps": 35.57852619057703,
+          "scope": "Same added wall-cost metadata, same P/X isolated elapsed prediction; inverse elapsed is not a capacity claim."
+        },
+        "direct_saturation": {
+          "status": "not_point_identified",
+          "rate_bound_rps": null,
+          "reason": "A scalar native capacity alone does not identify post-placement slack. It receives the same knob metadata; no fabricated point or failure score."
+        }
+      }
+    },
+    {
+      "cell_id": "x-pool4",
+      "placement": "X",
+      "pool_workers": 4,
+      "resource_demands_ms": {
+        "media_pool": 2.2304000000000013,
+        "processor_slot": 1.1152000000000006,
+        "worker_slot": 24.761241600000005,
+        "gpu": 5.530841600000002
+      },
+      "resources": {
+        "media_pool": 4.0,
+        "processor_slot": 1.0,
+        "worker_slot": 1.0,
+        "gpu": 1.0
+      },
+      "methods": {
+        "components": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 40.38569697571223,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 24.761241600000005,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_same_basis": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 40.38569697571223,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576000000000003,
+            "processor_slot": 1.1152000000000006,
+            "worker_slot": 24.761241600000005,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "trace_operational_unrestricted": {
+          "status": "conditional_prediction",
+          "rate_bound_rps": 40.385696975712236,
+          "normalized_resource_ms": {
+            "media_pool": 0.5576,
+            "processor_slot": 1.1152,
+            "worker_slot": 24.761241599999998,
+            "gpu": 5.530841600000002
+          },
+          "nominal_bottleneck_set": [
+            "worker_slot"
+          ]
+        },
+        "simple_X": {
+          "status": "incomplete_resource_bound",
+          "rate_bound_rps": 40.385696975712236,
+          "scope": "Same added-work metadata; cannot rule out an unmodeled frontend constraint."
+        },
+        "isolated_elapsed_diagnostic": {
+          "status": "diagnostic_prediction",
+          "rate_bound_rps": 35.57852619057703,
+          "scope": "Same added wall-cost metadata, same P/X isolated elapsed prediction; inverse elapsed is not a capacity claim."
+        },
+        "direct_saturation": {
+          "status": "not_point_identified",
+          "rate_bound_rps": null,
+          "reason": "A scalar native capacity alone does not identify post-placement slack. It receives the same knob metadata; no fabricated point or failure score."
+        }
+      }
+    }
+  ],
+  "uncertainty": {
+    "status": "descriptive_sampling_sensitivity",
+    "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals",
+    "paired_baseline_and_unit_vectors": true,
+    "fixed_selected_repeats_not_retuned": 7,
+    "requested_replicates": 256,
+    "invalid_replicates": 0,
+    "cells": {
+      "n-pool1": {
+        "components_and_same_basis_trace_rate_percentile_2_5_97_5_rps": [
+          92.92608020249259,
+          92.92608020249259
+        ],
+        "valid_replicates": 256,
+        "nominal_bottleneck_frequency": {
+          "media_pool": 0,
+          "processor_slot": 0,
+          "worker_slot": 256,
+          "gpu": 0
+        },
+        "possible_bottleneck_set": [
+          "worker_slot"
+        ]
+      },
+      "n-pool4": {
+        "components_and_same_basis_trace_rate_percentile_2_5_97_5_rps": [
+          92.92608020249259,
+          92.92608020249259
+        ],
+        "valid_replicates": 256,
+        "nominal_bottleneck_frequency": {
+          "media_pool": 0,
+          "processor_slot": 0,
+          "worker_slot": 256,
+          "gpu": 0
+        },
+        "possible_bottleneck_set": [
+          "worker_slot"
+        ]
+      },
+      "p-pool1": {
+        "components_and_same_basis_trace_rate_percentile_2_5_97_5_rps": [
+          61.612776025236585,
+          61.612776025236585
+        ],
+        "valid_replicates": 256,
+        "nominal_bottleneck_frequency": {
+          "media_pool": 256,
+          "processor_slot": 0,
+          "worker_slot": 0,
+          "gpu": 0
+        },
+        "possible_bottleneck_set": [
+          "media_pool"
+        ]
+      },
+      "p-pool4": {
+        "components_and_same_basis_trace_rate_percentile_2_5_97_5_rps": [
+          92.92608020249259,
+          92.92608020249259
+        ],
+        "valid_replicates": 256,
+        "nominal_bottleneck_frequency": {
+          "media_pool": 0,
+          "processor_slot": 0,
+          "worker_slot": 256,
+          "gpu": 0
+        },
+        "possible_bottleneck_set": [
+          "worker_slot"
+        ]
+      },
+      "x-pool1": {
+        "components_and_same_basis_trace_rate_percentile_2_5_97_5_rps": [
+          40.38569697571223,
+          40.38569697571223
+        ],
+        "valid_replicates": 256,
+        "nominal_bottleneck_frequency": {
+          "media_pool": 0,
+          "processor_slot": 0,
+          "worker_slot": 256,
+          "gpu": 0
+        },
+        "possible_bottleneck_set": [
+          "worker_slot"
+        ]
+      },
+      "x-pool4": {
+        "components_and_same_basis_trace_rate_percentile_2_5_97_5_rps": [
+          40.38569697571223,
+          40.38569697571223
+        ],
+        "valid_replicates": 256,
+        "nominal_bottleneck_frequency": {
+          "media_pool": 0,
+          "processor_slot": 0,
+          "worker_slot": 256,
+          "gpu": 0
+        },
+        "possible_bottleneck_set": [
+          "worker_slot"
+        ]
+      }
+    },
+    "scope_limit": "Does not quantify unmodeled resource effects or multiplicity/invariance errors; no deployment-level confidence claim."
+  },
+  "rule_sha256": "c6fb07a233d9d0d20eb8296feb66c8cf27d37b2ff85f67de09ea763a00e19488",
+  "predictor_source_sha256": "59091e44bfdbb8a1065269385a46fe2d74e0e68a7939ec0e9bfb9d34484e8f8e",
+  "reducer_source_sha256": "8bcba2fd4897b2717fddabedaef2307d4e8f1d4a724753c7ed03f3126854dc43",
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "generated_utc": "2026-12-04T06:47:48Z",
+  "resource_operations": {
+    "remote": 0,
+    "gpu": 0
+  },
+  "rule": {
+    "schema_version": 1,
+    "rule_id": "mechanism-resource-predictor-v1",
+    "calibration_visual_tokens": [
+      1600,
+      3136,
+      5184
+    ],
+    "target_visual_tokens": 2304,
+    "serial_target_n": 24,
+    "resource_names": [
+      "media_pool",
+      "processor_slot",
+      "worker_slot",
+      "gpu",
+      "shared_cpu"
+    ],
+    "required_resources": [
+      "media_pool",
+      "worker_slot",
+      "gpu"
+    ],
+    "component_family": "gpu quadratic; worker=gpu+endpoint-nonnegative affine(worker-gpu); other resources endpoint-nonnegative affine",
+    "trace_same_basis": "independently reduce same fitted demand table; equality is expected and disclosed",
+    "trace_unrestricted": "independent unrestricted quadratic per resource",
+    "simple_x": "unrestricted quadratic CPU-inclusive worker slot",
+    "direct_saturation": "unrestricted quadratic milliseconds=1000/short-capture-completion-rps; same captures",
+    "isolated_diagnostic": "unrestricted quadratic ingress-to-durable-E-output elapsed milliseconds; not a strong capacity baseline",
+    "aggregation": "union intervals separately within each serial instance, then sum across instances; divide by capacity once",
+    "capacity_rule": "1000/max_r(mean_demand_ms_r/capacity_r)",
+    "nested_gpu": "GPU is nested in worker_slot; separate constraints, never add full GPU and worker as disjoint time",
+    "freeze_A": {
+      "permitted_inputs": "N pool1 short profile, standalone operation unit costs, qualified static metadata only",
+      "repeat_target_media_to_base_worker_ratio": 1.5,
+      "repeat_min": 1,
+      "repeat_max": 256,
+      "repeat_rounding": "floor(raw+0.5), then clip to frozen min/max",
+      "N": "unchanged resource demand; only media capacity becomes declared pool count",
+      "P": "add repeat_count*unit_wall to media_pool and repeat_count*unit_cpu to shared_cpu if declared",
+      "X": "add repeat_count*unit_wall to worker_slot and repeat_count*unit_cpu to shared_cpu if declared; gpu unchanged",
+      "assumptions": [
+        "Native per-item demands invariant under pool change and added work except declared additive terms",
+        "Pool slot count is nominal capacity; GIL/core/affinity/interference may falsify attainability",
+        "Probe is outside GPU interval and model inputs are identical",
+        "One actual forward and one work item per request; no batching transfer"
+      ]
+    },
+    "bootstrap": {
+      "replicates": 256,
+      "seed": 9120499,
+      "unit": "paired per-request resource/serial vector within each anchor",
+      "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals"
+    },
+    "rate_semantics": "necessary encoder load bound; attainability, E backlog and PD headroom require independent validation",
+    "no_numerical_scientific_win_gate": true
+  },
+  "input_files": [
+    {
+      "file": "N1.json",
+      "sha256": "9aa8c9938db1d183a44109382474a176d946744f66e4e03d648195d0c876d40b"
+    },
+    {
+      "file": "unit.json",
+      "sha256": "ea0e35393e971fc7d7e1d3ff0bd2bb7f4b39f25d0505895dc9ce79811433e89d"
+    }
+  ]
+}
