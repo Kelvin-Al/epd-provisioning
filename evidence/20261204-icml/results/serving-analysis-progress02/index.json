@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "design": {
+    "source_plan_sha256": "4e0c1366cd13ae6bc14cb47f460316d49698d81cf92a9e7eb5bdf5ef171ca131",
+    "statistics_source": "Paired wave effects, all seed results, exact two-sided paired sign/randomization test where supported; independent seed/deployment pair is the unit. No within-wave pseudo-replication.",
+    "seeds": [
+      4120401,
+      4120402,
+      4120403,
+      4120404,
+      4120405,
+      4120406
+    ],
+    "arms": [
+      {
+        "id": "1e3pd",
+        "encoders": 1,
+        "pd": 3
+      },
+      {
+        "id": "2e2pd",
+        "encoders": 2,
+        "pd": 2
+      }
+    ],
+    "orders": [
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ],
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ],
+      [
+        "1e3pd",
+        "2e2pd"
+      ],
+      [
+        "2e2pd",
+        "1e3pd"
+      ]
+    ],
+    "assignment": "deterministic_alternating_order",
+    "primary_window_s": 360,
+    "planned_rate_rps": 24.95,
+    "reference_slo_ms": {
+      "ttft_ms": 2000,
+      "tpot_ms": 50
+    }
+  },
+  "runs": [
+    {
+      "seed": 4120401,
+      "arm": "1e3pd",
+      "audit_report": "inputs/seed-4120401/1e3pd/audit.json",
+      "runner_status": "inputs/seed-4120401/1e3pd/runner-status.json"
+    },
+    {
+      "seed": 4120401,
+      "arm": "2e2pd",
+      "audit_report": "inputs/seed-4120401/2e2pd/audit.json",
+      "runner_status": "inputs/seed-4120401/2e2pd/runner-status.json"
+    }
+  ],
+  "pair_reports": [
+    {
+      "seed": 4120401,
+      "report": "inputs/seed-4120401/pair-audit.json"
+    }
+  ]
+}
