@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "independent_R4_readonly_monitor_source_CPU_review",
+  "created_utc": "2026-12-04T20:23:21.503044+00:00",
+  "audit_verdict": "PASS",
+  "static_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/monitor_status_r4.py": "b410de70e7a76c1d23e05817cab0e0f672249ae39502e31121e3d237ce433e3a",
+    "private/status-r4.sh": "45c51a604641c07f1bd77de9ad6ff80461d6a3e89d206d711ed149ac07edacb8",
+    "private/test_monitor_status_r4.py": "bfd3ec2b89aa1dc8b9d523ec9285bb090b05940fa4e84a37c354b682a183ce04"
+  },
+  "independent_CPU": {
+    "declared": 9,
+    "passed": 9,
+    "failed": 0,
+    "exit_code": 0,
+    "observed_seconds": 0.001,
+    "fixtures": "Synthetic status/ledger and mock bridge runner only; no actual bridge or remote query"
+  },
+  "bash_syntax": "PASS (Git Bash -n only; not executed)",
+  "checked_contracts": [
+    "Required explicit new fourth job ID; exact active attempts/r4 and four-job registry/allocation identity. Missing registry cannot fall back to prior task status. Wrong identity cannot stop watch or change active handoff phase/job.",
+    "All three prior terminal allocations and known231/2004 second minima retained. sacct authority, four-GPU old rows, elapsed/charged/cost arithmetic and40-hour sum rechecked before ledger fields accepted. Naive scheduler timestamps use the existing UTC interpretation convention.",
+    "Only new R4 phase/count/qualification and current fourth job terminal state control monitor exits; old terminal jobs cannot terminate the watch.",
+    "Invocation calls only the existing owner-managed bridge with status script. That script queries explicit sacct/squeue and reads status; accounting collect refreshes its derived ledger only. No submit/cancel/approve/checkpoint/renew/resource extension actions.",
+    "Selected sanitized scalars only; every observation append-created locally, state/count changes printed compactly, per-call timeout<=60 seconds and sleep chunks<=55 seconds. Grant/frozen/provenance and original result history are preserved by the handoff merge."
+  ],
+  "resolved_findings": [
+    "Missing registry previously allowed parent-root stale-status fallback; now regular explicit registry required before any status lookup.",
+    "Four IDs alone previously permitted reset old costs; authoritative per-row arithmetic and known minima now required.",
+    "Wrong CLI allocation identity previously could update active handoff despite invalid accounting; now capture/stop/handoff reject that status independently."
+  ],
+  "limitations": [
+    "Source/CPU approval only; no remote bridge, scheduler or real R4 monitoring was executed.",
+    "Accounting projection is monitoring metadata, not final resource audit, admission or scientific qualification.",
+    "Atomic handoff replacement retries detected concurrent edits but is not a general multiwriter transaction; root remains the owner of handoff coordination.",
+    "The initial one-time prepare_monitor_r4.py generator is history and must not be rerun over corrected files."
+  ],
+  "blocking_findings_remaining": []
+}

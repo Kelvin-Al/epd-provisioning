@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "kind": "independent_R4_final_tools_source_CPU_review",
+  "created_utc": "2026-12-04T20:19:50.567343+00:00",
+  "audit_verdict": "PASS",
+  "static_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/r4_final_tools/capture_r4.py": "0f34108f1acdcb088924bea4a81e00d5836e0e8096d9e666d70077c1eadbef5a",
+    "private/r4_final_tools/reconstruct_r4.py": "da58097744ed6adfe0ca5825ea3cd313ed7bad35436bcadaf3ce26c6eee42480",
+    "private/r4_final_tools/replay_r4.py": "f4757f35da505f55790a4d100d7789610a41128340146fdf8150ced23b6db66d",
+    "private/r4_final_tools/test_tools.py": "587d504bb0a8aaeb24b92fc4756a92d84f57bbf2f9033ab1758705e2d7e0f445",
+    "private/r4_final_tools/README.md": "f887a7e6509b9b5be3199706d7dc9d572f12084cdca4cd87bdf8bc7acf10fdee",
+    "private/r4_final_tools/author-validation.json": "f93c5ade3f481c107a55ed4de106033c4aa16e5b678a3492b7ed92f6bd2ed63a"
+  },
+  "independent_CPU_run": {
+    "command_label": "python -B -X utf8 private/r4_final_tools/test_tools.py",
+    "declared": 27,
+    "passed": 25,
+    "failed": 0,
+    "skipped": "True POSIX dirfd/no-follow capture and symlink integration; unavailable on current Windows host.",
+    "exit_code": 0,
+    "observed_seconds": 28.332,
+    "fixtures": "Synthetic inert source/image metadata and mock auditor subprocess only."
+  },
+  "dispositions": {
+    "capture_source": "PASS",
+    "reconstruction_source": "PASS",
+    "replay_source": "PASS",
+    "portable_synthetic_CPU": "PASS",
+    "actual_POSIX_syscalls": "INCONCLUSIVE",
+    "actual_capture_reconstruction_and_original_cc8_execution": "INCONCLUSIVE"
+  },
+  "checked_contracts": {
+    "capture": "Externally supplied auxiliary manifest/control/approval plus immutable core/plan/prepared/M/T pins; source-bound container closure, integer host returncode and closed Controller finish; actual failed status retained with transport-only stopped label. Directory-descriptor no-follow traversal, nonblocking regular-file open, before/after identity checks, stable directories, O_EXCL/fsync output and incomplete receipts are implemented. No resource-release or cleanup PASS inferred.",
+    "reconstruction": "External receipt and archive byte hashes precede extraction. Unique regular safe tar members and isolated R4 namespaces only; captured images forbidden. Complete separately frozen source identity is verified before copy. Exactly96 original image leaves must match original0ecad path/bytes/SHA and final8e46 full inventory. Fresh output cannot overlap either source input tree; no re-encoding/regeneration or reuse of partial output.",
+    "replay": "Exact original cc8 SHA before subprocess; exact10 declared windows under independent logical4/native1 R4 namespace; raw SHA inventories before/after, exact captured-vs-replayed JSON, every missing or unqualified slot retained. Original audits unchanged. Eight OFF and two ON completeness separately reported; neither missing family nor empty set can produce overall audit PASS. Malformed JSON objects stay per-slot INCONCLUSIVE. No original C1 outcome tree scanned.",
+    "separate_required_checks": "Existing03eaca evaluator still owns full approval chronology, role/source/drain qualification and original utility/oracle arithmetic. Root final four-job whole-grant ledger/resource closure remains separately required. These tools do not replace either responsibility."
+  },
+  "bounded_findings_resolved": [
+    {
+      "finding": "A fresh output nested under a frozen-code or original-image input tree could modify that read-only input tree.",
+      "fix": "Resolve and reject nesting in either direction before mkdir; source-tree invariance negative tests added."
+    },
+    {
+      "finding": "A host record with returncode=None could be accepted as closed.",
+      "fix": "Require exact integer returncode, rejecting None/bool; failed-state negative tests added without requiring postflight PASS."
+    },
+    {
+      "finding": "List/scalar captured or replayed audit JSON could raise AttributeError and erase remaining slot accounting.",
+      "fix": "Explicit object guards and per-slot reasons retain hashes and remaining slots; captured/replayed nonobject negative tests added."
+    }
+  ],
+  "scope_and_limits": [
+    "Read-only author-source review and independent portable synthetic CPU execution; no author source edited by reviewer.",
+    "No remote, authentication, scheduler, GPU, active-capture or new heldout-performance access.",
+    "No real cc8 subprocess or actual campaign reconstruction was executed during this review. Mock runner tests establish CLI/slot behavior only.",
+    "POSIX implementation was statically inspected; skipped syscall tests are not represented as PASS.",
+    "complete:true is byte transport completeness only. Original missing/failed/INCONCLUSIVE scientific records remain unchanged.",
+    "Same-observer audit replay is not an independent network observer, quality evidence, gain PASS or GPU-release accounting."
+  ],
+  "blocking_findings_remaining": []
+}
