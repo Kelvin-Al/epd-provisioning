@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "independent_R4_source_input_packaging_review",
+  "audit_verdict": "PASS",
+  "source_disposition": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "created_utc": "2026-12-04T20:10:20.682573+00:00",
+  "reviewed_source_sha256": {
+    "private/freeze_r4.py": "83464b72b6ba9c8f87784fa60caa02112bf40ab9a3ced53acfc0c004aab74a28",
+    "local_design/check_r4_packaging_public.py": "503c739c7edbee720eb08d496cb3aac986cfeb5912044c11b3848b747722578d"
+  },
+  "bundle_identity_sha256": "d292a984b4ff536bd65f8174edb629d8c306591695371a5c46afcced49f6d199",
+  "identities": {
+    "aux_manifest_sha256": "d3430cb931321582b71e73584dd5258400f5c60951ee10d724f31d03b13aedfb",
+    "core_manifest_sha256": "0eaaa5f125f6de7ea19b1901c32c753027eb9f1e7ca36a5c5261eaaf2dc62b7c",
+    "core_control_sha256": "1a9966eaf720373d33df299df7ddb3bbc1844a52b4d11b23ac7d5e86c2dad836",
+    "prepared_manifest_sha256": "8e46f4cce48763b224c749ab53c7ee37f5d066af90b1d2893dd64f6f9e2f9497",
+    "plan_sha256": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+    "policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+    "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+    "approval_sha256": "521e53ba2ddb01e3c09c81a7b0587412ecd31b3251ba76711be2b7b40ea37473",
+    "frozen_identities_sha256": "8082f8023e624cbe85ecc1d174b5ee7b950dec34455e59f94d4233e5cfad85b0",
+    "bundle_sha256": "76ea798f50385a6f2bbe0a6a075ea8d7ed67d58fd1ead7f5b46e714dbf79fea3",
+    "archive_bytes": 1494359,
+    "source_leaves": 202,
+    "decoder_inputs_bundle_sha256": "67641b3f428846e5eb8a0f510b626fbe94d9d0110b483fc7b711f97b09733c21",
+    "decoder_inputs_bundle_bytes": 283555,
+    "input_delta_paths": [
+      "input-provenance.json",
+      "plan.json",
+      "windows/decoder_jpeg_o64/b1/high/manifest.json",
+      "windows/decoder_jpeg_o64/b1/high/requests.jsonl",
+      "windows/decoder_jpeg_o64/b1/low/manifest.json",
+      "windows/decoder_jpeg_o64/b1/low/requests.jsonl",
+      "prepared-manifest.json"
+    ]
+  },
+  "checks": {
+    "C1_original_all178_leaves_byte_exact": true,
+    "C1_original_manifest176_rows_rehashed": true,
+    "aux_manifest202_rows_exact204_actual_leaves": true,
+    "two_self_controls_excluded_with_external_hash_binding": true,
+    "acyclic_manifest_then_approval_then_control_then_outer_identity": true,
+    "independent_review_source_hash_maps_match_frozen_source": {
+      "independent-r4-input-review.json": {
+        "sha256": "c07c7744fa65386b1929bdf2c2d9a81fc051b5ae93d822633ed458449db8fee5",
+        "matched_auxiliary_sources": 5
+      },
+      "independent-r4-runtime-review.json": {
+        "sha256": "2fa9ff6a36f8f64487456c3c27ffa4cfe4c9c7e5daa9e6b72e9569529eb77fc3",
+        "matched_auxiliary_sources": 7
+      },
+      "independent-r4-evaluator-review.json": {
+        "sha256": "02cf570f5439ba4df1a7315b3069d58f62f55c509402b6ab21c72c41c534ccc2",
+        "matched_auxiliary_sources": 6
+      }
+    },
+    "public_source204_leaves_byte_exact": true,
+    "public_approval_and_identity_exact": true,
+    "source_tar204_safe_unique_regular_members_byte_exact": true,
+    "input_delta7_safe_unique_regular_members_byte_exact": true,
+    "prepared122_manifest_rows_123_leaves_complete": true,
+    "original116_input_leaves_physically_reused": true,
+    "delta_physical_reconstruction123_leaves_exact": true,
+    "actual_frozen_source_contract_on_fresh_temporary_root_PASS": true,
+    "approval_scope_and_UTC_aware_before_latest_checked": true,
+    "finite_source_private_identifier_pattern_hits": [],
+    "source_image_tensor_payload_leaves": []
+  },
+  "scope": [
+    "All checks are local source/input packaging checks; no remote, scheduler or GPU action.",
+    "Only already unsealed frozen forecast bytes were copied; no heldout outcome or new performance result was read.",
+    "Source/input approval is prospective only relative to R4; source freeze discloses original decoder outcome access and postplanned scope.",
+    "No ledger/allocation/runtime qualification, performance gain or scientific PASS is certified.",
+    "Pattern privacy scan is bounded; image/question prepared payloads remain private and are absent from the source package."
+  ]
+}

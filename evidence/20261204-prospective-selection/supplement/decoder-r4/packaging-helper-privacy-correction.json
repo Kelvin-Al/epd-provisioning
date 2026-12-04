@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "packaging_helper_privacy_correction_and_public_projection",
+  "created_utc": "2026-12-04T20:10:54.982618+00:00",
+  "audit_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "correction": "The first packaging helper embedded2 case-specific real account/host canary patterns. Those patterns were appropriate only for private scanning and should not have been included in a public helper. The separately generated public projection removes those2 literals and retains generic local-path, private-address and private-key signatures. The literals are not repeated here.",
+  "original_privately_executed_artifacts": {
+    "helper_label": "original private packaging helper",
+    "helper_sha256": "83edfc117ad1c2b0ad3044f576ad877572746795e2924023656866a56c08e73b",
+    "review_path": "local_design/independent-r4-packaging-review.json",
+    "review_sha256": "3b254af42531068bdd7546fd8c71b0116c3ebbd9ff4871ef3e9f77056ff13678",
+    "preserved_unchanged": true,
+    "source_not_for_republication": true
+  },
+  "sanitized_separately_executed_artifacts": {
+    "helper_source_path": "local_design/check_r4_packaging_public.py",
+    "helper_sha256": "503c739c7edbee720eb08d496cb3aac986cfeb5912044c11b3848b747722578d",
+    "suggested_public_basename": "check-packaging.py",
+    "replay_report_path": "local_design/independent-r4-packaging-sanitized-replay.json",
+    "replay_report_sha256": "57b9c104df5216147fdd3118a29d5409cba8d875b07507e77a8ec0bf95adddf2",
+    "execution": "Independently rerun locally after sanitization; all source/tar/reconstruction/source_contract checks passed again.",
+    "projection_specific_private_canary_checks_passed": true
+  },
+  "equivalence_scope": {
+    "same_frozen_bundle_identity_and_all_packaging_check_results": true,
+    "old_C1_178_leaves_exact": true,
+    "source_tar_and_public_projection_204_leaves_exact": true,
+    "input_delta7_to123_leaves_reconstruction_exact": true,
+    "actual_frozen_source_contract_passed": true,
+    "changed_predicates": "Only the embedded privacy scan pattern list changes:2 private case-specific canaries removed;4 generic signatures retained. No package, source graph, frozen input, scientific gate or result changed."
+  },
+  "publication_direction": "Replace the published helper file with the sanitized projection in a forward correction commit. Publish this note and the new replay report alongside the unchanged original review. Do not rewrite history, silently replace the original executed-source hash or claim the sanitized helper generated the original review.",
+  "limitations": [
+    "The original review certifies the exact originally executed private helper; the separate replay report certifies the sanitized helper.",
+    "The generic scan is bounded and is not a comprehensive privacy certification. Caller-specific canaries, if needed later, must remain private or be injected at runtime.",
+    "No public checkout or Git operation was performed by this reviewer. No remote/GPU, new heldout outcome or performance data was accessed."
+  ]
+}

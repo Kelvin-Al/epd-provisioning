@@ -1,4 +1,9 @@
-"""Independent local R4 packaging replay; no scheduler, network or outcomes."""
+"""Sanitized public projection of the local R4 packaging replay.
+
+Only generic identifier patterns are embedded. The privately executed original
+and this separately executed projection have distinct source/report identities.
+No scheduler, network or outcome access.
+"""
 from pathlib import Path, PurePosixPath
 import datetime, hashlib, importlib.util, json, re, shutil, stat, tarfile, tempfile
 ROOT=Path(__file__).resolve().parents[1]
@@ -77,7 +82,7 @@ def main():
     assert tree(public/'source')==ctree
     assert (public/'r4-approval.json').read_bytes()==(ROOT/'private/r4-approval.json').read_bytes()
     assert (public/'bundle-identity.json').read_bytes()==identity_path.read_bytes()
-    text_patterns=[r'(?i)C:[/\\]Users[/\\]',r'(?i)/home/[^\s/]+/',r'(?i)\b10\.\d{1,3}\.\d{1,3}\.\d{1,3}\b',r'-----BEGIN (?:OPENSSH|RSA|EC|DSA|ENCRYPTED )?PRIVATE KEY-----',r'(?i)superpod\.ust\.hk',r'(?i)\bslyual\b']
+    text_patterns=['(?i)C:[/\\\\]Users[/\\\\]', '(?i)/home/[^\\s/]+/', '(?i)\\b10\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}\\b', '-----BEGIN (?:OPENSSH|RSA|EC|DSA|ENCRYPTED )?PRIVATE KEY-----']
     scan_hits=[]; forbidden_payload_leaves=[]
     for label in ctree:
         p=code/label; data=p.read_bytes(); text=data.decode('utf-8',errors='replace')
@@ -118,10 +123,10 @@ def main():
         assert got==control and a==approval
         guard.inventory(reconstructed,reconstructed/'prepared-manifest.json',identity['prepared_manifest_sha256'],exact=True,exclusions=('prepared-manifest.json',))
     report={'schema_version':1,'kind':'independent_R4_source_input_packaging_review','audit_verdict':'PASS','source_disposition':'PASS','runtime_verdict':'INCONCLUSIVE','scientific_campaign_verdict':'INCONCLUSIVE','created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
-      'reviewed_source_sha256':{'private/freeze_r4.py':sha(ROOT/'private/freeze_r4.py'),'local_design/check_r4_packaging.py':sha(__file__)},
+      'reviewed_source_sha256':{'private/freeze_r4.py':sha(ROOT/'private/freeze_r4.py'),'local_design/check_r4_packaging_public.py':sha(__file__)},
       'bundle_identity_sha256':sha(identity_path),'identities':identity,
       'checks':{'C1_original_all178_leaves_byte_exact':True,'C1_original_manifest176_rows_rehashed':True,'aux_manifest202_rows_exact204_actual_leaves':True,'two_self_controls_excluded_with_external_hash_binding':True,'acyclic_manifest_then_approval_then_control_then_outer_identity':True,'independent_review_source_hash_maps_match_frozen_source':reviews,'public_source204_leaves_byte_exact':True,'public_approval_and_identity_exact':True,'source_tar204_safe_unique_regular_members_byte_exact':True,'input_delta7_safe_unique_regular_members_byte_exact':True,'prepared122_manifest_rows_123_leaves_complete':True,'original116_input_leaves_physically_reused':True,'delta_physical_reconstruction123_leaves_exact':True,'actual_frozen_source_contract_on_fresh_temporary_root_PASS':True,'approval_scope_and_UTC_aware_before_latest_checked':True,'finite_source_private_identifier_pattern_hits':scan_hits,'source_image_tensor_payload_leaves':forbidden_payload_leaves},
       'scope':['All checks are local source/input packaging checks; no remote, scheduler or GPU action.','Only already unsealed frozen forecast bytes were copied; no heldout outcome or new performance result was read.','Source/input approval is prospective only relative to R4; source freeze discloses original decoder outcome access and postplanned scope.','No ledger/allocation/runtime qualification, performance gain or scientific PASS is certified.','Pattern privacy scan is bounded; image/question prepared payloads remain private and are absent from the source package.']}
-    out=ROOT/'local_design/independent-r4-packaging-review.json';assert not out.exists();out.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n',encoding='utf-8',newline='\n')
+    out=ROOT/'local_design/independent-r4-packaging-sanitized-replay.json';assert not out.exists();out.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({'path':out.relative_to(ROOT).as_posix(),'sha256':sha(out),'checks_passed':True,'code_members':len(ctree),'input_members':len(prepared_tree),'delta_members':len(expected_delta)}))
 if __name__=='__main__': main()
