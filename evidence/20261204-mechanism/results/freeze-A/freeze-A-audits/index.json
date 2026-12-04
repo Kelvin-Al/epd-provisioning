@@ -1,0 +1,1428 @@
+{
+  "schema_version": 1,
+  "wrapper_version": "1.0.0",
+  "wrapper_sha256": "eec9ac313aaec8850904abfedaf9cdb7ba994425fb201c26d020b54d60105578",
+  "campaign_verdict": "INCONCLUSIVE",
+  "scope": "Batch integration of immutable checker, retaining all outcomes and missing phases; no scientific/acceptance gate.",
+  "frozen_validator_sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+  "source_stability_changed": [],
+  "bound_sources": {
+    "code/validator_implementation/audit_mechanism.py": {
+      "sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+      "bytes": 27144
+    },
+    "code/harness/client.py": {
+      "sha256": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc",
+      "bytes": 12891
+    },
+    "code/execution_protocol/protocol.json": {
+      "sha256": "c23e2ecf2ff480f17a0252161a499f965e05e3811bb4561a2d4cc6ddd7de6c67",
+      "bytes": 8425
+    },
+    "inputs/manifest.json": {
+      "sha256": "bf1ab0707d71241c52eac91d15c9c0af916f3b2a60a9fc193aa53a5c8a346988",
+      "bytes": 6493
+    },
+    "progress.json": {
+      "sha256": "a7eff10dbe2e1bdbd24c5b28a0b67197df1b6e48dc9bc18e0b1ed81f602b245a",
+      "bytes": 403
+    },
+    "calibration/N1/hook-config.json": {
+      "sha256": "0efb5a16fa2773fd3a20bb0de8a60195a0726e153a37409109039077c6817b0c",
+      "bytes": 288
+    },
+    "calibration/N1/traces/mechanism-2292788.jsonl": {
+      "sha256": "99d770831db62fd50cf26d57f5d5cfabc9e19aa094aeb9883f5a9953beb36615",
+      "bytes": 2110272
+    },
+    "calibration/N1/traces/mechanism-2293491.jsonl": {
+      "sha256": "031f9366f10755e101538a123825c3c1a8d7bf4ebe31752e8d2cde9e70dab542",
+      "bytes": 1171353
+    },
+    "calibration/N1/epd-profile/epd-2292788.jsonl": {
+      "sha256": "70ece876b8903c19d557b72e8c7826accfc68f41ad5ccbaec88239eec67d15c4",
+      "bytes": 991381
+    },
+    "calibration/N1/epd-profile/epd-2293491.jsonl": {
+      "sha256": "deeebddd227523162242825a5b9a41759ea6c353f6dd4704f2ceb61ef208e878",
+      "bytes": 624489
+    },
+    "calibration/N1/ec-audit.jsonl": {
+      "sha256": "214167ff5e006c9083d01afb60b0b013849b79eb59a9ea2e18a15bc404e4e313",
+      "bytes": 205084
+    },
+    "calibration/N1/status.json": {
+      "sha256": "5d548708d5f4b90baa71053787244b6a1ec9c65a24678132e76441d841892322",
+      "bytes": 1105
+    },
+    "calibration/N1/metrics.jsonl": {
+      "sha256": "714876bdcca5fd56d689927c031fcb1008295bf1b3c28708410ca1a3aa2f22a9",
+      "bytes": 1257429
+    },
+    "calibration/N1/warm/run.json": {
+      "sha256": "edb7178906ad77c79c02d788f67ad98c208d66c8aea48ae6299adf1e84e28938",
+      "bytes": 1059
+    },
+    "calibration/N1/warm/events.jsonl": {
+      "sha256": "9ebfa5418bc43b9a0357d843284f05a704368e0086ac9d15f55e5b9086f9dee9",
+      "bytes": 17242
+    },
+    "calibration/N1/profile-serial-1600/run.json": {
+      "sha256": "bf204d2a1f432631a5e4139bbdeacb10f21d0757d3152cc6ba0ea7114080d64e",
+      "bytes": 1076
+    },
+    "calibration/N1/profile-serial-1600/events.jsonl": {
+      "sha256": "a7bdb544e226a1e577e491cc8ab6de658ef98617ce9d6570cff2f60a6f3f651e",
+      "bytes": 52856
+    },
+    "calibration/N1/profile-backlog-1600/run.json": {
+      "sha256": "71796f6bb730f1ff14382272058e23c302c80e823b78bf1602e05c132c0c718c",
+      "bytes": 1078
+    },
+    "calibration/N1/profile-backlog-1600/events.jsonl": {
+      "sha256": "ece18991271482575b0d8de275200258d69da79c145f7745fee8170bda80f328",
+      "bytes": 1099041
+    },
+    "calibration/N1/profile-serial-3136/run.json": {
+      "sha256": "fd680ab22d9d017d7736d0bbd3888d97fad90414b7b46711b5a98de0dcce595d",
+      "bytes": 1076
+    },
+    "calibration/N1/profile-serial-3136/events.jsonl": {
+      "sha256": "604a45509d5e3f51c6d4111174333c86aa0dd65f0403a02501809920366e5215",
+      "bytes": 52883
+    },
+    "calibration/N1/profile-backlog-3136/run.json": {
+      "sha256": "f93cadb10f926bd01dc79977768961b299ee48bd2789da8fa01cab3806453035",
+      "bytes": 1078
+    },
+    "calibration/N1/profile-backlog-3136/events.jsonl": {
+      "sha256": "a1bd863d68353ba33ba62bbf5499819023a1e6e28cbf3b112a3063a536ff89fb",
+      "bytes": 638032
+    },
+    "calibration/N1/profile-serial-5184/run.json": {
+      "sha256": "6461cc0f112d4b3809b6bb52868d15bd58139db1b7f7d53789a802dbba041174",
+      "bytes": 1076
+    },
+    "calibration/N1/profile-serial-5184/events.jsonl": {
+      "sha256": "997fd245415779d5b29e39c99b11cc75f05b73912e9663f1b9074f18c5aa7d14",
+      "bytes": 52858
+    },
+    "calibration/N1/profile-backlog-5184/run.json": {
+      "sha256": "3c629590a554f17a97b12a19e166a113b075b165f6ebf72d37bcaacc065b7ee5",
+      "bytes": 1078
+    },
+    "calibration/N1/profile-backlog-5184/events.jsonl": {
+      "sha256": "00aa0049ee2765323e18995a66934397c75a6a3297b079ba513770bd6afc5198",
+      "bytes": 405268
+    }
+  },
+  "selection_present": false,
+  "progress_present": true,
+  "all_attempt_metadata": [
+    {
+      "phase": "calibration",
+      "cell": "N1",
+      "directory": "calibration/N1",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:10:21.785504+00:00",
+      "end_utc": "2026-12-04T07:13:00.708675+00:00"
+    }
+  ],
+  "discovery_errors": [],
+  "entries": [
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "warm",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/N1/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "6f060f182a8ec89fa58b3e25dc30c52e4ed39c4f4044d1d68038217691f7e73c",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "4c2c064c5f03cc1c2dcb7872b13087f4e4af8e150c9d99515035b92d044dc6d8",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "80b93ed80b02218c743da65e58465bee5b9b4dd6f4a68defa10dd2eb06fd6d81",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 496,
+        "status_counts": {
+          "success": 496
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "f3df8a9867cde9f6cee901c73d65b72e912054bf75c7129b7fe5d6fcb2a1cea8",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "6010dfdd7d4e5e45414323a500296de7793a08c466984b44bb8eec3c5f6ba034",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 288,
+        "status_counts": {
+          "success": 288
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "3bc7f5849712b02e5df49558dc1a4e070f6d75838de973df1d358623aa258919",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "ce5eccc6c0c9889d4995859787cfc33d0d2db818d005f5535d0a7a9a4f760382",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 183,
+        "status_counts": {
+          "success": 183
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "warm",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "warm",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "warm",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "warm",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "warm",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [],
+      "scope": "calibration",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N1",
+      "phase_directory": "warm",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N1",
+      "phase_directory": "isolated",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N1",
+      "phase_directory": "service",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X1",
+      "phase_directory": "warm",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X1",
+      "phase_directory": "isolated",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X1",
+      "phase_directory": "service",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P4",
+      "phase_directory": "warm",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P4",
+      "phase_directory": "isolated",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P4",
+      "phase_directory": "service",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P1",
+      "phase_directory": "warm",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P1",
+      "phase_directory": "isolated",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P1",
+      "phase_directory": "service",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N4",
+      "phase_directory": "warm",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N4",
+      "phase_directory": "isolated",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N4",
+      "phase_directory": "service",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X4",
+      "phase_directory": "warm",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X4",
+      "phase_directory": "isolated",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X4",
+      "phase_directory": "service",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N1",
+      "phase_directory": "warm",
+      "planned_cell": "N1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N1",
+      "phase_directory": "isolated",
+      "planned_cell": "N1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N1",
+      "phase_directory": "service",
+      "planned_cell": "N1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X1",
+      "phase_directory": "warm",
+      "planned_cell": "X1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X1",
+      "phase_directory": "isolated",
+      "planned_cell": "X1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X1",
+      "phase_directory": "service",
+      "planned_cell": "X1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P4",
+      "phase_directory": "warm",
+      "planned_cell": "P4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P4",
+      "phase_directory": "isolated",
+      "planned_cell": "P4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P4",
+      "phase_directory": "service",
+      "planned_cell": "P4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P1",
+      "phase_directory": "warm",
+      "planned_cell": "P1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P1",
+      "phase_directory": "isolated",
+      "planned_cell": "P1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P1",
+      "phase_directory": "service",
+      "planned_cell": "P1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N4",
+      "phase_directory": "warm",
+      "planned_cell": "N4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N4",
+      "phase_directory": "isolated",
+      "planned_cell": "N4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N4",
+      "phase_directory": "service",
+      "planned_cell": "N4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X4",
+      "phase_directory": "warm",
+      "planned_cell": "X4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X4",
+      "phase_directory": "isolated",
+      "planned_cell": "X4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X4",
+      "phase_directory": "service",
+      "planned_cell": "X4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    }
+  ],
+  "state_counts": {
+    "AUDITED": 7,
+    "MISSING_FROM_CAPTURE": 71
+  },
+  "frozen_checker_verdict_counts": {
+    "FAIL": 7,
+    "NO_CAPTURE": 71
+  },
+  "frozen_checker_verdict_counts_by_scope": {
+    "warmup": {
+      "FAIL": 1,
+      "NO_CAPTURE": 17
+    },
+    "calibration": {
+      "FAIL": 6,
+      "NO_CAPTURE": 30
+    },
+    "independent_validation": {
+      "NO_CAPTURE": 24
+    }
+  },
+  "notes": [
+    "Missing capture directories are not inferred failed or never attempted.",
+    "Warm frozen-checker scope mismatch is explicitly retained; no source/data remapping.",
+    "Path/config identity errors are wrapper observations; original frozen reports are never edited.",
+    "No frozen model, runtime, queue, PD-headroom or observer qualification is added by this batching wrapper."
+  ]
+}

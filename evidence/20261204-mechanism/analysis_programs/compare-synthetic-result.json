@@ -1,0 +1,3561 @@
+{
+  "schema_version": 1,
+  "kind": "post_unsealing_fixed_prediction_comparison",
+  "arms": [
+    {
+      "placement": "N",
+      "pool_workers": 1,
+      "seed": 9120401,
+      "arm_id": "synthetic-9120401-N1",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 10,
+      "primary_sse_completion_rps": 9.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 20,
+      "isolated_encoder_api_elapsed_ms": 21,
+      "isolated_sse_e2e_ms": 40,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 60.887589749359634,
+            "absolute_error_rps": 60.887589749359634,
+            "signed_relative_error": 6.088758974935963,
+            "absolute_relative_error": 6.088758974935963,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 60.987589749359636,
+              "absolute_error_rps": 60.987589749359636,
+              "signed_relative_error": 6.160362600945417,
+              "absolute_relative_error": 6.160362600945417,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 89.99999999999999,
+            "absolute_error_rps": 89.99999999999999,
+            "signed_relative_error": 8.999999999999998,
+            "absolute_relative_error": 8.999999999999998,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 90.09999999999998,
+              "absolute_error_rps": 90.09999999999998,
+              "signed_relative_error": 9.101010101010099,
+              "absolute_relative_error": 9.101010101010099,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 60.887589749359634,
+            "absolute_error_rps": 60.887589749359634,
+            "signed_relative_error": 6.088758974935963,
+            "absolute_relative_error": 6.088758974935963,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 60.987589749359636,
+              "absolute_error_rps": 60.987589749359636,
+              "signed_relative_error": 6.160362600945417,
+              "absolute_relative_error": 6.160362600945417,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "N",
+      "pool_workers": 1,
+      "seed": 9120402,
+      "arm_id": "synthetic-9120402-N1",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 10,
+      "primary_sse_completion_rps": 9.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 20,
+      "isolated_encoder_api_elapsed_ms": 21,
+      "isolated_sse_e2e_ms": 40,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 60.887589749359634,
+            "absolute_error_rps": 60.887589749359634,
+            "signed_relative_error": 6.088758974935963,
+            "absolute_relative_error": 6.088758974935963,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 60.987589749359636,
+              "absolute_error_rps": 60.987589749359636,
+              "signed_relative_error": 6.160362600945417,
+              "absolute_relative_error": 6.160362600945417,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249259,
+            "absolute_error_rps": 82.92608020249259,
+            "signed_relative_error": 8.292608020249258,
+            "absolute_relative_error": 8.292608020249258,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249258,
+              "absolute_error_rps": 83.02608020249258,
+              "signed_relative_error": 8.386472747726524,
+              "absolute_relative_error": 8.386472747726524,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 82.92608020249264,
+            "absolute_error_rps": 82.92608020249264,
+            "signed_relative_error": 8.292608020249265,
+            "absolute_relative_error": 8.292608020249265,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 83.02608020249264,
+              "absolute_error_rps": 83.02608020249264,
+              "signed_relative_error": 8.386472747726529,
+              "absolute_relative_error": 8.386472747726529,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 89.99999999999999,
+            "absolute_error_rps": 89.99999999999999,
+            "signed_relative_error": 8.999999999999998,
+            "absolute_relative_error": 8.999999999999998,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 90.09999999999998,
+              "absolute_error_rps": 90.09999999999998,
+              "signed_relative_error": 9.101010101010099,
+              "absolute_relative_error": 9.101010101010099,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 60.887589749359634,
+            "absolute_error_rps": 60.887589749359634,
+            "signed_relative_error": 6.088758974935963,
+            "absolute_relative_error": 6.088758974935963,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 9.9,
+              "signed_error_rps": 60.987589749359636,
+              "absolute_error_rps": 60.987589749359636,
+              "signed_relative_error": 6.160362600945417,
+              "absolute_relative_error": 6.160362600945417,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "N",
+      "pool_workers": 4,
+      "seed": 9120401,
+      "arm_id": "synthetic-9120401-N4",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 12,
+      "primary_sse_completion_rps": 11.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 20,
+      "isolated_encoder_api_elapsed_ms": 21,
+      "isolated_sse_e2e_ms": 40,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 58.887589749359634,
+            "absolute_error_rps": 58.887589749359634,
+            "signed_relative_error": 4.9072991457799695,
+            "absolute_relative_error": 4.9072991457799695,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 58.987589749359636,
+              "absolute_error_rps": 58.987589749359636,
+              "signed_relative_error": 4.956940315072238,
+              "absolute_relative_error": 4.956940315072238,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 87.99999999999999,
+            "absolute_error_rps": 87.99999999999999,
+            "signed_relative_error": 7.333333333333332,
+            "absolute_relative_error": 7.333333333333332,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 88.09999999999998,
+              "absolute_error_rps": 88.09999999999998,
+              "signed_relative_error": 7.403361344537813,
+              "absolute_relative_error": 7.403361344537813,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 58.887589749359634,
+            "absolute_error_rps": 58.887589749359634,
+            "signed_relative_error": 4.9072991457799695,
+            "absolute_relative_error": 4.9072991457799695,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 58.987589749359636,
+              "absolute_error_rps": 58.987589749359636,
+              "signed_relative_error": 4.956940315072238,
+              "absolute_relative_error": 4.956940315072238,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "N",
+      "pool_workers": 4,
+      "seed": 9120402,
+      "arm_id": "synthetic-9120402-N4",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 12,
+      "primary_sse_completion_rps": 11.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 20,
+      "isolated_encoder_api_elapsed_ms": 21,
+      "isolated_sse_e2e_ms": 40,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 58.887589749359634,
+            "absolute_error_rps": 58.887589749359634,
+            "signed_relative_error": 4.9072991457799695,
+            "absolute_relative_error": 4.9072991457799695,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 58.987589749359636,
+              "absolute_error_rps": 58.987589749359636,
+              "signed_relative_error": 4.956940315072238,
+              "absolute_relative_error": 4.956940315072238,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249259,
+            "absolute_error_rps": 80.92608020249259,
+            "signed_relative_error": 6.743840016874382,
+            "absolute_relative_error": 6.743840016874382,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249258,
+              "absolute_error_rps": 81.02608020249258,
+              "signed_relative_error": 6.808914302730469,
+              "absolute_relative_error": 6.808914302730469,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 80.92608020249264,
+            "absolute_error_rps": 80.92608020249264,
+            "signed_relative_error": 6.743840016874387,
+            "absolute_relative_error": 6.743840016874387,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 81.02608020249264,
+              "absolute_error_rps": 81.02608020249264,
+              "signed_relative_error": 6.808914302730473,
+              "absolute_relative_error": 6.808914302730473,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 87.99999999999999,
+            "absolute_error_rps": 87.99999999999999,
+            "signed_relative_error": 7.333333333333332,
+            "absolute_relative_error": 7.333333333333332,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 88.09999999999998,
+              "absolute_error_rps": 88.09999999999998,
+              "signed_relative_error": 7.403361344537813,
+              "absolute_relative_error": 7.403361344537813,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 58.887589749359634,
+            "absolute_error_rps": 58.887589749359634,
+            "signed_relative_error": 4.9072991457799695,
+            "absolute_relative_error": 4.9072991457799695,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 11.9,
+              "signed_error_rps": 58.987589749359636,
+              "absolute_error_rps": 58.987589749359636,
+              "signed_relative_error": 4.956940315072238,
+              "absolute_relative_error": 4.956940315072238,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "P",
+      "pool_workers": 1,
+      "seed": 9120401,
+      "arm_id": "synthetic-9120401-P1",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 13,
+      "primary_sse_completion_rps": 12.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 25,
+      "isolated_encoder_api_elapsed_ms": 26,
+      "isolated_sse_e2e_ms": 47,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 61.612776025236585,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 48.612776025236585,
+            "absolute_error_rps": 48.612776025236585,
+            "signed_relative_error": 3.7394443096335834,
+            "absolute_relative_error": 3.7394443096335834,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 48.712776025236586,
+              "absolute_error_rps": 48.712776025236586,
+              "signed_relative_error": 3.776184188002836,
+              "absolute_relative_error": 3.776184188002836,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 61.612776025236585,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 48.612776025236585,
+            "absolute_error_rps": 48.612776025236585,
+            "signed_relative_error": 3.7394443096335834,
+            "absolute_relative_error": 3.7394443096335834,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 48.712776025236586,
+              "absolute_error_rps": 48.712776025236586,
+              "signed_relative_error": 3.776184188002836,
+              "absolute_relative_error": 3.776184188002836,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 61.61277602523659,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 48.61277602523659,
+            "absolute_error_rps": 48.61277602523659,
+            "signed_relative_error": 3.739444309633584,
+            "absolute_relative_error": 3.739444309633584,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 48.71277602523659,
+              "absolute_error_rps": 48.71277602523659,
+              "signed_relative_error": 3.7761841880028366,
+              "absolute_relative_error": 3.7761841880028366,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 22.57852619057703,
+            "absolute_error_rps": 22.57852619057703,
+            "signed_relative_error": 1.7368097069674637,
+            "absolute_relative_error": 1.7368097069674637,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 22.67852619057703,
+              "absolute_error_rps": 22.67852619057703,
+              "signed_relative_error": 1.7580252860912426,
+              "absolute_relative_error": 1.7580252860912426,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 86.99999999999999,
+            "absolute_error_rps": 86.99999999999999,
+            "signed_relative_error": 6.692307692307692,
+            "absolute_relative_error": 6.692307692307692,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 87.09999999999998,
+              "absolute_error_rps": 87.09999999999998,
+              "signed_relative_error": 6.751937984496123,
+              "absolute_relative_error": 6.751937984496123,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 57.887589749359634,
+            "absolute_error_rps": 57.887589749359634,
+            "signed_relative_error": 4.45289151918151,
+            "absolute_relative_error": 4.45289151918151,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 57.987589749359636,
+              "absolute_error_rps": 57.987589749359636,
+              "signed_relative_error": 4.4951619960743905,
+              "absolute_relative_error": 4.4951619960743905,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "P",
+      "pool_workers": 1,
+      "seed": 9120402,
+      "arm_id": "synthetic-9120402-P1",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 13,
+      "primary_sse_completion_rps": 12.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 25,
+      "isolated_encoder_api_elapsed_ms": 26,
+      "isolated_sse_e2e_ms": 47,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 61.612776025236585,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 48.612776025236585,
+            "absolute_error_rps": 48.612776025236585,
+            "signed_relative_error": 3.7394443096335834,
+            "absolute_relative_error": 3.7394443096335834,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 48.712776025236586,
+              "absolute_error_rps": 48.712776025236586,
+              "signed_relative_error": 3.776184188002836,
+              "absolute_relative_error": 3.776184188002836,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 61.612776025236585,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 48.612776025236585,
+            "absolute_error_rps": 48.612776025236585,
+            "signed_relative_error": 3.7394443096335834,
+            "absolute_relative_error": 3.7394443096335834,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 48.712776025236586,
+              "absolute_error_rps": 48.712776025236586,
+              "signed_relative_error": 3.776184188002836,
+              "absolute_relative_error": 3.776184188002836,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 61.61277602523659,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 48.61277602523659,
+            "absolute_error_rps": 48.61277602523659,
+            "signed_relative_error": 3.739444309633584,
+            "absolute_relative_error": 3.739444309633584,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 48.71277602523659,
+              "absolute_error_rps": 48.71277602523659,
+              "signed_relative_error": 3.7761841880028366,
+              "absolute_relative_error": 3.7761841880028366,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 22.57852619057703,
+            "absolute_error_rps": 22.57852619057703,
+            "signed_relative_error": 1.7368097069674637,
+            "absolute_relative_error": 1.7368097069674637,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 22.67852619057703,
+              "absolute_error_rps": 22.67852619057703,
+              "signed_relative_error": 1.7580252860912426,
+              "absolute_relative_error": 1.7580252860912426,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 86.99999999999999,
+            "absolute_error_rps": 86.99999999999999,
+            "signed_relative_error": 6.692307692307692,
+            "absolute_relative_error": 6.692307692307692,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 87.09999999999998,
+              "absolute_error_rps": 87.09999999999998,
+              "signed_relative_error": 6.751937984496123,
+              "absolute_relative_error": 6.751937984496123,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 57.887589749359634,
+            "absolute_error_rps": 57.887589749359634,
+            "signed_relative_error": 4.45289151918151,
+            "absolute_relative_error": 4.45289151918151,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 57.987589749359636,
+              "absolute_error_rps": 57.987589749359636,
+              "signed_relative_error": 4.4951619960743905,
+              "absolute_relative_error": 4.4951619960743905,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "P",
+      "pool_workers": 4,
+      "seed": 9120401,
+      "arm_id": "synthetic-9120401-P4",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 15,
+      "primary_sse_completion_rps": 14.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 25,
+      "isolated_encoder_api_elapsed_ms": 26,
+      "isolated_sse_e2e_ms": 47,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 20.57852619057703,
+            "absolute_error_rps": 20.57852619057703,
+            "signed_relative_error": 1.3719017460384686,
+            "absolute_relative_error": 1.3719017460384686,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 20.67852619057703,
+              "absolute_error_rps": 20.67852619057703,
+              "signed_relative_error": 1.3878205497031564,
+              "absolute_relative_error": 1.3878205497031564,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 84.99999999999999,
+            "absolute_error_rps": 84.99999999999999,
+            "signed_relative_error": 5.666666666666666,
+            "absolute_relative_error": 5.666666666666666,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 85.09999999999998,
+              "absolute_error_rps": 85.09999999999998,
+              "signed_relative_error": 5.711409395973153,
+              "absolute_relative_error": 5.711409395973153,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 55.887589749359634,
+            "absolute_error_rps": 55.887589749359634,
+            "signed_relative_error": 3.7258393166239756,
+            "absolute_relative_error": 3.7258393166239756,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 55.987589749359636,
+              "absolute_error_rps": 55.987589749359636,
+              "signed_relative_error": 3.7575563590174252,
+              "absolute_relative_error": 3.7575563590174252,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "P",
+      "pool_workers": 4,
+      "seed": 9120402,
+      "arm_id": "synthetic-9120402-P4",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 15,
+      "primary_sse_completion_rps": 14.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 25,
+      "isolated_encoder_api_elapsed_ms": 26,
+      "isolated_sse_e2e_ms": 47,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 20.57852619057703,
+            "absolute_error_rps": 20.57852619057703,
+            "signed_relative_error": 1.3719017460384686,
+            "absolute_relative_error": 1.3719017460384686,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 20.67852619057703,
+              "absolute_error_rps": 20.67852619057703,
+              "signed_relative_error": 1.3878205497031564,
+              "absolute_relative_error": 1.3878205497031564,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249259,
+            "absolute_error_rps": 77.92608020249259,
+            "signed_relative_error": 5.195072013499506,
+            "absolute_relative_error": 5.195072013499506,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249258,
+              "absolute_error_rps": 78.02608020249258,
+              "signed_relative_error": 5.236649678019636,
+              "absolute_relative_error": 5.236649678019636,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 77.92608020249264,
+            "absolute_error_rps": 77.92608020249264,
+            "signed_relative_error": 5.19507201349951,
+            "absolute_relative_error": 5.19507201349951,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 78.02608020249264,
+              "absolute_error_rps": 78.02608020249264,
+              "signed_relative_error": 5.23664967801964,
+              "absolute_relative_error": 5.23664967801964,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 84.99999999999999,
+            "absolute_error_rps": 84.99999999999999,
+            "signed_relative_error": 5.666666666666666,
+            "absolute_relative_error": 5.666666666666666,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 85.09999999999998,
+              "absolute_error_rps": 85.09999999999998,
+              "signed_relative_error": 5.711409395973153,
+              "absolute_relative_error": 5.711409395973153,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 55.887589749359634,
+            "absolute_error_rps": 55.887589749359634,
+            "signed_relative_error": 3.7258393166239756,
+            "absolute_relative_error": 3.7258393166239756,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 14.9,
+              "signed_error_rps": 55.987589749359636,
+              "absolute_error_rps": 55.987589749359636,
+              "signed_relative_error": 3.7575563590174252,
+              "absolute_relative_error": 3.7575563590174252,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "X",
+      "pool_workers": 1,
+      "seed": 9120401,
+      "arm_id": "synthetic-9120401-X1",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 11,
+      "primary_sse_completion_rps": 10.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 28,
+      "isolated_encoder_api_elapsed_ms": 29,
+      "isolated_sse_e2e_ms": 49,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 29.38569697571223,
+            "absolute_error_rps": 29.38569697571223,
+            "signed_relative_error": 2.671426997792021,
+            "absolute_relative_error": 2.671426997792021,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.48569697571223,
+              "absolute_error_rps": 29.48569697571223,
+              "signed_relative_error": 2.7051098142855254,
+              "absolute_relative_error": 2.7051098142855254,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 29.38569697571223,
+            "absolute_error_rps": 29.38569697571223,
+            "signed_relative_error": 2.671426997792021,
+            "absolute_relative_error": 2.671426997792021,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.48569697571223,
+              "absolute_error_rps": 29.48569697571223,
+              "signed_relative_error": 2.7051098142855254,
+              "absolute_relative_error": 2.7051098142855254,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 29.385696975712236,
+            "absolute_error_rps": 29.385696975712236,
+            "signed_relative_error": 2.6714269977920213,
+            "absolute_relative_error": 2.6714269977920213,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.485696975712237,
+              "absolute_error_rps": 29.485696975712237,
+              "signed_relative_error": 2.7051098142855263,
+              "absolute_relative_error": 2.7051098142855263,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 29.385696975712236,
+            "absolute_error_rps": 29.385696975712236,
+            "signed_relative_error": 2.6714269977920213,
+            "absolute_relative_error": 2.6714269977920213,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.485696975712237,
+              "absolute_error_rps": 29.485696975712237,
+              "signed_relative_error": 2.7051098142855263,
+              "absolute_relative_error": 2.7051098142855263,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 24.57852619057703,
+            "absolute_error_rps": 24.57852619057703,
+            "signed_relative_error": 2.234411471870639,
+            "absolute_relative_error": 2.234411471870639,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 24.67852619057703,
+              "absolute_error_rps": 24.67852619057703,
+              "signed_relative_error": 2.2640849716125717,
+              "absolute_relative_error": 2.2640849716125717,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249259,
+            "absolute_error_rps": 81.92608020249259,
+            "signed_relative_error": 7.4478254729538715,
+            "absolute_relative_error": 7.4478254729538715,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249258,
+              "absolute_error_rps": 82.02608020249258,
+              "signed_relative_error": 7.525328458944273,
+              "absolute_relative_error": 7.525328458944273,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249259,
+            "absolute_error_rps": 81.92608020249259,
+            "signed_relative_error": 7.4478254729538715,
+            "absolute_relative_error": 7.4478254729538715,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249258,
+              "absolute_error_rps": 82.02608020249258,
+              "signed_relative_error": 7.525328458944273,
+              "absolute_relative_error": 7.525328458944273,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249264,
+            "absolute_error_rps": 81.92608020249264,
+            "signed_relative_error": 7.447825472953877,
+            "absolute_relative_error": 7.447825472953877,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249264,
+              "absolute_error_rps": 82.02608020249264,
+              "signed_relative_error": 7.525328458944278,
+              "absolute_relative_error": 7.525328458944278,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249264,
+            "absolute_error_rps": 81.92608020249264,
+            "signed_relative_error": 7.447825472953877,
+            "absolute_relative_error": 7.447825472953877,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249264,
+              "absolute_error_rps": 82.02608020249264,
+              "signed_relative_error": 7.525328458944278,
+              "absolute_relative_error": 7.525328458944278,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 88.99999999999999,
+            "absolute_error_rps": 88.99999999999999,
+            "signed_relative_error": 8.09090909090909,
+            "absolute_relative_error": 8.09090909090909,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 89.09999999999998,
+              "absolute_error_rps": 89.09999999999998,
+              "signed_relative_error": 8.174311926605503,
+              "absolute_relative_error": 8.174311926605503,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 59.887589749359634,
+            "absolute_error_rps": 59.887589749359634,
+            "signed_relative_error": 5.444326340850876,
+            "absolute_relative_error": 5.444326340850876,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 59.987589749359636,
+              "absolute_error_rps": 59.987589749359636,
+              "signed_relative_error": 5.503448600858682,
+              "absolute_relative_error": 5.503448600858682,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "X",
+      "pool_workers": 1,
+      "seed": 9120402,
+      "arm_id": "synthetic-9120402-X1",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 11,
+      "primary_sse_completion_rps": 10.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 28,
+      "isolated_encoder_api_elapsed_ms": 29,
+      "isolated_sse_e2e_ms": 49,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 29.38569697571223,
+            "absolute_error_rps": 29.38569697571223,
+            "signed_relative_error": 2.671426997792021,
+            "absolute_relative_error": 2.671426997792021,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.48569697571223,
+              "absolute_error_rps": 29.48569697571223,
+              "signed_relative_error": 2.7051098142855254,
+              "absolute_relative_error": 2.7051098142855254,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 29.38569697571223,
+            "absolute_error_rps": 29.38569697571223,
+            "signed_relative_error": 2.671426997792021,
+            "absolute_relative_error": 2.671426997792021,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.48569697571223,
+              "absolute_error_rps": 29.48569697571223,
+              "signed_relative_error": 2.7051098142855254,
+              "absolute_relative_error": 2.7051098142855254,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 29.385696975712236,
+            "absolute_error_rps": 29.385696975712236,
+            "signed_relative_error": 2.6714269977920213,
+            "absolute_relative_error": 2.6714269977920213,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.485696975712237,
+              "absolute_error_rps": 29.485696975712237,
+              "signed_relative_error": 2.7051098142855263,
+              "absolute_relative_error": 2.7051098142855263,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 29.385696975712236,
+            "absolute_error_rps": 29.385696975712236,
+            "signed_relative_error": 2.6714269977920213,
+            "absolute_relative_error": 2.6714269977920213,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 29.485696975712237,
+              "absolute_error_rps": 29.485696975712237,
+              "signed_relative_error": 2.7051098142855263,
+              "absolute_relative_error": 2.7051098142855263,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 24.57852619057703,
+            "absolute_error_rps": 24.57852619057703,
+            "signed_relative_error": 2.234411471870639,
+            "absolute_relative_error": 2.234411471870639,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 24.67852619057703,
+              "absolute_error_rps": 24.67852619057703,
+              "signed_relative_error": 2.2640849716125717,
+              "absolute_relative_error": 2.2640849716125717,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249259,
+            "absolute_error_rps": 81.92608020249259,
+            "signed_relative_error": 7.4478254729538715,
+            "absolute_relative_error": 7.4478254729538715,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249258,
+              "absolute_error_rps": 82.02608020249258,
+              "signed_relative_error": 7.525328458944273,
+              "absolute_relative_error": 7.525328458944273,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249259,
+            "absolute_error_rps": 81.92608020249259,
+            "signed_relative_error": 7.4478254729538715,
+            "absolute_relative_error": 7.4478254729538715,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249258,
+              "absolute_error_rps": 82.02608020249258,
+              "signed_relative_error": 7.525328458944273,
+              "absolute_relative_error": 7.525328458944273,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249264,
+            "absolute_error_rps": 81.92608020249264,
+            "signed_relative_error": 7.447825472953877,
+            "absolute_relative_error": 7.447825472953877,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249264,
+              "absolute_error_rps": 82.02608020249264,
+              "signed_relative_error": 7.525328458944278,
+              "absolute_relative_error": 7.525328458944278,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 81.92608020249264,
+            "absolute_error_rps": 81.92608020249264,
+            "signed_relative_error": 7.447825472953877,
+            "absolute_relative_error": 7.447825472953877,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 82.02608020249264,
+              "absolute_error_rps": 82.02608020249264,
+              "signed_relative_error": 7.525328458944278,
+              "absolute_relative_error": 7.525328458944278,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 88.99999999999999,
+            "absolute_error_rps": 88.99999999999999,
+            "signed_relative_error": 8.09090909090909,
+            "absolute_relative_error": 8.09090909090909,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 89.09999999999998,
+              "absolute_error_rps": 89.09999999999998,
+              "signed_relative_error": 8.174311926605503,
+              "absolute_relative_error": 8.174311926605503,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 59.887589749359634,
+            "absolute_error_rps": 59.887589749359634,
+            "signed_relative_error": 5.444326340850876,
+            "absolute_relative_error": 5.444326340850876,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 10.9,
+              "signed_error_rps": 59.987589749359636,
+              "absolute_error_rps": 59.987589749359636,
+              "signed_relative_error": 5.503448600858682,
+              "absolute_relative_error": 5.503448600858682,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "X",
+      "pool_workers": 4,
+      "seed": 9120401,
+      "arm_id": "synthetic-9120401-X4",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 13,
+      "primary_sse_completion_rps": 12.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 28,
+      "isolated_encoder_api_elapsed_ms": 29,
+      "isolated_sse_e2e_ms": 49,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 27.38569697571223,
+            "absolute_error_rps": 27.38569697571223,
+            "signed_relative_error": 2.106592075054787,
+            "absolute_relative_error": 2.106592075054787,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.48569697571223,
+              "absolute_error_rps": 27.48569697571223,
+              "signed_relative_error": 2.130674184163739,
+              "absolute_relative_error": 2.130674184163739,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 27.38569697571223,
+            "absolute_error_rps": 27.38569697571223,
+            "signed_relative_error": 2.106592075054787,
+            "absolute_relative_error": 2.106592075054787,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.48569697571223,
+              "absolute_error_rps": 27.48569697571223,
+              "signed_relative_error": 2.130674184163739,
+              "absolute_relative_error": 2.130674184163739,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 27.385696975712236,
+            "absolute_error_rps": 27.385696975712236,
+            "signed_relative_error": 2.1065920750547873,
+            "absolute_relative_error": 2.1065920750547873,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.485696975712237,
+              "absolute_error_rps": 27.485696975712237,
+              "signed_relative_error": 2.1306741841637393,
+              "absolute_relative_error": 2.1306741841637393,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 27.385696975712236,
+            "absolute_error_rps": 27.385696975712236,
+            "signed_relative_error": 2.1065920750547873,
+            "absolute_relative_error": 2.1065920750547873,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.485696975712237,
+              "absolute_error_rps": 27.485696975712237,
+              "signed_relative_error": 2.1306741841637393,
+              "absolute_relative_error": 2.1306741841637393,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 22.57852619057703,
+            "absolute_error_rps": 22.57852619057703,
+            "signed_relative_error": 1.7368097069674637,
+            "absolute_relative_error": 1.7368097069674637,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 22.67852619057703,
+              "absolute_error_rps": 22.67852619057703,
+              "signed_relative_error": 1.7580252860912426,
+              "absolute_relative_error": 1.7580252860912426,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 86.99999999999999,
+            "absolute_error_rps": 86.99999999999999,
+            "signed_relative_error": 6.692307692307692,
+            "absolute_relative_error": 6.692307692307692,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 87.09999999999998,
+              "absolute_error_rps": 87.09999999999998,
+              "signed_relative_error": 6.751937984496123,
+              "absolute_relative_error": 6.751937984496123,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 57.887589749359634,
+            "absolute_error_rps": 57.887589749359634,
+            "signed_relative_error": 4.45289151918151,
+            "absolute_relative_error": 4.45289151918151,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 57.987589749359636,
+              "absolute_error_rps": 57.987589749359636,
+              "signed_relative_error": 4.4951619960743905,
+              "absolute_relative_error": 4.4951619960743905,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    },
+    {
+      "placement": "X",
+      "pool_workers": 4,
+      "seed": 9120402,
+      "arm_id": "synthetic-9120402-X4",
+      "status": "success",
+      "eligible": true,
+      "qualification_reasons": [],
+      "primary_completion_rps": 13,
+      "primary_sse_completion_rps": 12.9,
+      "observed_endpoint": "Encoder-ready fixed-window completions; SSE separately retained when present.",
+      "qualification": null,
+      "prediction_workload_identity_check": "NOT_CHECKED",
+      "observed_windows": null,
+      "isolated_sample_counts": null,
+      "isolated_e_ingress_to_ready_ms": 28,
+      "isolated_encoder_api_elapsed_ms": 29,
+      "isolated_sse_e2e_ms": 49,
+      "methods": {
+        "A": {
+          "components": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 27.38569697571223,
+            "absolute_error_rps": 27.38569697571223,
+            "signed_relative_error": 2.106592075054787,
+            "absolute_relative_error": 2.106592075054787,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.48569697571223,
+              "absolute_error_rps": 27.48569697571223,
+              "signed_relative_error": 2.130674184163739,
+              "absolute_relative_error": 2.130674184163739,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 40.38569697571223,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 27.38569697571223,
+            "absolute_error_rps": 27.38569697571223,
+            "signed_relative_error": 2.106592075054787,
+            "absolute_relative_error": 2.106592075054787,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.48569697571223,
+              "absolute_error_rps": 27.48569697571223,
+              "signed_relative_error": 2.130674184163739,
+              "absolute_relative_error": 2.130674184163739,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "conditional_prediction",
+            "signed_error_rps": 27.385696975712236,
+            "absolute_error_rps": 27.385696975712236,
+            "signed_relative_error": 2.1065920750547873,
+            "absolute_relative_error": 2.1065920750547873,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.485696975712237,
+              "absolute_error_rps": 27.485696975712237,
+              "signed_relative_error": 2.1306741841637393,
+              "absolute_relative_error": 2.1306741841637393,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 40.385696975712236,
+            "frozen_status": "incomplete_resource_bound",
+            "signed_error_rps": 27.385696975712236,
+            "absolute_error_rps": 27.385696975712236,
+            "signed_relative_error": 2.1065920750547873,
+            "absolute_relative_error": 2.1065920750547873,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 27.485696975712237,
+              "absolute_error_rps": 27.485696975712237,
+              "signed_relative_error": 2.1306741841637393,
+              "absolute_relative_error": 2.1306741841637393,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": null,
+            "frozen_status": "not_point_identified",
+            "signed_error_rps": null,
+            "absolute_error_rps": null,
+            "signed_relative_error": null,
+            "absolute_relative_error": null,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": null,
+              "absolute_error_rps": null,
+              "signed_relative_error": null,
+              "absolute_relative_error": null,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 35.57852619057703,
+            "frozen_status": "diagnostic_prediction",
+            "signed_error_rps": 22.57852619057703,
+            "absolute_error_rps": 22.57852619057703,
+            "signed_relative_error": 1.7368097069674637,
+            "absolute_relative_error": 1.7368097069674637,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 22.67852619057703,
+              "absolute_error_rps": 22.67852619057703,
+              "signed_relative_error": 1.7580252860912426,
+              "absolute_relative_error": 1.7580252860912426,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        },
+        "B": {
+          "components": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_same_basis": {
+            "predicted_rps": 92.92608020249259,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249259,
+            "absolute_error_rps": 79.92608020249259,
+            "signed_relative_error": 6.1481600155763525,
+            "absolute_relative_error": 6.1481600155763525,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249258,
+              "absolute_error_rps": 80.02608020249258,
+              "signed_relative_error": 6.203572108720355,
+              "absolute_relative_error": 6.203572108720355,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "trace_operational_unrestricted": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "simple_X": {
+            "predicted_rps": 92.92608020249264,
+            "frozen_status": "predicted",
+            "signed_error_rps": 79.92608020249264,
+            "absolute_error_rps": 79.92608020249264,
+            "signed_relative_error": 6.148160015576357,
+            "absolute_relative_error": 6.148160015576357,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 80.02608020249264,
+              "absolute_error_rps": 80.02608020249264,
+              "signed_relative_error": 6.203572108720359,
+              "absolute_relative_error": 6.203572108720359,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "direct_saturation": {
+            "predicted_rps": 99.99999999999999,
+            "frozen_status": "predicted",
+            "signed_error_rps": 86.99999999999999,
+            "absolute_error_rps": 86.99999999999999,
+            "signed_relative_error": 6.692307692307692,
+            "absolute_relative_error": 6.692307692307692,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 87.09999999999998,
+              "absolute_error_rps": 87.09999999999998,
+              "signed_relative_error": 6.751937984496123,
+              "absolute_relative_error": 6.751937984496123,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          },
+          "isolated_elapsed_diagnostic": {
+            "predicted_rps": 70.88758974935963,
+            "frozen_status": "predicted",
+            "signed_error_rps": 57.887589749359634,
+            "absolute_error_rps": 57.887589749359634,
+            "signed_relative_error": 4.45289151918151,
+            "absolute_relative_error": 4.45289151918151,
+            "relative_error_undefined_at_zero_observed_rate": false,
+            "interpretation": "Deviation of the declared point/bound from qualified fixed-window completion rate; an ablation/bound does not become an attainable-capacity guarantee.",
+            "against_sse": {
+              "observed_rps": 12.9,
+              "signed_error_rps": 57.987589749359636,
+              "absolute_error_rps": 57.987589749359636,
+              "signed_relative_error": 4.4951619960743905,
+              "absolute_relative_error": 4.4951619960743905,
+              "scope": "Separate full E+PD completion endpoint; not substituted for encoder-ready observations."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "kind": "P_minus_X_isolated",
+      "pool_workers": 1,
+      "seed": 9120401,
+      "both_qualified": true,
+      "isolated_e_ingress_to_ready_ms": -3,
+      "isolated_encoder_api_elapsed_ms": -3,
+      "isolated_sse_e2e_ms": -2,
+      "predicted_e_only_ms": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "predicted_sse_ms": null,
+      "scope": "E ingress-to-ready and full E+PD SSE are separate endpoints; no equivalence margin or SSE prediction fabricated."
+    },
+    {
+      "kind": "P_minus_X_isolated",
+      "pool_workers": 4,
+      "seed": 9120401,
+      "both_qualified": true,
+      "isolated_e_ingress_to_ready_ms": -3,
+      "isolated_encoder_api_elapsed_ms": -3,
+      "isolated_sse_e2e_ms": -2,
+      "predicted_e_only_ms": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "predicted_sse_ms": null,
+      "scope": "E ingress-to-ready and full E+PD SSE are separate endpoints; no equivalence margin or SSE prediction fabricated."
+    },
+    {
+      "kind": "pool4_minus_pool1",
+      "placement": "N",
+      "seed": 9120401,
+      "all_qualified": true,
+      "observed_rate_response_rps": 2,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": -2.0
+        },
+        "B": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": -2.0,
+          "isolated_elapsed_diagnostic": -2.0
+        }
+      }
+    },
+    {
+      "kind": "pool4_minus_pool1",
+      "placement": "P",
+      "seed": 9120401,
+      "all_qualified": true,
+      "observed_rate_response_rps": 2,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 31.313304177256,
+          "trace_operational_same_basis": 31.313304177256,
+          "trace_operational_unrestricted": 31.31330417725605,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": 29.313304177256,
+          "trace_operational_same_basis": 29.313304177256,
+          "trace_operational_unrestricted": 29.31330417725605,
+          "simple_X": -2.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": -2.0
+        },
+        "B": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": -2.0,
+          "isolated_elapsed_diagnostic": -2.0
+        }
+      }
+    },
+    {
+      "kind": "pool4_minus_pool1",
+      "placement": "X",
+      "seed": 9120401,
+      "all_qualified": true,
+      "observed_rate_response_rps": 2,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": -2.0
+        },
+        "B": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": -2.0,
+          "isolated_elapsed_diagnostic": -2.0
+        }
+      }
+    },
+    {
+      "kind": "placement_by_pool_interaction",
+      "seed": 9120401,
+      "definition": "(P4-P1)-(X4-X1)",
+      "all_qualified": true,
+      "observed_rate_response_rps": 0,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 31.313304177256,
+          "trace_operational_same_basis": 31.313304177256,
+          "trace_operational_unrestricted": 31.31330417725605,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": 31.313304177256,
+          "trace_operational_same_basis": 31.313304177256,
+          "trace_operational_unrestricted": 31.31330417725605,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      }
+    },
+    {
+      "kind": "P_minus_X_isolated",
+      "pool_workers": 1,
+      "seed": 9120402,
+      "both_qualified": true,
+      "isolated_e_ingress_to_ready_ms": -3,
+      "isolated_encoder_api_elapsed_ms": -3,
+      "isolated_sse_e2e_ms": -2,
+      "predicted_e_only_ms": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "predicted_sse_ms": null,
+      "scope": "E ingress-to-ready and full E+PD SSE are separate endpoints; no equivalence margin or SSE prediction fabricated."
+    },
+    {
+      "kind": "P_minus_X_isolated",
+      "pool_workers": 4,
+      "seed": 9120402,
+      "both_qualified": true,
+      "isolated_e_ingress_to_ready_ms": -3,
+      "isolated_encoder_api_elapsed_ms": -3,
+      "isolated_sse_e2e_ms": -2,
+      "predicted_e_only_ms": {
+        "A": 0.0,
+        "B": 0.0
+      },
+      "predicted_sse_ms": null,
+      "scope": "E ingress-to-ready and full E+PD SSE are separate endpoints; no equivalence margin or SSE prediction fabricated."
+    },
+    {
+      "kind": "pool4_minus_pool1",
+      "placement": "N",
+      "seed": 9120402,
+      "all_qualified": true,
+      "observed_rate_response_rps": 2,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": -2.0
+        },
+        "B": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": -2.0,
+          "isolated_elapsed_diagnostic": -2.0
+        }
+      }
+    },
+    {
+      "kind": "pool4_minus_pool1",
+      "placement": "P",
+      "seed": 9120402,
+      "all_qualified": true,
+      "observed_rate_response_rps": 2,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 31.313304177256,
+          "trace_operational_same_basis": 31.313304177256,
+          "trace_operational_unrestricted": 31.31330417725605,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": 29.313304177256,
+          "trace_operational_same_basis": 29.313304177256,
+          "trace_operational_unrestricted": 29.31330417725605,
+          "simple_X": -2.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": -2.0
+        },
+        "B": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": -2.0,
+          "isolated_elapsed_diagnostic": -2.0
+        }
+      }
+    },
+    {
+      "kind": "pool4_minus_pool1",
+      "placement": "X",
+      "seed": 9120402,
+      "all_qualified": true,
+      "observed_rate_response_rps": 2,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": -2.0
+        },
+        "B": {
+          "components": -2.0,
+          "trace_operational_same_basis": -2.0,
+          "trace_operational_unrestricted": -2.0,
+          "simple_X": -2.0,
+          "direct_saturation": -2.0,
+          "isolated_elapsed_diagnostic": -2.0
+        }
+      }
+    },
+    {
+      "kind": "placement_by_pool_interaction",
+      "seed": 9120402,
+      "definition": "(P4-P1)-(X4-X1)",
+      "all_qualified": true,
+      "observed_rate_response_rps": 0,
+      "predicted_rate_response_rps": {
+        "A": {
+          "components": 31.313304177256,
+          "trace_operational_same_basis": 31.313304177256,
+          "trace_operational_unrestricted": 31.31330417725605,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      },
+      "response_signed_prediction_error_rps": {
+        "A": {
+          "components": 31.313304177256,
+          "trace_operational_same_basis": 31.313304177256,
+          "trace_operational_unrestricted": 31.31330417725605,
+          "simple_X": 0.0,
+          "direct_saturation": null,
+          "isolated_elapsed_diagnostic": 0.0
+        },
+        "B": {
+          "components": 0.0,
+          "trace_operational_same_basis": 0.0,
+          "trace_operational_unrestricted": 0.0,
+          "simple_X": 0.0,
+          "direct_saturation": 0.0,
+          "isolated_elapsed_diagnostic": 0.0
+        }
+      }
+    }
+  ],
+  "same_basis_equivalence": [
+    {
+      "freeze": "A",
+      "placement": "N",
+      "pool_workers": 1,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "A",
+      "placement": "N",
+      "pool_workers": 4,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "A",
+      "placement": "P",
+      "pool_workers": 1,
+      "components_rps": 61.612776025236585,
+      "trace_rps": 61.612776025236585,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "A",
+      "placement": "P",
+      "pool_workers": 4,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "A",
+      "placement": "X",
+      "pool_workers": 1,
+      "components_rps": 40.38569697571223,
+      "trace_rps": 40.38569697571223,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "A",
+      "placement": "X",
+      "pool_workers": 4,
+      "components_rps": 40.38569697571223,
+      "trace_rps": 40.38569697571223,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "B",
+      "placement": "N",
+      "pool_workers": 1,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "B",
+      "placement": "N",
+      "pool_workers": 4,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "B",
+      "placement": "P",
+      "pool_workers": 1,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "B",
+      "placement": "P",
+      "pool_workers": 4,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "B",
+      "placement": "X",
+      "pool_workers": 1,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    },
+    {
+      "freeze": "B",
+      "placement": "X",
+      "pool_workers": 4,
+      "components_rps": 92.92608020249259,
+      "trace_rps": 92.92608020249259,
+      "difference_rps": 0.0
+    }
+  ],
+  "same_basis_max_absolute_difference_rps": 0.0,
+  "error_summaries": [
+    {
+      "freeze": "A",
+      "method": "components",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 4.79149723885059,
+      "mean_signed_relative_error": 4.79149723885059,
+      "sse_mean_absolute_relative_error": 4.840667485821455,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "A",
+      "method": "trace_operational_same_basis",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 4.79149723885059,
+      "mean_signed_relative_error": 4.79149723885059,
+      "sse_mean_absolute_relative_error": 4.840667485821455,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "A",
+      "method": "trace_operational_unrestricted",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 4.791497238850592,
+      "mean_signed_relative_error": 4.791497238850592,
+      "sse_mean_absolute_relative_error": 4.840667485821458,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "A",
+      "method": "simple_X",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 5.192949856507721,
+      "mean_signed_relative_error": 5.192949856507721,
+      "sse_mean_absolute_relative_error": 5.2452321392743775,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "A",
+      "method": "direct_saturation",
+      "qualified_numeric_prediction_slots": 0,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": null,
+      "mean_signed_relative_error": null,
+      "sse_mean_absolute_relative_error": null,
+      "sse_qualified_numeric_slots": 0
+    },
+    {
+      "freeze": "A",
+      "method": "isolated_elapsed_diagnostic",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 3.012665125426661,
+      "mean_signed_relative_error": 3.012665125426661,
+      "sse_mean_absolute_relative_error": 3.047543168252645,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "B",
+      "method": "components",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 6.662610925788287,
+      "mean_signed_relative_error": 6.662610925788287,
+      "sse_mean_absolute_relative_error": 6.7274182341436015,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "B",
+      "method": "trace_operational_same_basis",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 6.662610925788287,
+      "mean_signed_relative_error": 6.662610925788287,
+      "sse_mean_absolute_relative_error": 6.7274182341436015,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "B",
+      "method": "trace_operational_unrestricted",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 6.662610925788292,
+      "mean_signed_relative_error": 6.662610925788292,
+      "sse_mean_absolute_relative_error": 6.727418234143606,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "B",
+      "method": "simple_X",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 6.662610925788292,
+      "mean_signed_relative_error": 6.662610925788292,
+      "sse_mean_absolute_relative_error": 6.727418234143606,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "B",
+      "method": "direct_saturation",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 7.245920745920745,
+      "mean_signed_relative_error": 7.245920745920745,
+      "sse_mean_absolute_relative_error": 7.315661456186469,
+      "sse_qualified_numeric_slots": 12
+    },
+    {
+      "freeze": "B",
+      "method": "isolated_elapsed_diagnostic",
+      "qualified_numeric_prediction_slots": 12,
+      "planned_slots": 12,
+      "zero_observed_rate_slots": 0,
+      "mean_absolute_relative_error": 4.845334469425635,
+      "mean_signed_relative_error": 4.845334469425635,
+      "sse_mean_absolute_relative_error": 4.89477197800709,
+      "sse_qualified_numeric_slots": 12
+    }
+  ],
+  "planned_slots": 12,
+  "actual_slots": 12,
+  "replication_unit": "Fresh deployment within each seed block; requests/time bins are not independent repetitions.",
+  "statistics": "Per-block descriptive effects and equal-slot error summaries only; no p-values, validation fitting or result-based method selection.",
+  "scope": "A conditional baseline-only predictions and B condition-matched profile predictions remain separate. Direct saturation may be best; equivalent trace algebra is reported as equivalent.",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "input_files": [
+    {
+      "file": "freeze-a.json",
+      "sha256": "66be0d85af55fe11f63848bc1f6b33dce196f0ad40e234fcb0abf42b6218b99b"
+    },
+    {
+      "file": "freeze-b.json",
+      "sha256": "50a5d7664dced59c5f9c6bb6ea0d91c5a77347e216697bd1907bd4f1cd870997"
+    },
+    {
+      "file": "compare-synthetic-arms.json",
+      "sha256": "6e68ff53f3af820c49aa4d54a9a8186e4fea52005babd8d4a58aaa76d2baf874"
+    }
+  ],
+  "raw_source_identity_checks": [],
+  "raw_validation_root_supplied": false,
+  "analysis_source_sha256": "12caaaec5aeb5c4ba6747c796c34af3158e4e8a29f6801686bf9f7ad828e2010",
+  "generated_utc": "2026-12-04T07:09:23.326322+00:00"
+}
