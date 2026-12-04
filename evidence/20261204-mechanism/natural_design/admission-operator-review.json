@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "independent_local_natural_admission_operator_review",
+  "reviewer": "delegated_evidence_auditor",
+  "source_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/admit-natural.sh": "6a1bced2d8fcf58515b4cb56316dc02e949115dbee37a37b385fda7684889e3c",
+    "private/post-integrity.sh": "7681da985e7d6216a886f16f24cd5924b5cfa7c9f3a8e8a0255d9930f30bb83b",
+    "capture_snapshot.py": "13ef76271a66887d4ebecc56a446a432221e65191c721f4c270c56b232ac4cc1",
+    "natural-launch.sbatch": "7598c78fabbd59d968b53eb309a860e29447aed2997b7394e9340d6f4467987e"
+  },
+  "frozen_scientific_sources_modified": false,
+  "scope": "Local static review plus extracted original admission logic on synthetic inputs; no remote calls, Slurm commands, auth, or GPU work executed.",
+  "checks": {
+    "sacct_exact_top_level_known_jobs": "Requires both 847727 and 847749; every row terminal; max(ElapsedRaw, UTC allocation interval) charged; nonzero allocated interval requires four GPUs. Used<=9 leaves at least3 of12 reserved GPU-hours.",
+    "independent_main_approval": "Requires all_twelve_completed_consistency==true, current main progress SHA and main inventory SHA; every main leaf rehashed. Approval document SHA retained in admission. Actual independent approval has not yet been generated or reviewed by this operator audit.",
+    "all_main_slots": "Frozen natural driver independently verifies exactly12 unique expected completed main arms plus each arm completed/reaped/GPU-idle status before preflight or science.",
+    "natural_sources": "Pinned independent review, manifest and launcher SHA verified; current local bundled manifest leaves all matched; frozen driver rechecks required executable/protocol leaf identity and reviewed-source coverage before sampling.",
+    "scheduler_request": "normal partition; single node,4GPU,45min maximum; no partition or account override beyond task-provided EPD_ACCOUNT.",
+    "calendar": "Operator checks submission time<=09:05UTC; frozen launcher separately checks actual allocation start<=09:05, actual duration2700s, end<=09:58; timeout preserves20s cleanup before allocation end.",
+    "once_and_cleanup": "Existing active main/natural markers or submitted-job-id reject; exclusive-create resource ledger/admission records also make concurrent or repeated invocation fail closed. Launcher uses one allocation flock; marker removal only for own job ID.",
+    "capture_addition": "--include-natural explicitly opts task natural directory into snapshot; symlink files and runtime/code/model/container-tmp/cache subtrees excluded; downloaded archive and every captured file SHA verified.",
+    "post_integrity": "Now rejects either active allocation marker; hashes existing checkpoint/original source/main installed patch/SIF read-only, exclusive output create. This is not an extra full natural-runtime source audit."
+  },
+  "synthetic_tests": {
+    "count": 12,
+    "failures": 0,
+    "test_source_sha256": "702b2b1c29384ec1bf940cc3f7d0eaf5f031211609f090a2b7fbc81ecbee8d5c",
+    "method": "Compile and execute exact extracted approval/marker/accounting logic with synthetic files and fake subprocess result; no real subprocess or Slurm call.",
+    "cases": [
+      "valid two-job8GPUh accepted",
+      "ElapsedRaw over9GPUh rejected",
+      "longer UTC interval over9GPUh rejected",
+      "running job rejected",
+      "missing job rejected",
+      "missing GPU TRES rejected",
+      "wrong GPU count rejected",
+      "current approval accepted",
+      "stale progress rejected",
+      "changed source rejected",
+      "previous optional attempt rejected",
+      "active main marker rejected"
+    ]
+  },
+  "local_bundle_leaf_check": {
+    "count": 21,
+    "mismatches": [],
+    "pins": {
+      "review": "d3d5a6bbe45d6683efa2786febd300dbb4c7333950bbe33a75eb5ee0823e984e",
+      "manifest": "88e7ee4ef706a20e42609823e355fed9d6df140fbbbc4fc06b6d32d6aa99323d",
+      "launcher": "7598c78fabbd59d968b53eb309a860e29447aed2997b7394e9340d6f4467987e"
+    }
+  },
+  "nonblocking_notes": [
+    "Snapshot manifest retains include_validation but does not explicitly add include_natural; capture source/command and natural relative paths distinguish opt-in inclusion.",
+    "sacct authority and final main independent approval are checked at operator execution, not independently observed by this local review.",
+    "Failed sbatch or interrupted submission leaves exclusive admission/ledger artifacts; do not delete/retry blindly because scheduler acceptance may be uncertain."
+  ],
+  "blockers": []
+}

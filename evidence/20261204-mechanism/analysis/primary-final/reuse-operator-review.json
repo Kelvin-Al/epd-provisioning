@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "independent_operator_reuse_review",
+  "reviewer": "delegated_evidence_auditor",
+  "review_disposition": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "operator_wrapper_source_sha256": "648a7f542f2c7c9fedf8df174b575b5a844cf5b921ff6a0d9599440103b25907",
+  "test_source_sha256": "96773a5929e56337a345ae57ab97180e10ace2555d7b75fd3a2158d93bf5bd49",
+  "scope": "Local source review and metadata/provenance replay on three previously released completed-arm fixtures; no new scientific check, fit, measurement, remote call or GPU operation.",
+  "reviewed_reuse_conditions": [
+    "Both capture READY markers required.",
+    "Complete input-tree leaf path/SHA maps equal; missing/aliased/symlink trees reject.",
+    "Frozen B raw bytes hash equal.",
+    "Current qualifier source is pinned675136.",
+    "Each reused deployment full leaf path/SHA map equal.",
+    "Prior attainment SHA must equal old index entry.",
+    "Prior attainment schema2, source675136, cell and seed explicitly match.",
+    "Every prior attainment recorded source SHA rechecked against current deployment; external consistency report bound to actual cached service composition.",
+    "Pinned base10cff and supplement925fc chains retained; cheap pinned compose replay must reproduce saved composition exactly.",
+    "Base and wire run/events/input/client hashes bind current raw capture.",
+    "Every copied prior analysis output SHA recorded in new reuse-manifest.json.",
+    "Unmatched or newly completed arms still execute original frozen checks and qualifier."
+  ],
+  "bounded_operator_changes": [
+    "Added explicit prior analyzer version/source and slot checks.",
+    "Added recorded source and external composition identity checks.",
+    "Added cheap pinned composition replay and current source binding.",
+    "Added complete-tree fail-closed handling and copy provenance inventory."
+  ],
+  "unchanged_frozen_programs": [
+    "validator_implementation/audit_mechanism.py",
+    "validator_supplement/wire_contract.py",
+    "analysis_programs/qualify_attainment_v2.py",
+    "analysis_programs/compare_frozen_v2.py",
+    "hook_implementation/runtime_hook.py"
+  ],
+  "tests": {
+    "count": 7,
+    "failures": 0,
+    "real_metadata_chains_checked": 3,
+    "released_fixture_ids": [
+      "9120401-X1",
+      "9120401-X4",
+      "9120401-P1"
+    ],
+    "negative_cases": [
+      "old analyzer",
+      "wrong cell",
+      "wrong recorded raw SHA",
+      "wrong composition base SHA",
+      "missing source tree",
+      "extra leaf changes identity"
+    ]
+  },
+  "limits": [
+    "This audit does not authorize uncompleted-arm reuse.",
+    "The final twelve-arm reuse invocation and final independent approval are root operator responsibilities.",
+    "No performance outcome or qualification threshold changed."
+  ],
+  "blockers": []
+}

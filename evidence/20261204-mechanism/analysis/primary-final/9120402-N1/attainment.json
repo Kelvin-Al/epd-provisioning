@@ -1,0 +1,957 @@
+{
+  "schema_version": 2,
+  "analysis_kind": "continuous_attainability_diagnostic_not_new_gate",
+  "cell": "N1",
+  "placement": "N",
+  "pool_workers": 1,
+  "seed": 9120402,
+  "phase": "service",
+  "qualification": {
+    "attainment_verdict": "INCONCLUSIVE",
+    "capture_complete": true,
+    "consistency_audit_verdict": "PASS",
+    "missing": [],
+    "issues": []
+  },
+  "observed": {
+    "full": {
+      "interval_s": [
+        0,
+        300
+      ],
+      "fixed_seconds": 300,
+      "e_ready_completion_count": 5168,
+      "e_ready_completion_rps": 17.226666666666667,
+      "e_ready_boundary": "native_output_ready_aggregate_by_encoder_API_pid; concurrent request IDs unavailable",
+      "e_API_chain_completion_count": 5168,
+      "e_API_chain_unique_parent_count": 5168,
+      "e_API_returned_count": 5168,
+      "nonservice_API_spans_intersecting_window": 0,
+      "sse_success_completion_count": 5164,
+      "sse_success_completion_rps": 17.213333333333335,
+      "terminal_status_counts_by_completion_clock": {
+        "success": 5164
+      },
+      "admitted_cohort_count": 5196,
+      "arrival_cohort_terminal_status_after_drain": {
+        "success": 5196
+      },
+      "native_ready_coverage_verdict": "observed_aggregate_conservation"
+    },
+    "primary": {
+      "interval_s": [
+        60,
+        240
+      ],
+      "fixed_seconds": 180,
+      "e_ready_completion_count": 3104,
+      "e_ready_completion_rps": 17.244444444444444,
+      "e_ready_boundary": "native_output_ready_aggregate_by_encoder_API_pid; concurrent request IDs unavailable",
+      "e_API_chain_completion_count": 3104,
+      "e_API_chain_unique_parent_count": 3104,
+      "e_API_returned_count": 3104,
+      "nonservice_API_spans_intersecting_window": 0,
+      "sse_success_completion_count": 3103,
+      "sse_success_completion_rps": 17.238888888888887,
+      "terminal_status_counts_by_completion_clock": {
+        "success": 3103
+      },
+      "admitted_cohort_count": 3103,
+      "arrival_cohort_terminal_status_after_drain": {
+        "success": 3103
+      },
+      "native_ready_coverage_verdict": "observed_aggregate_conservation"
+    }
+  },
+  "isolated": {
+    "native_output_ready_mean_ms": 94.225752375,
+    "e_ingress_ready_mean_ms": 94.225752375,
+    "e_ingress_ready_count": 24,
+    "api_elapsed_mean_ms": 94.40166579166667,
+    "sse_e2e_mean_ms": 287.3691605833333,
+    "sse_success_count": 24,
+    "e_ingress_ready_ms": {
+      "count": 24,
+      "mean": 94.225752375,
+      "minimum": 92.271053,
+      "maximum": 97.485491,
+      "p50": 94.2459065,
+      "p90": 95.6054317,
+      "p99": 97.27475281
+    },
+    "api_elapsed_ms": {
+      "count": 24,
+      "mean": 94.40166579166667,
+      "minimum": 92.446658,
+      "maximum": 97.6656,
+      "p50": 94.422415,
+      "p90": 95.7826331,
+      "p99": 97.45516518
+    },
+    "sse_e2e_ms": {
+      "count": 24,
+      "mean": 287.3691605833333,
+      "minimum": 282.366505,
+      "maximum": 295.596706,
+      "p50": 286.864517,
+      "p90": 290.7941541,
+      "p99": 294.57641082
+    },
+    "rejected_encoder_chains": [],
+    "unbound_native_ready_parent_ids": []
+  },
+  "resource_diagnostics": {
+    "full": {
+      "native_media_pool": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 88.690054479,
+        "mean_effective_concurrency": 0.29563351493,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.29563351493,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434190,
+            "tid": 2436772,
+            "union_seconds": 88.690054479,
+            "owned_fraction": 0.29563351493
+          }
+        ],
+        "declared_workers": 1,
+        "mean_declared_slot_occupancy_fraction": 0.29563351493,
+        "observed_queue_positive_fraction": 0.01395227212,
+        "observed_mean_pending_work": 0.03780637630666667,
+        "queue_wait_ms_for_started_work": {
+          "count": 5196,
+          "mean": 2.1828161839876827,
+          "minimum": 0.072194,
+          "maximum": 444.023274,
+          "p50": 0.1030145,
+          "p90": 0.27497150000000004,
+          "p99": 14.679945000000002
+        },
+        "queued_submissions_in_window": 5196,
+        "started_work_in_window": 5196,
+        "submissions_without_observed_start_in_window": 0,
+        "thread_cpu_seconds_fully_contained_only": 86.571835694
+      },
+      "logical_E_worker": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 281.034311663,
+        "mean_effective_concurrency": 0.9367810388766666,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9367810388766666,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "union_seconds": 281.034311663,
+            "owned_fraction": 0.9367810388766666
+          }
+        ]
+      },
+      "native_worker_outer_profile": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 281.391957042,
+        "mean_effective_concurrency": 0.93797319014,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.93797319014,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "union_seconds": 281.391957042,
+            "owned_fraction": 0.93797319014
+          }
+        ]
+      },
+      "CUDA": {
+        "ready_event_duration_ms_fully_contained_sum": 217153.00649261475,
+        "ready_event_duration_fraction_fully_contained": 0.7238433549753824,
+        "missing_ready_duration_records_intersecting_window": 0,
+        "per_worker_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "native_worker_union_seconds": 281.391957042,
+            "ready_CUDA_duration_ms_fully_contained_sum": 217153.00649261475,
+            "boundary_crossing_worker_records": 1,
+            "host_worker_intervals_nonoverlapping": true,
+            "CUDA_absolute_union_seconds": null
+          }
+        ],
+        "absolute_CUDA_interval_union_fraction": null,
+        "absolute_CUDA_interval_union_status": "INCONCLUSIVE",
+        "reason": "Native capture gives elapsed CUDA durations, not absolute GPU event timestamps. Sums are not claimed to be GPU busy time; boundary-crossing events are not prorated."
+      }
+    },
+    "primary": {
+      "native_media_pool": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 52.938345385,
+        "mean_effective_concurrency": 0.29410191880555553,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.29410191880555553,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434190,
+            "tid": 2436772,
+            "union_seconds": 52.938345385,
+            "owned_fraction": 0.29410191880555553
+          }
+        ],
+        "declared_workers": 1,
+        "mean_declared_slot_occupancy_fraction": 0.29410191880555553,
+        "observed_queue_positive_fraction": 0.011453336455555555,
+        "observed_mean_pending_work": 0.011453336455555555,
+        "queue_wait_ms_for_started_work": {
+          "count": 3104,
+          "mean": 0.6644066829896906,
+          "minimum": 0.0723,
+          "maximum": 18.718215,
+          "p50": 0.10365150000000001,
+          "p90": 0.24755790000000055,
+          "p99": 14.043510019999987
+        },
+        "queued_submissions_in_window": 3103,
+        "started_work_in_window": 3104,
+        "submissions_without_observed_start_in_window": 0,
+        "thread_cpu_seconds_fully_contained_only": 51.700842936
+      },
+      "logical_E_worker": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 168.675704005,
+        "mean_effective_concurrency": 0.9370872444722222,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9370872444722222,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "union_seconds": 168.675704005,
+            "owned_fraction": 0.9370872444722222
+          }
+        ]
+      },
+      "native_worker_outer_profile": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 168.890713595,
+        "mean_effective_concurrency": 0.9382817421944445,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9382817421944445,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "union_seconds": 168.890713595,
+            "owned_fraction": 0.9382817421944445
+          }
+        ]
+      },
+      "CUDA": {
+        "ready_event_duration_ms_fully_contained_sum": 130399.6000213623,
+        "ready_event_duration_fraction_fully_contained": 0.7244422223409017,
+        "missing_ready_duration_records_intersecting_window": 0,
+        "per_worker_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "native_worker_union_seconds": 168.890713595,
+            "ready_CUDA_duration_ms_fully_contained_sum": 130399.6000213623,
+            "boundary_crossing_worker_records": 2,
+            "host_worker_intervals_nonoverlapping": true,
+            "CUDA_absolute_union_seconds": null
+          }
+        ],
+        "absolute_CUDA_interval_union_fraction": null,
+        "absolute_CUDA_interval_union_status": "INCONCLUSIVE",
+        "reason": "Native capture gives elapsed CUDA durations, not absolute GPU event timestamps. Sums are not claimed to be GPU busy time; boundary-crossing events are not prorated."
+      }
+    }
+  },
+  "server_telemetry": {
+    "full": {
+      "per_instance": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "samples": 295,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 295,
+            "mean": 26.84406779661017,
+            "minimum": 3.0,
+            "maximum": 28.0,
+            "p50": 27.0,
+            "p90": 27.0,
+            "p99": 28.0,
+            "positive_sample_fraction": 1.0
+          },
+          "running": {
+            "count": 295,
+            "mean": 0.03389830508474576,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.03389830508474576
+          },
+          "kv_cache_usage": {
+            "count": 295,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "positive_sample_fraction": 0.0
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 5163.0,
+            "upper_delta": 5184.0,
+            "rate_lower_rps": 17.21,
+            "rate_upper_rps": 17.28
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.018159163
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "samples": 295,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 295,
+            "mean": 0.04406779661016949,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.04406779661016949
+          },
+          "running": {
+            "count": 295,
+            "mean": 1.0271186440677966,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7084745762711865
+          },
+          "kv_cache_usage": {
+            "count": 295,
+            "mean": 0.06855135527995454,
+            "minimum": 0.0,
+            "maximum": 0.20175920835623973,
+            "p50": 0.08026388125343598,
+            "p90": 0.15887850467289721,
+            "p99": 0.194062671797691,
+            "positive_sample_fraction": 0.7084745762711865
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1742.0,
+            "upper_delta": 1745.0,
+            "rate_lower_rps": 5.806666666666667,
+            "rate_upper_rps": 5.816666666666666
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021505412
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "samples": 295,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 295,
+            "mean": 0.03389830508474576,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.03389830508474576
+          },
+          "running": {
+            "count": 295,
+            "mean": 0.9728813559322034,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.688135593220339
+          },
+          "kv_cache_usage": {
+            "count": 295,
+            "mean": 0.065588281883322,
+            "minimum": 0.0,
+            "maximum": 0.19571192963166573,
+            "p50": 0.08026388125343598,
+            "p90": 0.15865860362836726,
+            "p99": 0.1847608576140737,
+            "positive_sample_fraction": 0.688135593220339
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1671.0,
+            "upper_delta": 1678.0,
+            "rate_lower_rps": 5.57,
+            "rate_upper_rps": 5.593333333333334
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021833886
+        },
+        {
+          "role": "pd",
+          "instance": 4,
+          "samples": 295,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 295,
+            "mean": 0.04745762711864407,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.04745762711864407
+          },
+          "running": {
+            "count": 295,
+            "mean": 1.006779661016949,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.688135593220339
+          },
+          "kv_cache_usage": {
+            "count": 295,
+            "mean": 0.06730649173973408,
+            "minimum": 0.0,
+            "maximum": 0.194062671797691,
+            "p50": 0.08026388125343598,
+            "p90": 0.15887850467289721,
+            "p99": 0.1899285321605278,
+            "positive_sample_fraction": 0.688135593220339
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1748.0,
+            "upper_delta": 1758.0,
+            "rate_lower_rps": 5.826666666666667,
+            "rate_upper_rps": 5.86
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021626701
+        }
+      ],
+      "aggregation": "Per-instance samples and conservative counter brackets; sequential scrapes are not asserted simultaneous.",
+      "PD_headroom_verdict": "INCONCLUSIVE",
+      "PD_headroom_basis": "Continuous waiting/running/KV/preemption observations only; no newly invented headroom threshold."
+    },
+    "primary": {
+      "per_instance": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 26.926553672316384,
+            "minimum": 26.0,
+            "maximum": 28.0,
+            "p50": 27.0,
+            "p90": 27.0,
+            "p99": 28.0,
+            "positive_sample_fraction": 1.0
+          },
+          "running": {
+            "count": 177,
+            "mean": 0.022598870056497175,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.022598870056497175
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "positive_sample_fraction": 0.0
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 3094.0,
+            "upper_delta": 3128.0,
+            "rate_lower_rps": 17.18888888888889,
+            "rate_upper_rps": 17.377777777777776
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.017428473
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 0.062146892655367235,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.062146892655367235
+          },
+          "running": {
+            "count": 177,
+            "mean": 0.9830508474576272,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 2.240000000000009,
+            "positive_sample_fraction": 0.7062146892655368
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.06692383907467629,
+            "minimum": 0.0,
+            "maximum": 0.194062671797691,
+            "p50": 0.08026388125343598,
+            "p90": 0.15832875206157226,
+            "p99": 0.16857614073666882,
+            "positive_sample_fraction": 0.7062146892655368
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1049.0,
+            "upper_delta": 1061.0,
+            "rate_lower_rps": 5.8277777777777775,
+            "rate_upper_rps": 5.894444444444445
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021505412
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 0.02824858757062147,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.02824858757062147
+          },
+          "running": {
+            "count": 177,
+            "mean": 0.9322033898305084,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.6779661016949152
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.06426514847979427,
+            "minimum": 0.0,
+            "maximum": 0.19571192963166573,
+            "p50": 0.08026388125343598,
+            "p90": 0.15063221550302364,
+            "p99": 0.194062671797691,
+            "positive_sample_fraction": 0.6779661016949152
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 998.0,
+            "upper_delta": 1007.0,
+            "rate_lower_rps": 5.544444444444444,
+            "rate_upper_rps": 5.594444444444444
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021833886
+        },
+        {
+          "role": "pd",
+          "instance": 4,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 0.05649717514124294,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.05649717514124294
+          },
+          "running": {
+            "count": 177,
+            "mean": 1.0621468926553672,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7062146892655368
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.06866627531735013,
+            "minimum": 0.0,
+            "maximum": 0.194062671797691,
+            "p50": 0.08026388125343598,
+            "p90": 0.15909840571742714,
+            "p99": 0.194062671797691,
+            "positive_sample_fraction": 0.7062146892655368
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1046.0,
+            "upper_delta": 1061.0,
+            "rate_lower_rps": 5.811111111111111,
+            "rate_upper_rps": 5.894444444444445
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021626701
+        }
+      ],
+      "aggregation": "Per-instance samples and conservative counter brackets; sequential scrapes are not asserted simultaneous.",
+      "PD_headroom_verdict": "INCONCLUSIVE",
+      "PD_headroom_basis": "Continuous waiting/running/KV/preemption observations only; no newly invented headroom threshold."
+    }
+  },
+  "cache_audit": {
+    "full": {
+      "event_clock_stage_counts": {
+        "ec_miss": 5169,
+        "visual_forward": 5169
+      },
+      "successful_visual_forward_items": 5169
+    },
+    "primary": {
+      "event_clock_stage_counts": {
+        "ec_miss": 3104,
+        "visual_forward": 3104
+      },
+      "successful_visual_forward_items": 3104
+    }
+  },
+  "predicted_binding_resource_views": [
+    {
+      "declared_predicted_binding_resource": "worker_slot",
+      "primary_continuous_observations": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 168.675704005,
+        "mean_effective_concurrency": 0.9370872444722222,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9370872444722222,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2434931,
+            "tid": 2434931,
+            "union_seconds": 168.675704005,
+            "owned_fraction": 0.9370872444722222
+          }
+        ]
+      },
+      "attainability_verdict": "INCONCLUSIVE",
+      "reason": "No numerical bottleneck victory gate is introduced; inspect matching resource queue/ownership together with PD telemetry."
+    }
+  ],
+  "encoder_chain_diagnostics": {
+    "ready_attempts": 5196,
+    "ready_unique_parents": 5196,
+    "rejected": []
+  },
+  "deployment": {
+    "execution": "completed",
+    "children_reaped": true,
+    "allocated_gpus_idle_after_cleanup": true,
+    "gpu_idle_observations": [
+      {
+        "time_ns": 1409969416835283,
+        "returncode": 0,
+        "process_count": 0
+      }
+    ],
+    "worker_roles": {
+      "23701": "encoder",
+      "23702": "pd",
+      "23703": "pd",
+      "23704": "pd"
+    },
+    "proxy_source_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2",
+    "proxy_adapted_source_sha256": "535399b315f76e157b93259b9973ec13e39f4b9e90c7b4e5d407720f2f62557f",
+    "hook_config_sha256_observed": [
+      "3202a80b58aa38342baa1a4e054c73edded7a3100d885b6b829e5829c9b7c3b6"
+    ],
+    "fixture_sha256_observed": [
+      "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    ]
+  },
+  "source_sha256": {
+    "service/run.json": "88a656482cd6ecd1ef3bf4c1b5992deef8cb061c7ce9cbda6d7851c2472dd8b0",
+    "service/events.jsonl": "5155432992acfcc1a5e4b5a5b9460193970fcdd39309f8a3897a764f818c6215",
+    "status.json": "90ef9eef8fde54fdb892bbbbadc833229e95c75e71562356f392df3dd795ff46",
+    "traces/mechanism-2434190.jsonl": "d3943af3c0b7c69f6b355798bc01b58d4cef7991336771633527d2300dc05905",
+    "traces/mechanism-2434931.jsonl": "7f1bf35744172fdc3d6466dde0cab4f519c50610e882f20326613ef3e1cb0bab",
+    "epd-profile/epd-2434190.jsonl": "b628be168e9b2102c88cd3b514ee8a3f3915f8d8e0a88bb36c2f7456676aa557",
+    "epd-profile/epd-2434931.jsonl": "62fae9c7ffcd7f6df4d79baa3225e7329c48de0873c9343c07ad7db533201f5e",
+    "metrics.jsonl": "8c3df5ba6b9173251087aab7991fa6d79103f07d48879e7d80d2f8aeb875ebd5",
+    "ec-audit.jsonl": "2c2c4529b64e7f8f8523b1a672a78f4849b4b8d8005bdb15c627247d6fdc5077",
+    "consistency-audit.json": "083eefa0c8acc6b384c4b2fa365aa24eb8b42fa121d361d48ba11e880100d578",
+    "isolated/run.json": "98250ea1a71444fb3ecf1a6f9c7417a9ba00546923d72ff14006c523f9567519",
+    "isolated/events.jsonl": "0789dfd4028428466d01c8fae0f731ee3077506d14e2946a44e001caf543f3c8"
+  },
+  "external_source_labels_without_deployment_relative_path": [
+    "consistency-audit.json"
+  ],
+  "analysis_source_sha256": "6751365732796b3ac3b3283046b9da840184e8b44a8ddb523369d49b4060311c",
+  "limits": [
+    "This program never alters frozen validators, hooks, profiles, predictions or run windows and introduces no numeric PASS threshold.",
+    "E-ready completion counts native output_ready boundaries by encoder API pid. At concurrent load those boundaries lack per-request IDs; API-return/worker-forward chains are reported separately. Serial native-ready latency requires unique API containment and never substitutes API return time. SSE success is independent.",
+    "Queue statistics are sampled observations; counter bounds use GET start/end brackets and do not hide resets or interpolate missing endpoints.",
+    "Owned wall-time is unioned within each pid/tid then summed across instances. Thread CPU includes only captured synchronous operations, not whole-system CPU busy time.",
+    "Absolute CUDA event timestamps were not captured; exact GPU interval union/busy time remains unknown. Elapsed duration sums and boundary censoring are explicit.",
+    "Cleanup GPU-idle probes describe cleanup only, not utilization during service. Observer-off overhead remains unknown and unmeasured.",
+    "Clocks are assumed to share the single-node monotonic domain qualified by the deployment. Failure/partial/censored observations are retained.",
+    "Version2 requires aggregate native-ready conservation for completed admitted E child chains across the whole capture including drain. Isolated ready points cannot substitute for service coverage; no positive-throughput threshold is used.",
+    "Original base audit FAIL is retained under explicit pinned wire composition. A composed consistency PASS is not a rewrite to base PASS or scientific acceptance."
+  ],
+  "analysis_version": "2.0.0",
+  "base_analysis_source_sha256": "94ef5f7442278cd86ff15310573c778baaec4699af624897dbd84a17fc85cc1f",
+  "consistency_binding": {
+    "kind": "additive_wire_contract_composition",
+    "verdict": "PASS",
+    "reasons": [],
+    "original_base_audit_verdict_retained": "FAIL",
+    "base_report_sha256": "61d5d0c78726ac0eee59881f7ef82d0e7d46cf95c5779e3af434e98128249a9a",
+    "binding_scope": "Current run/events bytes plus their frozen input-manifest/client-source identities; external underlying images/client are independently checked by the bound frozen audit/supplement."
+  },
+  "service_native_ready_coverage": {
+    "status": "observed_aggregate_conservation",
+    "reasons": [],
+    "coverage_start_ns": 1409650122704433,
+    "coverage_end_ns": 1409951905753967,
+    "expected_completed_E_attempts": 5196,
+    "observed_service_native_ready_points": 5196,
+    "feasibly_matched_points": 5196,
+    "missing_or_impossible_E_ready_matches": 0,
+    "unmatched_native_ready_points": [],
+    "matching_rule": "Same API pid, native point in [completed logical worker end, API end]; earliest-deadline feasible interval matching.",
+    "limit": "Existence of a one-to-one time matching establishes aggregate coverage, not actual per-request identities or a unique matching. Failed/unfinished SSE requests remain included when their E chains completed."
+  },
+  "capabilities": {
+    "service_readiness_conservation_checked": true,
+    "service_readiness_conservation_complete": true,
+    "current_capture_consistency_binding_checked": true,
+    "current_capture_consistency_binding_complete": true
+  }
+}

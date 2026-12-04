@@ -1,0 +1,993 @@
+{
+  "schema_version": 2,
+  "analysis_kind": "continuous_attainability_diagnostic_not_new_gate",
+  "cell": "P4",
+  "placement": "P",
+  "pool_workers": 4,
+  "seed": 9120402,
+  "phase": "service",
+  "qualification": {
+    "attainment_verdict": "INCONCLUSIVE",
+    "capture_complete": true,
+    "consistency_audit_verdict": "PASS",
+    "missing": [],
+    "issues": []
+  },
+  "observed": {
+    "full": {
+      "interval_s": [
+        0,
+        300
+      ],
+      "fixed_seconds": 300,
+      "e_ready_completion_count": 5100,
+      "e_ready_completion_rps": 17.0,
+      "e_ready_boundary": "native_output_ready_aggregate_by_encoder_API_pid; concurrent request IDs unavailable",
+      "e_API_chain_completion_count": 5100,
+      "e_API_chain_unique_parent_count": 5100,
+      "e_API_returned_count": 5100,
+      "nonservice_API_spans_intersecting_window": 0,
+      "sse_success_completion_count": 5095,
+      "sse_success_completion_rps": 16.983333333333334,
+      "terminal_status_counts_by_completion_clock": {
+        "success": 5095
+      },
+      "admitted_cohort_count": 5127,
+      "arrival_cohort_terminal_status_after_drain": {
+        "success": 5127
+      },
+      "native_ready_coverage_verdict": "observed_aggregate_conservation"
+    },
+    "primary": {
+      "interval_s": [
+        60,
+        240
+      ],
+      "fixed_seconds": 180,
+      "e_ready_completion_count": 3062,
+      "e_ready_completion_rps": 17.011111111111113,
+      "e_ready_boundary": "native_output_ready_aggregate_by_encoder_API_pid; concurrent request IDs unavailable",
+      "e_API_chain_completion_count": 3062,
+      "e_API_chain_unique_parent_count": 3062,
+      "e_API_returned_count": 3062,
+      "nonservice_API_spans_intersecting_window": 0,
+      "sse_success_completion_count": 3063,
+      "sse_success_completion_rps": 17.016666666666666,
+      "terminal_status_counts_by_completion_clock": {
+        "success": 3063
+      },
+      "admitted_cohort_count": 3063,
+      "arrival_cohort_terminal_status_after_drain": {
+        "success": 3063
+      },
+      "native_ready_coverage_verdict": "observed_aggregate_conservation"
+    }
+  },
+  "isolated": {
+    "native_output_ready_mean_ms": 150.58979083333335,
+    "e_ingress_ready_mean_ms": 150.58979083333335,
+    "e_ingress_ready_count": 24,
+    "api_elapsed_mean_ms": 150.75384429166667,
+    "sse_e2e_mean_ms": 349.089221875,
+    "sse_success_count": 24,
+    "e_ingress_ready_ms": {
+      "count": 24,
+      "mean": 150.58979083333335,
+      "minimum": 146.881011,
+      "maximum": 161.493473,
+      "p50": 149.370655,
+      "p90": 154.9503148,
+      "p99": 161.32275021
+    },
+    "api_elapsed_ms": {
+      "count": 24,
+      "mean": 150.75384429166667,
+      "minimum": 147.057053,
+      "maximum": 161.656214,
+      "p50": 149.540215,
+      "p90": 155.11426229999998,
+      "p99": 161.48815254000002
+    },
+    "sse_e2e_ms": {
+      "count": 24,
+      "mean": 349.089221875,
+      "minimum": 338.975274,
+      "maximum": 396.103522,
+      "p50": 343.4508975,
+      "p90": 357.10193169999997,
+      "p99": 394.29319131
+    },
+    "rejected_encoder_chains": [],
+    "unbound_native_ready_parent_ids": []
+  },
+  "resource_diagnostics": {
+    "full": {
+      "native_media_pool": {
+        "observed_serial_instances": 4,
+        "sum_per_instance_union_seconds": 427.203741478,
+        "mean_effective_concurrency": 1.4240124715933333,
+        "peak_observed_concurrency": 4,
+        "any_owner_active_fraction": 0.9243493707166667,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409154,
+            "tid": 2411812,
+            "union_seconds": 104.934025801,
+            "owned_fraction": 0.3497800860033333
+          },
+          {
+            "pid": 2409154,
+            "tid": 2412222,
+            "union_seconds": 107.752221305,
+            "owned_fraction": 0.35917407101666665
+          },
+          {
+            "pid": 2409154,
+            "tid": 2412278,
+            "union_seconds": 108.277024089,
+            "owned_fraction": 0.36092341363
+          },
+          {
+            "pid": 2409154,
+            "tid": 2412279,
+            "union_seconds": 106.240470283,
+            "owned_fraction": 0.35413490094333333
+          }
+        ],
+        "declared_workers": 4,
+        "mean_declared_slot_occupancy_fraction": 0.35600311789833333,
+        "observed_queue_positive_fraction": 0.008887006853333334,
+        "observed_mean_pending_work": 0.03075828031,
+        "queue_wait_ms_for_started_work": {
+          "count": 10254,
+          "mean": 0.8998911734932709,
+          "minimum": 0.053181,
+          "maximum": 192.821387,
+          "p50": 0.111595,
+          "p90": 0.24221600000000001,
+          "p99": 1.3999846599999706
+        },
+        "queued_submissions_in_window": 10254,
+        "started_work_in_window": 10254,
+        "submissions_without_observed_start_in_window": 0,
+        "thread_cpu_seconds_fully_contained_only": 396.909096654
+      },
+      "logical_E_worker": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 280.447987332,
+        "mean_effective_concurrency": 0.93482662444,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.93482662444,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "union_seconds": 280.447987332,
+            "owned_fraction": 0.93482662444
+          }
+        ]
+      },
+      "native_worker_outer_profile": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 280.819327595,
+        "mean_effective_concurrency": 0.9360644253166667,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9360644253166667,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "union_seconds": 280.819327595,
+            "owned_fraction": 0.9360644253166667
+          }
+        ]
+      },
+      "CUDA": {
+        "ready_event_duration_ms_fully_contained_sum": 215192.30640029907,
+        "ready_event_duration_fraction_fully_contained": 0.7173076880009969,
+        "missing_ready_duration_records_intersecting_window": 0,
+        "per_worker_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "native_worker_union_seconds": 280.819327595,
+            "ready_CUDA_duration_ms_fully_contained_sum": 215192.30640029907,
+            "boundary_crossing_worker_records": 1,
+            "host_worker_intervals_nonoverlapping": true,
+            "CUDA_absolute_union_seconds": null
+          }
+        ],
+        "absolute_CUDA_interval_union_fraction": null,
+        "absolute_CUDA_interval_union_status": "INCONCLUSIVE",
+        "reason": "Native capture gives elapsed CUDA durations, not absolute GPU event timestamps. Sums are not claimed to be GPU busy time; boundary-crossing events are not prorated."
+      }
+    },
+    "primary": {
+      "native_media_pool": {
+        "observed_serial_instances": 4,
+        "sum_per_instance_union_seconds": 254.094737481,
+        "mean_effective_concurrency": 1.41163743045,
+        "peak_observed_concurrency": 4,
+        "any_owner_active_fraction": 0.9236872902833333,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409154,
+            "tid": 2411812,
+            "union_seconds": 62.288367881,
+            "owned_fraction": 0.3460464882277778
+          },
+          {
+            "pid": 2409154,
+            "tid": 2412222,
+            "union_seconds": 64.017654744,
+            "owned_fraction": 0.35565363746666667
+          },
+          {
+            "pid": 2409154,
+            "tid": 2412278,
+            "union_seconds": 64.917437564,
+            "owned_fraction": 0.3606524309111111
+          },
+          {
+            "pid": 2409154,
+            "tid": 2412279,
+            "union_seconds": 62.871277292,
+            "owned_fraction": 0.34928487384444445
+          }
+        ],
+        "declared_workers": 4,
+        "mean_declared_slot_occupancy_fraction": 0.3529093576125,
+        "observed_queue_positive_fraction": 0.005794057338888889,
+        "observed_mean_pending_work": 0.005804595777777778,
+        "queue_wait_ms_for_started_work": {
+          "count": 6124,
+          "mean": 0.17059904980404966,
+          "minimum": 0.055993,
+          "maximum": 3.799578,
+          "p50": 0.115022,
+          "p90": 0.2377391,
+          "p99": 0.9535710899999994
+        },
+        "queued_submissions_in_window": 6125,
+        "started_work_in_window": 6124,
+        "submissions_without_observed_start_in_window": 0,
+        "thread_cpu_seconds_fully_contained_only": 236.699123475
+      },
+      "logical_E_worker": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 168.394204059,
+        "mean_effective_concurrency": 0.9355233558833334,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9355233558833334,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "union_seconds": 168.394204059,
+            "owned_fraction": 0.9355233558833334
+          }
+        ]
+      },
+      "native_worker_outer_profile": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 168.618039912,
+        "mean_effective_concurrency": 0.9367668884,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9367668884,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "union_seconds": 168.618039912,
+            "owned_fraction": 0.9367668884
+          }
+        ]
+      },
+      "CUDA": {
+        "ready_event_duration_ms_fully_contained_sum": 129226.54350280762,
+        "ready_event_duration_fraction_fully_contained": 0.7179252416822646,
+        "missing_ready_duration_records_intersecting_window": 0,
+        "per_worker_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "native_worker_union_seconds": 168.618039912,
+            "ready_CUDA_duration_ms_fully_contained_sum": 129226.54350280762,
+            "boundary_crossing_worker_records": 1,
+            "host_worker_intervals_nonoverlapping": true,
+            "CUDA_absolute_union_seconds": null
+          }
+        ],
+        "absolute_CUDA_interval_union_fraction": null,
+        "absolute_CUDA_interval_union_status": "INCONCLUSIVE",
+        "reason": "Native capture gives elapsed CUDA durations, not absolute GPU event timestamps. Sums are not claimed to be GPU busy time; boundary-crossing events are not prorated."
+      }
+    }
+  },
+  "server_telemetry": {
+    "full": {
+      "per_instance": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "samples": 294,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 294,
+            "mean": 25.73469387755102,
+            "minimum": 14.0,
+            "maximum": 27.0,
+            "p50": 26.0,
+            "p90": 26.0,
+            "p99": 26.0,
+            "positive_sample_fraction": 1.0
+          },
+          "running": {
+            "count": 294,
+            "mean": 0.03741496598639456,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.03741496598639456
+          },
+          "kv_cache_usage": {
+            "count": 294,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "positive_sample_fraction": 0.0
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 5086.0,
+            "upper_delta": 5115.0,
+            "rate_lower_rps": 16.953333333333333,
+            "rate_upper_rps": 17.05
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021010441
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "samples": 294,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 294,
+            "mean": 0.027210884353741496,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.027210884353741496
+          },
+          "running": {
+            "count": 294,
+            "mean": 0.9591836734693877,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7244897959183674
+          },
+          "kv_cache_usage": {
+            "count": 294,
+            "mean": 0.06490072664579852,
+            "minimum": 0.0,
+            "maximum": 0.1819681143485432,
+            "p50": 0.08026388125343598,
+            "p90": 0.14128642111050027,
+            "p99": 0.17835074216602523,
+            "positive_sample_fraction": 0.7244897959183674
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1691.0,
+            "upper_delta": 1698.0,
+            "rate_lower_rps": 5.636666666666667,
+            "rate_upper_rps": 5.66
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021410974
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "samples": 294,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 294,
+            "mean": 0.034013605442176874,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.034013605442176874
+          },
+          "running": {
+            "count": 294,
+            "mean": 1.0,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7278911564625851
+          },
+          "kv_cache_usage": {
+            "count": 294,
+            "mean": 0.06815436454955814,
+            "minimum": 0.0,
+            "maximum": 0.19571192963166573,
+            "p50": 0.08026388125343598,
+            "p90": 0.15887850467289721,
+            "p99": 0.194062671797691,
+            "positive_sample_fraction": 0.7278911564625851
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1728.0,
+            "upper_delta": 1740.0,
+            "rate_lower_rps": 5.76,
+            "rate_upper_rps": 5.8
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021747583
+        },
+        {
+          "role": "pd",
+          "instance": 4,
+          "samples": 294,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 294,
+            "mean": 0.06462585034013606,
+            "minimum": 0.0,
+            "maximum": 2.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.061224489795918366
+          },
+          "running": {
+            "count": 294,
+            "mean": 1.0918367346938775,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7448979591836735
+          },
+          "kv_cache_usage": {
+            "count": 294,
+            "mean": 0.07309278851727607,
+            "minimum": 0.0,
+            "maximum": 0.1990104452996152,
+            "p50": 0.08026388125343598,
+            "p90": 0.15887850467289721,
+            "p99": 0.1848598130841121,
+            "positive_sample_fraction": 0.7448979591836735
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1668.0,
+            "upper_delta": 1674.0,
+            "rate_lower_rps": 5.56,
+            "rate_upper_rps": 5.58
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.02156811
+        }
+      ],
+      "aggregation": "Per-instance samples and conservative counter brackets; sequential scrapes are not asserted simultaneous.",
+      "PD_headroom_verdict": "INCONCLUSIVE",
+      "PD_headroom_basis": "Continuous waiting/running/KV/preemption observations only; no newly invented headroom threshold."
+    },
+    "primary": {
+      "per_instance": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 25.83050847457627,
+            "minimum": 24.0,
+            "maximum": 26.0,
+            "p50": 26.0,
+            "p90": 26.0,
+            "p99": 26.0,
+            "positive_sample_fraction": 1.0
+          },
+          "running": {
+            "count": 177,
+            "mean": 0.03389830508474576,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.03389830508474576
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.0,
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "positive_sample_fraction": 0.0
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 3054.0,
+            "upper_delta": 3090.0,
+            "rate_lower_rps": 16.966666666666665,
+            "rate_upper_rps": 17.166666666666668
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021010441
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 0.022598870056497175,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.022598870056497175
+          },
+          "running": {
+            "count": 177,
+            "mean": 0.9830508474576272,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7457627118644068
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.06575289707202382,
+            "minimum": 0.0,
+            "maximum": 0.1819681143485432,
+            "p50": 0.08026388125343598,
+            "p90": 0.15063221550302364,
+            "p99": 0.17765805387575598,
+            "positive_sample_fraction": 0.7457627118644068
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1015.0,
+            "upper_delta": 1029.0,
+            "rate_lower_rps": 5.638888888888889,
+            "rate_upper_rps": 5.716666666666667
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.020231175
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 0.02824858757062147,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.02824858757062147
+          },
+          "running": {
+            "count": 177,
+            "mean": 0.9322033898305084,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.6779661016949152
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.06390796457978092,
+            "minimum": 0.0,
+            "maximum": 0.19571192963166573,
+            "p50": 0.07036833424958766,
+            "p90": 0.15832875206157226,
+            "p99": 0.18069268829026955,
+            "positive_sample_fraction": 0.6779661016949152
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1029.0,
+            "upper_delta": 1042.0,
+            "rate_lower_rps": 5.716666666666667,
+            "rate_upper_rps": 5.788888888888889
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.021747583
+        },
+        {
+          "role": "pd",
+          "instance": 4,
+          "samples": 177,
+          "failed_scrapes": 0,
+          "waiting": {
+            "count": 177,
+            "mean": 0.062146892655367235,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "p50": 0.0,
+            "p90": 0.0,
+            "p99": 1.0,
+            "positive_sample_fraction": 0.062146892655367235
+          },
+          "running": {
+            "count": 177,
+            "mean": 1.1073446327683616,
+            "minimum": 0.0,
+            "maximum": 3.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "positive_sample_fraction": 0.7344632768361582
+          },
+          "kv_cache_usage": {
+            "count": 177,
+            "mean": 0.07509558551759053,
+            "minimum": 0.0,
+            "maximum": 0.194062671797691,
+            "p50": 0.08026388125343598,
+            "p90": 0.16052776250687195,
+            "p99": 0.18654205607476645,
+            "positive_sample_fraction": 0.7344632768361582
+          },
+          "success_stop_or_length_counter": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 1011.0,
+            "upper_delta": 1019.0,
+            "rate_lower_rps": 5.616666666666666,
+            "rate_upper_rps": 5.661111111111111
+          },
+          "observed_finished_reasons": [
+            "abort",
+            "error",
+            "length",
+            "repetition",
+            "stop"
+          ],
+          "non_success_reason_counter_last": {
+            "abort": 0.0,
+            "error": 0.0,
+            "repetition": 0.0
+          },
+          "preemptions": {
+            "status": "observed_conservative_bounds",
+            "observed_counter_resets": 0,
+            "endpoint_brackets_present": true,
+            "lower_delta": 0,
+            "upper_delta": 0.0,
+            "rate_lower_rps": 0.0,
+            "rate_upper_rps": 0.0
+          },
+          "maximum_scrape_gap_s": 1.02156811
+        }
+      ],
+      "aggregation": "Per-instance samples and conservative counter brackets; sequential scrapes are not asserted simultaneous.",
+      "PD_headroom_verdict": "INCONCLUSIVE",
+      "PD_headroom_basis": "Continuous waiting/running/KV/preemption observations only; no newly invented headroom threshold."
+    }
+  },
+  "cache_audit": {
+    "full": {
+      "event_clock_stage_counts": {
+        "ec_miss": 5101,
+        "visual_forward": 5101
+      },
+      "successful_visual_forward_items": 5101
+    },
+    "primary": {
+      "event_clock_stage_counts": {
+        "ec_miss": 3062,
+        "visual_forward": 3062
+      },
+      "successful_visual_forward_items": 3062
+    }
+  },
+  "predicted_binding_resource_views": [
+    {
+      "declared_predicted_binding_resource": "worker_slot",
+      "primary_continuous_observations": {
+        "observed_serial_instances": 1,
+        "sum_per_instance_union_seconds": 168.394204059,
+        "mean_effective_concurrency": 0.9355233558833334,
+        "peak_observed_concurrency": 1,
+        "any_owner_active_fraction": 0.9355233558833334,
+        "invalid_instance_records": 0,
+        "per_instance": [
+          {
+            "pid": 2409835,
+            "tid": 2409835,
+            "union_seconds": 168.394204059,
+            "owned_fraction": 0.9355233558833334
+          }
+        ]
+      },
+      "attainability_verdict": "INCONCLUSIVE",
+      "reason": "No numerical bottleneck victory gate is introduced; inspect matching resource queue/ownership together with PD telemetry."
+    }
+  ],
+  "encoder_chain_diagnostics": {
+    "ready_attempts": 5127,
+    "ready_unique_parents": 5127,
+    "rejected": []
+  },
+  "deployment": {
+    "execution": "completed",
+    "children_reaped": true,
+    "allocated_gpus_idle_after_cleanup": true,
+    "gpu_idle_observations": [
+      {
+        "time_ns": 1409206281383944,
+        "returncode": 0,
+        "process_count": 0
+      }
+    ],
+    "worker_roles": {
+      "23701": "encoder",
+      "23702": "pd",
+      "23703": "pd",
+      "23704": "pd"
+    },
+    "proxy_source_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2",
+    "proxy_adapted_source_sha256": "535399b315f76e157b93259b9973ec13e39f4b9e90c7b4e5d407720f2f62557f",
+    "hook_config_sha256_observed": [
+      "0ea6346ee4dd499e2e06655edc2a2b2cc9a2ad0b4295bce69edf305074efa3c7"
+    ],
+    "fixture_sha256_observed": [
+      "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    ]
+  },
+  "source_sha256": {
+    "service/run.json": "b4a07fac69af21a9c8f55c1eece69abf431b0ecc817227cc3449287d1650bc30",
+    "service/events.jsonl": "ac97a9125f1871c2e4eb9e78960ee80a8c20d31ebd95a9c01eb45731024ff1e7",
+    "status.json": "c89eaca2578e2a862af7ee46e835a3e46c0ccc0058cfee427d4e6eae51716125",
+    "traces/mechanism-2409154.jsonl": "3f2cef2529ade3cab23b100be5241c611fc32385be458e5829505816251a4af3",
+    "traces/mechanism-2409835.jsonl": "4eaccbeb234632983ebd9722a2a52fff2613be90c0666a2112bc0616c31c5265",
+    "epd-profile/epd-2409154.jsonl": "00cfab66d6d069fc410f3354aefadd15dde33dd1ce1e2f79c9cb99fe701e0224",
+    "epd-profile/epd-2409835.jsonl": "2a17f6ce86cc6c2a31f68ff4ee393549ad202671c09ebe031108efca6ba93424",
+    "metrics.jsonl": "465a4cc1015f5946a46aee969fd1ba53b74c7bd438a455f390d6f9e539a28d1b",
+    "ec-audit.jsonl": "c88475ba0ef62310602e8fb02907565fb37f3c3f87570abea837542e8799a68c",
+    "consistency-audit.json": "6a4da813b0a2d9f0e1dc5b15124f978caa3a68a53a41067ffbb665af9fd7971a",
+    "isolated/run.json": "d5e8fd57802a3aa8e3bd0d6e83475cc3c979b6e4ee22bcf80fb42fae0b09b4be",
+    "isolated/events.jsonl": "b7aa34b91ef275f9616e991bb9656a0ae18075034c494164654357db8dccd65b"
+  },
+  "external_source_labels_without_deployment_relative_path": [
+    "consistency-audit.json"
+  ],
+  "analysis_source_sha256": "6751365732796b3ac3b3283046b9da840184e8b44a8ddb523369d49b4060311c",
+  "limits": [
+    "This program never alters frozen validators, hooks, profiles, predictions or run windows and introduces no numeric PASS threshold.",
+    "E-ready completion counts native output_ready boundaries by encoder API pid. At concurrent load those boundaries lack per-request IDs; API-return/worker-forward chains are reported separately. Serial native-ready latency requires unique API containment and never substitutes API return time. SSE success is independent.",
+    "Queue statistics are sampled observations; counter bounds use GET start/end brackets and do not hide resets or interpolate missing endpoints.",
+    "Owned wall-time is unioned within each pid/tid then summed across instances. Thread CPU includes only captured synchronous operations, not whole-system CPU busy time.",
+    "Absolute CUDA event timestamps were not captured; exact GPU interval union/busy time remains unknown. Elapsed duration sums and boundary censoring are explicit.",
+    "Cleanup GPU-idle probes describe cleanup only, not utilization during service. Observer-off overhead remains unknown and unmeasured.",
+    "Clocks are assumed to share the single-node monotonic domain qualified by the deployment. Failure/partial/censored observations are retained.",
+    "Version2 requires aggregate native-ready conservation for completed admitted E child chains across the whole capture including drain. Isolated ready points cannot substitute for service coverage; no positive-throughput threshold is used.",
+    "Original base audit FAIL is retained under explicit pinned wire composition. A composed consistency PASS is not a rewrite to base PASS or scientific acceptance."
+  ],
+  "analysis_version": "2.0.0",
+  "base_analysis_source_sha256": "94ef5f7442278cd86ff15310573c778baaec4699af624897dbd84a17fc85cc1f",
+  "consistency_binding": {
+    "kind": "additive_wire_contract_composition",
+    "verdict": "PASS",
+    "reasons": [],
+    "original_base_audit_verdict_retained": "FAIL",
+    "base_report_sha256": "499b22c92e89265315b3895bd29fcc073734f04e48a104930f9ce7931f4590e5",
+    "binding_scope": "Current run/events bytes plus their frozen input-manifest/client-source identities; external underlying images/client are independently checked by the bound frozen audit/supplement."
+  },
+  "service_native_ready_coverage": {
+    "status": "observed_aggregate_conservation",
+    "reasons": [],
+    "coverage_start_ns": 1408887397351107,
+    "coverage_end_ns": 1409189173794442,
+    "expected_completed_E_attempts": 5127,
+    "observed_service_native_ready_points": 5127,
+    "feasibly_matched_points": 5127,
+    "missing_or_impossible_E_ready_matches": 0,
+    "unmatched_native_ready_points": [],
+    "matching_rule": "Same API pid, native point in [completed logical worker end, API end]; earliest-deadline feasible interval matching.",
+    "limit": "Existence of a one-to-one time matching establishes aggregate coverage, not actual per-request identities or a unique matching. Failed/unfinished SSE requests remain included when their E chains completed."
+  },
+  "capabilities": {
+    "service_readiness_conservation_checked": true,
+    "service_readiness_conservation_complete": true,
+    "current_capture_consistency_binding_checked": true,
+    "current_capture_consistency_binding_complete": true
+  }
+}

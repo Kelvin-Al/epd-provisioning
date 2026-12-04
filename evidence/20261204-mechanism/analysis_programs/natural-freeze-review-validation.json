@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "validated_utc": "2026-12-04T09:04:10.960525+00:00",
+  "scope": "Author CPU/synthetic validation only; no actual natural data, SSH/Slurm/model/GPU operation or frozen-source change.",
+  "source_sha256": {
+    "natural_freeze_review.py": "3888557a32d95e3dda93318f58c9a22eed1941f30cc906793a870192113d1aec",
+    "test_natural_freeze_review.py": "eda8103d7e9dc48691ac26be021a9a8ae6f717d9fbd92798d026e476e198a63c",
+    "NATURAL-FREEZE-REVIEW.md": "40286f659239f39026821215cea54a0220cdc0426e3750cc575795a448accf8f"
+  },
+  "synthetic_test_result": "PASS",
+  "synthetic_tests": 6,
+  "suite_elapsed_s_observed": 37.445,
+  "tested_cases": [
+    "Complete two-cell raw/phase audit and point/bootstrap replay",
+    "Altered numeric prediction with refreshed ready SHA",
+    "Raw evidence mutation",
+    "Ready mismatch and started validation",
+    "Independent rejection-sampling bootstrap vs author randrange",
+    "Failed SSE does not drop modeled-E actual-V requirement"
+  ],
+  "independence": "No predictor import in review program. Uses pinned natural bd02 checker for phase reexecution; raw serial endpoint subtraction and point/bootstrap math are independent. The tests import the author predictor only to generate expected synthetic fixtures.",
+  "actual_natural_review_performed": false,
+  "actual_natural_audit_verdict": null,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reported_actual_natural_execution": {
+    "source": "Root status message, not an independent cluster query",
+    "job_id": 848119,
+    "execution": "FAILED",
+    "reported_elapsed_s": 1,
+    "reported_allocated_gpus": 4,
+    "inference_or_calibration_started": false,
+    "specific_guard_subcondition": "unknown; combined RUNNING/exact2700 guard rejected before capture",
+    "retry": false
+  },
+  "actual_main_validation_files_read": 0,
+  "source_review": "Prior independent source reviewer reported no blocker; no actual-data approval inferred."
+}

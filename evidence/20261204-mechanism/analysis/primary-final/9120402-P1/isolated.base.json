@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "validator_version": "0.1.0",
+  "validator_sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+  "campaign_verdict": "INCONCLUSIVE",
+  "audit_verdict": "FAIL",
+  "scope": "Consistency and declared-workload audit only; no capacity victory, answer quality, or stationary SLO qualification.",
+  "scientific_qualification": {
+    "serial_to_backlog_transfer": "assumption_to_test",
+    "PD_headroom_and_predicted_resource_backlog": "requires_independent_telemetry_review",
+    "observer_off_systematic_overhead": "unknown_unmeasured",
+    "scope": "shared_observer_instrumented_synthetic_system"
+  },
+  "checks": [
+    {
+      "id": "client_jsonl",
+      "verdict": "PASS",
+      "observed": {
+        "malformed_records": 0
+      }
+    },
+    {
+      "id": "phase_and_load_contract",
+      "verdict": "PASS",
+      "observed": {
+        "phase": "isolated",
+        "serial": true
+      }
+    },
+    {
+      "id": "run_clock_contract",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "admitted_identity_contract",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "per_admitted_id_accounting",
+      "verdict": "PASS",
+      "observed": {
+        "admitted_count": 24,
+        "missing_admissions": 0,
+        "duplicate_admissions": 0,
+        "missing_terminals": 0,
+        "duplicate_terminals": 0,
+        "foreign_records": 0,
+        "unknown_events": 0
+      }
+    },
+    {
+      "id": "lifecycle_and_contiguous_indices",
+      "verdict": "PASS",
+      "observed": {
+        "chronology_errors": 0,
+        "identity_errors": 0
+      }
+    },
+    {
+      "id": "admission_cutoff_and_concurrency",
+      "verdict": "PASS",
+      "observed": {
+        "cutoff_errors": 0,
+        "observed_peak_inflight": 1
+      }
+    },
+    {
+      "id": "latency_recomputation",
+      "verdict": "PASS",
+      "observed": {
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "client_worker_exceptions",
+      "verdict": "PASS",
+      "observed": {
+        "exception_count": 0
+      }
+    },
+    {
+      "id": "complete_observation",
+      "verdict": "PASS",
+      "observed": {
+        "client_status": "completed",
+        "end_reached_cutoff": false
+      }
+    },
+    {
+      "id": "symmetric_stop_observation",
+      "verdict": "PASS",
+      "observed": {
+        "reason": null
+      }
+    },
+    {
+      "id": "frozen_images_and_executed_payloads",
+      "verdict": "FAIL",
+      "observed": {
+        "mismatches": 24
+      }
+    },
+    {
+      "id": "client_source_binding",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "actual_output_budget",
+      "verdict": "PASS",
+      "observed": {
+        "unknown_success_usage": 0,
+        "output_token_counts": {
+          "8": 24
+        }
+      }
+    },
+    {
+      "id": "mechanism_trace_schema_and_guards",
+      "verdict": "PASS",
+      "observed": {
+        "malformed": 0,
+        "guard_failures": 0,
+        "unmapped_scientific": 0
+      }
+    },
+    {
+      "id": "native_media_pool_observation",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0,
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "one_actual_forward_per_success",
+      "verdict": "PASS",
+      "observed": {
+        "mismatches": 0,
+        "incomplete_successes": 0
+      }
+    },
+    {
+      "id": "probe_work_and_ownership",
+      "verdict": "PASS",
+      "observed": {
+        "mismatches": 0,
+        "expected_config_supplied": true
+      }
+    },
+    {
+      "id": "actual_visual_tokens",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0,
+        "mismatches": 0,
+        "requested_is_not_actual": true
+      }
+    },
+    {
+      "id": "native_gpu_duration_coverage",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0
+      }
+    },
+    {
+      "id": "cold_cache_first_decisions",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0,
+        "first_cache_hits": 0,
+        "extra_images": 0,
+        "malformed": 0
+      }
+    }
+  ],
+  "check_counts": {
+    "PASS": 20,
+    "FAIL": 1
+  },
+  "source_sha256": {
+    "run.json": "7e1614daa4c3d32f4ff971f0cbf4cd09b4f58a26c1ff8e2af5569e8a9c4c72dc",
+    "events.jsonl": "531061a894bf507c7cbe1e19db10cf71d28fed1628350bf8671f782a620c2f93",
+    "input_manifest": "bf1ab0707d71241c52eac91d15c9c0af916f3b2a60a9fc193aa53a5c8a346988",
+    "client_source": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc",
+    "trace-0": "2676e64ebed0f91d09e8d9b6597cb9dfbbe50f0fb6a9765f94adac57b4c16294",
+    "trace-1": "ccd573cb76a660acb97dd7805bca8bcea2ded16f6965a736ab6a1b0c0c119a78",
+    "native-0": "8eb93a7c0f3985bbc14539471a12af8aacef916d03ab68e8960f63665fcf1953",
+    "native-1": "9b61c1936b5ff74e723c422e48c4a92d2de9c9c4e7fea6bdc70db53215305026",
+    "cache-0": "0feac1944ad765cc6c62a412b78bb587ec3ee1eb19362e80b74536dd2286f45d"
+  },
+  "phase": "isolated",
+  "cell": "P1",
+  "seed": 9120402,
+  "admitted_count": 24,
+  "outcomes": {
+    "success": 24,
+    "failed": 0,
+    "timeout": 0,
+    "unfinished": 0,
+    "not_dispatched": 0,
+    "missing_terminal": 0
+  },
+  "known_usage_successes": 24,
+  "windows": {},
+  "timing_ms_all_successful": {
+    "ttft_ms": {
+      "count": 24,
+      "p50": 242.9364,
+      "p90": 244.88679639999998,
+      "p99": 248.01327511,
+      "minimum": 237.423656,
+      "maximum": 248.366611
+    },
+    "e2e_ms": {
+      "count": 24,
+      "p50": 342.6409585,
+      "p90": 345.3944067,
+      "p99": 346.75101865,
+      "minimum": 335.62976,
+      "maximum": 346.98809
+    },
+    "tpot_ms": {
+      "count": 24,
+      "p50": 14.277245,
+      "p90": 14.416698014285714,
+      "p99": 14.462901378571427,
+      "minimum": 13.935026142857142,
+      "maximum": 14.469033999999999
+    },
+    "admission_ttft_ms": {
+      "count": 24,
+      "p50": 244.000348,
+      "p90": 245.8923644,
+      "p99": 249.09344997,
+      "minimum": 238.526015,
+      "maximum": 249.469123
+    }
+  },
+  "mechanism_trace": {
+    "mapped_admitted_requests": 24,
+    "actual_visual_token_values": {
+      "2304": 24
+    },
+    "physical_successful_items": 24,
+    "limitation": "All non-success records remain in client accounting; successful request coverage is not a claim of quality or stationary capacity. Cache/resource-demand reduction requires its own bound source events."
+  }
+}
