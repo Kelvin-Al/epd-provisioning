@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "status": "DESIGN_ONLY_NO_REMOTE_OR_GPU_RUN",
+  "recommendation": "Conditionally worthwhile for narrow native frontend/processor constraint sensitivity; NOT_RUN without actual processor coverage, complete main12, source health, independent review and deterministic cost/calendar trigger.",
+  "input_locked_before_main_outcome_access": {
+    "pattern": "solid RGB",
+    "source_width": 5600,
+    "source_height": 5600,
+    "jpeg_quality": 85,
+    "jpeg_subsampling": "4:2:0",
+    "progressive": false,
+    "optimize": false,
+    "switch_to_coarse_or_resize_after_outcomes": false
+  },
+  "processing": {
+    "new_configuration": true,
+    "global_min_pixels": 1806336,
+    "global_max_pixels": 1806336,
+    "required_actual_visual_tokens": 2304,
+    "old_V_curve_transfer_claim": false,
+    "client_source_sha256": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc"
+  },
+  "design": {
+    "case": "N",
+    "auxiliary_work_calls": 0,
+    "encoder_gpus": 1,
+    "pd_gpus": 3,
+    "media_pool_levels": [
+      1,
+      4
+    ],
+    "seeds": [
+      10120401,
+      10120402
+    ],
+    "order": [
+      [
+        10120401,
+        1
+      ],
+      [
+        10120401,
+        4
+      ],
+      [
+        10120402,
+        4
+      ],
+      [
+        10120402,
+        1
+      ]
+    ],
+    "closed_loop_concurrency": 32,
+    "output_tokens": 8,
+    "duration_s": 180,
+    "primary_interval_s": [
+      30,
+      150
+    ],
+    "primary_duration_s": 120,
+    "setup_including_warm8_and_isolated24_cap_s": 120,
+    "drain_cap_s": 30,
+    "cleanup_cap_s": 30
+  },
+  "profiles": {
+    "cells": 2,
+    "visual_tokens": 2304,
+    "serial_requests": 24,
+    "short_backlog_s": 20,
+    "total_cell_cap_s_including_startup_drain_cleanup": 150,
+    "all_predictions_frozen_before_any_natural_service": true,
+    "models": [
+      "fixed-point declared-resource bound",
+      "same-information operational-trace bound (equivalence permitted)",
+      "partial simple-X bound",
+      "shared-short-window empirical reference"
+    ],
+    "single_V_regression": false,
+    "all_caps_budget_only_not_scientific_win_gates": true
+  },
+  "admission": {
+    "main12_complete_and_source_healthy": true,
+    "all_main_jobs_and_cleanup_terminal": true,
+    "authoritative_sacct_actual_remaining_gpu_hours_at_least": 3,
+    "allocation_gpus": 4,
+    "allocation_wall_minutes_max": 45,
+    "allocation_reserved_gpu_hours_max": 3,
+    "latest_actual_start_utc": "2026-12-04T09:10:00Z",
+    "code_independently_reviewed_before_launch": true,
+    "depends_on_main_gain": false,
+    "otherwise": "NOT_RUN"
+  },
+  "ledger_minutes": {
+    "preflight": 3,
+    "two_calibration_cells": 5,
+    "freeze_and_review": 5,
+    "four_service_arms": 24,
+    "final_cleanup_accounting": 3,
+    "fixed_total": 40,
+    "allocation_margin": 5,
+    "ceiling": 45
+  },
+  "claim_limits": [
+    "Only native frontend/processor sensitivity and conditioned resource-bound tightness.",
+    "Unknown H/proxy/PD/memory effects remain unknown; no unique bottleneck from null pool response.",
+    "No expected media speedup, production gain, quality, zero-shot calibration transfer or formula novelty.",
+    "Same-trace classic model may be equivalent.",
+    "No main validation outcomes read for input/design choice."
+  ]
+}

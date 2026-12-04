@@ -1,0 +1,82 @@
+{
+  "scope": "Post-planned optional native frontend/processor sensitivity, separate from primary12. No extra GPU submitted. Input chosen from local CPU/source considerations, not main validation effect.",
+  "protocol_version": "protocol-v3.json",
+  "source_pixels": [
+    5600,
+    5600
+  ],
+  "actual_visual_tokens_required": 2304,
+  "case": "N only, zero added probe work",
+  "media_pool_workers": [
+    1,
+    4
+  ],
+  "independent_validation": "2 seeds x2 pools x180s; primary30..150",
+  "maximum_extra_GPUh": 3,
+  "maximum_extra_job_minutes": 45,
+  "minimum_remaining_new_grant_GPUh_before_submission": 3,
+  "latest_extra_allocation_start_utc": "2026-12-04T09:05:00Z",
+  "last_dispatch_utc": "2026-12-04T09:45:00Z",
+  "hard_stop_utc": "2026-12-04T09:58:00Z",
+  "trigger_requires": [
+    "main12 complete and structural/source healthy",
+    "all primary allocations terminal and task GPU cleanup verified",
+    "actual sacct remaining>=3 GPUh",
+    "reviewed source/input/validator frozen before extra samples",
+    "calendar and independent code readiness fit"
+  ],
+  "otherwise": "NOT_RUN with explicit reason; retain any started failed qualification as INCONCLUSIVE",
+  "decision_must_not_use": "main capacity increase/accuracy direction or any desired positive result",
+  "limitations": [
+    "new fixed-point calibration, original V-only curves do not transfer",
+    "local CPU observations are not remote serving results",
+    "unobserved H/proxy/PD or natural no-gain remain visible",
+    "no unique-formula, quality or production optimization claim"
+  ],
+  "design_files": [
+    {
+      "path": "feasibility-and-protocol.md",
+      "sha256": "71d91b634590e3e3ee3bb2124e1676798f6065a66cb497cf20527eac389a4497"
+    },
+    {
+      "path": "local_cpu_check.py",
+      "sha256": "c6fbd1c70834f6de15eca3973825a29898ed868562fd8f8d31aeedddb15a51be"
+    },
+    {
+      "path": "local_cpu_observations.json",
+      "sha256": "51abc30a38d71135a2bdbdb9ea401398c1ca75b82387e5d93b87781b71891e07"
+    },
+    {
+      "path": "local_iid_reference.json",
+      "sha256": "80883f62220e0c04c547c65ece21e5d0a16b75f269d04642585e3e70064ab0f5"
+    },
+    {
+      "path": "local_iid_reference.py",
+      "sha256": "cfe19a9c19e06729b0146722614d099a07cc5da7835bba847abde444c74ce497"
+    },
+    {
+      "path": "protocol-v2-changes.md",
+      "sha256": "aef84e17862744e896e1f53132174a984ed1ff6e5a9076f7f09100e5eb1d4f34"
+    },
+    {
+      "path": "protocol-v2.json",
+      "sha256": "b6659c0a7111afc24d9cfda7b2480d9db98551c3b17a5e2af7d5ce3772aa8203"
+    },
+    {
+      "path": "protocol-v3-calendar-correction.md",
+      "sha256": "83b5b21bf98ff5a3a889863d690b8907cca903ca10c95d37e04fb85886e07eed"
+    },
+    {
+      "path": "protocol-v3.json",
+      "sha256": "d8da104789743eb177a7d4d58dc9b27ff351de7f1fc01dc2b0048ca32bc188d8"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "7a18d5576d3593234e8d565e7cfbdff5024165138750aa8c8a7b27613a2829c9"
+    },
+    {
+      "path": "source-provenance.json",
+      "sha256": "db9438c0ee59ff95c6c78ad81434846430898534ce7fc02a22a526ba8ead4e8f"
+    }
+  ]
+}

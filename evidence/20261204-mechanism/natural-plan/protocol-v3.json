@@ -1,0 +1,244 @@
+{
+  "schema_version": 3,
+  "status": "FINAL_DESIGN_FOR_INDEPENDENT_IMPLEMENTATION_REVIEW_NOT_AN_EXECUTED_RUN",
+  "recommendation": "Conditionally worthwhile for narrow native frontend/processor constraint sensitivity; NOT_RUN without actual processor coverage, complete main12, source health, independent review and deterministic cost/calendar trigger.",
+  "input_locked_before_main_outcome_access": {
+    "pattern": "solid RGB",
+    "source_width": 5600,
+    "source_height": 5600,
+    "jpeg_quality": 85,
+    "jpeg_subsampling": "4:2:0",
+    "progressive": false,
+    "optimize": false,
+    "switch_to_coarse_or_resize_after_outcomes": false,
+    "image_count": 8,
+    "per_image_seed": [
+      10120400,
+      10120401,
+      10120402,
+      10120403,
+      10120404,
+      10120405,
+      10120406,
+      10120407
+    ],
+    "rgb_generation": "tuple(random.Random(10120400+i).randbytes(3))",
+    "rgb_colors": [
+      [
+        230,
+        83,
+        165
+      ],
+      [
+        250,
+        21,
+        101
+      ],
+      [
+        78,
+        105,
+        187
+      ],
+      [
+        136,
+        182,
+        232
+      ],
+      [
+        43,
+        193,
+        171
+      ],
+      [
+        71,
+        14,
+        30
+      ],
+      [
+        158,
+        249,
+        118
+      ],
+      [
+        89,
+        222,
+        204
+      ]
+    ],
+    "JPEG_subsampling_numeric": 2,
+    "calibration_warm_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "heldout_isolated_service_indices": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "encoded_bytes_freeze_before_GPU_sampling": true,
+    "no_post_result_color_size_entropy_selection": true
+  },
+  "processing": {
+    "new_configuration": true,
+    "global_min_pixels": 1806336,
+    "global_max_pixels": 1806336,
+    "required_actual_visual_tokens": 2304,
+    "old_V_curve_transfer_claim": false,
+    "client_source_sha256": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc"
+  },
+  "design": {
+    "case": "N",
+    "auxiliary_work_calls": 0,
+    "encoder_gpus": 1,
+    "pd_gpus": 3,
+    "media_pool_levels": [
+      1,
+      4
+    ],
+    "seeds": [
+      10120401,
+      10120402
+    ],
+    "order": [
+      [
+        10120401,
+        1
+      ],
+      [
+        10120401,
+        4
+      ],
+      [
+        10120402,
+        4
+      ],
+      [
+        10120402,
+        1
+      ]
+    ],
+    "closed_loop_concurrency": 32,
+    "output_tokens": 8,
+    "duration_s": 180,
+    "primary_interval_s": [
+      30,
+      150
+    ],
+    "primary_duration_s": 120,
+    "setup_including_warm8_and_isolated24_cap_s": 120,
+    "drain_cap_s": 30,
+    "cleanup_cap_s": 30
+  },
+  "profiles": {
+    "cells": 2,
+    "visual_tokens": 2304,
+    "serial_requests": 24,
+    "short_backlog_s": 20,
+    "total_cell_cap_s_including_startup_drain_cleanup": 150,
+    "all_predictions_frozen_before_any_natural_service": true,
+    "models": [
+      "fixed-point declared-resource bound",
+      "same-information operational-trace bound (equivalence permitted)",
+      "partial simple-X bound",
+      "shared-short-window empirical reference"
+    ],
+    "single_V_regression": false,
+    "all_caps_budget_only_not_scientific_win_gates": true,
+    "execution_deadline_offset_s": 120,
+    "reserved_cleanup_s": 30,
+    "execution_deadline_includes_startup_warmup_serial_backlog_and_drain": true,
+    "cleanup_must_complete_by_offset_s": 150,
+    "timeout_verdict_after_sampling": "INCONCLUSIVE",
+    "timeout_execution_status_after_sampling": "failed_qualification",
+    "downstream_unattempted_status": "NOT_RUN",
+    "suppress_sampled_attempt_as_NOT_RUN": false,
+    "new_explicit_checker_required_for_serial2304_and_service180": true,
+    "reuse_old_three_anchor_checker_as_if_compatible": false
+  },
+  "admission": {
+    "main12_complete_and_source_healthy": true,
+    "all_main_jobs_and_cleanup_terminal": true,
+    "authoritative_sacct_actual_remaining_gpu_hours_at_least": 3,
+    "allocation_gpus": 4,
+    "allocation_wall_minutes_max": 45,
+    "allocation_reserved_gpu_hours_max": 3,
+    "latest_actual_start_utc": "2026-12-04T09:05:00Z",
+    "code_independently_reviewed_before_launch": true,
+    "depends_on_main_gain": false,
+    "otherwise": "NOT_RUN",
+    "main_original_slots_required": 12,
+    "source_input_validator_freeze_before_any_natural_GPU_sampling": true,
+    "main_gain_metric_or_validation_result_used": false,
+    "trigger_inputs": "Authoritative accounting and source/lifecycle/cleanup metadata only; no main validation scientific outcomes.",
+    "all_actual_attempts_retained": true,
+    "not_run_only_if_no_sampling_started": true,
+    "inherited_last_dispatch_utc": "2026-12-04T09:45:00Z",
+    "inherited_guard_may_not_be_relaxed": true
+  },
+  "ledger_minutes": {
+    "preflight_including_SIF_conversion": 5,
+    "two_calibration_cells": 5,
+    "freeze_and_review": 5,
+    "four_service_arms": 24,
+    "final_cleanup_accounting": 3,
+    "fixed_total": 42,
+    "allocation_margin": 3,
+    "ceiling": 45
+  },
+  "claim_limits": [
+    "Only native frontend/processor sensitivity and conditioned resource-bound tightness.",
+    "Unknown H/proxy/PD/memory effects remain unknown; no unique bottleneck from null pool response.",
+    "No expected media speedup, production gain, quality, zero-shot calibration transfer or formula novelty.",
+    "Same-trace classic model may be equivalent.",
+    "No main validation outcomes read for input/design choice."
+  ],
+  "design_version": "3.0.0",
+  "prepared_utc": "2026-12-04T07:56:35.540257+00:00",
+  "previous_design_sha256": "b6659c0a7111afc24d9cfda7b2480d9db98551c3b17a5e2af7d5ce3772aa8203",
+  "revision_reason": "Conservative calendar-only correction: latest actual entry09:05UTC, preserving inherited09:45UTC last-dispatch guard. No scientific outcome informed this change.",
+  "freeze_contract": {
+    "before_allocation": [
+      "natural source implementation + actual-source guards",
+      "explicit new validator + fixed-point predictor source",
+      "deterministic input-generation source and all8colors/parameters",
+      "admission and budget protocol"
+    ],
+    "before_any_GPU_sampling": [
+      "all8actualJPEG hashes+decodedRGB hashes",
+      "literal request/payload identities including generation/model/runtime",
+      "published input/source/validator freeze identity"
+    ],
+    "after_two_short_profiles_before_any_natural_validation": [
+      "common-profile normalized observations/source hashes",
+      "both cell resource bounds and baseline semantics",
+      "independent numeric replay + freeze token"
+    ],
+    "no_old_V_curve_transfer": true,
+    "validation_outcomes_never_used_for_fitting_or_trigger": true
+  },
+  "terminal_contract": {
+    "no_scientific_sampling": "NOT_RUN permissible with reason and charged reservation retained if allocated",
+    "any_scientific_sampling_then_timeout_or_failure": "failed_qualification or interrupted; scientific verdict INCONCLUSIVE; preserve all dispatched/terminal/missing records, counts and source identities",
+    "future_unattempted_cells_or_arms": "NOT_RUN",
+    "no_favorable_retry": "Fixed matrix only; do not reset, erase partial captures or select by throughput."
+  },
+  "calendar_proof": {
+    "preflight_minutes": 5,
+    "calibration_minutes": 5,
+    "freeze_minutes": 5,
+    "first_three_service_arm_caps_minutes": 18,
+    "last_arm_setup_cap_minutes": 2,
+    "last_arm_service_minutes": 3,
+    "latest_last_arm_dispatch_cutoff_offset_minutes": 38,
+    "latest_last_arm_dispatch_cutoff_utc": "2026-12-04T09:43:00Z",
+    "inherited_last_dispatch_utc": "2026-12-04T09:45:00Z",
+    "dispatch_margin_minutes": 2,
+    "allocation_wall_cap_minutes": 45,
+    "if_entry_were_09_10_last_cutoff_utc": "2026-12-04T09:48:00Z",
+    "old_entry_violates_inherited_guard": true,
+    "main_validation_outcomes_used": false
+  }
+}
