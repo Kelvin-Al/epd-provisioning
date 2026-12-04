@@ -43,3 +43,5 @@ variables. The native package can be reconstructed from that SIF plus the sevent
 captured overrides and checked against the full leaf manifest. The current bounded
 runner reuses the byte-identical previous package as read-only input. Hardware and
 wall-clock authorization checks intentionally prevent an unbounded replay.
+
+The final pre-measurement freeze supersedes the initial metadata-only snapshot; see freeze-history/. Use the current freeze-manifest.json and the execution code commit recorded in Issue3. No scientific observation preceded either publication.

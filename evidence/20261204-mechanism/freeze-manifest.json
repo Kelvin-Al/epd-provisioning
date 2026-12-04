@@ -1,7 +1,8 @@
 {
-  "schema_version": 1,
-  "freeze": "before new native/intervention profiles",
-  "issue": 3,
+  "schema_version": 2,
+  "freeze": "final before any new native/intervention profile",
+  "supersedes_commit": "2dcd70f93bc573f26db6250062a41702f5294dc0",
+  "reason": "Complete final independent review and reconcile nested metadata hashes before remote execution; no scientific outcomes available.",
   "files": [
     {
       "path": ".gitattributes",
@@ -15,13 +16,18 @@
     },
     {
       "path": "execution_protocol/freeze.json",
-      "sha256": "01947a147dfa974accf61f7a24a82535de84297378894fbfda52808296d4bfb3",
-      "bytes": 1234
+      "sha256": "4270e89f73a2bc0c375345fc8551fca322e7ee2addbb27964ed803ceea2caa5a",
+      "bytes": 1616
     },
     {
       "path": "execution_protocol/gate-checklist.md",
       "sha256": "c5443299a621d4114a27c62a1875b7c0ed62e9fa7190da808a6020969bbbdc3a",
       "bytes": 4314
+    },
+    {
+      "path": "execution_protocol/independent-code-review.json",
+      "sha256": "b00ebc58d80fb04c9adbcaf6f757912fca8af834c76d2c001310e8355025eb9e",
+      "bytes": 3879
     },
     {
       "path": "execution_protocol/matrix.csv",
@@ -32,6 +38,16 @@
       "path": "execution_protocol/protocol.json",
       "sha256": "c23e2ecf2ff480f17a0252161a499f965e05e3811bb4561a2d4cc6ddd7de6c67",
       "bytes": 8425
+    },
+    {
+      "path": "freeze-history/initial-manifest.json",
+      "sha256": "61e1fca61ea428bc9e6575ba6d628ecc7a8521386ae2ab3f63716a375a9c9523",
+      "bytes": 17562
+    },
+    {
+      "path": "freeze-history/README.md",
+      "sha256": "321a648c6c909ba72a591d96ad21397dff3d81a0b142b6053b5eb24c21481294",
+      "bytes": 426
     },
     {
       "path": "harness/client.py",
@@ -235,27 +251,27 @@
     },
     {
       "path": "qualification/local-checks.json",
-      "sha256": "fa68dce90589671cfec2e4bc5f87eb16db711fa4bda96fd702e1e97b5b64bde4",
+      "sha256": "ef892dcb4d9d6aa8365bd3457cbcc7f86476b468aa6663b9b67d956ca99775e4",
       "bytes": 2630
     },
     {
       "path": "qualification/local-client-and-ownership.log",
-      "sha256": "0345f3207a2528b5934b502e8e583a266f45b954f1c064a492cce4a480f214fa",
+      "sha256": "a42fc371897d0c0ec4b256778977ddbef9cf94831e2dbf1736356fab066b30f8",
       "bytes": 1827
     },
     {
       "path": "qualification/local-hooks.log",
-      "sha256": "04ce4beffbe040a957b313175163d0e56c84c21eadf2a22224ede6e7fe487aae",
+      "sha256": "657ebe1fd69b1b182a0df55afa81dd22922e6c4704aa5cb60e6527ca1135155d",
       "bytes": 2130
     },
     {
       "path": "qualification/local-predictors.log",
-      "sha256": "7aed5b57fa435af683c2e46c2b1814b8358dd563c8f62a92880ae8e6ee9cd205",
+      "sha256": "c31089c7a269936885e680bab19d0ce7c70bf1fea6e7f3b551e65b68cf6fa064",
       "bytes": 1570
     },
     {
       "path": "qualification/local-validators.log",
-      "sha256": "f5392caaa2e4fd62bf2e623449ed4f88899d7dde2888de7e502d2f754d888654",
+      "sha256": "6549a15dc7ec3d2102a7123cf669315e432772f1ff5493628b021327478e03b7",
       "bytes": 1478
     },
     {
@@ -265,8 +281,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "7d722dd31227228bfdc557ab03f704412b69f7879d0ce6edf79940327ffc344c",
-      "bytes": 2859
+      "sha256": "c0ff636e98f479e2976cc58669b1b8aa90b47288d1e77f373431d1063eef875d",
+      "bytes": 3105
     },
     {
       "path": "research/mechanism-positioning-and-minimal-test.md",
