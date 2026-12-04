@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "review_kind": "bounded_closed_calibration_source_and_count_review",
+  "disposition": "PASS",
+  "scope": "Recorded calibration traffic definitions, raw count arithmetic, migration identity and cost interpretation only",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_artifact_sha256": {
+    "report-compact.json": "75feb1882a5376bfa45109f17d2b233dcae495d2b4be6044c7dabd8cfb90c8ff",
+    "report-final.json": "6ac943a475c7f16c671c50e32c2a40228ec4fdfcb200e33e91d2b9deb69e0810",
+    "SUMMARY.md": "6df9ed81671af45fb9c7d7fe4f04d84771c7551a85c9286e02a3a0a628811b1a",
+    "audit.py": "eb501aea06f8a09e371b8f59a3b566ce7256f983a0b555e47591a5e223be445a"
+  },
+  "authorship_and_independence": {
+    "reviewer_driver_relationship": "The reviewer has authorship involvement in the harness/driver and R3 resume control implementation; this is not an independent certification of that entire execution stack.",
+    "observation_client_and_scientific_auditor": "The reviewer did not author the original observation clientd153 or frozen auditorcc8. The fairness-report author also authored those upstream observation/audit utilities, as the reviewed report discloses.",
+    "fairness_report": "The reviewer did not author this audit.py, report-final/compact or SUMMARY.",
+    "count_replay": "The reviewer used the previously frozen independent arithmetic helper6bf, which this reviewer authored, to replay wire milestones. This is separate arithmetic on the same observation stream, not a second independent network/native observer."
+  },
+  "verification": {
+    "closed_snapshots_only": ["private/captures/r2/candidate/root", "private/captures/r3/all-methods/root"],
+    "reported_source_SHA_bindings_verified": 127,
+    "open_windows_independently_replayed": 16,
+    "upstream_native_audits_rerun": 0,
+    "compact_full_source_maps_and_count_tables_match": true,
+    "window_contract": "All4 configurations share the same per-workload/per-load manifest, schedule, index/entity/payload sequence and16 calibration entities. Every open probe is30s with fixed[0,30) DONE-completion denominator, maxinflight256, original strict output and planned-offer2s TTFT/50ms TPOT, all detailed timing off.",
+    "nominal_rates_rps_exact": {
+      "frontend_png_o8": [9.24, 12.705000000000002],
+      "decoder_jpeg_o64": [22.480000000000004, 30.910000000000004]
+    },
+    "requests_each_configuration_low_high": {"frontend_png_o8": [268, 379], "decoder_jpeg_o64": [718, 906]},
+    "frontend_baseline": {
+      "low_good_inside30s": 267,
+      "high_successful_DONE_inside30s": 347,
+      "high_good_inside30s": 53,
+      "score_definition": "(267+53)/60s; unchanged original frozen score5.333333333333334rps differs from integer-sum/60 floating representation only below1e-12",
+      "conclusion": "The low score is the reference-SLO failure count under the same offered traffic and denominator, not a lower offered rate or shorter/different scoring window. After-window drain completions remain excluded."
+    },
+    "frontend_close_comparison": {"e2m1_good_total": 642, "e1m4_good_total": 641, "difference_completions": 1, "interpretation": "One completion changes the frozen short-probe choice; no stability or significance inference is warranted. No ranking was recomputed or modified."},
+    "baseline_migration": [
+      {"workload_id": "frontend_png_o8", "R2_R3_identical_common_B_leaves": 46, "tree_inventory_sha256": "d0100605487a6c2cf5284ab45330674916f521789e5c9c73f02be46aff205d7a"},
+      {"workload_id": "decoder_jpeg_o64", "R2_R3_identical_common_B_leaves": 46, "tree_inventory_sha256": "8798a2a79eba10d9102d977c9f82efb7fe1ace9f9c0fc8bd10dca09609e1f6c2"}
+    ],
+    "backlog_reference": [
+      {"workload_id": "frontend_png_o8", "closed_loop_seconds": 20, "concurrency": 32, "successful_DONE_in_window": 231, "reference_rps": 11.55, "actually_offered": 263, "reserved_rows": 8192, "unoffered_tail": 7929},
+      {"workload_id": "decoder_jpeg_o64", "closed_loop_seconds": 20, "concurrency": 32, "successful_DONE_in_window": 562, "reference_rps": 28.1, "actually_offered": 594, "reserved_rows": 8192, "unoffered_tail": 7598}
+    ],
+    "history_boundary": "The two common-B deployments are earlier R2 observations reused unchanged. The six other-configuration deployments are new R3 observations. Only common B ran the20s/C32 backlog after warm and before the open probes; the six new deployments did not. Therefore shared runtime/model identity and matched open traffic do not establish contemporaneous, randomized, replicated or identically preconditioned calibration trials."
+  },
+  "cost_scope": {
+    "declared_common_minutes_each_workload": 16,
+    "declared_three_extra_probe_caps_minutes_each_workload": 15,
+    "declared_shared_workflow_upper_envelope_minutes_each_workload": 31,
+    "declared_per_method_ceiling_minutes_each_workload": 32,
+    "declared_global_profile_cap_minutes_including_serialization": 64,
+    "observed_common_pool_wall_seconds": 615.605206718,
+    "observed_six_extra_pool_wall_seconds": 910.72030847,
+    "observed_unique_pool_sum_seconds": 1526.325515188,
+    "observed_unique_pool_sum_minutes": 25.43875858646667,
+    "interpretation": "The approximately26min unique pool sum is global observed pool time, not a32min per-workload cap and not total reservedGPU or standalone method cost. It excludes offline audit/reduction/freeze, review/idle, pre/postflight and failed prior allocations. Common physical capture is counted once. The methods consume different observations; actual equal standalone information/cost or minimum standalone cost was not measured."
+  },
+  "retained_scope_limits": [
+    "The empirical method is a budgeted four-configuration short-open-loop SLO-goodput search at two common baseline-derived offered rates, not a best-possible per-configuration saturation oracle.",
+    "The finite offered schedules may be demand-limited and cap observed goodput; matched schedule/metric fairness is not proof of saturation, headroom, capacity extrapolation or superiority.",
+    "The20s/C32 reference is successful DONE count/20, not strict-SLO goodput or a physical capacity maximum;8192 reserved rows are not8192 offered failures.",
+    "Common components/classic/X profiling and direct empirical probes use different information, with common-source reuse explicitly disclosed; candidate dependence provides provenance, not empirical-score refitting.",
+    "PASS applies only to the scoped source/count checks. It is not a scientific gain, quality, stationary-capacity, production-SLO or ICML-score PASS."
+  ],
+  "frozen_prediction_identities": {"candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a", "all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991"},
+  "replay_helper_sha256": "6bf51625daabdbc59281a224816abf9c0ea476fa94459772c7b5c30b41e1730d",
+  "active_new_main_S2_R4_outcomes_read": false,
+  "frozen_source_input_gate_score_or_ranking_modified": false,
+  "remote_or_GPU_calls": 0,
+  "open_findings": []
+}
