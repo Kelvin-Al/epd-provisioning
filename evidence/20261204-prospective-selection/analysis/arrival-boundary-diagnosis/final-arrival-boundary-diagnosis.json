@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "kind": "read_only_frozen_client_final_arrival_diagnosis",
+  "analysis_source_sha256": "5d5063fa9353e85bfa2969beaf8d5067c2e4cd13039ef7ca97749e16e499c0a1",
+  "original_source_sha256": {
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "wire": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "auditor": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "arrival_generator": "fce51b49de91b6841ab565f6dd51f2486088b31433c2fa2bcd7a31c30727b293"
+  },
+  "schedule_sha256": "143138174daa1df644aff717693a4f6b58622bf1dade99124d08b128c2977316",
+  "schedule_rows": 9213,
+  "all_offsets_legal": true,
+  "last_offset_ns": 299999772977,
+  "headroom_ns": 227023,
+  "observed_filtered_audits": [
+    {
+      "file": "decoder-e1m1-high-audit.json",
+      "sha256": "943396253666e0ec7575daf03df856ed32dfd5423299661d8b1743b12c7b6d54",
+      "identity": {
+        "arrival_policy": "absolute_open_loop",
+        "block": 1,
+        "deployment_id": "results/validation/b1/decoder_jpeg_o64/e1m1",
+        "load_id": "high",
+        "phase": "service",
+        "workload_id": "decoder_jpeg_o64"
+      },
+      "original_verdict_retained": "INCONCLUSIVE",
+      "original_qualified_retained": false,
+      "unknown_reasons_retained": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "failures_retained": [],
+      "derived_start_mono_ns": 1874818586507463,
+      "derived_cutoff_mono_ns": 1875118586507463,
+      "all_schedule_planned_clocks_share_start": true,
+      "unoffered_requests": 1,
+      "outcomes": {
+        "not_dispatched_deadline": 1,
+        "success": 9212
+      },
+      "last_request": {
+        "request_id": "sel4-service-decoder_jpeg_o64-b1-high-009212",
+        "offered": false,
+        "dispatched": false,
+        "status": "not_dispatched_deadline",
+        "planned_ns": 1875118586280440,
+        "actual_ns": null,
+        "done_ns": 1875119550023136
+      },
+      "last_planned_headroom_ns": 227023,
+      "tail_terminal_after_cutoff_ns": 963515673,
+      "primary_offered_cohort_DIAGNOSTIC_ONLY": {
+        "actual_offered": 5483,
+        "dispatched": 5483,
+        "planned_slots": 5483,
+        "statuses": {
+          "success": 5483
+        }
+      }
+    },
+    {
+      "file": "decoder-e2m1-high-audit.json",
+      "sha256": "d4aac383f2516f52a08935f088a62b913633c9e24ef5507264515ef26c0c5031",
+      "identity": {
+        "arrival_policy": "absolute_open_loop",
+        "block": 1,
+        "deployment_id": "results/validation/b1/decoder_jpeg_o64/e2m1",
+        "load_id": "high",
+        "phase": "service",
+        "workload_id": "decoder_jpeg_o64"
+      },
+      "original_verdict_retained": "INCONCLUSIVE",
+      "original_qualified_retained": false,
+      "unknown_reasons_retained": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "failures_retained": [],
+      "derived_start_mono_ns": 1876236895113072,
+      "derived_cutoff_mono_ns": 1876536895113072,
+      "all_schedule_planned_clocks_share_start": true,
+      "unoffered_requests": 1,
+      "outcomes": {
+        "not_dispatched_deadline": 1,
+        "success": 9212
+      },
+      "last_request": {
+        "request_id": "sel4-service-decoder_jpeg_o64-b1-high-009212",
+        "offered": false,
+        "dispatched": false,
+        "status": "not_dispatched_deadline",
+        "planned_ns": 1876536894886049,
+        "actual_ns": null,
+        "done_ns": 1876537868018541
+      },
+      "last_planned_headroom_ns": 227023,
+      "tail_terminal_after_cutoff_ns": 972905469,
+      "primary_offered_cohort_DIAGNOSTIC_ONLY": {
+        "actual_offered": 5483,
+        "dispatched": 5483,
+        "planned_slots": 5483,
+        "statuses": {
+          "success": 5483
+        }
+      }
+    }
+  ],
+  "exact_scheduler_AST_CPU_reproductions": [
+    {
+      "synthetic_timer_overshoot_ns": 0,
+      "synthetic_drain_ns": 0,
+      "cursor_after_loop": 1,
+      "offered": 1,
+      "unoffered_nondispatch": 0,
+      "terminal_time_ns": [],
+      "HTTP_calls": 0,
+      "exact_loop_AST_sha256": "c25bb4596645230308e3a92bb3be072f8489b0570acf255ee48f2a24d311d8e8"
+    },
+    {
+      "synthetic_timer_overshoot_ns": 227022,
+      "synthetic_drain_ns": 0,
+      "cursor_after_loop": 1,
+      "offered": 1,
+      "unoffered_nondispatch": 0,
+      "terminal_time_ns": [],
+      "HTTP_calls": 0,
+      "exact_loop_AST_sha256": "c25bb4596645230308e3a92bb3be072f8489b0570acf255ee48f2a24d311d8e8"
+    },
+    {
+      "synthetic_timer_overshoot_ns": 227023,
+      "synthetic_drain_ns": 0,
+      "cursor_after_loop": 0,
+      "offered": 0,
+      "unoffered_nondispatch": 1,
+      "terminal_time_ns": [
+        300000000000
+      ],
+      "HTTP_calls": 0,
+      "exact_loop_AST_sha256": "c25bb4596645230308e3a92bb3be072f8489b0570acf255ee48f2a24d311d8e8"
+    },
+    {
+      "synthetic_timer_overshoot_ns": 227024,
+      "synthetic_drain_ns": 0,
+      "cursor_after_loop": 0,
+      "offered": 0,
+      "unoffered_nondispatch": 1,
+      "terminal_time_ns": [
+        300000000001
+      ],
+      "HTTP_calls": 0,
+      "exact_loop_AST_sha256": "c25bb4596645230308e3a92bb3be072f8489b0570acf255ee48f2a24d311d8e8"
+    },
+    {
+      "synthetic_timer_overshoot_ns": 1000000,
+      "synthetic_drain_ns": 0,
+      "cursor_after_loop": 0,
+      "offered": 0,
+      "unoffered_nondispatch": 1,
+      "terminal_time_ns": [
+        300000772977
+      ],
+      "HTTP_calls": 0,
+      "exact_loop_AST_sha256": "c25bb4596645230308e3a92bb3be072f8489b0570acf255ee48f2a24d311d8e8"
+    },
+    {
+      "synthetic_timer_overshoot_ns": 1000000,
+      "synthetic_drain_ns": 1000000000,
+      "cursor_after_loop": 0,
+      "offered": 0,
+      "unoffered_nondispatch": 1,
+      "terminal_time_ns": [
+        301000772977
+      ],
+      "HTTP_calls": 0,
+      "exact_loop_AST_sha256": "c25bb4596645230308e3a92bb3be072f8489b0570acf255ee48f2a24d311d8e8"
+    }
+  ],
+  "finding": "A legal final arrival lies only227023ns before cutoff. Frozen scheduler awaits its planned time, then tests now>=cutoff before writing offered. A timer/event-loop overshoot at least that headroom skips the offer and retains the slot as not_dispatched_deadline. The frozen complete-offer gate consequently remains INCONCLUSIVE.",
+  "why_checks_PASS_not_overall_PASS": "The frozen auditor separately appends an unknown reason when any open-loop scheduled slot lacks offered. Empty failures and individual check PASS do not override missing_or_unknown/capture_complete=false.",
+  "unknown_actual_cause": "No scheduler wake timestamp is recorded for the skipped tail. Timer rounding/loop scheduling/client work are plausible contributors, not separately measured causes. Tail terminal is written after task drain and cannot measure wake lateness.",
+  "not_a_manifest_or_wire_fault": "Known schedule offsets are legal and match report source identities; no source change or malformed-wire explanation is required for this boundary behavior.",
+  "restrictions": "Original INCONCLUSIVE, all planned-slot denominator and every failure/partial record are preserved. Complete primary offered cohort does not waive full-capture qualification. No score/benefit adaptation, gate/source/input change or outcome-selected retry.",
+  "no_remote_network_GPU_or_real_sleep": true,
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "kind": "OPTIONAL_postplanned_independent_decoder_logical_block4",
+  "plan_locked_utc": "2026-12-04T19:24:16.136943+00:00",
+  "original_R3_unchanged": true,
+  "original_decoder_b1_high_INCONCLUSIVE_permanently_retained": true,
+  "scope": "Independent supplemental decoder replicate after the observed original b1 deadline-tail completeness issue. It never replaces or retroactively qualifies any original primary slot. No model,rule,gate,SLO,codec or image change.",
+  "workload_id": "decoder_jpeg_o64",
+  "logical_block": 4,
+  "native_block": 1,
+  "independent_namespace": "supplement-decoder-r4",
+  "prepared_runtime_root": "ROOT/prepared-decoder-r4",
+  "results_runtime_root": "ROOT/results-decoder-r4",
+  "request_id_join_rule": "Native b1 IDs are reused only in this isolated supplemental input/result/cache namespace. Join by campaign namespace+logicalblock+deployment+request_id; never merge with original R3 b1 by request_id.",
+  "rates_rps": {
+    "low": 22.480000000000004,
+    "high": 30.910000000000004
+  },
+  "seed_formula": "12124000+original_workload_index*1000+logical_block*10+load_index; decoder index1,load low0/high1",
+  "seeds": {
+    "low": 12125040,
+    "high": 12125041
+  },
+  "arrival_RNG": "random.Random(seed).expovariate(rate),cumulative seconds rounded to ns exactly as original; draw once and freeze",
+  "entity_RNG": "independent Random(seed XOR0x5EED) shuffled cycles of the exact original32 decoder heldout entities",
+  "no_resampling_or_tail_editing": "Do not resample seeds,remove tail requests,shift arrivals,shorten duration or select by headroom/performance. Invalid or incomplete observations remain explicit.",
+  "source_original_static_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+  "source_original_complete_manifest_sha256": "0ecad04c6130f161c026116e327b20bfb00026ef3a9509c40f5e8a352bde9f48",
+  "source_original_heldout_entities_sha256": "55705d44b8204e328bfb8c618888dc00d9d1e5f73f57d85736217a85557db5a4",
+  "original_candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+  "original_all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+  "new_fit": false,
+  "duration_s": 300,
+  "primary_interval_s": [
+    60,
+    240
+  ],
+  "drain_s": 30,
+  "max_inflight": 256,
+  "output_tokens": 64,
+  "slo": {
+    "ttft_ms": 2000,
+    "tpot_ms": 50,
+    "e2e_ms": null,
+    "ttft_clock": "planned_offer"
+  },
+  "generation_policy": "Exact existing entity generation bytes including output64,ignore_eos=true,temperature0 and existing model/seed; no output-quality claim.",
+  "deployments": [
+    {
+      "ordinal": 1,
+      "config_id": "e2m4",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e2m4",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "config_id": "e1m1",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e1m1",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "config_id": "e1m4",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e1m4",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "config_id": "e2m1",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e2m1",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "config_id": "e2m1",
+      "mode": "on",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "on/b1/decoder_jpeg_o64/e2m1",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    }
+  ],
+  "diagnostic": "The source-selected decoder e2m1 detailed-timing-on diagnostic runs only after its off main. Original observer/client/auditor/role contracts are reused byte-identically.",
+  "allocation": {
+    "new_grant": false,
+    "cumulative_reserved_GPUh_cap": 40,
+    "H800_count": 4,
+    "allocated_logical_CPU_count": 32,
+    "client_logical_CPU_count": 2,
+    "server_logical_CPU_count": 30,
+    "fixed_request_seconds": 6300,
+    "fixed_max_reserved_GPUh": 7,
+    "admission_remaining_reserved_GPUh_at_least": 7.05,
+    "unrequested_remaining_margin_GPUh": 0.05,
+    "latest_actual_start_utc": "2026-12-05T01:45:00Z",
+    "hard_release_utc": "2026-12-05T03:30:00Z",
+    "required_prior_job_ids": [
+      849300,
+      849407,
+      850989
+    ],
+    "all_prior_jobs_must_be_terminal": true,
+    "cost_clock": "Whole current40GPUh grant authoritative actual reservations retained; no reset.",
+    "envelope_seconds": {
+      "fresh_source_model_qualification": 600,
+      "five_inclusive_deployments": 4500,
+      "offline_audit": 600,
+      "teardown": 600
+    }
+  },
+  "trigger": "Only after R3 terminal and authoritative whole-grant remaining>=7.05GPUh,all prior jobs terminal,calendar and full6300s envelope fit; source/input/privacy independent review must be complete. Never condition admission on a favorable primary effect. Owner decides actual submission; no automatic retry.",
+  "if_not_admitted": "NOT_RUN,no supplemental scientific evidence; original R3 remains as observed.",
+  "if_sampling_fails": "Retain failed/incomplete supplemental attempt with exact source/cost; do not recast as NOT_RUN or retry for a better outcome.",
+  "reporting": "Original primary remains44/48 complete if there are no further gaps. Report this one logical block separately,with four-config finite original-utility oracle only if all required supplemental arms qualify; do not call the original48 complete or pool it as an originally prespecified replacement.",
+  "source_operations": "Plan+inputs only; no remote,GPU,external message or submission by the input author."
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "independent_R4_input_plan_source_and_CPU_review",
+  "review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewer_scope": "Reviewer did not author R4prepare/plan. Independently replayed request bytes and RNG without importing owner functions, then reran all10 ownerCPUtests. Same reviewer authored the reused C1client/wire; this does not claim new independent certification of those upstream implementations.",
+  "source_sha256": {
+    "supplement-decoder-r4/prepare.py": "cd76893bf3f2346697971178d5b603520fb0679ea3b6fe820917a6b1fa1012a4",
+    "supplement-decoder-r4/test_inputs.py": "66f05d06dccdcb35e903e66eb0cfbb12f8d52c285f4fa3ba4efa1ce9cee153ff",
+    "supplement-decoder-r4/plan.json": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+    "supplement-decoder-r4/README.md": "152bd52ce8e49a2b114d524d344620a6bf4f675b38fad20071bd6982dbc8e13c",
+    "supplement-decoder-r4/author-validation.json": "de60676e8306836afe33d4537acda76c27c4f15397fd07a58809cce91f0b8e49"
+  },
+  "prepared_manifest_sha256": "8e46f4cce48763b224c749ab53c7ee37f5d066af90b1d2893dd64f6f9e2f9497",
+  "locked_plan_sha256": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+  "prepared_file_inventory_leaves": 122,
+  "reused_exact_static_profile_inventory_leaves": 116,
+  "new_namespaced_files": [
+    "input-provenance.json",
+    "plan.json",
+    "windows/decoder_jpeg_o64/b1/high/manifest.json",
+    "windows/decoder_jpeg_o64/b1/high/requests.jsonl",
+    "windows/decoder_jpeg_o64/b1/low/manifest.json",
+    "windows/decoder_jpeg_o64/b1/low/requests.jsonl"
+  ],
+  "entity_count": 32,
+  "heldout_entity_file_sha256": "55705d44b8204e328bfb8c618888dc00d9d1e5f73f57d85736217a85557db5a4",
+  "windows": [
+    {
+      "load_id": "low",
+      "seed": 12125040,
+      "requests": 6726,
+      "rate_rps_exact": 22.480000000000004,
+      "native_block": 1,
+      "logical_block": 4,
+      "outside_window_count": 0,
+      "independent_request_rowbytes_and_RNG_match": true,
+      "schedule_sha256": "7eac840b18b6e08c6c63e99d5e439ba66d9b6aaf737ecb25fbb73a18718e59be"
+    },
+    {
+      "load_id": "high",
+      "seed": 12125041,
+      "requests": 9162,
+      "rate_rps_exact": 30.910000000000004,
+      "native_block": 1,
+      "logical_block": 4,
+      "outside_window_count": 0,
+      "independent_request_rowbytes_and_RNG_match": true,
+      "schedule_sha256": "cb9862b7950a111f35699be0bd973842de093637579d9ee09fd63d9aabd22e6b"
+    }
+  ],
+  "CPUtests": {
+    "count": 10,
+    "failed": 0,
+    "actual_unchanged_C1client_payload_reconstruction": true
+  },
+  "source_findings": {
+    "plan_before_generation": true,
+    "exact_original_image_entity_generation_bytes": true,
+    "no_codec_or_model_or_rule_or_SLO_change": true,
+    "native1_logical4_independent_namespace": true,
+    "once_generated_seed_extension_no_headroom_or_performance_search": true,
+    "source_original_static_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+    "source_original_complete_manifest_sha256": "0ecad04c6130f161c026116e327b20bfb00026ef3a9509c40f5e8a352bde9f48",
+    "original_candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "original_all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+    "old_C1_INCONCLUSIVE_permanently_retained": true,
+    "fixed_6300s_4GPU_7GPUh_envelope": true,
+    "remaining_admission_7point05_guard": true,
+    "no_new_grant_40cap_reset": true
+  },
+  "privacy_source_metadata_scan_hits": [],
+  "limitations": [
+    "Input/source/CPU PASS only; actual runtime/client-offer completeness and scientific effect remain INCONCLUSIVE.",
+    "This is a post-planned extra logical replicate on the original32 heldout images, not a replacement for original b1 or a completion of original3/3 blocks.",
+    "Raw prepared dataset payloads/images were not exported or approved for automatic publication.",
+    "Input source tests depend on the task retained original input/core/forecast artifacts; no new heldout outcomes were read."
+  ],
+  "no_remote_or_GPU": true,
+  "no_source_or_input_edits_by_reviewer": true
+}

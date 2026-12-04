@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "kind": "bounded_frozen_arrival_tail_deadline_diagnosis",
+  "created_utc": "2026-12-04T19:16:00.793363+00:00",
+  "scope": "Static frozen schedules/client plus three explicitly supplied audit sidecars. Status/count/boundary fields only; no throughput,latency,SLO performance comparison,source changes,remote calls or model execution.",
+  "source_sha256": {
+    "frozen_client_v2": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "frozen_arrival_windows": "fce51b49de91b6841ab565f6dd51f2486088b31433c2fa2bcd7a31c30727b293",
+    "frozen_auditor": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "CPU_reproducer": "f006f92b6597e088b7356790076b3e344383ef6e3065379d07f506458ef53bbe"
+  },
+  "static_windows": [
+    {
+      "window": "windows/decoder_jpeg_o64/b1/high/manifest.json",
+      "planned_count": 9213,
+      "planned_in_primary_60_240_count": 5483,
+      "last_request_id": "sel4-service-decoder_jpeg_o64-b1-high-009212",
+      "last_offset_ns": 299999772977,
+      "cutoff_headroom_ns": 227023,
+      "cutoff_headroom_ms": 0.227023,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12125011,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "5dc0aab228a89add39fe5f818071dd0fa124d402d3fd81218e477f691cd53778",
+      "schedule_sha256": "143138174daa1df644aff717693a4f6b58622bf1dade99124d08b128c2977316"
+    },
+    {
+      "window": "windows/decoder_jpeg_o64/b1/low/manifest.json",
+      "planned_count": 6609,
+      "planned_in_primary_60_240_count": 3895,
+      "last_request_id": "sel4-service-decoder_jpeg_o64-b1-low-006608",
+      "last_offset_ns": 299951003432,
+      "cutoff_headroom_ns": 48996568,
+      "cutoff_headroom_ms": 48.996568,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12125010,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "adc58dc2cdfb04a1140d4f0df0cce4584156397a4e55d3f462cbf9b696366c69",
+      "schedule_sha256": "5607cd3a2fed1fad75e34de3cab4ff850fc3bea375cf1d326585851c751036a3"
+    },
+    {
+      "window": "windows/decoder_jpeg_o64/b2/high/manifest.json",
+      "planned_count": 9265,
+      "planned_in_primary_60_240_count": 5472,
+      "last_request_id": "sel4-service-decoder_jpeg_o64-b2-high-009264",
+      "last_offset_ns": 299983863403,
+      "cutoff_headroom_ns": 16136597,
+      "cutoff_headroom_ms": 16.136597,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12125021,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "a95732c051c4133036904a9281848cc7e013dec562e42fe850c6ede99e0ab223",
+      "schedule_sha256": "9ef82dd6b414ac2c2c5a6446997e06db454ba464ab2ecbc49f537f464fee5f5e"
+    },
+    {
+      "window": "windows/decoder_jpeg_o64/b2/low/manifest.json",
+      "planned_count": 6647,
+      "planned_in_primary_60_240_count": 4033,
+      "last_request_id": "sel4-service-decoder_jpeg_o64-b2-low-006646",
+      "last_offset_ns": 299982894584,
+      "cutoff_headroom_ns": 17105416,
+      "cutoff_headroom_ms": 17.105416,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12125020,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "a262e12889e5ea11aa8ca6cc43164ff99a1e52107be3598aded446e558b1dde6",
+      "schedule_sha256": "27eadbc463bccc10ea66e1bd03d01dad47b7428f8c3ca201965982098f21290e"
+    },
+    {
+      "window": "windows/decoder_jpeg_o64/b3/high/manifest.json",
+      "planned_count": 9293,
+      "planned_in_primary_60_240_count": 5533,
+      "last_request_id": "sel4-service-decoder_jpeg_o64-b3-high-009292",
+      "last_offset_ns": 299972719796,
+      "cutoff_headroom_ns": 27280204,
+      "cutoff_headroom_ms": 27.280204,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12125031,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "47b192c5a23fbb903167f5b786896de13750d4ba8216940f1aec2a66d1c10e8c",
+      "schedule_sha256": "772fa21b71577104cebdc033080744deefe3e6ade39c6143cb6e80df52117719"
+    },
+    {
+      "window": "windows/decoder_jpeg_o64/b3/low/manifest.json",
+      "planned_count": 6757,
+      "planned_in_primary_60_240_count": 4006,
+      "last_request_id": "sel4-service-decoder_jpeg_o64-b3-low-006756",
+      "last_offset_ns": 299953987744,
+      "cutoff_headroom_ns": 46012256,
+      "cutoff_headroom_ms": 46.012256,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12125030,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "5a57d7724b80ff2073df74f303f6338c7994d157aa4b0a9054df14da35f285de",
+      "schedule_sha256": "7506b2dd76a24f89adaf47b3fac7e70303e6f23776baad86939a7b8d5f598ae8"
+    },
+    {
+      "window": "windows/frontend_png_o8/b1/high/manifest.json",
+      "planned_count": 3921,
+      "planned_in_primary_60_240_count": 2365,
+      "last_request_id": "sel4-service-frontend_png_o8-b1-high-003920",
+      "last_offset_ns": 299842606306,
+      "cutoff_headroom_ns": 157393694,
+      "cutoff_headroom_ms": 157.393694,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12124011,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "27cf305769e226878761fedd3615db38f8b32f05673409e189e19d26c581af6d",
+      "schedule_sha256": "2177c69c4102e60479a04b090e6c9f32847f72fa69947577bc5da010aa071ad2"
+    },
+    {
+      "window": "windows/frontend_png_o8/b1/low/manifest.json",
+      "planned_count": 2843,
+      "planned_in_primary_60_240_count": 1652,
+      "last_request_id": "sel4-service-frontend_png_o8-b1-low-002842",
+      "last_offset_ns": 299991940363,
+      "cutoff_headroom_ns": 8059637,
+      "cutoff_headroom_ms": 8.059637,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12124010,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "2b9d51397c953e1b79744ab2367d3d861a7268a4a330cfed68e1860802152b3a",
+      "schedule_sha256": "42bdbadf64fe6062908f6207b33b4c727e1a758219a920e5537f362c1a7cff74"
+    },
+    {
+      "window": "windows/frontend_png_o8/b2/high/manifest.json",
+      "planned_count": 3882,
+      "planned_in_primary_60_240_count": 2311,
+      "last_request_id": "sel4-service-frontend_png_o8-b2-high-003881",
+      "last_offset_ns": 299930660638,
+      "cutoff_headroom_ns": 69339362,
+      "cutoff_headroom_ms": 69.339362,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12124021,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "08282a837a9d5f80eb2eff13544ea7e529db2af91c705bccebd13fbfd9bffc1a",
+      "schedule_sha256": "6d131bfa2002641f81d46eee7b1ee4625af613a35aef46363404cd866a383606"
+    },
+    {
+      "window": "windows/frontend_png_o8/b2/low/manifest.json",
+      "planned_count": 2666,
+      "planned_in_primary_60_240_count": 1612,
+      "last_request_id": "sel4-service-frontend_png_o8-b2-low-002665",
+      "last_offset_ns": 299969666566,
+      "cutoff_headroom_ns": 30333434,
+      "cutoff_headroom_ms": 30.333434,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12124020,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "9f408043abfc78beb18e1afba3854a2c9caa11d25991de4c5c0a73848cf3d63e",
+      "schedule_sha256": "75ac2c160868736f1c3802f8260c1c1e003de062d01eeeb09513d61098b4099e"
+    },
+    {
+      "window": "windows/frontend_png_o8/b3/high/manifest.json",
+      "planned_count": 3811,
+      "planned_in_primary_60_240_count": 2320,
+      "last_request_id": "sel4-service-frontend_png_o8-b3-high-003810",
+      "last_offset_ns": 299898711181,
+      "cutoff_headroom_ns": 101288819,
+      "cutoff_headroom_ms": 101.288819,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12124031,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "bd3ea884a8779a48ffcc709fbe1496f7e771d4222ef781cd36e5caf71312556c",
+      "schedule_sha256": "e6767a7b83f68e668a735be6165af34700477da568d4b39e71fee97883f4991b"
+    },
+    {
+      "window": "windows/frontend_png_o8/b3/low/manifest.json",
+      "planned_count": 2779,
+      "planned_in_primary_60_240_count": 1642,
+      "last_request_id": "sel4-service-frontend_png_o8-b3-low-002778",
+      "last_offset_ns": 299943151716,
+      "cutoff_headroom_ns": 56848284,
+      "cutoff_headroom_ms": 56.848284,
+      "out_of_range_count": 0,
+      "contiguous_index_count_verified": true,
+      "RNG_seed": 12124030,
+      "exact_offset_RNG_replay": true,
+      "manifest_sha256": "a68ea40ceeff89d36cb868b8954b6ffb34eecfbf2ddc9378d8578061f4021e42",
+      "schedule_sha256": "43c6fc08ac766415b997c7d771bf6cc0ad65e2c817aeabcb3d0a5f3b4fb1af69"
+    }
+  ],
+  "supplied_audits": [
+    {
+      "audit_file": "decoder-e1m1-high-audit.json",
+      "audit_sha256": "943396253666e0ec7575daf03df856ed32dfd5423299661d8b1743b12c7b6d54",
+      "audit_verdict_retained": "INCONCLUSIVE",
+      "capture_complete_retained": false,
+      "failures_retained": [],
+      "missing_or_unknown_retained": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcome_status_counts_only": {
+        "not_dispatched_deadline": 1,
+        "success": 9212
+      },
+      "frozen_manifest_and_schedule_hashes_match": true,
+      "last_request": {
+        "dispatched": false,
+        "done_ns": 1875119550023136,
+        "offered": false,
+        "planned_ns": 1875118586280440,
+        "request_id": "sel4-service-decoder_jpeg_o64-b1-high-009212",
+        "status": "not_dispatched_deadline"
+      },
+      "derived_start_ns": 1874818586507463,
+      "derived_cutoff_ns": 1875118586507463,
+      "last_planned_headroom_ns": 227023,
+      "last_terminal_log_time_minus_cutoff_ns": 963515673,
+      "unoffered_count": 1,
+      "unoffered_static_offsets_ns": [
+        299999772977
+      ],
+      "unoffered_in_primary_60_240_count": 0,
+      "no_client_incomplete_flag": true
+    },
+    {
+      "audit_file": "decoder-e2m1-high-audit.json",
+      "audit_sha256": "d4aac383f2516f52a08935f088a62b913633c9e24ef5507264515ef26c0c5031",
+      "audit_verdict_retained": "INCONCLUSIVE",
+      "capture_complete_retained": false,
+      "failures_retained": [],
+      "missing_or_unknown_retained": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcome_status_counts_only": {
+        "not_dispatched_deadline": 1,
+        "success": 9212
+      },
+      "frozen_manifest_and_schedule_hashes_match": true,
+      "last_request": {
+        "dispatched": false,
+        "done_ns": 1876537868018541,
+        "offered": false,
+        "planned_ns": 1876536894886049,
+        "request_id": "sel4-service-decoder_jpeg_o64-b1-high-009212",
+        "status": "not_dispatched_deadline"
+      },
+      "derived_start_ns": 1876236895113072,
+      "derived_cutoff_ns": 1876536895113072,
+      "last_planned_headroom_ns": 227023,
+      "last_terminal_log_time_minus_cutoff_ns": 972905469,
+      "unoffered_count": 1,
+      "unoffered_static_offsets_ns": [
+        299999772977
+      ],
+      "unoffered_in_primary_60_240_count": 0,
+      "no_client_incomplete_flag": true
+    },
+    {
+      "audit_file": "decoder-e1m1-low-audit.json",
+      "audit_sha256": "a7413587f1cda46b4e2fbd4e5215fcb0bc672529db0363cfc1e17ac72881baa4",
+      "audit_verdict_retained": "PASS",
+      "capture_complete_retained": true,
+      "failures_retained": [],
+      "missing_or_unknown_retained": [],
+      "outcome_status_counts_only": {
+        "success": 6609
+      },
+      "frozen_manifest_and_schedule_hashes_match": true,
+      "last_request": {
+        "dispatched": true,
+        "done_ns": 1874815288964741,
+        "offered": true,
+        "planned_ns": 1874814204656870,
+        "request_id": "sel4-service-decoder_jpeg_o64-b1-low-006608",
+        "status": "success"
+      },
+      "derived_start_ns": 1874514253653438,
+      "derived_cutoff_ns": 1874814253653438,
+      "last_planned_headroom_ns": 48996568,
+      "last_terminal_log_time_minus_cutoff_ns": 1035311303,
+      "unoffered_count": 0,
+      "unoffered_static_offsets_ns": [],
+      "unoffered_in_primary_60_240_count": 0,
+      "no_client_incomplete_flag": true
+    }
+  ],
+  "diagnosis": {
+    "confirmed": "All12 manifests have legal offsets strictly within[0,300s),contiguous indices and exact original Poisson offset RNG replay. Decoder block1 high has9213 entries ending at299999772977ns,only227023ns before cutoff. No static >=300s rounding or index off-by-one was found.",
+    "frozen_control_flow": "The original scheduler waits until planned,then checks stop.is_set() or monotonic_ns()>=cutoff before incrementing cursor and writing offered. A wake at or beyond cutoff leaves this last legal request in requests[cursor:]. That tail is written as not_dispatched_deadline only after active tasks drain.",
+    "observed_consistency": "Both provided high sidecars retain exactly9212success+1unoffered deadline tail at request009212 and no client-incomplete flag; low is complete. The frozen auditor emits a client-incomplete flag unless run.status is completed. These facts support the cutoff-boundary path rather than a statically malformed schedule.",
+    "not_observed": "Exact actual scheduler wake time is not journaled at the break. The roughly0.964s final unoffered terminal timestamp includes post-cutoff drain/recording time and is not a dispatch/wake-lateness measurement. No CPU-frequency,GPU,capacity or backend-failure cause is inferred.",
+    "qualification": "Do not waive or rewrite the frozen all-offered completeness gate. Supplied high audits remain INCONCLUSIVE. The missing slot is outside the fixed primary[60,240),but that fact alone does not change the original full-capture qualification or create a primary PASS.",
+    "other_windows": "All other11 tails have at least8.059637ms headroom. That is a static comparison,not a guarantee of future complete dispatch or a reason to select/retry cases."
+  },
+  "minimal_CPU_reproduction": {
+    "method": "Extract and execute the exact original while-loop AST with fake monotonically advanced time and no HTTP; no frozen source edited.",
+    "cases": [
+      {
+        "timer_overshoot_from_planned_ns": 0,
+        "wake_minus_cutoff_ns": -227023,
+        "offered_by_original_outer_loop": 1,
+        "cursor_after_loop": 1,
+        "remaining_tail_terminal_would_be_not_dispatched_deadline": false
+      },
+      {
+        "timer_overshoot_from_planned_ns": 227022,
+        "wake_minus_cutoff_ns": -1,
+        "offered_by_original_outer_loop": 1,
+        "cursor_after_loop": 1,
+        "remaining_tail_terminal_would_be_not_dispatched_deadline": false
+      },
+      {
+        "timer_overshoot_from_planned_ns": 227023,
+        "wake_minus_cutoff_ns": 0,
+        "offered_by_original_outer_loop": 0,
+        "cursor_after_loop": 0,
+        "remaining_tail_terminal_would_be_not_dispatched_deadline": true
+      },
+      {
+        "timer_overshoot_from_planned_ns": 500000,
+        "wake_minus_cutoff_ns": 272977,
+        "offered_by_original_outer_loop": 0,
+        "cursor_after_loop": 0,
+        "remaining_tail_terminal_would_be_not_dispatched_deadline": true
+      }
+    ],
+    "asserted_offer_counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "not_actual_scheduler_timing_measurement": true
+  },
+  "resource_or_scientific_actions_taken": []
+}
