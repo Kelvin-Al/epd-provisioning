@@ -1,0 +1,3513 @@
+{
+  "schema_version": 1,
+  "scope": "Independent exploratory interpretation of explicitly unsealed completed arms only. No active/sibling discovery; no refit or p-values.",
+  "source_program_sha256": "3ae055e4736048eaab4e457b20005491ce554f4acd3f43efa204b0ee6eddefc5",
+  "standalone_unit": {
+    "file_sha256": "bcf370f1c3d84c4f7b3fee28ed67369bf7dc98010942cdf80ac4ff88517f15c6",
+    "n": 20,
+    "warmup_samples_excluded": 5,
+    "wall_ms_per_repeat": {
+      "n": 20,
+      "mean": 24.089672,
+      "median": 24.0534915,
+      "minimum": 24.008453,
+      "maximum": 24.603044
+    },
+    "thread_CPU_ms_per_repeat": {
+      "n": 20,
+      "mean": 24.0922846,
+      "median": 24.054051,
+      "minimum": 24.011753,
+      "maximum": 24.601137
+    },
+    "predicted_R3_wall_ms": 72.269016,
+    "predicted_R3_thread_CPU_ms": 72.2768538,
+    "identities": {
+      "operation_source_sha256": "2a858afadc04e246449828be76a0ab46cc7dba4d0c33508b82c5cf1018b8f60c",
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "fixture_rgb_sha256": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    }
+  },
+  "frozen_prediction_file_sha256": {
+    "A": "3ff4e7ac7bc3ed067b085b72ad12c3e7c949b98bae0610cd67ed3b226c9457a9",
+    "B": "b23c4a3fee79eaf259c765adb1f78e0a0c77271f30de2e98edb78fb70ce5b44b"
+  },
+  "checks": [
+    {
+      "check": "9120401-N1/case",
+      "matched": true,
+      "actual": [
+        "N",
+        1,
+        9120401
+      ],
+      "expected": [
+        "N",
+        1,
+        9120401
+      ]
+    },
+    {
+      "check": "9120401-N1/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120401-N1/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120401-N1/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120401-N1/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N1/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N1/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N1/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N1/source/service/run.json",
+      "matched": true,
+      "actual": "fb44d31e8ab3fca65b6fa07ad9cf8588343b3ce1e99e9eca36c0809616cefcdd",
+      "expected": "fb44d31e8ab3fca65b6fa07ad9cf8588343b3ce1e99e9eca36c0809616cefcdd"
+    },
+    {
+      "check": "9120401-N1/source/service/events.jsonl",
+      "matched": true,
+      "actual": "451f62b67245e9d704920e681278e27f351f013fd66055165e5b5f73f8f5ed91",
+      "expected": "451f62b67245e9d704920e681278e27f351f013fd66055165e5b5f73f8f5ed91"
+    },
+    {
+      "check": "9120401-N1/source/status.json",
+      "matched": true,
+      "actual": "8c8a9b266716ea411943b08cb550dad8f8e65723ff020704305a2f78e1a6a0bc",
+      "expected": "8c8a9b266716ea411943b08cb550dad8f8e65723ff020704305a2f78e1a6a0bc"
+    },
+    {
+      "check": "9120401-N1/source/traces/mechanism-2379087.jsonl",
+      "matched": true,
+      "actual": "c67bc9ce7cbcd3431301070a45d41f1c1305e56bb24601a42e5f1bd9d61cc0b3",
+      "expected": "c67bc9ce7cbcd3431301070a45d41f1c1305e56bb24601a42e5f1bd9d61cc0b3"
+    },
+    {
+      "check": "9120401-N1/source/traces/mechanism-2379663.jsonl",
+      "matched": true,
+      "actual": "4486dd3c787944641d259222ce3679751d577d1a70dfc4b8b4dbd35ba58a54e6",
+      "expected": "4486dd3c787944641d259222ce3679751d577d1a70dfc4b8b4dbd35ba58a54e6"
+    },
+    {
+      "check": "9120401-N1/source/epd-profile/epd-2379087.jsonl",
+      "matched": true,
+      "actual": "a0b3e5fdd5e08a3563b691c327e66c118fea883b6f86276656563a8cc0456384",
+      "expected": "a0b3e5fdd5e08a3563b691c327e66c118fea883b6f86276656563a8cc0456384"
+    },
+    {
+      "check": "9120401-N1/source/epd-profile/epd-2379663.jsonl",
+      "matched": true,
+      "actual": "9627e3cd16c823f12c2d689e5667807256786964051daa71dac29c1ddeb62fad",
+      "expected": "9627e3cd16c823f12c2d689e5667807256786964051daa71dac29c1ddeb62fad"
+    },
+    {
+      "check": "9120401-N1/source/metrics.jsonl",
+      "matched": true,
+      "actual": "86ace11f06b902331aa36ab6a57dfb6155c61cd3af295ba8937e04830e3a449b",
+      "expected": "86ace11f06b902331aa36ab6a57dfb6155c61cd3af295ba8937e04830e3a449b"
+    },
+    {
+      "check": "9120401-N1/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "7da506817c30792531dccf55134365818a16748715474bacb80ed48148ef9ec2",
+      "expected": "7da506817c30792531dccf55134365818a16748715474bacb80ed48148ef9ec2"
+    },
+    {
+      "check": "9120401-N1/source/consistency-audit.json",
+      "matched": true,
+      "actual": "23323a6fa2c673b9c6c8b67c87836e6c03b58567857f5c2fa85cbf6e7882fa1c",
+      "expected": "23323a6fa2c673b9c6c8b67c87836e6c03b58567857f5c2fa85cbf6e7882fa1c"
+    },
+    {
+      "check": "9120401-N1/source/isolated/run.json",
+      "matched": true,
+      "actual": "b0bf7dfd073eec3b229c0bfa799c05491c210786bea862dd8b85e16b31775316",
+      "expected": "b0bf7dfd073eec3b229c0bfa799c05491c210786bea862dd8b85e16b31775316"
+    },
+    {
+      "check": "9120401-N1/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "c6acb3bc58a9f78ac040106a87107fc723062bac040010c291cb311671ab85cb",
+      "expected": "c6acb3bc58a9f78ac040106a87107fc723062bac040010c291cb311671ab85cb"
+    },
+    {
+      "check": "9120401-N1/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N1/service/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N1/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N1/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N1/isolated/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N1/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N4/case",
+      "matched": true,
+      "actual": [
+        "N",
+        4,
+        9120401
+      ],
+      "expected": [
+        "N",
+        4,
+        9120401
+      ]
+    },
+    {
+      "check": "9120401-N4/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120401-N4/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120401-N4/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120401-N4/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N4/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N4/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N4/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-N4/source/service/run.json",
+      "matched": true,
+      "actual": "498358bf245d7b8473663044c73c988fae43af492e588a90072bf2d1de6c4e73",
+      "expected": "498358bf245d7b8473663044c73c988fae43af492e588a90072bf2d1de6c4e73"
+    },
+    {
+      "check": "9120401-N4/source/service/events.jsonl",
+      "matched": true,
+      "actual": "7e4574a5d3002e8acffc0b145ee3121cf8f3dba347df516300da41ea15b41b24",
+      "expected": "7e4574a5d3002e8acffc0b145ee3121cf8f3dba347df516300da41ea15b41b24"
+    },
+    {
+      "check": "9120401-N4/source/status.json",
+      "matched": true,
+      "actual": "7f7cbd7a70bea976f24c78ad79cffb95c3183cd8dbd4c04dcd742f84405be472",
+      "expected": "7f7cbd7a70bea976f24c78ad79cffb95c3183cd8dbd4c04dcd742f84405be472"
+    },
+    {
+      "check": "9120401-N4/source/traces/mechanism-2388669.jsonl",
+      "matched": true,
+      "actual": "20fc6f23a5704665ce685e42abdccdf40c267f8e70ad82dad3ba547ae35a52b4",
+      "expected": "20fc6f23a5704665ce685e42abdccdf40c267f8e70ad82dad3ba547ae35a52b4"
+    },
+    {
+      "check": "9120401-N4/source/traces/mechanism-2389273.jsonl",
+      "matched": true,
+      "actual": "7b8725fcfe2ffb61e2df5b2d57603232670f39704ede3caebd4862853248869e",
+      "expected": "7b8725fcfe2ffb61e2df5b2d57603232670f39704ede3caebd4862853248869e"
+    },
+    {
+      "check": "9120401-N4/source/epd-profile/epd-2388669.jsonl",
+      "matched": true,
+      "actual": "c2838a239d7b13b9ebb9efab1a6b4e949504b8c189766bac629849b6a2527f8d",
+      "expected": "c2838a239d7b13b9ebb9efab1a6b4e949504b8c189766bac629849b6a2527f8d"
+    },
+    {
+      "check": "9120401-N4/source/epd-profile/epd-2389273.jsonl",
+      "matched": true,
+      "actual": "98a7145b845b0175f84f25f4bb8a210ee0dd2bff705971fec4526a9cebfafa48",
+      "expected": "98a7145b845b0175f84f25f4bb8a210ee0dd2bff705971fec4526a9cebfafa48"
+    },
+    {
+      "check": "9120401-N4/source/metrics.jsonl",
+      "matched": true,
+      "actual": "76a034a079a2b75642ef372af60ea9131bbc080b6fdbfd1e18eab0db27dd60dd",
+      "expected": "76a034a079a2b75642ef372af60ea9131bbc080b6fdbfd1e18eab0db27dd60dd"
+    },
+    {
+      "check": "9120401-N4/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "fe8ac688cee436704c3bc6be60219e2d4a0d100ae9a8d27aacea8852732afc9c",
+      "expected": "fe8ac688cee436704c3bc6be60219e2d4a0d100ae9a8d27aacea8852732afc9c"
+    },
+    {
+      "check": "9120401-N4/source/consistency-audit.json",
+      "matched": true,
+      "actual": "93da3355be01815244e2db0d2d29003ceba4a41459da3ff645cdc5fb28651e6c",
+      "expected": "93da3355be01815244e2db0d2d29003ceba4a41459da3ff645cdc5fb28651e6c"
+    },
+    {
+      "check": "9120401-N4/source/isolated/run.json",
+      "matched": true,
+      "actual": "cf396648aa596dd61c38f6e24fb37d5d527e150b3056865e65e3bcf68b59db2a",
+      "expected": "cf396648aa596dd61c38f6e24fb37d5d527e150b3056865e65e3bcf68b59db2a"
+    },
+    {
+      "check": "9120401-N4/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "5052ef9f11249f9022ca30e9f789501d1acf2da9cca9cefb60b0afe7be33a4ab",
+      "expected": "5052ef9f11249f9022ca30e9f789501d1acf2da9cca9cefb60b0afe7be33a4ab"
+    },
+    {
+      "check": "9120401-N4/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N4/service/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N4/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N4/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N4/isolated/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-N4/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P1/case",
+      "matched": true,
+      "actual": [
+        "P",
+        1,
+        9120401
+      ],
+      "expected": [
+        "P",
+        1,
+        9120401
+      ]
+    },
+    {
+      "check": "9120401-P1/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120401-P1/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120401-P1/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120401-P1/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P1/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P1/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P1/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P1/source/service/run.json",
+      "matched": true,
+      "actual": "38ffb3522622b2a255f13fd3360a9b2825f45cff97852476d038f34023367897",
+      "expected": "38ffb3522622b2a255f13fd3360a9b2825f45cff97852476d038f34023367897"
+    },
+    {
+      "check": "9120401-P1/source/service/events.jsonl",
+      "matched": true,
+      "actual": "6206a5704b031c5f994bbfdef13ba31074ea973396fd30519ab28175e7515a52",
+      "expected": "6206a5704b031c5f994bbfdef13ba31074ea973396fd30519ab28175e7515a52"
+    },
+    {
+      "check": "9120401-P1/source/status.json",
+      "matched": true,
+      "actual": "e4a5d7f9a225aeab93ad4f8b97c2b3b313d579560d9365e7bfc3466edb0cd5a8",
+      "expected": "e4a5d7f9a225aeab93ad4f8b97c2b3b313d579560d9365e7bfc3466edb0cd5a8"
+    },
+    {
+      "check": "9120401-P1/source/traces/mechanism-2355447.jsonl",
+      "matched": true,
+      "actual": "9734d3677b8ede3aa472da215f7691ac27b7892f4d0f5830bd7d3aea288346ae",
+      "expected": "9734d3677b8ede3aa472da215f7691ac27b7892f4d0f5830bd7d3aea288346ae"
+    },
+    {
+      "check": "9120401-P1/source/traces/mechanism-2355902.jsonl",
+      "matched": true,
+      "actual": "2d92978dde88d7123db328e8fb7e47486a23a626e89c65f7afdc8dd1e5c3c773",
+      "expected": "2d92978dde88d7123db328e8fb7e47486a23a626e89c65f7afdc8dd1e5c3c773"
+    },
+    {
+      "check": "9120401-P1/source/epd-profile/epd-2355447.jsonl",
+      "matched": true,
+      "actual": "79f83f50daf12734d9490d7e08571e6f874fde094139bc39b029b21fa50aa2ac",
+      "expected": "79f83f50daf12734d9490d7e08571e6f874fde094139bc39b029b21fa50aa2ac"
+    },
+    {
+      "check": "9120401-P1/source/epd-profile/epd-2355902.jsonl",
+      "matched": true,
+      "actual": "c3edb3f157be8c37e6cdc761f6fc5921d2d30be51f58af4cd5e8c2458f8b9920",
+      "expected": "c3edb3f157be8c37e6cdc761f6fc5921d2d30be51f58af4cd5e8c2458f8b9920"
+    },
+    {
+      "check": "9120401-P1/source/metrics.jsonl",
+      "matched": true,
+      "actual": "71de65273c38c79922f8245891fa01484d0ea33212820b1d8bd503b026b900e8",
+      "expected": "71de65273c38c79922f8245891fa01484d0ea33212820b1d8bd503b026b900e8"
+    },
+    {
+      "check": "9120401-P1/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "e8d057f1ef4c7a945dfc5b1c73923f87083e2c445c35c4672a893d3a2ec22749",
+      "expected": "e8d057f1ef4c7a945dfc5b1c73923f87083e2c445c35c4672a893d3a2ec22749"
+    },
+    {
+      "check": "9120401-P1/source/consistency-audit.json",
+      "matched": true,
+      "actual": "d0d651087e34d9da613cd7073eef39548673f5edf1cbc95a27840951169acb34",
+      "expected": "d0d651087e34d9da613cd7073eef39548673f5edf1cbc95a27840951169acb34"
+    },
+    {
+      "check": "9120401-P1/source/isolated/run.json",
+      "matched": true,
+      "actual": "b71b39ba5bf2011f6e53566cdd0f10694be4842ba4fe4bb43e5ccb0a95f98916",
+      "expected": "b71b39ba5bf2011f6e53566cdd0f10694be4842ba4fe4bb43e5ccb0a95f98916"
+    },
+    {
+      "check": "9120401-P1/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "7c71cfe0fb551bc1aa9bb7fbbf2f83e74a579ceb319e23e4d29a7b78959b5324",
+      "expected": "7c71cfe0fb551bc1aa9bb7fbbf2f83e74a579ceb319e23e4d29a7b78959b5324"
+    },
+    {
+      "check": "9120401-P1/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P1/service/aux_count",
+      "matched": true,
+      "actual": 3987,
+      "expected": 3987
+    },
+    {
+      "check": "9120401-P1/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P1/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P1/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120401-P1/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P4/case",
+      "matched": true,
+      "actual": [
+        "P",
+        4,
+        9120401
+      ],
+      "expected": [
+        "P",
+        4,
+        9120401
+      ]
+    },
+    {
+      "check": "9120401-P4/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120401-P4/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120401-P4/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120401-P4/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P4/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P4/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P4/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-P4/source/service/run.json",
+      "matched": true,
+      "actual": "66b3d3244a37eda0d693da8c5bcc9e69e4e0434ac09cf10668c4179bcc1cd75e",
+      "expected": "66b3d3244a37eda0d693da8c5bcc9e69e4e0434ac09cf10668c4179bcc1cd75e"
+    },
+    {
+      "check": "9120401-P4/source/service/events.jsonl",
+      "matched": true,
+      "actual": "ca2b326fbffabfd85bd1edd7f6ed1314469e56c231c08bb2f4ce2ea76e56845d",
+      "expected": "ca2b326fbffabfd85bd1edd7f6ed1314469e56c231c08bb2f4ce2ea76e56845d"
+    },
+    {
+      "check": "9120401-P4/source/status.json",
+      "matched": true,
+      "actual": "99a0ce2e363c970e8b1e16b487616b66fbd6ac7006f942714103d0de64738477",
+      "expected": "99a0ce2e363c970e8b1e16b487616b66fbd6ac7006f942714103d0de64738477"
+    },
+    {
+      "check": "9120401-P4/source/traces/mechanism-2398890.jsonl",
+      "matched": true,
+      "actual": "2cff6cba30485d42add39ad095732d2ccf9c8fb691e0df0f8ab208fef0a78c33",
+      "expected": "2cff6cba30485d42add39ad095732d2ccf9c8fb691e0df0f8ab208fef0a78c33"
+    },
+    {
+      "check": "9120401-P4/source/traces/mechanism-2399624.jsonl",
+      "matched": true,
+      "actual": "d002fafe2644b393bf5f03d9b3d423541fd71cf93b3c527ff7778c59f916d5b9",
+      "expected": "d002fafe2644b393bf5f03d9b3d423541fd71cf93b3c527ff7778c59f916d5b9"
+    },
+    {
+      "check": "9120401-P4/source/epd-profile/epd-2398890.jsonl",
+      "matched": true,
+      "actual": "ff4e9902bb7aa01bc7ef6185386f7de7c9d380df14a23f29ad1e297d2794bf00",
+      "expected": "ff4e9902bb7aa01bc7ef6185386f7de7c9d380df14a23f29ad1e297d2794bf00"
+    },
+    {
+      "check": "9120401-P4/source/epd-profile/epd-2399624.jsonl",
+      "matched": true,
+      "actual": "d87e9531db534b6c6b4ccb7574f3fe941d64fa5a0219e4750af9285db3a7abf3",
+      "expected": "d87e9531db534b6c6b4ccb7574f3fe941d64fa5a0219e4750af9285db3a7abf3"
+    },
+    {
+      "check": "9120401-P4/source/metrics.jsonl",
+      "matched": true,
+      "actual": "caa410b32aa9bd298366a68e8b241b375e25d0d33fb3e195050b03fab6a09218",
+      "expected": "caa410b32aa9bd298366a68e8b241b375e25d0d33fb3e195050b03fab6a09218"
+    },
+    {
+      "check": "9120401-P4/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "bf215a6e1c43d2a6ab87b7fb98a775fce1c71f4cad5abc38a301388a65675e03",
+      "expected": "bf215a6e1c43d2a6ab87b7fb98a775fce1c71f4cad5abc38a301388a65675e03"
+    },
+    {
+      "check": "9120401-P4/source/consistency-audit.json",
+      "matched": true,
+      "actual": "d6a8d5ffe07ab9fd2cb211659b6ff6ed183ea7c8d5409e59393e63970140ad21",
+      "expected": "d6a8d5ffe07ab9fd2cb211659b6ff6ed183ea7c8d5409e59393e63970140ad21"
+    },
+    {
+      "check": "9120401-P4/source/isolated/run.json",
+      "matched": true,
+      "actual": "60d46ec88e9b30e90fb2a11a48e2917997c0bb7d46b6909b7ecdadcafc0be3bc",
+      "expected": "60d46ec88e9b30e90fb2a11a48e2917997c0bb7d46b6909b7ecdadcafc0be3bc"
+    },
+    {
+      "check": "9120401-P4/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "7fa9260a437f0504baba93623350f44a23c799bcc8f9518fa9bba51834bba4cc",
+      "expected": "7fa9260a437f0504baba93623350f44a23c799bcc8f9518fa9bba51834bba4cc"
+    },
+    {
+      "check": "9120401-P4/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P4/service/aux_count",
+      "matched": true,
+      "actual": 5132,
+      "expected": 5132
+    },
+    {
+      "check": "9120401-P4/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P4/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-P4/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120401-P4/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X1/case",
+      "matched": true,
+      "actual": [
+        "X",
+        1,
+        9120401
+      ],
+      "expected": [
+        "X",
+        1,
+        9120401
+      ]
+    },
+    {
+      "check": "9120401-X1/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120401-X1/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120401-X1/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120401-X1/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X1/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X1/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X1/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X1/source/service/run.json",
+      "matched": true,
+      "actual": "d7ac260e30a139891ec27958ce77d8e52951d2129e28415a08c5cd92e1b7ec67",
+      "expected": "d7ac260e30a139891ec27958ce77d8e52951d2129e28415a08c5cd92e1b7ec67"
+    },
+    {
+      "check": "9120401-X1/source/service/events.jsonl",
+      "matched": true,
+      "actual": "7d6b62f3ef6f3b7d8aca6e7ea0cf8140e91624a37c45d3b56ec2c44d277b98ed",
+      "expected": "7d6b62f3ef6f3b7d8aca6e7ea0cf8140e91624a37c45d3b56ec2c44d277b98ed"
+    },
+    {
+      "check": "9120401-X1/source/status.json",
+      "matched": true,
+      "actual": "dad81e4c595aa90e0424a39f368b1c6ff87da3b5e3df9da9b1bc1123afbf6c6e",
+      "expected": "dad81e4c595aa90e0424a39f368b1c6ff87da3b5e3df9da9b1bc1123afbf6c6e"
+    },
+    {
+      "check": "9120401-X1/source/traces/mechanism-2368795.jsonl",
+      "matched": true,
+      "actual": "ee200ac5e8a9f612e2651461372ae58f80849c650309080d8c778dcd25f0e478",
+      "expected": "ee200ac5e8a9f612e2651461372ae58f80849c650309080d8c778dcd25f0e478"
+    },
+    {
+      "check": "9120401-X1/source/traces/mechanism-2369581.jsonl",
+      "matched": true,
+      "actual": "f95317630fbe513ce62e14b9f6285fbc08a8b4f33075fd4d406211d6bb5fc02f",
+      "expected": "f95317630fbe513ce62e14b9f6285fbc08a8b4f33075fd4d406211d6bb5fc02f"
+    },
+    {
+      "check": "9120401-X1/source/epd-profile/epd-2368795.jsonl",
+      "matched": true,
+      "actual": "0f7f36b0d9c7c55586e96b08942fa7bb14a442beac56f931b2849b26ec499692",
+      "expected": "0f7f36b0d9c7c55586e96b08942fa7bb14a442beac56f931b2849b26ec499692"
+    },
+    {
+      "check": "9120401-X1/source/epd-profile/epd-2369581.jsonl",
+      "matched": true,
+      "actual": "17fbd429c258bdfa9c20700e3efbe080bcfabb6aeede15115c851572a4b4d922",
+      "expected": "17fbd429c258bdfa9c20700e3efbe080bcfabb6aeede15115c851572a4b4d922"
+    },
+    {
+      "check": "9120401-X1/source/metrics.jsonl",
+      "matched": true,
+      "actual": "705a93a191e8f20ea82a9050c44dda852d1befbbef168f5dc8d6505bd899bf8a",
+      "expected": "705a93a191e8f20ea82a9050c44dda852d1befbbef168f5dc8d6505bd899bf8a"
+    },
+    {
+      "check": "9120401-X1/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "ea2b653448754307e689e018587600f6ab8f28eccd19eca8ab53ae2877decb5b",
+      "expected": "ea2b653448754307e689e018587600f6ab8f28eccd19eca8ab53ae2877decb5b"
+    },
+    {
+      "check": "9120401-X1/source/consistency-audit.json",
+      "matched": true,
+      "actual": "e9cc422e7e35497021e0ae1f2656b84fd73e7ef78f3168aba3c620b7e26567b2",
+      "expected": "e9cc422e7e35497021e0ae1f2656b84fd73e7ef78f3168aba3c620b7e26567b2"
+    },
+    {
+      "check": "9120401-X1/source/isolated/run.json",
+      "matched": true,
+      "actual": "ae8360c86d1d070efbe1411ace4fd1a0026bbde37d081589b5b2f9dd21c2b5e9",
+      "expected": "ae8360c86d1d070efbe1411ace4fd1a0026bbde37d081589b5b2f9dd21c2b5e9"
+    },
+    {
+      "check": "9120401-X1/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "a3c170602814b3c53da684184837eabf7ec450bcc20aeaefb4c0c03d71bfd448",
+      "expected": "a3c170602814b3c53da684184837eabf7ec450bcc20aeaefb4c0c03d71bfd448"
+    },
+    {
+      "check": "9120401-X1/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X1/service/aux_count",
+      "matched": true,
+      "actual": 2598,
+      "expected": 2598
+    },
+    {
+      "check": "9120401-X1/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X1/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X1/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120401-X1/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X4/case",
+      "matched": true,
+      "actual": [
+        "X",
+        4,
+        9120401
+      ],
+      "expected": [
+        "X",
+        4,
+        9120401
+      ]
+    },
+    {
+      "check": "9120401-X4/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120401-X4/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120401-X4/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120401-X4/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X4/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X4/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X4/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120401-X4/source/service/run.json",
+      "matched": true,
+      "actual": "e4cba01458cc0e14cf1ef6202065b0f4b32dd79eabd26dbc999b3355b5395647",
+      "expected": "e4cba01458cc0e14cf1ef6202065b0f4b32dd79eabd26dbc999b3355b5395647"
+    },
+    {
+      "check": "9120401-X4/source/service/events.jsonl",
+      "matched": true,
+      "actual": "344df96664bd07b09b5a57a94b2165f44c5122b053f89b3063b439408b3e0be6",
+      "expected": "344df96664bd07b09b5a57a94b2165f44c5122b053f89b3063b439408b3e0be6"
+    },
+    {
+      "check": "9120401-X4/source/status.json",
+      "matched": true,
+      "actual": "f031ef08cd8bf265c78847edfde3da8e53d9e74b065cae486a8898ee41f6c7e8",
+      "expected": "f031ef08cd8bf265c78847edfde3da8e53d9e74b065cae486a8898ee41f6c7e8"
+    },
+    {
+      "check": "9120401-X4/source/traces/mechanism-2346004.jsonl",
+      "matched": true,
+      "actual": "dca691e1656ccae7b13758e764a4eedcc02d85d5576c236438508b7733cde224",
+      "expected": "dca691e1656ccae7b13758e764a4eedcc02d85d5576c236438508b7733cde224"
+    },
+    {
+      "check": "9120401-X4/source/traces/mechanism-2346648.jsonl",
+      "matched": true,
+      "actual": "d312a5ecb784cd6c83adfc8c7e2cceab4f212d81b7495e39849941f3380f72a8",
+      "expected": "d312a5ecb784cd6c83adfc8c7e2cceab4f212d81b7495e39849941f3380f72a8"
+    },
+    {
+      "check": "9120401-X4/source/epd-profile/epd-2346004.jsonl",
+      "matched": true,
+      "actual": "c862e0ae1ef643e92cfe5d885b2ea99d8dfcc1ecf5781de830efe778ee274db2",
+      "expected": "c862e0ae1ef643e92cfe5d885b2ea99d8dfcc1ecf5781de830efe778ee274db2"
+    },
+    {
+      "check": "9120401-X4/source/epd-profile/epd-2346648.jsonl",
+      "matched": true,
+      "actual": "a531b5e9abe33fbcb5a3b235a4d3f677df35e10176b9c592b6aeed53a3c3184e",
+      "expected": "a531b5e9abe33fbcb5a3b235a4d3f677df35e10176b9c592b6aeed53a3c3184e"
+    },
+    {
+      "check": "9120401-X4/source/metrics.jsonl",
+      "matched": true,
+      "actual": "db8b774b8c1282f31f626c7875dfdd935552551e1bf610da67f91ff14b4ca1f9",
+      "expected": "db8b774b8c1282f31f626c7875dfdd935552551e1bf610da67f91ff14b4ca1f9"
+    },
+    {
+      "check": "9120401-X4/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "e3f2a7b920c999dfc5ede48e7947be44e3be7cd10e2008b9ceacfe19d72add24",
+      "expected": "e3f2a7b920c999dfc5ede48e7947be44e3be7cd10e2008b9ceacfe19d72add24"
+    },
+    {
+      "check": "9120401-X4/source/consistency-audit.json",
+      "matched": true,
+      "actual": "4a07f403bfbdead4a85b2eb09f02e9e7445cacb905e0201815d4aa45971615de",
+      "expected": "4a07f403bfbdead4a85b2eb09f02e9e7445cacb905e0201815d4aa45971615de"
+    },
+    {
+      "check": "9120401-X4/source/isolated/run.json",
+      "matched": true,
+      "actual": "528b845417cede65ad97a689144b96b5c36f12d93fc7829ba0f6ca2ec441923c",
+      "expected": "528b845417cede65ad97a689144b96b5c36f12d93fc7829ba0f6ca2ec441923c"
+    },
+    {
+      "check": "9120401-X4/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "1d8166a8cc9a0d0620d7788833eaeec5925d65ce9af168560f34172106000792",
+      "expected": "1d8166a8cc9a0d0620d7788833eaeec5925d65ce9af168560f34172106000792"
+    },
+    {
+      "check": "9120401-X4/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X4/service/aux_count",
+      "matched": true,
+      "actual": 2611,
+      "expected": 2611
+    },
+    {
+      "check": "9120401-X4/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X4/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120401-X4/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120401-X4/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N1/case",
+      "matched": true,
+      "actual": [
+        "N",
+        1,
+        9120402
+      ],
+      "expected": [
+        "N",
+        1,
+        9120402
+      ]
+    },
+    {
+      "check": "9120402-N1/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120402-N1/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120402-N1/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120402-N1/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N1/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N1/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N1/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N1/source/service/run.json",
+      "matched": true,
+      "actual": "88a656482cd6ecd1ef3bf4c1b5992deef8cb061c7ce9cbda6d7851c2472dd8b0",
+      "expected": "88a656482cd6ecd1ef3bf4c1b5992deef8cb061c7ce9cbda6d7851c2472dd8b0"
+    },
+    {
+      "check": "9120402-N1/source/service/events.jsonl",
+      "matched": true,
+      "actual": "5155432992acfcc1a5e4b5a5b9460193970fcdd39309f8a3897a764f818c6215",
+      "expected": "5155432992acfcc1a5e4b5a5b9460193970fcdd39309f8a3897a764f818c6215"
+    },
+    {
+      "check": "9120402-N1/source/status.json",
+      "matched": true,
+      "actual": "90ef9eef8fde54fdb892bbbbadc833229e95c75e71562356f392df3dd795ff46",
+      "expected": "90ef9eef8fde54fdb892bbbbadc833229e95c75e71562356f392df3dd795ff46"
+    },
+    {
+      "check": "9120402-N1/source/traces/mechanism-2434190.jsonl",
+      "matched": true,
+      "actual": "d3943af3c0b7c69f6b355798bc01b58d4cef7991336771633527d2300dc05905",
+      "expected": "d3943af3c0b7c69f6b355798bc01b58d4cef7991336771633527d2300dc05905"
+    },
+    {
+      "check": "9120402-N1/source/traces/mechanism-2434931.jsonl",
+      "matched": true,
+      "actual": "7f1bf35744172fdc3d6466dde0cab4f519c50610e882f20326613ef3e1cb0bab",
+      "expected": "7f1bf35744172fdc3d6466dde0cab4f519c50610e882f20326613ef3e1cb0bab"
+    },
+    {
+      "check": "9120402-N1/source/epd-profile/epd-2434190.jsonl",
+      "matched": true,
+      "actual": "b628be168e9b2102c88cd3b514ee8a3f3915f8d8e0a88bb36c2f7456676aa557",
+      "expected": "b628be168e9b2102c88cd3b514ee8a3f3915f8d8e0a88bb36c2f7456676aa557"
+    },
+    {
+      "check": "9120402-N1/source/epd-profile/epd-2434931.jsonl",
+      "matched": true,
+      "actual": "62fae9c7ffcd7f6df4d79baa3225e7329c48de0873c9343c07ad7db533201f5e",
+      "expected": "62fae9c7ffcd7f6df4d79baa3225e7329c48de0873c9343c07ad7db533201f5e"
+    },
+    {
+      "check": "9120402-N1/source/metrics.jsonl",
+      "matched": true,
+      "actual": "8c3df5ba6b9173251087aab7991fa6d79103f07d48879e7d80d2f8aeb875ebd5",
+      "expected": "8c3df5ba6b9173251087aab7991fa6d79103f07d48879e7d80d2f8aeb875ebd5"
+    },
+    {
+      "check": "9120402-N1/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "2c2c4529b64e7f8f8523b1a672a78f4849b4b8d8005bdb15c627247d6fdc5077",
+      "expected": "2c2c4529b64e7f8f8523b1a672a78f4849b4b8d8005bdb15c627247d6fdc5077"
+    },
+    {
+      "check": "9120402-N1/source/consistency-audit.json",
+      "matched": true,
+      "actual": "083eefa0c8acc6b384c4b2fa365aa24eb8b42fa121d361d48ba11e880100d578",
+      "expected": "083eefa0c8acc6b384c4b2fa365aa24eb8b42fa121d361d48ba11e880100d578"
+    },
+    {
+      "check": "9120402-N1/source/isolated/run.json",
+      "matched": true,
+      "actual": "98250ea1a71444fb3ecf1a6f9c7417a9ba00546923d72ff14006c523f9567519",
+      "expected": "98250ea1a71444fb3ecf1a6f9c7417a9ba00546923d72ff14006c523f9567519"
+    },
+    {
+      "check": "9120402-N1/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "0789dfd4028428466d01c8fae0f731ee3077506d14e2946a44e001caf543f3c8",
+      "expected": "0789dfd4028428466d01c8fae0f731ee3077506d14e2946a44e001caf543f3c8"
+    },
+    {
+      "check": "9120402-N1/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N1/service/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N1/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N1/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N1/isolated/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N1/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N4/case",
+      "matched": true,
+      "actual": [
+        "N",
+        4,
+        9120402
+      ],
+      "expected": [
+        "N",
+        4,
+        9120402
+      ]
+    },
+    {
+      "check": "9120402-N4/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120402-N4/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120402-N4/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120402-N4/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N4/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N4/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N4/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-N4/source/service/run.json",
+      "matched": true,
+      "actual": "6c14faed6ac66f7e31fb5400eded11bec14b877e6f7eb1c3bca78b0ce04d6266",
+      "expected": "6c14faed6ac66f7e31fb5400eded11bec14b877e6f7eb1c3bca78b0ce04d6266"
+    },
+    {
+      "check": "9120402-N4/source/service/events.jsonl",
+      "matched": true,
+      "actual": "1e4b74d9e7dbb3dfdc2e1a9fcfbd7478c911dc60bd068fd1b7ec38ca21a0bc12",
+      "expected": "1e4b74d9e7dbb3dfdc2e1a9fcfbd7478c911dc60bd068fd1b7ec38ca21a0bc12"
+    },
+    {
+      "check": "9120402-N4/source/status.json",
+      "matched": true,
+      "actual": "0807527bb65d325c9d00d356f087be6e7763d462b979247e05f93c76fa530927",
+      "expected": "0807527bb65d325c9d00d356f087be6e7763d462b979247e05f93c76fa530927"
+    },
+    {
+      "check": "9120402-N4/source/traces/mechanism-2424311.jsonl",
+      "matched": true,
+      "actual": "de102005eaa8a6071e8aeab375e9c75d44e84f43a6243c92ad382891450c303e",
+      "expected": "de102005eaa8a6071e8aeab375e9c75d44e84f43a6243c92ad382891450c303e"
+    },
+    {
+      "check": "9120402-N4/source/traces/mechanism-2425068.jsonl",
+      "matched": true,
+      "actual": "4f5865324759baf97eadc4d45ed4525b4b83d66ddb5571f10a3fc25111031726",
+      "expected": "4f5865324759baf97eadc4d45ed4525b4b83d66ddb5571f10a3fc25111031726"
+    },
+    {
+      "check": "9120402-N4/source/epd-profile/epd-2424311.jsonl",
+      "matched": true,
+      "actual": "31b69e49be1f76966fee7de4a7f1e588804bcd0820d570f8dd6220f1a451af79",
+      "expected": "31b69e49be1f76966fee7de4a7f1e588804bcd0820d570f8dd6220f1a451af79"
+    },
+    {
+      "check": "9120402-N4/source/epd-profile/epd-2425068.jsonl",
+      "matched": true,
+      "actual": "da230211b674e4a693d92fe7ccf5e08145dbd3df098f6243dcb65d9178245c87",
+      "expected": "da230211b674e4a693d92fe7ccf5e08145dbd3df098f6243dcb65d9178245c87"
+    },
+    {
+      "check": "9120402-N4/source/metrics.jsonl",
+      "matched": true,
+      "actual": "30b94aaa6592fd8f7848ab0b6dd98d90420f56e6b774d3ddbcadc2a34e6cc889",
+      "expected": "30b94aaa6592fd8f7848ab0b6dd98d90420f56e6b774d3ddbcadc2a34e6cc889"
+    },
+    {
+      "check": "9120402-N4/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "724ea073e7a093ccffe8fa125814a12ce24e8d4b9376daf0eeb2a0a04d147776",
+      "expected": "724ea073e7a093ccffe8fa125814a12ce24e8d4b9376daf0eeb2a0a04d147776"
+    },
+    {
+      "check": "9120402-N4/source/consistency-audit.json",
+      "matched": true,
+      "actual": "1410b264350400c8fe98a56bb0ca3fc524275e9c37ed598e7ef5f5c0510be308",
+      "expected": "1410b264350400c8fe98a56bb0ca3fc524275e9c37ed598e7ef5f5c0510be308"
+    },
+    {
+      "check": "9120402-N4/source/isolated/run.json",
+      "matched": true,
+      "actual": "00988f7201668eb105834b7e7b67c166492883d223dc3edd795e70bab59dbf7f",
+      "expected": "00988f7201668eb105834b7e7b67c166492883d223dc3edd795e70bab59dbf7f"
+    },
+    {
+      "check": "9120402-N4/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "7616bf2d05146cec45a8e19b02fa94051041ae3baa6dbc6ab25f9fdd4c41687a",
+      "expected": "7616bf2d05146cec45a8e19b02fa94051041ae3baa6dbc6ab25f9fdd4c41687a"
+    },
+    {
+      "check": "9120402-N4/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N4/service/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N4/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N4/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N4/isolated/aux_count",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-N4/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P1/case",
+      "matched": true,
+      "actual": [
+        "P",
+        1,
+        9120402
+      ],
+      "expected": [
+        "P",
+        1,
+        9120402
+      ]
+    },
+    {
+      "check": "9120402-P1/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120402-P1/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120402-P1/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120402-P1/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P1/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P1/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P1/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P1/source/service/run.json",
+      "matched": true,
+      "actual": "8016733cc23063d2d81a773af02703bd6c4fa8b50617458b4ac62b911afac023",
+      "expected": "8016733cc23063d2d81a773af02703bd6c4fa8b50617458b4ac62b911afac023"
+    },
+    {
+      "check": "9120402-P1/source/service/events.jsonl",
+      "matched": true,
+      "actual": "ff22be1d1d3ae71d7a110ebfd91e40c294d5e606e617121abd811e1b9a14056d",
+      "expected": "ff22be1d1d3ae71d7a110ebfd91e40c294d5e606e617121abd811e1b9a14056d"
+    },
+    {
+      "check": "9120402-P1/source/status.json",
+      "matched": true,
+      "actual": "cc18c1402a451e007373d01428657d6baf48d088e85da005946600c7db03e2d3",
+      "expected": "cc18c1402a451e007373d01428657d6baf48d088e85da005946600c7db03e2d3"
+    },
+    {
+      "check": "9120402-P1/source/traces/mechanism-2453500.jsonl",
+      "matched": true,
+      "actual": "2676e64ebed0f91d09e8d9b6597cb9dfbbe50f0fb6a9765f94adac57b4c16294",
+      "expected": "2676e64ebed0f91d09e8d9b6597cb9dfbbe50f0fb6a9765f94adac57b4c16294"
+    },
+    {
+      "check": "9120402-P1/source/traces/mechanism-2454359.jsonl",
+      "matched": true,
+      "actual": "ccd573cb76a660acb97dd7805bca8bcea2ded16f6965a736ab6a1b0c0c119a78",
+      "expected": "ccd573cb76a660acb97dd7805bca8bcea2ded16f6965a736ab6a1b0c0c119a78"
+    },
+    {
+      "check": "9120402-P1/source/epd-profile/epd-2453500.jsonl",
+      "matched": true,
+      "actual": "8eb93a7c0f3985bbc14539471a12af8aacef916d03ab68e8960f63665fcf1953",
+      "expected": "8eb93a7c0f3985bbc14539471a12af8aacef916d03ab68e8960f63665fcf1953"
+    },
+    {
+      "check": "9120402-P1/source/epd-profile/epd-2454359.jsonl",
+      "matched": true,
+      "actual": "9b61c1936b5ff74e723c422e48c4a92d2de9c9c4e7fea6bdc70db53215305026",
+      "expected": "9b61c1936b5ff74e723c422e48c4a92d2de9c9c4e7fea6bdc70db53215305026"
+    },
+    {
+      "check": "9120402-P1/source/metrics.jsonl",
+      "matched": true,
+      "actual": "42a1d345e9122a238b1b47c74b04de194a123ccc67ca79ce77e51ab3ff6519e8",
+      "expected": "42a1d345e9122a238b1b47c74b04de194a123ccc67ca79ce77e51ab3ff6519e8"
+    },
+    {
+      "check": "9120402-P1/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "0feac1944ad765cc6c62a412b78bb587ec3ee1eb19362e80b74536dd2286f45d",
+      "expected": "0feac1944ad765cc6c62a412b78bb587ec3ee1eb19362e80b74536dd2286f45d"
+    },
+    {
+      "check": "9120402-P1/source/consistency-audit.json",
+      "matched": true,
+      "actual": "0ec8fa95205a8c056b7c47fefacb6c933c7551a6c398e9ce94ce49c96d65b948",
+      "expected": "0ec8fa95205a8c056b7c47fefacb6c933c7551a6c398e9ce94ce49c96d65b948"
+    },
+    {
+      "check": "9120402-P1/source/isolated/run.json",
+      "matched": true,
+      "actual": "7e1614daa4c3d32f4ff971f0cbf4cd09b4f58a26c1ff8e2af5569e8a9c4c72dc",
+      "expected": "7e1614daa4c3d32f4ff971f0cbf4cd09b4f58a26c1ff8e2af5569e8a9c4c72dc"
+    },
+    {
+      "check": "9120402-P1/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "531061a894bf507c7cbe1e19db10cf71d28fed1628350bf8671f782a620c2f93",
+      "expected": "531061a894bf507c7cbe1e19db10cf71d28fed1628350bf8671f782a620c2f93"
+    },
+    {
+      "check": "9120402-P1/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P1/service/aux_count",
+      "matched": true,
+      "actual": 4086,
+      "expected": 4086
+    },
+    {
+      "check": "9120402-P1/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P1/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P1/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120402-P1/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P4/case",
+      "matched": true,
+      "actual": [
+        "P",
+        4,
+        9120402
+      ],
+      "expected": [
+        "P",
+        4,
+        9120402
+      ]
+    },
+    {
+      "check": "9120402-P4/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120402-P4/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120402-P4/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120402-P4/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P4/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P4/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P4/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-P4/source/service/run.json",
+      "matched": true,
+      "actual": "b4a07fac69af21a9c8f55c1eece69abf431b0ecc817227cc3449287d1650bc30",
+      "expected": "b4a07fac69af21a9c8f55c1eece69abf431b0ecc817227cc3449287d1650bc30"
+    },
+    {
+      "check": "9120402-P4/source/service/events.jsonl",
+      "matched": true,
+      "actual": "ac97a9125f1871c2e4eb9e78960ee80a8c20d31ebd95a9c01eb45731024ff1e7",
+      "expected": "ac97a9125f1871c2e4eb9e78960ee80a8c20d31ebd95a9c01eb45731024ff1e7"
+    },
+    {
+      "check": "9120402-P4/source/status.json",
+      "matched": true,
+      "actual": "c89eaca2578e2a862af7ee46e835a3e46c0ccc0058cfee427d4e6eae51716125",
+      "expected": "c89eaca2578e2a862af7ee46e835a3e46c0ccc0058cfee427d4e6eae51716125"
+    },
+    {
+      "check": "9120402-P4/source/traces/mechanism-2409154.jsonl",
+      "matched": true,
+      "actual": "3f2cef2529ade3cab23b100be5241c611fc32385be458e5829505816251a4af3",
+      "expected": "3f2cef2529ade3cab23b100be5241c611fc32385be458e5829505816251a4af3"
+    },
+    {
+      "check": "9120402-P4/source/traces/mechanism-2409835.jsonl",
+      "matched": true,
+      "actual": "4eaccbeb234632983ebd9722a2a52fff2613be90c0666a2112bc0616c31c5265",
+      "expected": "4eaccbeb234632983ebd9722a2a52fff2613be90c0666a2112bc0616c31c5265"
+    },
+    {
+      "check": "9120402-P4/source/epd-profile/epd-2409154.jsonl",
+      "matched": true,
+      "actual": "00cfab66d6d069fc410f3354aefadd15dde33dd1ce1e2f79c9cb99fe701e0224",
+      "expected": "00cfab66d6d069fc410f3354aefadd15dde33dd1ce1e2f79c9cb99fe701e0224"
+    },
+    {
+      "check": "9120402-P4/source/epd-profile/epd-2409835.jsonl",
+      "matched": true,
+      "actual": "2a17f6ce86cc6c2a31f68ff4ee393549ad202671c09ebe031108efca6ba93424",
+      "expected": "2a17f6ce86cc6c2a31f68ff4ee393549ad202671c09ebe031108efca6ba93424"
+    },
+    {
+      "check": "9120402-P4/source/metrics.jsonl",
+      "matched": true,
+      "actual": "465a4cc1015f5946a46aee969fd1ba53b74c7bd438a455f390d6f9e539a28d1b",
+      "expected": "465a4cc1015f5946a46aee969fd1ba53b74c7bd438a455f390d6f9e539a28d1b"
+    },
+    {
+      "check": "9120402-P4/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "c88475ba0ef62310602e8fb02907565fb37f3c3f87570abea837542e8799a68c",
+      "expected": "c88475ba0ef62310602e8fb02907565fb37f3c3f87570abea837542e8799a68c"
+    },
+    {
+      "check": "9120402-P4/source/consistency-audit.json",
+      "matched": true,
+      "actual": "6a4da813b0a2d9f0e1dc5b15124f978caa3a68a53a41067ffbb665af9fd7971a",
+      "expected": "6a4da813b0a2d9f0e1dc5b15124f978caa3a68a53a41067ffbb665af9fd7971a"
+    },
+    {
+      "check": "9120402-P4/source/isolated/run.json",
+      "matched": true,
+      "actual": "d5e8fd57802a3aa8e3bd0d6e83475cc3c979b6e4ee22bcf80fb42fae0b09b4be",
+      "expected": "d5e8fd57802a3aa8e3bd0d6e83475cc3c979b6e4ee22bcf80fb42fae0b09b4be"
+    },
+    {
+      "check": "9120402-P4/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "b7aa34b91ef275f9616e991bb9656a0ae18075034c494164654357db8dccd65b",
+      "expected": "b7aa34b91ef275f9616e991bb9656a0ae18075034c494164654357db8dccd65b"
+    },
+    {
+      "check": "9120402-P4/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P4/service/aux_count",
+      "matched": true,
+      "actual": 5127,
+      "expected": 5127
+    },
+    {
+      "check": "9120402-P4/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P4/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-P4/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120402-P4/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X1/case",
+      "matched": true,
+      "actual": [
+        "X",
+        1,
+        9120402
+      ],
+      "expected": [
+        "X",
+        1,
+        9120402
+      ]
+    },
+    {
+      "check": "9120402-X1/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120402-X1/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120402-X1/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120402-X1/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X1/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X1/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X1/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X1/source/service/run.json",
+      "matched": true,
+      "actual": "1d5dc61a236d9a66348b96a1747f1f9d24027537047087a6d75abb409487f970",
+      "expected": "1d5dc61a236d9a66348b96a1747f1f9d24027537047087a6d75abb409487f970"
+    },
+    {
+      "check": "9120402-X1/source/service/events.jsonl",
+      "matched": true,
+      "actual": "eefc9f6e5099a1764a6a7d920b99e920ee680635122c5bffb5e48883da0e85c5",
+      "expected": "eefc9f6e5099a1764a6a7d920b99e920ee680635122c5bffb5e48883da0e85c5"
+    },
+    {
+      "check": "9120402-X1/source/status.json",
+      "matched": true,
+      "actual": "e3b964a26e15d6e7b536d124b072cbb35cfb73d26fbf35cd5dd5fa85cb98506b",
+      "expected": "e3b964a26e15d6e7b536d124b072cbb35cfb73d26fbf35cd5dd5fa85cb98506b"
+    },
+    {
+      "check": "9120402-X1/source/traces/mechanism-2444062.jsonl",
+      "matched": true,
+      "actual": "0c18d7e4607f66db52db3c653701d232e752821833d30ebc4a48d4b15d894934",
+      "expected": "0c18d7e4607f66db52db3c653701d232e752821833d30ebc4a48d4b15d894934"
+    },
+    {
+      "check": "9120402-X1/source/traces/mechanism-2444652.jsonl",
+      "matched": true,
+      "actual": "a8ed6d1be933632e84e6f87539b322da9da7b3070aa9878d9ec072e24146165a",
+      "expected": "a8ed6d1be933632e84e6f87539b322da9da7b3070aa9878d9ec072e24146165a"
+    },
+    {
+      "check": "9120402-X1/source/epd-profile/epd-2444062.jsonl",
+      "matched": true,
+      "actual": "571a1c317e562c4f7e3c2376b8f9e530a429e48f2e21d670c03c774037354b4d",
+      "expected": "571a1c317e562c4f7e3c2376b8f9e530a429e48f2e21d670c03c774037354b4d"
+    },
+    {
+      "check": "9120402-X1/source/epd-profile/epd-2444652.jsonl",
+      "matched": true,
+      "actual": "d88546aa37b7cefbe75a4a4e7434570aeace829fbfa57283749e3f6cb25f4c76",
+      "expected": "d88546aa37b7cefbe75a4a4e7434570aeace829fbfa57283749e3f6cb25f4c76"
+    },
+    {
+      "check": "9120402-X1/source/metrics.jsonl",
+      "matched": true,
+      "actual": "9dfc7c0d6fc572f46eea2f130a7c2511e485a1fc2e6a87afe06ae4720fcb5f31",
+      "expected": "9dfc7c0d6fc572f46eea2f130a7c2511e485a1fc2e6a87afe06ae4720fcb5f31"
+    },
+    {
+      "check": "9120402-X1/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "6e11fb2b6d0a3a6e40e20ee8039cd3cdc9c551d4ffcd08673e32012f1b6f1cca",
+      "expected": "6e11fb2b6d0a3a6e40e20ee8039cd3cdc9c551d4ffcd08673e32012f1b6f1cca"
+    },
+    {
+      "check": "9120402-X1/source/consistency-audit.json",
+      "matched": true,
+      "actual": "deb92f8192000d983aebed87924eadacf73bcc8fbab94b81ebb0bf4a700aa57c",
+      "expected": "deb92f8192000d983aebed87924eadacf73bcc8fbab94b81ebb0bf4a700aa57c"
+    },
+    {
+      "check": "9120402-X1/source/isolated/run.json",
+      "matched": true,
+      "actual": "c4c8a59f9957ac497268faa9cf4f4fa4e89b347e31acf7b93b41326d8613b87d",
+      "expected": "c4c8a59f9957ac497268faa9cf4f4fa4e89b347e31acf7b93b41326d8613b87d"
+    },
+    {
+      "check": "9120402-X1/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "61b805106ec42c392d316a87dba8392650d17e86a247f16276e8a5c69f005d2a",
+      "expected": "61b805106ec42c392d316a87dba8392650d17e86a247f16276e8a5c69f005d2a"
+    },
+    {
+      "check": "9120402-X1/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X1/service/aux_count",
+      "matched": true,
+      "actual": 2649,
+      "expected": 2649
+    },
+    {
+      "check": "9120402-X1/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X1/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X1/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120402-X1/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X4/case",
+      "matched": true,
+      "actual": [
+        "X",
+        4,
+        9120402
+      ],
+      "expected": [
+        "X",
+        4,
+        9120402
+      ]
+    },
+    {
+      "check": "9120402-X4/R",
+      "matched": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "check": "9120402-X4/fixture",
+      "matched": true,
+      "actual": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "expected": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0"
+    },
+    {
+      "check": "9120402-X4/RGB",
+      "matched": true,
+      "actual": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63",
+      "expected": "769b77ab69f559335d0027b766e4e6198bd0e57cf1135a3a3001dee0b193ac63"
+    },
+    {
+      "check": "9120402-X4/service_readiness_conservation_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X4/service_readiness_conservation_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X4/current_capture_consistency_binding_checked",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X4/current_capture_consistency_binding_complete",
+      "matched": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "9120402-X4/source/service/run.json",
+      "matched": true,
+      "actual": "6faaab5b554862688107e04593ebe209710a4f5fc3ee137f8fe2315e8d6b4af5",
+      "expected": "6faaab5b554862688107e04593ebe209710a4f5fc3ee137f8fe2315e8d6b4af5"
+    },
+    {
+      "check": "9120402-X4/source/service/events.jsonl",
+      "matched": true,
+      "actual": "5e18cb7eed4ebbfb6c8360eb4014ed9555c755e4e412ba63fccca5d02a58e694",
+      "expected": "5e18cb7eed4ebbfb6c8360eb4014ed9555c755e4e412ba63fccca5d02a58e694"
+    },
+    {
+      "check": "9120402-X4/source/status.json",
+      "matched": true,
+      "actual": "37c2c96f917dbcdfb8f385e904a89e4e659b952377d39e15665820350c3e2275",
+      "expected": "37c2c96f917dbcdfb8f385e904a89e4e659b952377d39e15665820350c3e2275"
+    },
+    {
+      "check": "9120402-X4/source/traces/mechanism-2463143.jsonl",
+      "matched": true,
+      "actual": "8800c3ba9d8cf3b3792ae9c3930967219e63abeea43ca40d1df0782f3f731536",
+      "expected": "8800c3ba9d8cf3b3792ae9c3930967219e63abeea43ca40d1df0782f3f731536"
+    },
+    {
+      "check": "9120402-X4/source/traces/mechanism-2464057.jsonl",
+      "matched": true,
+      "actual": "891ee2f5e0db34aa20b3a31f97ac8805089c7cfbf2e78646e68c18b113cdee73",
+      "expected": "891ee2f5e0db34aa20b3a31f97ac8805089c7cfbf2e78646e68c18b113cdee73"
+    },
+    {
+      "check": "9120402-X4/source/epd-profile/epd-2463143.jsonl",
+      "matched": true,
+      "actual": "9610eb6882672737f239a0079ac71a802ecbe09281f80ff46249e7bab264e383",
+      "expected": "9610eb6882672737f239a0079ac71a802ecbe09281f80ff46249e7bab264e383"
+    },
+    {
+      "check": "9120402-X4/source/epd-profile/epd-2464057.jsonl",
+      "matched": true,
+      "actual": "54925ede832a866e787279b1957dc6dfcb5f1f0dcf97c33b4dc95b9dfb5eb28f",
+      "expected": "54925ede832a866e787279b1957dc6dfcb5f1f0dcf97c33b4dc95b9dfb5eb28f"
+    },
+    {
+      "check": "9120402-X4/source/metrics.jsonl",
+      "matched": true,
+      "actual": "0ef650e8276d29db8098e8433355e3642646b6701f652d95f824eb019f2a420e",
+      "expected": "0ef650e8276d29db8098e8433355e3642646b6701f652d95f824eb019f2a420e"
+    },
+    {
+      "check": "9120402-X4/source/ec-audit.jsonl",
+      "matched": true,
+      "actual": "3c9229b2a57c1a0aaf19bb117f3028ef7cc9631558f5390994b4210329ec5bb5",
+      "expected": "3c9229b2a57c1a0aaf19bb117f3028ef7cc9631558f5390994b4210329ec5bb5"
+    },
+    {
+      "check": "9120402-X4/source/consistency-audit.json",
+      "matched": true,
+      "actual": "051a1dc53e3fea950807e6091663a55df509f127f8e881eda84de0d6d84bc576",
+      "expected": "051a1dc53e3fea950807e6091663a55df509f127f8e881eda84de0d6d84bc576"
+    },
+    {
+      "check": "9120402-X4/source/isolated/run.json",
+      "matched": true,
+      "actual": "81cb4510988e4e593ebc36f632f71b570597c3bf4d77929cb20c077a4ca2f0eb",
+      "expected": "81cb4510988e4e593ebc36f632f71b570597c3bf4d77929cb20c077a4ca2f0eb"
+    },
+    {
+      "check": "9120402-X4/source/isolated/events.jsonl",
+      "matched": true,
+      "actual": "edd98584ea3e7e0158ecd66a8503e373295ccea847d60764f40176181e867c4d",
+      "expected": "edd98584ea3e7e0158ecd66a8503e373295ccea847d60764f40176181e867c4d"
+    },
+    {
+      "check": "9120402-X4/service/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X4/service/aux_count",
+      "matched": true,
+      "actual": 2568,
+      "expected": 2568
+    },
+    {
+      "check": "9120402-X4/service/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X4/isolated/invalid_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "9120402-X4/isolated/aux_count",
+      "matched": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "check": "9120402-X4/isolated/no_duplicate_aux",
+      "matched": true,
+      "actual": 0,
+      "expected": 0
+    }
+  ],
+  "check_count": 312,
+  "mismatch_count": 0,
+  "sources": [
+    {
+      "arm": "9120401-N1",
+      "attainment_sha256": "35fd1efc43b30ef81b1136719f18b64abc4a8e967ac3067ae445325c83b16edf"
+    },
+    {
+      "arm": "9120401-N4",
+      "attainment_sha256": "2fb39d281229a6a545f0cfe1b588ad63dbd38847813e29ec0b34e898a8400c68"
+    },
+    {
+      "arm": "9120401-P1",
+      "attainment_sha256": "d9c7f52a7984dfde588223510f6b082ecb063462801be778380bd7a88ed59a54"
+    },
+    {
+      "arm": "9120401-P4",
+      "attainment_sha256": "b4b5ba0b2b369757a9ab528f64adfc890787a46ee3e2c858194baa29333c8925"
+    },
+    {
+      "arm": "9120401-X1",
+      "attainment_sha256": "fe1a97100cd41c49206dead66d33622960af4536c7f8ffbe64c32d0b127039d7"
+    },
+    {
+      "arm": "9120401-X4",
+      "attainment_sha256": "d6f8eebdf407027db9736da568387c21e80028395f351fa33fd10552311076ba"
+    },
+    {
+      "arm": "9120402-N1",
+      "attainment_sha256": "f9d72e740ef582b6f6853f2fe8f79877ce43c6c367ec86d847d33fd7c7383a0a"
+    },
+    {
+      "arm": "9120402-N4",
+      "attainment_sha256": "b3f5b4573f6734dd7a197cb31a7ad82e68978b4bfb36315e159996d2e4c6fef0"
+    },
+    {
+      "arm": "9120402-P1",
+      "attainment_sha256": "5c6578c073873d45467b2c8633782a35350f9b0d337074147892c4d1ab478170"
+    },
+    {
+      "arm": "9120402-P4",
+      "attainment_sha256": "8c2a2c04f71eccc6dd7205b01500acded521bff9e967f7cb154f4848b0334140"
+    },
+    {
+      "arm": "9120402-X1",
+      "attainment_sha256": "712cd94d1ddc02656ea63da2bef71c65fdc116a7190d50bc3bd36837c5e935c3"
+    },
+    {
+      "arm": "9120402-X4",
+      "attainment_sha256": "c42df34a3ef5496739e0658135b7d5b25e14a6f196cba9825b56106cb96ab3e0"
+    }
+  ],
+  "arms": [
+    {
+      "arm": "9120401-N1",
+      "seed": 9120401,
+      "placement": "N",
+      "pool_workers": 1,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 17.294444444444444,
+      "primary_SSE_rps": 17.294444444444444,
+      "isolated_E_ready_ms": 93.72572254166666,
+      "isolated_API_return_ms": 93.8743955,
+      "isolated_SSE_ms": 286.78484841666665,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 5213
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": 1.1134041222365383,
+          "relative_gap": 0.06437929392951394,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 1.1134041222365383,
+          "relative_gap": 0.06437929392951394,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120401-N4",
+      "seed": 9120401,
+      "placement": "N",
+      "pool_workers": 4,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 17.244444444444444,
+      "primary_SSE_rps": 17.244444444444444,
+      "isolated_E_ready_ms": 93.68407320833334,
+      "isolated_API_return_ms": 93.83546408333332,
+      "isolated_SSE_ms": 284.4535365,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 5192
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": 1.163404122236539,
+          "relative_gap": 0.067465445232789,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 17.75741066163737,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.5129662171929255,
+          "relative_gap": 0.029746752285672227,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120401-P1",
+      "seed": 9120401,
+      "placement": "P",
+      "pool_workers": 1,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 13.272222222222222,
+      "primary_SSE_rps": 13.272222222222222,
+      "isolated_E_ready_ms": 150.817064,
+      "isolated_API_return_ms": 150.98195045833333,
+      "isolated_SSE_ms": 348.04154416666665,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 3987,
+            "not_dispatched": 1
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 3987,
+            "wall_ms_per_R3": {
+              "n": 3987,
+              "mean": 59.395430324303994,
+              "median": 59.108411,
+              "minimum": 53.579753,
+              "maximum": 99.17729
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 3987,
+              "mean": 56.49397022623527,
+              "median": 56.005378,
+              "minimum": 53.534038,
+              "maximum": 72.560485
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8218657678181753,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7816329468706795,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 2388,
+            "wall_ms_per_R3": {
+              "n": 2388,
+              "mean": 59.29569784463987,
+              "median": 59.103215500000005,
+              "minimum": 53.579753,
+              "maximum": 74.843511
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 2388,
+              "mean": 56.335178270100506,
+              "median": 55.959605999999994,
+              "minimum": 53.534426,
+              "maximum": 70.077255
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8204857506934905,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7794359509060493,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 56.049954875,
+              "median": 55.238372999999996,
+              "minimum": 54.321875,
+              "maximum": 59.665197
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 55.80533608333334,
+              "median": 55.1837705,
+              "minimum": 54.326411,
+              "maximum": 59.34183
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7755737932698572,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7721052197118926,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 11.205747258236393,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": -2.0664749639858293,
+          "relative_gap": -0.15569924383317257,
+          "nominal_binding_resources": [
+            "media_pool"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 13.656004190190027,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.3837819679678045,
+          "relative_gap": 0.02891618008966296,
+          "nominal_binding_resources": [
+            "media_pool"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120401-P4",
+      "seed": 9120401,
+      "placement": "P",
+      "pool_workers": 4,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 17.044444444444444,
+      "primary_SSE_rps": 17.044444444444444,
+      "isolated_E_ready_ms": 152.35016495833335,
+      "isolated_API_return_ms": 152.520244625,
+      "isolated_SSE_ms": 346.289294375,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 5132
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 5132,
+            "wall_ms_per_R3": {
+              "n": 5132,
+              "mean": 65.38592314945441,
+              "median": 64.880562,
+              "minimum": 57.035799,
+              "maximum": 125.669267
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 5132,
+              "mean": 60.60247085502728,
+              "median": 60.317173499999996,
+              "minimum": 55.521551,
+              "maximum": 75.606032
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.9047573464879392,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8384768797867524,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 3067,
+            "wall_ms_per_R3": {
+              "n": 3067,
+              "mean": 65.02322557711118,
+              "median": 64.636994,
+              "minimum": 57.273548,
+              "maximum": 85.422699
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 3067,
+              "mean": 60.43232001043365,
+              "median": 60.165313,
+              "minimum": 56.109326,
+              "maximum": 75.503211
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8997386317963868,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8361227257851898,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 55.21138291666667,
+              "median": 54.646004500000004,
+              "minimum": 54.080211,
+              "maximum": 58.632692
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 54.948082416666665,
+              "median": 54.593402499999996,
+              "minimum": 54.084505,
+              "maximum": 58.009789
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7639703149779523,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7602445254287848,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": 1.3634041222365383,
+          "relative_gap": 0.07999111538545531,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 18.42542214098334,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 1.3809776965388956,
+          "relative_gap": 0.08102215951010469,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120401-X1",
+      "seed": 9120401,
+      "placement": "X",
+      "pool_workers": 1,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 8.566666666666666,
+      "primary_SSE_rps": 8.566666666666666,
+      "isolated_E_ready_ms": 153.35299870833333,
+      "isolated_API_return_ms": 153.49711179166667,
+      "isolated_SSE_ms": 352.47890120833335,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 2598
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 2598,
+            "wall_ms_per_R3": {
+              "n": 2598,
+              "mean": 58.02266640839107,
+              "median": 57.922791000000004,
+              "minimum": 54.747832,
+              "maximum": 75.502628
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 2598,
+              "mean": 58.02317631832178,
+              "median": 57.9243525,
+              "minimum": 54.752547,
+              "maximum": 75.17537
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8028705746926328,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8027905652739105,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 1541,
+            "wall_ms_per_R3": {
+              "n": 1541,
+              "mean": 57.993450960415316,
+              "median": 57.932372,
+              "minimum": 55.314315,
+              "maximum": 64.111916
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 1541,
+              "mean": 57.99446786761843,
+              "median": 57.935025,
+              "minimum": 55.319263,
+              "maximum": 63.951446
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8024663150307086,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8023933641065383,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 58.59662233333333,
+              "median": 58.390209999999996,
+              "minimum": 56.920225,
+              "maximum": 62.27898
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 58.54262504166667,
+              "median": 58.394897,
+              "minimum": 56.924852,
+              "maximum": 60.885103
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8108125110397703,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8099774957507443,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 7.899289133746463,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": -0.6673775329202032,
+          "relative_gap": -0.07790399216967353,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 8.784915221244667,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.2182485545780004,
+          "relative_gap": 0.025476484970194602,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120401-X4",
+      "seed": 9120401,
+      "placement": "X",
+      "pool_workers": 4,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 8.633333333333333,
+      "primary_SSE_rps": 8.63888888888889,
+      "isolated_E_ready_ms": 153.17842375,
+      "isolated_API_return_ms": 153.32363229166666,
+      "isolated_SSE_ms": 347.0037986666667,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 2611
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 2611,
+            "wall_ms_per_R3": {
+              "n": 2611,
+              "mean": 57.571232478743774,
+              "median": 57.516224,
+              "minimum": 54.381107,
+              "maximum": 66.480641
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 2611,
+              "mean": 57.57136762045194,
+              "median": 57.520693,
+              "minimum": 54.380437,
+              "maximum": 66.486259
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7966239982947019,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7965394810869858,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 1555,
+            "wall_ms_per_R3": {
+              "n": 1555,
+              "mean": 57.177242138263665,
+              "median": 57.094844,
+              "minimum": 54.381107,
+              "maximum": 66.480641
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 1555,
+              "mean": 57.17857578199357,
+              "median": 57.093581,
+              "minimum": 54.380437,
+              "maximum": 66.486259
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7911722796704976,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7911049357545994,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 58.06899058333334,
+              "median": 57.710975000000005,
+              "minimum": 56.021316,
+              "maximum": 64.852639
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 58.02060066666667,
+              "median": 57.715923000000004,
+              "minimum": 56.026285,
+              "maximum": 63.58785
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8035115710352738,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8027549293611708,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 7.899289133746463,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": -0.7340441995868696,
+          "relative_gap": -0.08502442466257178,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 8.918103684141418,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.28477035080808477,
+          "relative_gap": 0.03298498271908318,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120402-N1",
+      "seed": 9120402,
+      "placement": "N",
+      "pool_workers": 1,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 17.244444444444444,
+      "primary_SSE_rps": 17.238888888888887,
+      "isolated_E_ready_ms": 94.225752375,
+      "isolated_API_return_ms": 94.40166579166667,
+      "isolated_SSE_ms": 287.3691605833333,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 5196
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": 1.163404122236539,
+          "relative_gap": 0.067465445232789,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 1.163404122236539,
+          "relative_gap": 0.067465445232789,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120402-N4",
+      "seed": 9120402,
+      "placement": "N",
+      "pool_workers": 4,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 17.13888888888889,
+      "primary_SSE_rps": 17.144444444444446,
+      "isolated_E_ready_ms": 94.20468279166666,
+      "isolated_API_return_ms": 94.35701070833333,
+      "isolated_SSE_ms": 286.4982649583333,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 5178
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 0,
+            "wall_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "minimum": null,
+              "maximum": null
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": null,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": null,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": 1.2689596777920933,
+          "relative_gap": 0.07403978671072181,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 17.75741066163737,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.6185217727484797,
+          "relative_gap": 0.03608879063038131,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120402-P1",
+      "seed": 9120402,
+      "placement": "P",
+      "pool_workers": 1,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 13.533333333333333,
+      "primary_SSE_rps": 13.533333333333333,
+      "isolated_E_ready_ms": 149.34600133333333,
+      "isolated_API_return_ms": 149.51060470833332,
+      "isolated_SSE_ms": 342.23232770833334,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 4086
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 4086,
+            "wall_ms_per_R3": {
+              "n": 4086,
+              "mean": 57.950533842878116,
+              "median": 58.019504999999995,
+              "minimum": 53.80427,
+              "maximum": 73.467888
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 4086,
+              "mean": 55.206339945423395,
+              "median": 55.067718,
+              "minimum": 53.792451,
+              "maximum": 69.223567
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8018724627837485,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7638176960246075,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 2436,
+            "wall_ms_per_R3": {
+              "n": 2436,
+              "mean": 58.08759435755337,
+              "median": 58.0907095,
+              "minimum": 53.833625,
+              "maximum": 73.467888
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 2436,
+              "mean": 55.271495758620695,
+              "median": 55.057623,
+              "minimum": 53.833989,
+              "maximum": 69.223567
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8037689949667141,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7647191715284748,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 54.95796708333333,
+              "median": 54.700403,
+              "minimum": 54.475373,
+              "maximum": 57.721138
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 54.842932166666664,
+              "median": 54.658999,
+              "minimum": 54.479278,
+              "maximum": 57.724844
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7604637523130706,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7587896993749148,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 11.205747258236393,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": -2.3275860750969404,
+          "relative_gap": -0.1719891188495276,
+          "nominal_binding_resources": [
+            "media_pool"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 13.656004190190027,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.12267085685669343,
+          "relative_gap": 0.009064349028819712,
+          "nominal_binding_resources": [
+            "media_pool"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120402-P4",
+      "seed": 9120402,
+      "placement": "P",
+      "pool_workers": 4,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 17.011111111111113,
+      "primary_SSE_rps": 17.016666666666666,
+      "isolated_E_ready_ms": 150.58979083333335,
+      "isolated_API_return_ms": 150.75384429166667,
+      "isolated_SSE_ms": 349.089221875,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 5127
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 5127,
+            "wall_ms_per_R3": {
+              "n": 5127,
+              "mean": 65.08560461692998,
+              "median": 64.55307,
+              "minimum": 56.216975,
+              "maximum": 105.794589
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 5127,
+              "mean": 60.39248840393993,
+              "median": 60.122997,
+              "minimum": 55.662404,
+              "maximum": 80.477904
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.9006017823313104,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8355716281045417,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 3062,
+            "wall_ms_per_R3": {
+              "n": 3062,
+              "mean": 64.79825435760941,
+              "median": 64.372019,
+              "minimum": 56.216975,
+              "maximum": 85.61038
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 3062,
+              "mean": 60.29868739875898,
+              "median": 60.01652,
+              "minimum": 55.77409,
+              "maximum": 78.076218
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.896625662616043,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8342738266612123,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 54.902307666666665,
+              "median": 54.5813135,
+              "minimum": 54.223683,
+              "maximum": 57.781854
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 54.90629870833334,
+              "median": 54.585559,
+              "minimum": 54.227822,
+              "maximum": 57.786776
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7596935824706216,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7596664190761073,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 18.407848566680983,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": 1.3967374555698697,
+          "relative_gap": 0.08210736185583818,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 18.42542214098334,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 1.414311029872227,
+          "relative_gap": 0.08314042631515377,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120402-X1",
+      "seed": 9120402,
+      "placement": "X",
+      "pool_workers": 1,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 8.755555555555556,
+      "primary_SSE_rps": 8.755555555555556,
+      "isolated_E_ready_ms": 153.89143083333332,
+      "isolated_API_return_ms": 154.04850508333334,
+      "isolated_SSE_ms": 351.93347754166666,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 2649
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 2649,
+            "wall_ms_per_R3": {
+              "n": 2649,
+              "mean": 55.81277607701019,
+              "median": 55.5943,
+              "minimum": 54.084689,
+              "maximum": 67.752841
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 2649,
+              "mean": 55.812016307285774,
+              "median": 55.596849,
+              "minimum": 54.08968,
+              "maximum": 67.51586
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7722919055243563,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.7721976452063797,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 1576,
+            "wall_ms_per_R3": {
+              "n": 1576,
+              "mean": 55.58404662182741,
+              "median": 55.534813,
+              "minimum": 54.176683,
+              "maximum": 60.32593
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 1576,
+              "mean": 55.58664598604061,
+              "median": 55.538331,
+              "minimum": 54.181343,
+              "maximum": 60.331647
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.7691269329283162,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.769079491753425,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 58.6898455,
+              "median": 58.457726,
+              "minimum": 56.597782,
+              "maximum": 65.982147
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 58.63591508333334,
+              "median": 58.462502,
+              "minimum": 56.602746,
+              "maximum": 64.584603
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8121024575732427,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8112682276623023,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 7.899289133746463,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": -0.8562664218090932,
+          "relative_gap": -0.09779692634875428,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 8.784915221244667,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.029359665689110415,
+          "relative_gap": 0.003353261309669971,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    },
+    {
+      "arm": "9120402-X4",
+      "seed": 9120402,
+      "placement": "X",
+      "pool_workers": 4,
+      "R": 3,
+      "fixture_sha256": "152d7cce51185ae8008c35485fe500eef3e3c6828e66f984993b2fcf81dae8d0",
+      "primary_E_ready_rps": 8.466666666666667,
+      "primary_SSE_rps": 8.466666666666667,
+      "isolated_E_ready_ms": 156.08551937500002,
+      "isolated_API_return_ms": 156.26446366666667,
+      "isolated_SSE_ms": 349.82525295833335,
+      "attainment_verdict": "INCONCLUSIVE",
+      "auxiliary_work": {
+        "service": {
+          "terminal_status_counts": {
+            "success": 2568
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 2568,
+            "wall_ms_per_R3": {
+              "n": 2568,
+              "mean": 59.100707196651086,
+              "median": 58.795553,
+              "minimum": 54.691548,
+              "maximum": 71.825844
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 2568,
+              "mean": 59.09943400700935,
+              "median": 58.791446,
+              "minimum": 54.696328,
+              "maximum": 71.831958
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8177876283337121,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8176813308800853,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          },
+          "primary_operation_start_cohort": {
+            "n_R3_operations": 1524,
+            "wall_ms_per_R3": {
+              "n": 1524,
+              "mean": 59.147856286089244,
+              "median": 58.845960500000004,
+              "minimum": 56.4989,
+              "maximum": 71.379214
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 1524,
+              "mean": 59.14695971981627,
+              "median": 58.8473575,
+              "minimum": 56.504033,
+              "maximum": 71.385328
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8184400391737622,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8183388818152496,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates.",
+            "cohort_definition": "Completed R3 auxiliary operation whose start falls in service[60,240); full operation wall/CPU duration retained even if end crosses240. This is not completion throughput."
+          }
+        },
+        "isolated": {
+          "terminal_status_counts": {
+            "success": 24
+          },
+          "invalid_work_events": 0,
+          "full_sent_cohort": {
+            "n_R3_operations": 24,
+            "wall_ms_per_R3": {
+              "n": 24,
+              "mean": 60.122221708333335,
+              "median": 59.8392105,
+              "minimum": 57.28657,
+              "maximum": 75.777537
+            },
+            "thread_CPU_ms_per_R3": {
+              "n": 24,
+              "mean": 60.0715645,
+              "median": 59.843976,
+              "minimum": 57.291467,
+              "maximum": 74.465997
+            },
+            "wall_mean_vs_3x_standalone_unit_ratio": 0.8319225172283146,
+            "thread_CPU_mean_vs_3x_standalone_unit_ratio": 0.8311314250925516,
+            "interpretation": "Auxiliary R3 operation measurements only; no queue wait or native-media/processor demand included. Request samples are not deployment replicates."
+          }
+        }
+      },
+      "frozen_modeled_resource_bounds": {
+        "A": {
+          "value_rps": 7.899289133746463,
+          "frozen_status": "conditional_prediction",
+          "bound_minus_observed_E_rps": -0.5673775329202035,
+          "relative_gap": -0.06701309443939411,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        },
+        "B": {
+          "value_rps": 8.918103684141418,
+          "frozen_status": "predicted",
+          "bound_minus_observed_E_rps": 0.45143701747475085,
+          "relative_gap": 0.05331933277260837,
+          "nominal_binding_resources": [
+            "worker_slot"
+          ],
+          "kind": "Modeled necessary load bound conditional on demand transfer/coverage; descriptive gap, not attainable-point forecast accuracy."
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "seed": 9120401,
+      "kind": "pool4_minus_pool1",
+      "placement": "N",
+      "observed_E_rps_difference": -0.05000000000000071,
+      "observed_relative_pool_response": -0.002891101831031251,
+      "modeled_bound_response_rps": {
+        "A": 0.0,
+        "B": -0.6504379050436135
+      },
+      "scope": "One complete seed block, descriptive only. Difference of upper constraints is not itself a bound on attainable-capacity difference."
+    },
+    {
+      "seed": 9120401,
+      "kind": "pool4_minus_pool1",
+      "placement": "P",
+      "observed_E_rps_difference": 3.772222222222222,
+      "observed_relative_pool_response": 0.2842193386354124,
+      "modeled_bound_response_rps": {
+        "A": 7.20210130844459,
+        "B": 4.769417950793313
+      },
+      "scope": "One complete seed block, descriptive only. Difference of upper constraints is not itself a bound on attainable-capacity difference."
+    },
+    {
+      "seed": 9120401,
+      "kind": "pool4_minus_pool1",
+      "placement": "X",
+      "observed_E_rps_difference": 0.06666666666666643,
+      "observed_relative_pool_response": 0.0077821011673151474,
+      "modeled_bound_response_rps": {
+        "A": 0.0,
+        "B": 0.1331884628967508
+      },
+      "scope": "One complete seed block, descriptive only. Difference of upper constraints is not itself a bound on attainable-capacity difference."
+    },
+    {
+      "seed": 9120401,
+      "kind": "P_minus_X",
+      "pool_workers": 1,
+      "isolated_E_ready_ms_difference": -2.5359347083333432,
+      "isolated_SSE_ms_difference": -4.437357041666701,
+      "observed_E_rps_difference": 4.705555555555556,
+      "scope": "No prespecified elapsed-equivalence margin; do not claim statistically equivalent isolated latency."
+    },
+    {
+      "seed": 9120401,
+      "kind": "P_minus_X",
+      "pool_workers": 4,
+      "isolated_E_ready_ms_difference": -0.8282587916666557,
+      "isolated_SSE_ms_difference": -0.7145042916666853,
+      "observed_E_rps_difference": 8.411111111111111,
+      "scope": "No prespecified elapsed-equivalence margin; do not claim statistically equivalent isolated latency."
+    },
+    {
+      "seed": 9120402,
+      "kind": "pool4_minus_pool1",
+      "placement": "N",
+      "observed_E_rps_difference": -0.10555555555555429,
+      "observed_relative_pool_response": -0.006121134020618535,
+      "modeled_bound_response_rps": {
+        "A": 0.0,
+        "B": -0.6504379050436135
+      },
+      "scope": "One complete seed block, descriptive only. Difference of upper constraints is not itself a bound on attainable-capacity difference."
+    },
+    {
+      "seed": 9120402,
+      "kind": "pool4_minus_pool1",
+      "placement": "P",
+      "observed_E_rps_difference": 3.4777777777777796,
+      "observed_relative_pool_response": 0.25697865353037774,
+      "modeled_bound_response_rps": {
+        "A": 7.20210130844459,
+        "B": 4.769417950793313
+      },
+      "scope": "One complete seed block, descriptive only. Difference of upper constraints is not itself a bound on attainable-capacity difference."
+    },
+    {
+      "seed": 9120402,
+      "kind": "pool4_minus_pool1",
+      "placement": "X",
+      "observed_E_rps_difference": -0.28888888888888964,
+      "observed_relative_pool_response": -0.032994923857868064,
+      "modeled_bound_response_rps": {
+        "A": 0.0,
+        "B": 0.1331884628967508
+      },
+      "scope": "One complete seed block, descriptive only. Difference of upper constraints is not itself a bound on attainable-capacity difference."
+    },
+    {
+      "seed": 9120402,
+      "kind": "P_minus_X",
+      "pool_workers": 1,
+      "isolated_E_ready_ms_difference": -4.545429499999983,
+      "isolated_SSE_ms_difference": -9.701149833333318,
+      "observed_E_rps_difference": 4.777777777777777,
+      "scope": "No prespecified elapsed-equivalence margin; do not claim statistically equivalent isolated latency."
+    },
+    {
+      "seed": 9120402,
+      "kind": "P_minus_X",
+      "pool_workers": 4,
+      "isolated_E_ready_ms_difference": -5.495728541666665,
+      "isolated_SSE_ms_difference": -0.7360310833333301,
+      "observed_E_rps_difference": 8.544444444444446,
+      "scope": "No prespecified elapsed-equivalence margin; do not claim statistically equivalent isolated latency."
+    }
+  ],
+  "interpretation_limits": [
+    "All resource rates in A/B are modeled necessary constraints; gaps and bound responses are not attainable-point errors or a calibration championship.",
+    "A uses baseline+standalone work-time transfer; B has fresh condition-matched profiles. B accuracy cannot retrospectively validate A zero-shot transfer.",
+    "Observed in-path work-time transfer discrepancy is measured. CPU frequency or another cause is not identified; no trace-driven refitting is performed.",
+    "Two complete six-cell seed blocks are evaluated separately; request samples do not create additional deployment replicates.",
+    "Probe placement is controlled redundant real work; this does not establish a natural production speedup, semantic quality, complete black-box discovery or superiority over equivalent operational tracing.",
+    "Natural input/protocol/admission were locked before these unsealed outcomes. No choice or trigger is changed using them."
+  ],
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "remote_operations": 0,
+  "gpu_operations": 0
+}

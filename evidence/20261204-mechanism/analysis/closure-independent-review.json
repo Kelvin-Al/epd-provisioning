@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "kind": "independent_local_closure_review",
+  "reviewer": "delegated_evidence_auditor",
+  "review_disposition": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "blockers": [],
+  "scope": "Read-only local captured-artifact verification and direct raw event arithmetic. Independent from closure/report authorship; not an independent external scientific reviewer. No remote Slurm query, auth or GPU activity.",
+  "source_sha256": {
+    "snapshot-manifest.json": "8ebe14777f3a1169890b64b2377dccd985bd8b5703d96635d26fd1fd1bd5b4a0",
+    "resource-ledger-final.json": "5ceb252c60fc77d93924d6d4df30b8cfc4ff22b8d46f6c5f37fe388843c51ad3",
+    "main-release-record.json": "5b3c82f21ff72b5e872e44f9f7ea353e960a032be84e2318dc025d47a0f23491",
+    "post-integrity.json": "823ff31d47ccbffda3425d0528c062341e21bb2e3f378175963ab423dd9896f1",
+    "natural-admission-status.json": "0d28e9cc552645c5c57ecb2f5e21a364805765379e0ab5e567f92ced8a412c90",
+    "progress.json": "fd5894646a32094d879036af01585403db5daca73e9d5b591ccf83beab53eecb",
+    "predictions/freeze-B.json": "b23c4a3fee79eaf259c765adb1f78e0a0c77271f30de2e98edb78fb70ce5b44b",
+    "natural/main-source-approval.json": "03e3456202b9fdfbbe924659450576ed227f48538b1f6ed71a8500323788fd2d",
+    "RESULTS.md": "06f7480ab14904da1d23f6793e4c17e373061a5d7a7a4fa99fcc3de7565e555a",
+    "comparison-v2.json": "d86e1d7a957c046b966c89b78de2132946347ae03d5c7171ec9bd6fce37046ea"
+  },
+  "closure_archive_sha256": "6dfbf423092ef5e583fde41d500c2588a5ddd6a2925f03b54bcc66ae8b314039",
+  "verified_capture_files": 493,
+  "resource_accounting": {
+    "known_top_level_job_ids": [
+      847727,
+      847749,
+      848119
+    ],
+    "all_terminal": true,
+    "reserved_GPU_hours": 7.507777777777778,
+    "remaining_grant_reserved_GPU_hours": 4.492222222222222,
+    "peak_known_simultaneous_reserved_GPUs": 4,
+    "deadline_UTC": "2026-12-04T10:00:00Z",
+    "last_allocation_end_UTC": "2026-12-04T09:00:33",
+    "rule": "Recomputed max(ElapsedRaw, UTC end-start) times allocated GPU count; no job-step duplication; includes unallocated cancellation and one-second failure. Reserved allocation cost is not GPU kernel busy time or per-estimator cost."
+  },
+  "lifecycle": {
+    "main_validation_slots": 12,
+    "main_calibration_slots": 6,
+    "all_attempts_completed_reaped_GPU_idle": true,
+    "final_measurement_end_UTC": "2026-12-04T08:57:53.290635Z",
+    "main_progress_finished_UTC": "2026-12-04T08:57:53.292423+00:00",
+    "release_action_UTC": "2026-12-04T08:59:54.219508+00:00",
+    "scheduler_main_end_UTC": "2026-12-04T08:59:54",
+    "release_followed_measurements": true,
+    "natural_started_after_main_terminal": true,
+    "status_sources": [
+      {
+        "directory": "calibration/N1",
+        "status_sha256": "5d548708d5f4b90baa71053787244b6a1ec9c65a24678132e76441d841892322",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "calibration/X1",
+        "status_sha256": "ab8dea0455c82f1c17e83b46c280afd9438e5e58f5936e6b8bdbc38a968536e5",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "calibration/P4",
+        "status_sha256": "59d6606d4976fbd3529eca99b00cb0e88b3343575a1f48e072a8632538c7afd5",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "calibration/P1",
+        "status_sha256": "c1a32c9636d5da7cda18dcb209a2e02fd6dd3b09671c36cf52bdfc061d741001",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "calibration/N4",
+        "status_sha256": "b527b4f82dc61a6bbeec9fb55f93d86fc1284ed2fd0eb594f583558443611218",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "calibration/X4",
+        "status_sha256": "30637acd03c8749f17365c50de98642dd262c9cb6eaa60e5ae4f8d156e81f8ef",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120401-X4",
+        "status_sha256": "f031ef08cd8bf265c78847edfde3da8e53d9e74b065cae486a8898ee41f6c7e8",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120401-P1",
+        "status_sha256": "e4a5d7f9a225aeab93ad4f8b97c2b3b313d579560d9365e7bfc3466edb0cd5a8",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120401-X1",
+        "status_sha256": "dad81e4c595aa90e0424a39f368b1c6ff87da3b5e3df9da9b1bc1123afbf6c6e",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120401-N1",
+        "status_sha256": "8c8a9b266716ea411943b08cb550dad8f8e65723ff020704305a2f78e1a6a0bc",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120401-N4",
+        "status_sha256": "7f7cbd7a70bea976f24c78ad79cffb95c3183cd8dbd4c04dcd742f84405be472",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120401-P4",
+        "status_sha256": "99a0ce2e363c970e8b1e16b487616b66fbd6ac7006f942714103d0de64738477",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120402-P4",
+        "status_sha256": "c89eaca2578e2a862af7ee46e835a3e46c0ccc0058cfee427d4e6eae51716125",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120402-N4",
+        "status_sha256": "0807527bb65d325c9d00d356f087be6e7763d462b979247e05f93c76fa530927",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120402-N1",
+        "status_sha256": "90ef9eef8fde54fdb892bbbbadc833229e95c75e71562356f392df3dd795ff46",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120402-X1",
+        "status_sha256": "e3b964a26e15d6e7b536d124b072cbb35cfb73d26fbf35cd5dd5fa85cb98506b",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120402-P1",
+        "status_sha256": "cc18c1402a451e007373d01428657d6baf48d088e85da005946600c7db03e2d3",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      },
+      {
+        "directory": "validation/9120402-X4",
+        "status_sha256": "37c2c96f917dbcdfb8f385e904a89e4e659b952377d39e15665820350c3e2275",
+        "children_reaped": true,
+        "allocated_gpus_idle": true
+      }
+    ]
+  },
+  "post_integrity": {
+    "checks": 40,
+    "all_SHA_and_declared_bytes_match": true,
+    "kinds": {
+      "model": 14,
+      "original_source": 20,
+      "installed_patch": 5,
+      "container": 1
+    },
+    "captured_after_all_allocation_ends": true,
+    "limitation": "Checks bind the40 listed model/original-source/installed-patch/container files; not every possible container or optional runtime leaf."
+  },
+  "natural_outcome": {
+    "job_id": 848119,
+    "scientific_measurement_status": "NOT_RUN",
+    "allocation_state": "FAILED",
+    "allocated_seconds": 1,
+    "no_allocation_metadata_file_preflight_calibration_prediction_validation_progress": true,
+    "four_planned_arms_retained_NOT_RUN": true,
+    "startup_log_identity_matched": true,
+    "specific_guard_subcondition": "UNKNOWN: original combined guard did not log the failing operands",
+    "no_retry_record_retained": true
+  },
+  "RESULTS_numeric_replay": {
+    "twelve_raw_native_ready_counts_and_SSE_success_counts_recomputed": true,
+    "twelve_isolated_means_recomputed_from24_unique_same_PID_native_points_inside_serial_API_spans": true,
+    "primary_interval_seconds": [
+      60,
+      240
+    ],
+    "run_duration_seconds": 300,
+    "per_arm": [
+      {
+        "cell": "N1",
+        "seed": 9120401,
+        "native_ready_count_primary": 3113,
+        "SSE_success_count_primary": 3113,
+        "native_ready_rps": 17.294444444444444,
+        "SSE_success_rps": 17.294444444444444,
+        "isolated_encoder_ready_mean_ms": 93.72572254166666
+      },
+      {
+        "cell": "N1",
+        "seed": 9120402,
+        "native_ready_count_primary": 3104,
+        "SSE_success_count_primary": 3103,
+        "native_ready_rps": 17.244444444444444,
+        "SSE_success_rps": 17.238888888888887,
+        "isolated_encoder_ready_mean_ms": 94.225752375
+      },
+      {
+        "cell": "N4",
+        "seed": 9120401,
+        "native_ready_count_primary": 3104,
+        "SSE_success_count_primary": 3104,
+        "native_ready_rps": 17.244444444444444,
+        "SSE_success_rps": 17.244444444444444,
+        "isolated_encoder_ready_mean_ms": 93.68407320833334
+      },
+      {
+        "cell": "N4",
+        "seed": 9120402,
+        "native_ready_count_primary": 3085,
+        "SSE_success_count_primary": 3086,
+        "native_ready_rps": 17.13888888888889,
+        "SSE_success_rps": 17.144444444444446,
+        "isolated_encoder_ready_mean_ms": 94.20468279166666
+      },
+      {
+        "cell": "P1",
+        "seed": 9120401,
+        "native_ready_count_primary": 2389,
+        "SSE_success_count_primary": 2389,
+        "native_ready_rps": 13.272222222222222,
+        "SSE_success_rps": 13.272222222222222,
+        "isolated_encoder_ready_mean_ms": 150.817064
+      },
+      {
+        "cell": "P1",
+        "seed": 9120402,
+        "native_ready_count_primary": 2436,
+        "SSE_success_count_primary": 2436,
+        "native_ready_rps": 13.533333333333333,
+        "SSE_success_rps": 13.533333333333333,
+        "isolated_encoder_ready_mean_ms": 149.34600133333333
+      },
+      {
+        "cell": "P4",
+        "seed": 9120401,
+        "native_ready_count_primary": 3068,
+        "SSE_success_count_primary": 3068,
+        "native_ready_rps": 17.044444444444444,
+        "SSE_success_rps": 17.044444444444444,
+        "isolated_encoder_ready_mean_ms": 152.35016495833335
+      },
+      {
+        "cell": "P4",
+        "seed": 9120402,
+        "native_ready_count_primary": 3062,
+        "SSE_success_count_primary": 3063,
+        "native_ready_rps": 17.011111111111113,
+        "SSE_success_rps": 17.016666666666666,
+        "isolated_encoder_ready_mean_ms": 150.58979083333335
+      },
+      {
+        "cell": "X1",
+        "seed": 9120401,
+        "native_ready_count_primary": 1542,
+        "SSE_success_count_primary": 1542,
+        "native_ready_rps": 8.566666666666666,
+        "SSE_success_rps": 8.566666666666666,
+        "isolated_encoder_ready_mean_ms": 153.35299870833333
+      },
+      {
+        "cell": "X1",
+        "seed": 9120402,
+        "native_ready_count_primary": 1576,
+        "SSE_success_count_primary": 1576,
+        "native_ready_rps": 8.755555555555556,
+        "SSE_success_rps": 8.755555555555556,
+        "isolated_encoder_ready_mean_ms": 153.89143083333332
+      },
+      {
+        "cell": "X4",
+        "seed": 9120401,
+        "native_ready_count_primary": 1554,
+        "SSE_success_count_primary": 1555,
+        "native_ready_rps": 8.633333333333333,
+        "SSE_success_rps": 8.63888888888889,
+        "isolated_encoder_ready_mean_ms": 153.17842375
+      },
+      {
+        "cell": "X4",
+        "seed": 9120402,
+        "native_ready_count_primary": 1524,
+        "SSE_success_count_primary": 1524,
+        "native_ready_rps": 8.466666666666667,
+        "SSE_success_rps": 8.466666666666667,
+        "isolated_encoder_ready_mean_ms": 156.08551937500002
+      }
+    ],
+    "pool_contrasts": [
+      {
+        "placement": "N",
+        "seed": 9120401,
+        "pool1_to4_percent": -0.2891101831031251
+      },
+      {
+        "placement": "N",
+        "seed": 9120402,
+        "pool1_to4_percent": -0.6121134020618535
+      },
+      {
+        "placement": "P",
+        "seed": 9120401,
+        "pool1_to4_percent": 28.421933863541238
+      },
+      {
+        "placement": "P",
+        "seed": 9120402,
+        "pool1_to4_percent": 25.697865353037773
+      },
+      {
+        "placement": "X",
+        "seed": 9120401,
+        "pool1_to4_percent": 0.7782101167315147
+      },
+      {
+        "placement": "X",
+        "seed": 9120402,
+        "pool1_to4_percent": -3.2994923857868064
+      }
+    ],
+    "B_direct_saturation_SSE_mean_absolute_relative_error_percent": 2.536030241256947,
+    "same_information_classic_absolute_difference_rps": 0,
+    "main_inventory_leaves": 99,
+    "optional_inventory_leaves": 21
+  },
+  "claim_scope_review": "RESULTS preserves scientific INCONCLUSIVE; discloses instrumented controlled added work, two deployment/seed blocks on one allocation, synthetic inputs, missing observer-off and task quality, conditional profile transfer, strong empirical SSE reference, exact classic equivalence, original wire FAILs and explicit correction, optional NOT_RUN. No stationary/production/quality/attainable-capacity claim was found.",
+  "independence_limits": [
+    "Budget authority and process/GPU-idle observations are supplied captured task artifacts; this review recomputed their internal arithmetic and chronology without querying live scheduler or hardware.",
+    "Sequential raw native-ready timestamp counts and strict-serial unique containment were independently recomputed; service per-request native identity is not inferred from aggregate timestamps.",
+    "No new SSH-session-state verification was performed; the final operator statement about session closure is outside this captured-evidence review.",
+    "No scientific source, gate, input, frozen predictor or outcome was edited."
+  ]
+}

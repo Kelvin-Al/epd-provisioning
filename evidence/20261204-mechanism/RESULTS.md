@@ -9,9 +9,11 @@ The descriptive result supports a narrow mechanism argument: isolated elapsed la
 - [Full primary report and exact two-block table](analysis/primary-final/primary-study-report.md)
 - [Unmodified frozen A/B comparison, with bounds and point forecasts separated](analysis/primary-final/comparison-v2.json)
 - [Per-arm source, outcome and native-boundary qualification](analysis/primary-final/)
+- [Independent complete main12 review and retained negative results](analysis/primary-final/independent-final-review.md)
+- [Independent resource closure review](analysis/closure-independent-review.md)
 - [Complete primary raw-data derivatives and original/published SHA map](results/primary-final/)
 - [Final allocation accounting, release record, integrity rehash and optional-study outcome](results/closure/)
-- [Positioning against previous work](research/mechanism-positioning-and-minimal-test.md)
+- [Pre-experiment positioning against previous work, with historical proposal wording retained](research/mechanism-positioning-and-minimal-test.md)
 
 ## What these data do and do not establish
 
