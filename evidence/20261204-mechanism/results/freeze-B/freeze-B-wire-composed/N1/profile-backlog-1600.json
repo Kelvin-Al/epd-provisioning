@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "kind": "explicit_wire_contract_supplement_composition",
+  "supplement_version": "1.0.0",
+  "supplement_source_sha256": "925fc095baa3a30ac5dba31995f5b5ce6187ce49ebdae9bcead32cfca56be563",
+  "base_report_sha256": "80b93ed80b02218c743da65e58465bee5b9b4dd6f4a68defa10dd2eb06fd6d81",
+  "base_validator_sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+  "base_audit_verdict_retained": "FAIL",
+  "replaced_check_id_only": "frozen_images_and_executed_payloads",
+  "original_check_retained": [
+    {
+      "id": "frozen_images_and_executed_payloads",
+      "verdict": "FAIL",
+      "observed": {
+        "mismatches": 496
+      }
+    }
+  ],
+  "all_other_base_checks_retained": [
+    {
+      "id": "client_jsonl",
+      "verdict": "PASS",
+      "observed": {
+        "malformed_records": 0
+      }
+    },
+    {
+      "id": "phase_and_load_contract",
+      "verdict": "PASS",
+      "observed": {
+        "phase": "backlog1600",
+        "serial": false
+      }
+    },
+    {
+      "id": "run_clock_contract",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "admitted_identity_contract",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "per_admitted_id_accounting",
+      "verdict": "PASS",
+      "observed": {
+        "admitted_count": 496,
+        "missing_admissions": 0,
+        "duplicate_admissions": 0,
+        "missing_terminals": 0,
+        "duplicate_terminals": 0,
+        "foreign_records": 0,
+        "unknown_events": 0
+      }
+    },
+    {
+      "id": "lifecycle_and_contiguous_indices",
+      "verdict": "PASS",
+      "observed": {
+        "chronology_errors": 0,
+        "identity_errors": 0
+      }
+    },
+    {
+      "id": "admission_cutoff_and_concurrency",
+      "verdict": "PASS",
+      "observed": {
+        "cutoff_errors": 0,
+        "observed_peak_inflight": 32
+      }
+    },
+    {
+      "id": "latency_recomputation",
+      "verdict": "PASS",
+      "observed": {
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "client_worker_exceptions",
+      "verdict": "PASS",
+      "observed": {
+        "exception_count": 0
+      }
+    },
+    {
+      "id": "complete_observation",
+      "verdict": "PASS",
+      "observed": {
+        "client_status": "completed",
+        "end_reached_cutoff": true
+      }
+    },
+    {
+      "id": "symmetric_stop_observation",
+      "verdict": "PASS",
+      "observed": {
+        "reason": null
+      }
+    },
+    {
+      "id": "client_source_binding",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "actual_output_budget",
+      "verdict": "PASS",
+      "observed": {
+        "unknown_success_usage": 0,
+        "output_token_counts": {
+          "8": 496
+        }
+      }
+    },
+    {
+      "id": "mechanism_trace_schema_and_guards",
+      "verdict": "PASS",
+      "observed": {
+        "malformed": 0,
+        "guard_failures": 0,
+        "unmapped_scientific": 0
+      }
+    },
+    {
+      "id": "native_media_pool_observation",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0,
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "one_actual_forward_per_success",
+      "verdict": "PASS",
+      "observed": {
+        "mismatches": 0,
+        "incomplete_successes": 0
+      }
+    },
+    {
+      "id": "probe_work_and_ownership",
+      "verdict": "PASS",
+      "observed": {
+        "mismatches": 0,
+        "expected_config_supplied": true
+      }
+    },
+    {
+      "id": "actual_visual_tokens",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0,
+        "mismatches": 0,
+        "requested_is_not_actual": true
+      }
+    },
+    {
+      "id": "native_gpu_duration_coverage",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0
+      }
+    },
+    {
+      "id": "cold_cache_first_decisions",
+      "verdict": "PASS",
+      "observed": {
+        "missing_successes": 0,
+        "first_cache_hits": 0,
+        "extra_images": 0,
+        "malformed": 0
+      }
+    }
+  ],
+  "wire_supplement": {
+    "schema_version": 1,
+    "supplement_version": "1.0.0",
+    "wire_verdict": "PASS",
+    "issues": {},
+    "source_sha256": {
+      "run.json": "71796f6bb730f1ff14382272058e23c302c80e823b78bf1602e05c132c0c718c",
+      "events.jsonl": "ece18991271482575b0d8de275200258d69da79c145f7745fee8170bda80f328",
+      "input_manifest": "bf1ab0707d71241c52eac91d15c9c0af916f3b2a60a9fc193aa53a5c8a346988",
+      "actual_frozen_client": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc"
+    },
+    "actual_frozen_client_sha256": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc",
+    "admitted_count": 496,
+    "dispatch_count": 496,
+    "jpeg_files_verified": {
+      "image-1600-0.jpg": {
+        "sha256": "e9eb9763bc475c05ba724d2fa50b14d4ca1df63fe20b3edd3017fe2c2ea262b6",
+        "bytes": 948513
+      },
+      "image-1600-3.jpg": {
+        "sha256": "15c7fc1bcb5405f520d5ba1bcde4f51b43c7b52cce45a354e3183a074c7f82ab",
+        "bytes": 948408
+      },
+      "image-1600-1.jpg": {
+        "sha256": "b2ffbfa6893f2f3474c6b01f78aea0b92e72479dc14ba86fbb16ab47eda73233",
+        "bytes": 948598
+      },
+      "image-1600-2.jpg": {
+        "sha256": "41ed4d9c48aa50a16aadf680994f4ccc1feddc31d38e908d0b9cfaa70b4c51ec",
+        "bytes": 948989
+      }
+    },
+    "entity_uses": {
+      "image-1600-0.jpg": 124,
+      "image-1600-3.jpg": 124,
+      "image-1600-1.jpg": 124,
+      "image-1600-2.jpg": 124
+    },
+    "wire_recipe": "Frozen client literal image_url object has only url; global processor configuration and native actual-V checks remain separate.",
+    "scope": "Input/source/byte identity only. Actual V, output8, failures, cache and every other original check are required from the immutable base audit, not inferred from requested geometry."
+  },
+  "composition_reasons": [],
+  "composed_consistency_verdict": "PASS",
+  "campaign_verdict": "INCONCLUSIVE",
+  "correction": "Base checker added optional URL min_pixels/max_pixels absent from the actual frozen client. Only this reconstruction mismatch is replaced, without modifying the original checker/report or any data.",
+  "scope": "Consistency correction, not scientific acceptance, model fitting, a new threshold or a change to candidate/workload. Warm remains unsupported and is never remapped."
+}

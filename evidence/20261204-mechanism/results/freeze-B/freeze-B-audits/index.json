@@ -1,0 +1,3172 @@
+{
+  "schema_version": 1,
+  "wrapper_version": "1.0.0",
+  "wrapper_sha256": "eec9ac313aaec8850904abfedaf9cdb7ba994425fb201c26d020b54d60105578",
+  "campaign_verdict": "INCONCLUSIVE",
+  "scope": "Batch integration of immutable checker, retaining all outcomes and missing phases; no scientific/acceptance gate.",
+  "frozen_validator_sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+  "source_stability_changed": [],
+  "bound_sources": {
+    "code/validator_implementation/audit_mechanism.py": {
+      "sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+      "bytes": 27144
+    },
+    "code/harness/client.py": {
+      "sha256": "2ab947aef3df1815f0415536a8333309091b7198c430a3b35a32229dfd8df8cc",
+      "bytes": 12891
+    },
+    "code/execution_protocol/protocol.json": {
+      "sha256": "c23e2ecf2ff480f17a0252161a499f965e05e3811bb4561a2d4cc6ddd7de6c67",
+      "bytes": 8425
+    },
+    "inputs/manifest.json": {
+      "sha256": "bf1ab0707d71241c52eac91d15c9c0af916f3b2a60a9fc193aa53a5c8a346988",
+      "bytes": 6493
+    },
+    "progress.json": {
+      "sha256": "fb468a9e07b7d1534b6d3bc89b984df4dd2ac86f2d17473ed3981132fb7c8e86",
+      "bytes": 1583
+    },
+    "calibration/N1/hook-config.json": {
+      "sha256": "0efb5a16fa2773fd3a20bb0de8a60195a0726e153a37409109039077c6817b0c",
+      "bytes": 288
+    },
+    "calibration/N1/traces/mechanism-2292788.jsonl": {
+      "sha256": "99d770831db62fd50cf26d57f5d5cfabc9e19aa094aeb9883f5a9953beb36615",
+      "bytes": 2110272
+    },
+    "calibration/N1/traces/mechanism-2293491.jsonl": {
+      "sha256": "031f9366f10755e101538a123825c3c1a8d7bf4ebe31752e8d2cde9e70dab542",
+      "bytes": 1171353
+    },
+    "calibration/N1/epd-profile/epd-2292788.jsonl": {
+      "sha256": "70ece876b8903c19d557b72e8c7826accfc68f41ad5ccbaec88239eec67d15c4",
+      "bytes": 991381
+    },
+    "calibration/N1/epd-profile/epd-2293491.jsonl": {
+      "sha256": "deeebddd227523162242825a5b9a41759ea6c353f6dd4704f2ceb61ef208e878",
+      "bytes": 624489
+    },
+    "calibration/N1/ec-audit.jsonl": {
+      "sha256": "214167ff5e006c9083d01afb60b0b013849b79eb59a9ea2e18a15bc404e4e313",
+      "bytes": 205084
+    },
+    "calibration/N1/status.json": {
+      "sha256": "5d548708d5f4b90baa71053787244b6a1ec9c65a24678132e76441d841892322",
+      "bytes": 1105
+    },
+    "calibration/N1/metrics.jsonl": {
+      "sha256": "714876bdcca5fd56d689927c031fcb1008295bf1b3c28708410ca1a3aa2f22a9",
+      "bytes": 1257429
+    },
+    "calibration/N1/warm/run.json": {
+      "sha256": "edb7178906ad77c79c02d788f67ad98c208d66c8aea48ae6299adf1e84e28938",
+      "bytes": 1059
+    },
+    "calibration/N1/warm/events.jsonl": {
+      "sha256": "9ebfa5418bc43b9a0357d843284f05a704368e0086ac9d15f55e5b9086f9dee9",
+      "bytes": 17242
+    },
+    "calibration/N1/profile-serial-1600/run.json": {
+      "sha256": "bf204d2a1f432631a5e4139bbdeacb10f21d0757d3152cc6ba0ea7114080d64e",
+      "bytes": 1076
+    },
+    "calibration/N1/profile-serial-1600/events.jsonl": {
+      "sha256": "a7bdb544e226a1e577e491cc8ab6de658ef98617ce9d6570cff2f60a6f3f651e",
+      "bytes": 52856
+    },
+    "calibration/N1/profile-backlog-1600/run.json": {
+      "sha256": "71796f6bb730f1ff14382272058e23c302c80e823b78bf1602e05c132c0c718c",
+      "bytes": 1078
+    },
+    "calibration/N1/profile-backlog-1600/events.jsonl": {
+      "sha256": "ece18991271482575b0d8de275200258d69da79c145f7745fee8170bda80f328",
+      "bytes": 1099041
+    },
+    "calibration/N1/profile-serial-3136/run.json": {
+      "sha256": "fd680ab22d9d017d7736d0bbd3888d97fad90414b7b46711b5a98de0dcce595d",
+      "bytes": 1076
+    },
+    "calibration/N1/profile-serial-3136/events.jsonl": {
+      "sha256": "604a45509d5e3f51c6d4111174333c86aa0dd65f0403a02501809920366e5215",
+      "bytes": 52883
+    },
+    "calibration/N1/profile-backlog-3136/run.json": {
+      "sha256": "f93cadb10f926bd01dc79977768961b299ee48bd2789da8fa01cab3806453035",
+      "bytes": 1078
+    },
+    "calibration/N1/profile-backlog-3136/events.jsonl": {
+      "sha256": "a1bd863d68353ba33ba62bbf5499819023a1e6e28cbf3b112a3063a536ff89fb",
+      "bytes": 638032
+    },
+    "calibration/N1/profile-serial-5184/run.json": {
+      "sha256": "6461cc0f112d4b3809b6bb52868d15bd58139db1b7f7d53789a802dbba041174",
+      "bytes": 1076
+    },
+    "calibration/N1/profile-serial-5184/events.jsonl": {
+      "sha256": "997fd245415779d5b29e39c99b11cc75f05b73912e9663f1b9074f18c5aa7d14",
+      "bytes": 52858
+    },
+    "calibration/N1/profile-backlog-5184/run.json": {
+      "sha256": "3c629590a554f17a97b12a19e166a113b075b165f6ebf72d37bcaacc065b7ee5",
+      "bytes": 1078
+    },
+    "calibration/N1/profile-backlog-5184/events.jsonl": {
+      "sha256": "00aa0049ee2765323e18995a66934397c75a6a3297b079ba513770bd6afc5198",
+      "bytes": 405268
+    },
+    "calibration/X1/hook-config.json": {
+      "sha256": "1d469ede6b6b13506e05907c850aec7892b1004a35060fd562720248888a4741",
+      "bytes": 288
+    },
+    "calibration/X1/traces/mechanism-2310892.jsonl": {
+      "sha256": "60149c6caad41a99940418170383f572643515f74a18509345dd175395d24010",
+      "bytes": 1233312
+    },
+    "calibration/X1/traces/mechanism-2311392.jsonl": {
+      "sha256": "fb340fc1581a20d06936d5d0894e42cdc98a76b1a8be75e8e3d075c3ccf12402",
+      "bytes": 1097652
+    },
+    "calibration/X1/epd-profile/epd-2310892.jsonl": {
+      "sha256": "60ae6e3f538d4b0faf47caef21732810c36d03d9a68c74aee4843969fa0084f2",
+      "bytes": 579436
+    },
+    "calibration/X1/epd-profile/epd-2311392.jsonl": {
+      "sha256": "ee04c8769c30bd5160c4af3b5d49cbd292ce624523161b848ceef8afad832233",
+      "bytes": 368631
+    },
+    "calibration/X1/ec-audit.jsonl": {
+      "sha256": "708c594353be4d1d88851d1459e20bbf137740cfc3147747f06acde8529a46b4",
+      "bytes": 119824
+    },
+    "calibration/X1/status.json": {
+      "sha256": "ab8dea0455c82f1c17e83b46c280afd9438e5e58f5936e6b8bdbc38a968536e5",
+      "bytes": 1105
+    },
+    "calibration/X1/metrics.jsonl": {
+      "sha256": "61dd37f7be9b322a5a168a5e96bc8ee3475599f6395400c76e7b96e9e86c40fc",
+      "bytes": 1370514
+    },
+    "calibration/X1/warm/run.json": {
+      "sha256": "6ebbfb1cf7819a93f56ad8d660389521e0e25383ccf02135e9ff49ac2c7e7dda",
+      "bytes": 1059
+    },
+    "calibration/X1/warm/events.jsonl": {
+      "sha256": "839d43283fe03db03327433e1f25fe52efa08b52fa6e8bdf995331b367e9e22d",
+      "bytes": 17256
+    },
+    "calibration/X1/profile-serial-1600/run.json": {
+      "sha256": "cfaa84e7fac69c4309755623ce38cd064576bb11fbe4cb5fa4bc1825b2d79dde",
+      "bytes": 1076
+    },
+    "calibration/X1/profile-serial-1600/events.jsonl": {
+      "sha256": "dc704d39d68c73b8d7dc847063894fbabbf3d6f964c21203998a3bbfc9bddd33",
+      "bytes": 52860
+    },
+    "calibration/X1/profile-backlog-1600/run.json": {
+      "sha256": "0397709e0f7300a3a1725b9c86e982008e5ca0c0bec899e18f330a3b0da26517",
+      "bytes": 1078
+    },
+    "calibration/X1/profile-backlog-1600/events.jsonl": {
+      "sha256": "290ecb69fe14eb90980747e56c8eab6c1afb29f8e0d9a896d12da56aa680ee21",
+      "bytes": 496148
+    },
+    "calibration/X1/profile-serial-3136/run.json": {
+      "sha256": "4f35b5d32ca4d92b3697f14c35d032c31670816410a2451081e948de88d10922",
+      "bytes": 1076
+    },
+    "calibration/X1/profile-serial-3136/events.jsonl": {
+      "sha256": "665268307b8ed0ccaefe37ab6825e13ca744c912f8ecb326f5fdec6e4a6ca4f7",
+      "bytes": 52823
+    },
+    "calibration/X1/profile-backlog-3136/run.json": {
+      "sha256": "051e5c07129afa01e54e786f31d5d8f3d3155890a08dd93d25e7587517438ee9",
+      "bytes": 1078
+    },
+    "calibration/X1/profile-backlog-3136/events.jsonl": {
+      "sha256": "6715ec1b671b20e1878e13bab79701fa97dd00742fb8ef12d4c9f6ca7e0e5214",
+      "bytes": 383038
+    },
+    "calibration/X1/profile-serial-5184/run.json": {
+      "sha256": "aec780c46186d7bf5576b4af758554cdc684c2571dc88fe86fcd5639dc36f6d6",
+      "bytes": 1076
+    },
+    "calibration/X1/profile-serial-5184/events.jsonl": {
+      "sha256": "57315a46443ee263bf417f0825aeece8f610191e0ebb25f3699355154683be5b",
+      "bytes": 52865
+    },
+    "calibration/X1/profile-backlog-5184/run.json": {
+      "sha256": "e8813068359e2041b84e5d1a800f76705cbec7198350828190d2af6825f8011a",
+      "bytes": 1078
+    },
+    "calibration/X1/profile-backlog-5184/events.jsonl": {
+      "sha256": "81d98ddf4e79468f4f29e446164302037df3a5a3ae46a350994003ea45f574cc",
+      "bytes": 298934
+    },
+    "calibration/P4/hook-config.json": {
+      "sha256": "0ea6346ee4dd499e2e06655edc2a2b2cc9a2ad0b4295bce69edf305074efa3c7",
+      "bytes": 288
+    },
+    "calibration/P4/traces/mechanism-2316163.jsonl": {
+      "sha256": "49af3bf86500187943e014f2e042df83c583f55c2ae43bc3e9fa25e9b2472a14",
+      "bytes": 3264846
+    },
+    "calibration/P4/traces/mechanism-2317352.jsonl": {
+      "sha256": "1680da3ed4c14deefe8876168c88fefeaae0c25cd57ed7c14c855a33b27202b7",
+      "bytes": 1156806
+    },
+    "calibration/P4/epd-profile/epd-2316163.jsonl": {
+      "sha256": "c0e2f7a4fecc542c5dbe966d1e6245130dfe7c1182cf366807c9ebe5e603c14d",
+      "bytes": 979070
+    },
+    "calibration/P4/epd-profile/epd-2317352.jsonl": {
+      "sha256": "8fd5f33019097e324322c221d11fae559a323c38655a19cf889afafc35864a17",
+      "bytes": 617038
+    },
+    "calibration/P4/ec-audit.jsonl": {
+      "sha256": "1436980475ff7153a73d39980322675f6a657c6945553c4a80b071f84ce3ab3e",
+      "bytes": 202536
+    },
+    "calibration/P4/status.json": {
+      "sha256": "59d6606d4976fbd3529eca99b00cb0e88b3343575a1f48e072a8632538c7afd5",
+      "bytes": 1105
+    },
+    "calibration/P4/metrics.jsonl": {
+      "sha256": "923a456808d0a5f9f3756d7cb60675e6d785ae4d370bfd5496333bff374a6372",
+      "bytes": 1308144
+    },
+    "calibration/P4/warm/run.json": {
+      "sha256": "1f3edd31b9ce2e9a952b742f09fd12f1e5a1300334892978c98d5b89d9346e1e",
+      "bytes": 1059
+    },
+    "calibration/P4/warm/events.jsonl": {
+      "sha256": "ffbdd54b7665fbb0b39005ad11e1167c03bb63636f8c6e0e5e167854b37aba17",
+      "bytes": 17269
+    },
+    "calibration/P4/profile-serial-1600/run.json": {
+      "sha256": "4beb28452855a9022032c4c5efc66019e630d961e6211862210da9f77e3a45a7",
+      "bytes": 1076
+    },
+    "calibration/P4/profile-serial-1600/events.jsonl": {
+      "sha256": "f296ecd6e8d5ca83b679abce8303598577e054eb6603587dd6d8fe4a4e6091c6",
+      "bytes": 52867
+    },
+    "calibration/P4/profile-backlog-1600/run.json": {
+      "sha256": "8c64b4bac010323f6f1abc83484b512acfa65e480c8e7535b23acf0ac95738df",
+      "bytes": 1078
+    },
+    "calibration/P4/profile-backlog-1600/events.jsonl": {
+      "sha256": "77dee10fcb117c45e1974ddaec7100c29b8e36a804e4ea57fd701d3476b33961",
+      "bytes": 1085764
+    },
+    "calibration/P4/profile-serial-3136/run.json": {
+      "sha256": "afd7159401ef8e923c0f4f90d657a8cabe8961bd2455676f63ab03caa6d65cb8",
+      "bytes": 1076
+    },
+    "calibration/P4/profile-serial-3136/events.jsonl": {
+      "sha256": "d7fa8a69813d78a1aca8f27d9a8f152c1da7e448bef9eb0c0b9fc7ce4c12a273",
+      "bytes": 52838
+    },
+    "calibration/P4/profile-backlog-3136/run.json": {
+      "sha256": "debd52eacd6583746e216a4f00f1091f15425f4688c3fae553727fbcf3644531",
+      "bytes": 1078
+    },
+    "calibration/P4/profile-backlog-3136/events.jsonl": {
+      "sha256": "4e2382dd65fc14b88cca365b941f2e1d2d5bc9bafee74801042bf6072fd5bf79",
+      "bytes": 626873
+    },
+    "calibration/P4/profile-serial-5184/run.json": {
+      "sha256": "92074e838f784799ea4580c3b7943d42c5c3a22d39a9f0dd1ccb331b0623653b",
+      "bytes": 1076
+    },
+    "calibration/P4/profile-serial-5184/events.jsonl": {
+      "sha256": "7dcc8dd39b114bae7b11d794081db82d960a4e1397b5737287a9afb654282d71",
+      "bytes": 52873
+    },
+    "calibration/P4/profile-backlog-5184/run.json": {
+      "sha256": "effd59bf608acc2a4e6f532c39bae264529944cce5cf50f46b2fc76533d806d5",
+      "bytes": 1078
+    },
+    "calibration/P4/profile-backlog-5184/events.jsonl": {
+      "sha256": "9e8f1506db6cc04eef6682e539010cb79da2a284c62e734e301bb5454b037b9f",
+      "bytes": 400852
+    },
+    "calibration/P1/hook-config.json": {
+      "sha256": "58768c95bdbdd05fa29943708f34619bd95dbe696b9919cf8a000ff7d1132449",
+      "bytes": 288
+    },
+    "calibration/P1/traces/mechanism-2322019.jsonl": {
+      "sha256": "a6fd2b0e6f13cdb52147e8bc464aed10cfb7071e7cf15e7915b7eda259bde86a",
+      "bytes": 2564939
+    },
+    "calibration/P1/traces/mechanism-2322776.jsonl": {
+      "sha256": "279b0d6842572643e7cd7f456d67004771905fe4d4b805c7e80ac3463691f517",
+      "bytes": 909507
+    },
+    "calibration/P1/epd-profile/epd-2322019.jsonl": {
+      "sha256": "4403aec2059115e09398a9c4334c37456f9bee89173791cd5c29a82abf3124f6",
+      "bytes": 769783
+    },
+    "calibration/P1/epd-profile/epd-2322776.jsonl": {
+      "sha256": "051844dd372064fb93c54a4ac6fd3713ec051ffd9d4cd7a7629e29fa3c5fafa8",
+      "bytes": 531534
+    },
+    "calibration/P1/ec-audit.jsonl": {
+      "sha256": "f1cec41eb725fb788d205449aba499675bb8c08b599562cb5c8e8906bda6a056",
+      "bytes": 159220
+    },
+    "calibration/P1/status.json": {
+      "sha256": "c1a32c9636d5da7cda18dcb209a2e02fd6dd3b09671c36cf52bdfc061d741001",
+      "bytes": 1105
+    },
+    "calibration/P1/metrics.jsonl": {
+      "sha256": "6168e0a3aeee59b1cc3db3f948f874194c51d6dfcd51e31c7d70caf749ead345",
+      "bytes": 1307817
+    },
+    "calibration/P1/warm/run.json": {
+      "sha256": "8fc0612c0c7c57b2effeeb6bac21c99459f7379b7314da596ca375078cc86cfc",
+      "bytes": 1059
+    },
+    "calibration/P1/warm/events.jsonl": {
+      "sha256": "2fa39cdac1c3662db6b596e6784f022c408a6e04b417bbc9bfb49d345cf4e8a7",
+      "bytes": 17252
+    },
+    "calibration/P1/profile-serial-1600/run.json": {
+      "sha256": "12e370e22ca67fcbf7b52422ce4547fe64cf89dc6cc8d37c6cb245b5c03f622b",
+      "bytes": 1076
+    },
+    "calibration/P1/profile-serial-1600/events.jsonl": {
+      "sha256": "539329e52f67b5d29e832d80c866cc8ec2ec5a4efdd31c79c7a0c986aaacab55",
+      "bytes": 52842
+    },
+    "calibration/P1/profile-backlog-1600/run.json": {
+      "sha256": "27617d3613bcfa898f639e1e343297e84672818a51f8e281f3b2708f30ee5f21",
+      "bytes": 1078
+    },
+    "calibration/P1/profile-backlog-1600/events.jsonl": {
+      "sha256": "45bc46f6490dd5d06d6940a0ae15019bc1c54aa28e079f1410924fe251fd9c0a",
+      "bytes": 673502
+    },
+    "calibration/P1/profile-serial-3136/run.json": {
+      "sha256": "f0834ccf327417471fe5104896e803504bd68d9cf041e1389cc85c7d053902c1",
+      "bytes": 1076
+    },
+    "calibration/P1/profile-serial-3136/events.jsonl": {
+      "sha256": "e13c06578a6db8fd422d69de8a4831e26b40ea790ce4e84b90371b73d812b069",
+      "bytes": 52862
+    },
+    "calibration/P1/profile-backlog-3136/run.json": {
+      "sha256": "d8e3cea8f2baf12524b82faafee98e3305373543ec843fe1dd9b310d633a458d",
+      "bytes": 1078
+    },
+    "calibration/P1/profile-backlog-3136/events.jsonl": {
+      "sha256": "04a07f96af8942294eeea5374cf1ec44c97c435318254b20aad5e7c6f983c46a",
+      "bytes": 562687
+    },
+    "calibration/P1/profile-serial-5184/run.json": {
+      "sha256": "39913e50a5d2517c106af6ef639af2f7b51a4e1e13de4d4bbdec3adddca5a2e7",
+      "bytes": 1076
+    },
+    "calibration/P1/profile-serial-5184/events.jsonl": {
+      "sha256": "b07cdb17972aea9fd219c9cf663713cff3fb9af769ce38eedb8e74a4a28bd0cc",
+      "bytes": 52861
+    },
+    "calibration/P1/profile-backlog-5184/run.json": {
+      "sha256": "cd39b35f0807f365b22caf508cfbf17aad514ee1b9331b504d0a17d51056d684",
+      "bytes": 1078
+    },
+    "calibration/P1/profile-backlog-5184/events.jsonl": {
+      "sha256": "9ff20690fc1efeff6f3b2d6ef0245047834ac72fcec8469fd980a05bae69c5aa",
+      "bytes": 387527
+    },
+    "calibration/N4/hook-config.json": {
+      "sha256": "f6f7e931d35ddbf354aa0780d39bbfb4176ac0be27a05f174336037836848bbd",
+      "bytes": 288
+    },
+    "calibration/N4/traces/mechanism-2327735.jsonl": {
+      "sha256": "81d7d68264d5e98315fa98a7be8e9ab8171be1723f2b819e8bde81493fb5962d",
+      "bytes": 2100192
+    },
+    "calibration/N4/traces/mechanism-2328455.jsonl": {
+      "sha256": "428bba3a7b44745c517245670227f7e5ed35798ab63e2ad2c54720a3edcf3690",
+      "bytes": 1165758
+    },
+    "calibration/N4/epd-profile/epd-2327735.jsonl": {
+      "sha256": "162f942f668a7d3f012f554a04941cffb403a799b766f395d01144340da87665",
+      "bytes": 986646
+    },
+    "calibration/N4/epd-profile/epd-2328455.jsonl": {
+      "sha256": "b78fe017c04337ad5f4b25cbd78b91d1df71926e0009506f11d0116f81d65b3b",
+      "bytes": 621548
+    },
+    "calibration/N4/ec-audit.jsonl": {
+      "sha256": "64d701536031a322b0696c14e875f82850787448f3f2a90dfb7d4599ad5c56cc",
+      "bytes": 204104
+    },
+    "calibration/N4/status.json": {
+      "sha256": "b527b4f82dc61a6bbeec9fb55f93d86fc1284ed2fd0eb594f583558443611218",
+      "bytes": 1105
+    },
+    "calibration/N4/metrics.jsonl": {
+      "sha256": "88cb330073cfe3c9b43ac4cc4cc89748a924130813fad7e82b1fd1e3b0909244",
+      "bytes": 1257448
+    },
+    "calibration/N4/warm/run.json": {
+      "sha256": "367a00222325e5375aa30e85bd0a86cbaaa245f5b313fa995d360c0d6f3c8109",
+      "bytes": 1059
+    },
+    "calibration/N4/warm/events.jsonl": {
+      "sha256": "1a8d9a933be7b776fc601554a26680e06aa72c1d951400ec448931927f848c6c",
+      "bytes": 17267
+    },
+    "calibration/N4/profile-serial-1600/run.json": {
+      "sha256": "8c0063e7928c666d6970827a6035db57634cd45992eb18a8cae9706babe70a22",
+      "bytes": 1076
+    },
+    "calibration/N4/profile-serial-1600/events.jsonl": {
+      "sha256": "2a34217baac8136233cc21550469d4af4e59ed19af7d4f4649999c9786f31e03",
+      "bytes": 52868
+    },
+    "calibration/N4/profile-backlog-1600/run.json": {
+      "sha256": "88e88d18567213716e00d20d2e5d818386d3ea4b900408d1fbd3fe203a6cac18",
+      "bytes": 1078
+    },
+    "calibration/N4/profile-backlog-1600/events.jsonl": {
+      "sha256": "038cce1a220172b872a33bb2084318779fc0b3af09b54e1efa57c1ca088a2c97",
+      "bytes": 1094644
+    },
+    "calibration/N4/profile-serial-3136/run.json": {
+      "sha256": "33561099e75cc9561f3d510059c9c317b1fbd707294872c248958107a94ea850",
+      "bytes": 1076
+    },
+    "calibration/N4/profile-serial-3136/events.jsonl": {
+      "sha256": "7f1fbc99c6567648f20ede0acc96e0dea8a46a2ef4272431497e07abe20de0b7",
+      "bytes": 52847
+    },
+    "calibration/N4/profile-backlog-3136/run.json": {
+      "sha256": "5ccb09b25e7436b5e712a9773919c124b5c4b5d4b4f4e792bf1b86e7a57fc27f",
+      "bytes": 1078
+    },
+    "calibration/N4/profile-backlog-3136/events.jsonl": {
+      "sha256": "2bb8f461fc35e4dc319552306c6882e211b857b91440c162a6830738434a3882",
+      "bytes": 633622
+    },
+    "calibration/N4/profile-serial-5184/run.json": {
+      "sha256": "2fb46b9da013d2d68a303ed9c6edb614c8389d8e6909ca5542d1a432566d469b",
+      "bytes": 1076
+    },
+    "calibration/N4/profile-serial-5184/events.jsonl": {
+      "sha256": "f13354fe7721adbd1e5e80988d79340d8571e3789df5a3c67c0e08882f400b97",
+      "bytes": 52879
+    },
+    "calibration/N4/profile-backlog-5184/run.json": {
+      "sha256": "a8e16b63840810f43311d2259ea66da553434f42b47130a7e4affbad45c2085c",
+      "bytes": 1078
+    },
+    "calibration/N4/profile-backlog-5184/events.jsonl": {
+      "sha256": "57afa0f2deaea97e85cbb964ca45303d59b06853dfd6fbfd6cd8565a31213ed6",
+      "bytes": 403024
+    },
+    "calibration/X4/hook-config.json": {
+      "sha256": "5342595db5bd15801202b5eb82d9a97eec5ac48ccd46a5b1f0af56c839f89765",
+      "bytes": 288
+    },
+    "calibration/X4/traces/mechanism-2332583.jsonl": {
+      "sha256": "504592a567818c77d553581df5032d2d20daa2b6cbe292e7456c4798faf96eb3",
+      "bytes": 1255488
+    },
+    "calibration/X4/traces/mechanism-2333268.jsonl": {
+      "sha256": "75a1652f72664418dadd2ed74b69036b150e0593cb7acaf2160805312b686d05",
+      "bytes": 1117485
+    },
+    "calibration/X4/epd-profile/epd-2332583.jsonl": {
+      "sha256": "5bb95f8b897d61dea1bdb2326733b152e45ce87f406ccea8dd248213804f0c10",
+      "bytes": 589853
+    },
+    "calibration/X4/epd-profile/epd-2333268.jsonl": {
+      "sha256": "543156f91de5d79ab763c9dfb865bc69daf866a9781ec0aa8c6c488dd8baf002",
+      "bytes": 375050
+    },
+    "calibration/X4/ec-audit.jsonl": {
+      "sha256": "065f469ad07f4a8e2ab1a1124b4aa8d76831001d8710e7c746ae171696c09c4c",
+      "bytes": 121980
+    },
+    "calibration/X4/status.json": {
+      "sha256": "30637acd03c8749f17365c50de98642dd262c9cb6eaa60e5ae4f8d156e81f8ef",
+      "bytes": 1105
+    },
+    "calibration/X4/metrics.jsonl": {
+      "sha256": "6c34f28b1778ee07c1b2d5e711e89f4cfbe2ca56fac00e0413a69a3fd5f457c2",
+      "bytes": 1370608
+    },
+    "calibration/X4/warm/run.json": {
+      "sha256": "83534a3dbe85aa7531cbce01641a41dbe30ed9b8ebb7bc7708902d26dbcedd78",
+      "bytes": 1059
+    },
+    "calibration/X4/warm/events.jsonl": {
+      "sha256": "4811cd56bef858e91a4546046ef31f5c996eba145183f05ba6f1062114a0e057",
+      "bytes": 17269
+    },
+    "calibration/X4/profile-serial-1600/run.json": {
+      "sha256": "f5e2c5dda98a31ef22c643dda6957f95c38ba7d43a62caa92ee8fd47c4022593",
+      "bytes": 1076
+    },
+    "calibration/X4/profile-serial-1600/events.jsonl": {
+      "sha256": "7a2249aba7084f84fab2c5227b51428a934b50f21b00edec5b28a33a60ba0de3",
+      "bytes": 52858
+    },
+    "calibration/X4/profile-backlog-1600/run.json": {
+      "sha256": "2e3e9069fd137a2d2c59ac0f348112ba55fb795f5c29c09b0f5cc94badad4dd9",
+      "bytes": 1078
+    },
+    "calibration/X4/profile-backlog-1600/events.jsonl": {
+      "sha256": "c9030ff3e744be4b3c32d48e52ee2cf0855da46a5a888216035b855918b38e80",
+      "bytes": 502807
+    },
+    "calibration/X4/profile-serial-3136/run.json": {
+      "sha256": "d8473bcff827cf3c7f64a8dc6c0dec0bcb0356a936d71825c51d54e35181a60b",
+      "bytes": 1076
+    },
+    "calibration/X4/profile-serial-3136/events.jsonl": {
+      "sha256": "7f2b326a9fdcfc5b0fe71363e61847e366b457adf815a6350c10587a05a8d6be",
+      "bytes": 52836
+    },
+    "calibration/X4/profile-backlog-3136/run.json": {
+      "sha256": "eb4f9a6a0e3efb3aebd513ccb98e49743a25e6614be1b8e0b2a9989bdfd350a1",
+      "bytes": 1078
+    },
+    "calibration/X4/profile-backlog-3136/events.jsonl": {
+      "sha256": "1a4797b2d671867de8d9cb1889997b4d06bf11e78289c15a3e21c68bb0de11ac",
+      "bytes": 396509
+    },
+    "calibration/X4/profile-serial-5184/run.json": {
+      "sha256": "dec2faf2fc96255ba9e15970858a0a8ee8d81cbe848f1a35d1487e415f121a30",
+      "bytes": 1076
+    },
+    "calibration/X4/profile-serial-5184/events.jsonl": {
+      "sha256": "cf62efb702e4c1f16c8270064bcb21a34e6229d730d26e8835f520eea3292881",
+      "bytes": 52878
+    },
+    "calibration/X4/profile-backlog-5184/run.json": {
+      "sha256": "b0348dc6a173e91badd4353da053c225c36440ad5705ba93ed346134d0c3c664",
+      "bytes": 1078
+    },
+    "calibration/X4/profile-backlog-5184/events.jsonl": {
+      "sha256": "2a45cb3aaea0e91abbf02454cd95bc581929b7f7d274c08f9c507904e8f3912f",
+      "bytes": 303363
+    }
+  },
+  "selection_present": false,
+  "progress_present": true,
+  "all_attempt_metadata": [
+    {
+      "phase": "calibration",
+      "cell": "N1",
+      "directory": "calibration/N1",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:10:21.785504+00:00",
+      "end_utc": "2026-12-04T07:13:00.708675+00:00"
+    },
+    {
+      "phase": "calibration",
+      "cell": "X1",
+      "directory": "calibration/X1",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:22:05.630384+00:00",
+      "end_utc": "2026-12-04T07:24:51.322234+00:00"
+    },
+    {
+      "phase": "calibration",
+      "cell": "P4",
+      "directory": "calibration/P4",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:24:51.324380+00:00",
+      "end_utc": "2026-12-04T07:27:33.883976+00:00"
+    },
+    {
+      "phase": "calibration",
+      "cell": "P1",
+      "directory": "calibration/P1",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:27:33.886628+00:00",
+      "end_utc": "2026-12-04T07:30:16.721544+00:00"
+    },
+    {
+      "phase": "calibration",
+      "cell": "N4",
+      "directory": "calibration/N4",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:30:16.723670+00:00",
+      "end_utc": "2026-12-04T07:32:54.559162+00:00"
+    },
+    {
+      "phase": "calibration",
+      "cell": "X4",
+      "directory": "calibration/X4",
+      "status": "completed",
+      "start_utc": "2026-12-04T07:32:54.561372+00:00",
+      "end_utc": "2026-12-04T07:35:39.656913+00:00"
+    }
+  ],
+  "discovery_errors": [],
+  "entries": [
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "warm",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/N1/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "6f060f182a8ec89fa58b3e25dc30c52e4ed39c4f4044d1d68038217691f7e73c",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "4c2c064c5f03cc1c2dcb7872b13087f4e4af8e150c9d99515035b92d044dc6d8",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "80b93ed80b02218c743da65e58465bee5b9b4dd6f4a68defa10dd2eb06fd6d81",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 496,
+        "status_counts": {
+          "success": 496
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "f3df8a9867cde9f6cee901c73d65b72e912054bf75c7129b7fe5d6fcb2a1cea8",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "6010dfdd7d4e5e45414323a500296de7793a08c466984b44bb8eec3c5f6ba034",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 288,
+        "status_counts": {
+          "success": 288
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "3bc7f5849712b02e5df49558dc1a4e070f6d75838de973df1d358623aa258919",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N1",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N1",
+          "directory": "calibration/N1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:10:21.785504+00:00",
+          "end_utc": "2026-12-04T07:13:00.708675+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N1/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "ce5eccc6c0c9889d4995859787cfc33d0d2db818d005f5535d0a7a9a4f760382",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 183,
+        "status_counts": {
+          "success": 183
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N1/hook-config.json",
+        "trace_files": [
+          "calibration/N1/traces/mechanism-2292788.jsonl",
+          "calibration/N1/traces/mechanism-2293491.jsonl"
+        ],
+        "native_files": [
+          "calibration/N1/epd-profile/epd-2292788.jsonl",
+          "calibration/N1/epd-profile/epd-2293491.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "warm",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/X1/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "1888b5e1585b294e6bd875247a7928937aeb81b54f5f01d7d8fc106724bdd859",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X1/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "217d74402b21027fcf9c09af1ffad70b82a93d8e7a56be83541ed388160c8a71",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X1/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "a561af1231a1793767b66f8daacf10f8671cb07d6c000201f728b626a5475ed8",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 224,
+        "status_counts": {
+          "success": 224
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X1/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "9fa83eccd6a0a50500d879c09321c14abf8a98279adca20f1a6fbc927f15052d",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X1/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "5c5a210bb25e25dca18826224abc5e8249336b674b8448ea5a3c0d417586142f",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 173,
+        "status_counts": {
+          "success": 173
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X1/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "187a5fff21d0b6575b7c0bf974ed5fa218e5ecd95b3d0a51f8ff03d1e97ab8f7",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X1",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X1",
+          "directory": "calibration/X1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:22:05.630384+00:00",
+          "end_utc": "2026-12-04T07:24:51.322234+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X1/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "2872c2f1c762bfd86b0414c2aca430454f3574224ab57eb1ac9434b6f1658fbc",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 135,
+        "status_counts": {
+          "success": 135
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X1/hook-config.json",
+        "trace_files": [
+          "calibration/X1/traces/mechanism-2310892.jsonl",
+          "calibration/X1/traces/mechanism-2311392.jsonl"
+        ],
+        "native_files": [
+          "calibration/X1/epd-profile/epd-2310892.jsonl",
+          "calibration/X1/epd-profile/epd-2311392.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "warm",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/P4/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "a603ca1db4a66d0bb72b34d097e7115eecfd329aeaee2587756dd856fb92c178",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P4/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "4c9d7f3649f0368b2fa9cbdcd404b2fe5f34cd6550c076e403d7e014bc38a2d0",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P4/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "7a4ab901e5747ba177318bd79013ba1506da77f3d6a67589b4c53a7be17fa57b",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 490,
+        "status_counts": {
+          "success": 490
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P4/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "743a5a4960432315da46ece42602fb3c49a041eed0ce88631b7996cca5d1f611",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P4/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "013732d6db574105ee870f15df6d26bb7ec15f056797452ee4ce76abbdfc1b79",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 283,
+        "status_counts": {
+          "success": 283
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P4/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "2f9301e279cf9a3baa0da0f3b5dcdfdfab6af5c97472ce67e93503e187208556",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P4",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P4",
+          "directory": "calibration/P4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:24:51.324380+00:00",
+          "end_utc": "2026-12-04T07:27:33.883976+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P4/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "48295690a2555b69c2610040bb0e5331c67ec29203cb3e7534908357ae9e9223",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 181,
+        "status_counts": {
+          "success": 181
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P4/hook-config.json",
+        "trace_files": [
+          "calibration/P4/traces/mechanism-2316163.jsonl",
+          "calibration/P4/traces/mechanism-2317352.jsonl"
+        ],
+        "native_files": [
+          "calibration/P4/epd-profile/epd-2316163.jsonl",
+          "calibration/P4/epd-profile/epd-2317352.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "warm",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/P1/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "48e665cf01e8c26ea506ca0b445953d101939dea4401f68f0a87447fa9d697d3",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P1/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "67916d136899a7a29b026f6fc8a193430c6ec931a9c6f6e987b8aafdec0b63c8",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P1/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "d94a38c515f063c7368b0f6fcb652ba325d1fbdac4ed8acb4492a412164c7d48",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 304,
+        "status_counts": {
+          "success": 304
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P1/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "2e5c181504533204d8d69009d3813581df51941209fa7ea196eec3f072d9afdd",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P1/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "9989328053833cd9867c008f170abddbfe5959a286c0093ef8fe829267d84f11",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 254,
+        "status_counts": {
+          "success": 254
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P1/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "f56ad5a94aab6600fe7cced231cbf2bb6114fdfbf382852c2a707417fde0e995",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/P1",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "P1",
+          "directory": "calibration/P1",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:27:33.886628+00:00",
+          "end_utc": "2026-12-04T07:30:16.721544+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/P1/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "e85e79b188c001137418455702f0b798d8f80083bd7bf5edc67ea6c5a8f394a5",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 175,
+        "status_counts": {
+          "success": 175
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/P1/hook-config.json",
+        "trace_files": [
+          "calibration/P1/traces/mechanism-2322019.jsonl",
+          "calibration/P1/traces/mechanism-2322776.jsonl"
+        ],
+        "native_files": [
+          "calibration/P1/epd-profile/epd-2322019.jsonl",
+          "calibration/P1/epd-profile/epd-2322776.jsonl"
+        ],
+        "cache_files": [
+          "calibration/P1/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "warm",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/N4/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "f3c270540843e56866fa44417d400df62cda28a1b16b7409d79f3ef793740c89",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N4/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "8cef2d7907955051ced0979097434aaf28fdf7e8883c9e5612ba6d253ec4f639",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N4/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "1550a47d0a23e7994649f9f2bd5024a0768a1b1617a60b11a3cc7456b6d6caf9",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 494,
+        "status_counts": {
+          "success": 494
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N4/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "c38bc4bd1f61333a351d73c0fee61346cfccdd0667c2268974004c1e2cf7f982",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N4/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "de2c22d2ed37bc5361dc741a677d181686960e5f2245e58cdfe3319b7467cd00",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 286,
+        "status_counts": {
+          "success": 286
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N4/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "5f0f007b6a939c40e397d59f0bfb102d221f0d69620c2b112e1f3c03631ee1ed",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/N4",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "N4",
+          "directory": "calibration/N4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:30:16.723670+00:00",
+          "end_utc": "2026-12-04T07:32:54.559162+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/N4/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "c5b7362a3b6bde6e79e58ca378b2f518eb4ae7b44cfc62aeb1e7b5fe35a3b766",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 182,
+        "status_counts": {
+          "success": 182
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/N4/hook-config.json",
+        "trace_files": [
+          "calibration/N4/traces/mechanism-2327735.jsonl",
+          "calibration/N4/traces/mechanism-2328455.jsonl"
+        ],
+        "native_files": [
+          "calibration/N4/epd-profile/epd-2327735.jsonl",
+          "calibration/N4/epd-profile/epd-2328455.jsonl"
+        ],
+        "cache_files": [
+          "calibration/N4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "warm",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "warmup",
+      "capture_present": true,
+      "report": "reports/calibration/X4/warm.json",
+      "state": "AUDITED",
+      "report_sha256": "ac94604772a9cf0d38fbcbac8db1b9b891aff80ea93e5ad9ce4e4e8eaf277f12",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 8,
+        "status_counts": {
+          "success": 8
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      },
+      "frozen_checker_scope_limit": "Warm phase/warm3 prefix unsupported by frozen v0.1.0; its FAIL is retained unchanged, not reinterpreted as a scientific treatment failure. No warm-contract PASS inferred."
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-serial-1600",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X4/profile-serial-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "212a4bc2f6a8bef05b07acfcdba8ca52b661c94f5c13ca837ec1cb4f9d0e8096",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-backlog-1600",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X4/profile-backlog-1600.json",
+      "state": "AUDITED",
+      "report_sha256": "fbda6e16d8aaec80ac86ee250a8ce23e228dad427a049bd293aec134a97266c5",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 227,
+        "status_counts": {
+          "success": 227
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-serial-3136",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X4/profile-serial-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "c5745ac6977259c8631e305ba539c5a9b1e2f25ef6a7ded8636d2249aed71afd",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-backlog-3136",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X4/profile-backlog-3136.json",
+      "state": "AUDITED",
+      "report_sha256": "bf446ba4b3aaaa245c12c26ab509bb736c68829b3cf4a5bb3d36dc3d774437fc",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 179,
+        "status_counts": {
+          "success": 179
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-serial-5184",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X4/profile-serial-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "a636bd899e0f71b20865b211d643c14cfe75fae793bd1cb0e915632c6d70e480",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 24,
+        "status_counts": {
+          "success": 24
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "calibration/X4",
+      "phase_directory": "profile-backlog-5184",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": true,
+      "attempt_metadata_records": [
+        {
+          "phase": "calibration",
+          "cell": "X4",
+          "directory": "calibration/X4",
+          "status": "completed",
+          "start_utc": "2026-12-04T07:32:54.561372+00:00",
+          "end_utc": "2026-12-04T07:35:39.656913+00:00"
+        }
+      ],
+      "scope": "calibration",
+      "capture_present": true,
+      "report": "reports/calibration/X4/profile-backlog-5184.json",
+      "state": "AUDITED",
+      "report_sha256": "df25fa1e9ec35d14b99f7831a89f7cfa90a9da231abcd8c73ff6dbe61ce12981",
+      "frozen_checker_verdict": "FAIL",
+      "path_identity_errors": [],
+      "descriptive_raw_terminals": {
+        "available": true,
+        "scope": "Descriptive raw terminals, not validated conservation or a scientific verdict.",
+        "records": 137,
+        "status_counts": {
+          "success": 137
+        },
+        "malformed_jsonl_lines": 0
+      },
+      "checker_arguments": {
+        "input_manifest": "inputs/manifest.json",
+        "client_source": "code/harness/client.py",
+        "hook_config": "calibration/X4/hook-config.json",
+        "trace_files": [
+          "calibration/X4/traces/mechanism-2332583.jsonl",
+          "calibration/X4/traces/mechanism-2333268.jsonl"
+        ],
+        "native_files": [
+          "calibration/X4/epd-profile/epd-2332583.jsonl",
+          "calibration/X4/epd-profile/epd-2333268.jsonl"
+        ],
+        "cache_files": [
+          "calibration/X4/ec-audit.jsonl"
+        ]
+      }
+    },
+    {
+      "deployment": "validation/9120401-N1",
+      "phase_directory": "warm",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N1",
+      "phase_directory": "isolated",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N1",
+      "phase_directory": "service",
+      "planned_cell": "N1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X1",
+      "phase_directory": "warm",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X1",
+      "phase_directory": "isolated",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X1",
+      "phase_directory": "service",
+      "planned_cell": "X1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P4",
+      "phase_directory": "warm",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P4",
+      "phase_directory": "isolated",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P4",
+      "phase_directory": "service",
+      "planned_cell": "P4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P1",
+      "phase_directory": "warm",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P1",
+      "phase_directory": "isolated",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-P1",
+      "phase_directory": "service",
+      "planned_cell": "P1",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N4",
+      "phase_directory": "warm",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N4",
+      "phase_directory": "isolated",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-N4",
+      "phase_directory": "service",
+      "planned_cell": "N4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X4",
+      "phase_directory": "warm",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X4",
+      "phase_directory": "isolated",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120401-X4",
+      "phase_directory": "service",
+      "planned_cell": "X4",
+      "planned_seed": 9120401,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N1",
+      "phase_directory": "warm",
+      "planned_cell": "N1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N1",
+      "phase_directory": "isolated",
+      "planned_cell": "N1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N1",
+      "phase_directory": "service",
+      "planned_cell": "N1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X1",
+      "phase_directory": "warm",
+      "planned_cell": "X1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X1",
+      "phase_directory": "isolated",
+      "planned_cell": "X1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X1",
+      "phase_directory": "service",
+      "planned_cell": "X1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P4",
+      "phase_directory": "warm",
+      "planned_cell": "P4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P4",
+      "phase_directory": "isolated",
+      "planned_cell": "P4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P4",
+      "phase_directory": "service",
+      "planned_cell": "P4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P1",
+      "phase_directory": "warm",
+      "planned_cell": "P1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P1",
+      "phase_directory": "isolated",
+      "planned_cell": "P1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-P1",
+      "phase_directory": "service",
+      "planned_cell": "P1",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N4",
+      "phase_directory": "warm",
+      "planned_cell": "N4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N4",
+      "phase_directory": "isolated",
+      "planned_cell": "N4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-N4",
+      "phase_directory": "service",
+      "planned_cell": "N4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X4",
+      "phase_directory": "warm",
+      "planned_cell": "X4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "warmup",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X4",
+      "phase_directory": "isolated",
+      "planned_cell": "X4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    },
+    {
+      "deployment": "validation/9120402-X4",
+      "phase_directory": "service",
+      "planned_cell": "X4",
+      "planned_seed": 9120402,
+      "selected_validation_arm": null,
+      "attempt_metadata_records": [],
+      "scope": "independent_validation",
+      "capture_present": false,
+      "report": null,
+      "state": "MISSING_FROM_CAPTURE",
+      "missing_does_not_prove_unattempted": true
+    }
+  ],
+  "state_counts": {
+    "AUDITED": 42,
+    "MISSING_FROM_CAPTURE": 36
+  },
+  "frozen_checker_verdict_counts": {
+    "FAIL": 42,
+    "NO_CAPTURE": 36
+  },
+  "frozen_checker_verdict_counts_by_scope": {
+    "warmup": {
+      "FAIL": 6,
+      "NO_CAPTURE": 12
+    },
+    "calibration": {
+      "FAIL": 36
+    },
+    "independent_validation": {
+      "NO_CAPTURE": 24
+    }
+  },
+  "notes": [
+    "Missing capture directories are not inferred failed or never attempted.",
+    "Warm frozen-checker scope mismatch is explicitly retained; no source/data remapping.",
+    "Path/config identity errors are wrapper observations; original frozen reports are never edited.",
+    "No frozen model, runtime, queue, PD-headroom or observer qualification is added by this batching wrapper."
+  ]
+}

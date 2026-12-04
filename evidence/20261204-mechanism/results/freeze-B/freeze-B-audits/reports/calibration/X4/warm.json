@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "validator_version": "0.1.0",
+  "validator_sha256": "10cff6ad429fce194cde2fc01bf3209d1de0d0f41e97ed884c2e8d98ce25c17d",
+  "campaign_verdict": "INCONCLUSIVE",
+  "audit_verdict": "FAIL",
+  "scope": "Consistency and declared-workload audit only; no capacity victory, answer quality, or stationary SLO qualification.",
+  "scientific_qualification": {
+    "serial_to_backlog_transfer": "assumption_to_test",
+    "PD_headroom_and_predicted_resource_backlog": "requires_independent_telemetry_review",
+    "observer_off_systematic_overhead": "unknown_unmeasured",
+    "scope": "shared_observer_instrumented_synthetic_system"
+  },
+  "checks": [
+    {
+      "id": "client_jsonl",
+      "verdict": "PASS",
+      "observed": {
+        "malformed_records": 0
+      }
+    },
+    {
+      "id": "phase_and_load_contract",
+      "verdict": "FAIL",
+      "observed": {
+        "phase": "warm",
+        "serial": false
+      }
+    },
+    {
+      "id": "run_clock_contract",
+      "verdict": "PASS",
+      "observed": {}
+    },
+    {
+      "id": "admitted_identity_contract",
+      "verdict": "FAIL",
+      "observed": {}
+    }
+  ],
+  "check_counts": {
+    "PASS": 2,
+    "FAIL": 2
+  },
+  "source_sha256": {
+    "run.json": "83534a3dbe85aa7531cbce01641a41dbe30ed9b8ebb7bc7708902d26dbcedd78",
+    "events.jsonl": "4811cd56bef858e91a4546046ef31f5c996eba145183f05ba6f1062114a0e057"
+  }
+}

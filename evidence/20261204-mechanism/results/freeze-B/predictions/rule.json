@@ -1,0 +1,69 @@
+{
+  "freeze": "rule-before-profiles",
+  "rule_sha256": "c6fb07a233d9d0d20eb8296feb66c8cf27d37b2ff85f67de09ea763a00e19488",
+  "predictor_source_sha256": "59091e44bfdbb8a1065269385a46fe2d74e0e68a7939ec0e9bfb9d34484e8f8e",
+  "reducer_source_sha256": "8bcba2fd4897b2717fddabedaef2307d4e8f1d4a724753c7ed03f3126854dc43",
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "generated_utc": "2026-12-04T07:10:20Z",
+  "resource_operations": {
+    "remote": 0,
+    "gpu": 0
+  },
+  "rule": {
+    "schema_version": 1,
+    "rule_id": "mechanism-resource-predictor-v1",
+    "calibration_visual_tokens": [
+      1600,
+      3136,
+      5184
+    ],
+    "target_visual_tokens": 2304,
+    "serial_target_n": 24,
+    "resource_names": [
+      "media_pool",
+      "processor_slot",
+      "worker_slot",
+      "gpu",
+      "shared_cpu"
+    ],
+    "required_resources": [
+      "media_pool",
+      "worker_slot",
+      "gpu"
+    ],
+    "component_family": "gpu quadratic; worker=gpu+endpoint-nonnegative affine(worker-gpu); other resources endpoint-nonnegative affine",
+    "trace_same_basis": "independently reduce same fitted demand table; equality is expected and disclosed",
+    "trace_unrestricted": "independent unrestricted quadratic per resource",
+    "simple_x": "unrestricted quadratic CPU-inclusive worker slot",
+    "direct_saturation": "unrestricted quadratic milliseconds=1000/short-capture-completion-rps; same captures",
+    "isolated_diagnostic": "unrestricted quadratic ingress-to-durable-E-output elapsed milliseconds; not a strong capacity baseline",
+    "aggregation": "union intervals separately within each serial instance, then sum across instances; divide by capacity once",
+    "capacity_rule": "1000/max_r(mean_demand_ms_r/capacity_r)",
+    "nested_gpu": "GPU is nested in worker_slot; separate constraints, never add full GPU and worker as disjoint time",
+    "freeze_A": {
+      "permitted_inputs": "N pool1 short profile, standalone operation unit costs, qualified static metadata only",
+      "repeat_target_media_to_base_worker_ratio": 1.5,
+      "repeat_min": 1,
+      "repeat_max": 256,
+      "repeat_rounding": "floor(raw+0.5), then clip to frozen min/max",
+      "N": "unchanged resource demand; only media capacity becomes declared pool count",
+      "P": "add repeat_count*unit_wall to media_pool and repeat_count*unit_cpu to shared_cpu if declared",
+      "X": "add repeat_count*unit_wall to worker_slot and repeat_count*unit_cpu to shared_cpu if declared; gpu unchanged",
+      "assumptions": [
+        "Native per-item demands invariant under pool change and added work except declared additive terms",
+        "Pool slot count is nominal capacity; GIL/core/affinity/interference may falsify attainability",
+        "Probe is outside GPU interval and model inputs are identical",
+        "One actual forward and one work item per request; no batching transfer"
+      ]
+    },
+    "bootstrap": {
+      "replicates": 256,
+      "seed": 9120499,
+      "unit": "paired per-request resource/serial vector within each anchor",
+      "scope": "descriptive calibration-sampling sensitivity, not deployment/seed confidence intervals"
+    },
+    "rate_semantics": "necessary encoder load bound; attainability, E backlog and PD headroom require independent validation",
+    "no_numerical_scientific_win_gate": true
+  }
+}

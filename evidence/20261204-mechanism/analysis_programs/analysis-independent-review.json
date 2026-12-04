@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-04T07:22:55.659100+00:00",
+  "scope": "Read-only source review of the two pinned local analysis programs. No actual P/X or validation outcomes opened, no remote/GPU call, no source edited. One extra synthetic omission test using the existing diagnostic fixture.",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "dispositions": {
+    "compare_frozen_A_B_point_replay": "PASS_FOR_SCOPED_USE_WITH_EXTERNAL_SHA_AND_SOURCE_BINDINGS",
+    "compare_frozen_validation_comparison": "INCONCLUSIVE_PENDING_UPSTREAM_ENDPOINT_COMPLETENESS_CORRECTION",
+    "qualify_attainment_94ef": "FAIL_FOR_CLAIMED_CAPTURE_COMPLETENESS"
+  },
+  "reviewed_source_sha256": {
+    "compare_frozen.py": "12caaaec5aeb5c4ba6747c796c34af3158e4e8a29f6801686bf9f7ad828e2010",
+    "qualify_attainment.py": "94ef5f7442278cd86ff15310573c778baaec4699af624897dbd84a17fc85cc1f"
+  },
+  "A_B_replay_review": {
+    "independent_arithmetic": "Lagrange3-anchor quadratic/Horner evaluation and closed-form constrained affine replay are independent from production Polynomial.fit; normalized resource bounds and samebasis trace equivalence are correctly retained.",
+    "information_fairness": "Six methods share frozen calibration. DirectsaturationA abstains rather than receiving an invented failure score. B uses condition-matched shortcaptures. Serial resource-demand transfer and nominalpool scaling remain assumptions.",
+    "identity": "Exact input basenames/SHA, canonical ruleSHA, optional executedsource/rawsource/externalfreezeSHA and preprofile rule checked and their omission explicitly reported. Raw paths are bounded.",
+    "required_actual_invocation": "Use --source-root --raw-root --expected-freeze-sha --rule-freeze for realA/B approval. Numeric matched alone is not temporal precedence or full provenance. Later compare must consume the same externally approved A/B SHA artifacts.",
+    "fit_isolation": "Replay reads only explicitly listed short_profile/unit_work inputs; compare calculates errors and contrasts without fitting validation. No pvalues or result-based estimator selection.",
+    "negative_tests": "Root-reported13synthetic tests include input/prediction/rawSHA mutations, duplicate slots, unhashed actualreport and count/rate mismatch; these are supported rejection classes, not a claim every metadatafield/bootstrap was independently replayed.",
+    "limits": "Independent replay covers point predictions/curves, not a second bootstrap implementation. Freeze publication/review tokens enforce chronology outside this program."
+  },
+  "endpoint_and_population_review": {
+    "kept_separate": [
+      "Native output_ready completion timestamps",
+      "Nonstream encoder API-return elapsed",
+      "Full E+PD SSE completion timestamps"
+    ],
+    "isolation": "No fallback from missing native-ready isolated latency to API elapsed; three P-X latency columns remain distinct.",
+    "retention": "All12slots retained; duplicate actualslot rejected instead of choosing a retry; missing/ineligible/abstention/zero-observed relativeerror remain visible.",
+    "attainment": "AttainmentINCONCLUSIVE is not a filter if capture_complete and independent consistencyPASS support descriptive errors. This is appropriate only if capture_complete itself is sound.",
+    "zero": "Absolute error remains defined at a real observed zero; relative error is null. The blocking issue below can wrongly turn missing readiness records into an apparent zero.",
+    "interpretation_note": "Directsaturation calibration uses short clientSSE completion counts. Its encoder-ready comparison is a cross-endpoint diagnostic conditional on PD/headroom; the separate SSE error column must be retained and this must not be described as identical endpoint accuracy without qualification."
+  },
+  "blocking_findings": [
+    {
+      "id": "Q1",
+      "affected_source": "qualify_attainment.py@94ef",
+      "scope": "Validation endpoint completeness, not A/B replay or source prediction freezing.",
+      "problem": "The existence test for native output_ready uses all events from a service APIpid, including isolated events. It does not conserve service-cohort readiness events against complete encoder chains.",
+      "independent_synthetic_reproduction": {
+        "fixture": "Existing AttainmentTests fixed-window fixture only",
+        "mutation": "Delete the2service native output_ready events, retain isolated ready from the same APIpid.",
+        "before_capture_complete": true,
+        "after_capture_complete": true,
+        "after_missing": [],
+        "after_issues": [],
+        "after_primary_native_ready_count": 0,
+        "after_primary_SSE_success_count": 1,
+        "after_isolated_native_ready_mean_ms": 26.0
+      },
+      "consequence": "audit_to_arm can mark the arm eligible and score an apparent zeroErate although the service ready events are missing. This defeats the intended missing-evidence INCONCLUSIVE contract.",
+      "required_correction": "Preserve original94ef; use a separately versioned integrity supplement before validation comparison. Validate fullservice-cohort includingdrain aggregate conservation and feasible ready-point matching to sameAPIpid worker-end/API-end intervals, without claiming unique per-request ready IDs or inventing a nonzero-throughput gate. Keep raw counts but set qualified endpoint unknown when missing/excess/infeasible."
+    }
+  ],
+  "new_wire_supplement_integration_note": {
+    "supplement_source_sha256": "925fc095baa3a30ac5dba31995f5b5ce6187ce49ebdae9bcead32cfca56be563",
+    "required_for_next_qualifier_version": "An explicitly composed wire report has composed_consistency_verdict and retains originalbaseFAIL, not top-levelaudit_verdict. Support its kind/provenance explicitly and verify currentrun/events bindings; do not silently relabel it as a basePASS. Also bind any ordinary supplied basePASS to the current run/events.",
+    "status": "Reported to root and independent qualifier author; no source edited by this reviewer."
+  },
+  "test_scope": {
+    "root_reported_existing_tests": {
+      "compare": 13,
+      "attainment": 8,
+      "batch": 3
+    },
+    "reviewer_added_synthetic_mutation_reproductions": 1,
+    "actual_validation_files_read": 0
+  },
+  "issues_resolved_by_this_review": false
+}
