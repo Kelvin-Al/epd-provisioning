@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "R3_private_operator_author_CPU_validation",
+  "author_only": true,
+  "runtime_or_submission_executed": false,
+  "remote_calls": false,
+  "GPU_commands": false,
+  "checks": {
+    "helper_tests_passed": 8,
+    "actual_S2_delta_offline_reconstruction": "PASS",
+    "wrapper_and_embedded_AST": "PASS",
+    "independent_review": "PENDING"
+  },
+  "source_sha256": {
+    "build_resume_r3.py": "3a6a023b03fc6a28e032370261dffb24d6f763daca82002b35451b6dd01ea3e5",
+    "test_build_resume_r3.py": "828159c2d52e75a4bb198b128666225c6c923caa6fb9e90a8f3df33f30a35f9c"
+  },
+  "synthetic_resource_replay": {
+    "prior_reserved_GPU_hours": 2.4833333333333334,
+    "remaining_reserved_GPU_hours": 37.516666666666666,
+    "new_seconds": 33720,
+    "combined_cap_GPU_hours": 39.95,
+    "admission_negative_cases_rejected": [
+      "prior_active",
+      "cost_reset",
+      "late",
+      "too_short"
+    ],
+    "these_are_not_actual_Slurm_queries": true
+  }
+}

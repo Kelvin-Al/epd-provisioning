@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "scope": "Independent read-only source and CPU helper review of the private R3 operator builder; scheduler body and builder were not executed",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/build_resume_r3.py": "3a6a023b03fc6a28e032370261dffb24d6f763daca82002b35451b6dd01ea3e5",
+    "private/test_build_resume_r3.py": "828159c2d52e75a4bb198b128666225c6c923caa6fb9e90a8f3df33f30a35f9c"
+  },
+  "reviewed_identity_bindings": {
+    "published_r3_source_commit": "c75a6968a2f59fdb836a8334f19be211659a05f5",
+    "code_manifest_sha256": "0eaaa5f125f6de7ea19b1901c32c753027eb9f1e7ca36a5c5261eaaf2dc62b7c",
+    "resume_manifest_sha256": "c0bcd2369c9b3c3205fbeaf8866ebbc47ca77d5d10a09e7932fcda4da7f19d88",
+    "resume_approval_sha256": "cd900c7b77db05fe510697820437d070e1e369047e85ca7468d3cebf2726b59e",
+    "secondary_input_manifest_sha256": "2316b054e0e47de5e8d8fe9ef36ec54a4f9de9474145f82b177651eaa991e505",
+    "secondary_delta_bundle_sha256": "b2ca497f2eb26b68055866a277954f5980ccc7c0c3333c687e62c6d93b9ffde5"
+  },
+  "tests": {
+    "independently_executed_command": "python -B -X utf8 private/test_build_resume_r3.py -v",
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "bash_template_syntax": "PASS via bash -n on stdin; no shell commands executed",
+    "embedded_python_parse": "PASS; helpers only exercised in temporary directories",
+    "actual_template_ledger_guard_counterfactuals": {
+      "active_prior_job_rejected": true,
+      "reset_charge_rejected": true,
+      "wrong_elapsed_rejected": true,
+      "unknown_prior_job_rejected": true
+    },
+    "local_actual_M_T_contract": "PASS;682 original source leaves and287 imported leaves verified"
+  },
+  "resource_admission": {
+    "required_old_registry": [849300, 849407],
+    "required_charged_wall_seconds_at4GPUs": [231, 2004],
+    "prior_reserved_GPU_hours": 2.4833333333333334,
+    "remaining_authorized_GPU_hours": 37.516666666666666,
+    "new_requested_seconds_cap": 33720,
+    "minimum_complete_stage_seconds": 32040,
+    "maximum_cumulative_requested_GPU_hours": 39.95,
+    "source_semantics": "Both prior scalar jobs must be reconciled terminal by actual sacct; all failed/idle allocations remain charged. Calendar and actual-start guards remain active. Future actual accounting is not certified by this local review."
+  },
+  "checks": {
+    "single_parent_submission_lock_and_exact_registry": true,
+    "approved_accounting_modules_hashed_before_import": true,
+    "code_bundle_controls_exact_member_set_and_every_leaf_verified_before_import": true,
+    "safe_relative_regular_paths_no_links_or_escaping_tar_members": true,
+    "682_selected_source_files_physically_copied_and_rehashed": true,
+    "original_R2_candidate_approval_not_backfilled": true,
+    "new_approval_SHA_chronology_and_resource_floor_bound_before_submission": true,
+    "S2_reuses_only_same_path_same_bytes_and_accepts_only_exact_delta_members": true,
+    "S2_result_input_roots_are_fresh_and_exact_manifest_bound": true,
+    "new_source_commit_and_full_provenance_recorded": true,
+    "durable_unknown_acceptance_intent_and_atomic_registry_receipt": true,
+    "no_automatic_retry_on_timeout_rejection_or_ambiguous_receipt": true
+  },
+  "limits": [
+    "No remote, SSH, scheduler, GPU, model or secret-configuration operation was performed",
+    "The public receipt is a supplied local provenance record; publication was not independently queried over the network",
+    "The owner must execute and reconcile the actual operator, observe the new allocation and repeat fresh source/runtime qualification",
+    "No future data completeness, scientific gain or optional-stage execution is cleared by this source/CPU verdict"
+  ],
+  "outstanding_blockers": []
+}
