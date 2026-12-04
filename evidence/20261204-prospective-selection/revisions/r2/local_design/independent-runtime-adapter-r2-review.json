@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "independent_r2_runtime_adapter_incremental_source_review",
+  "reviewed_at_utc": "2026-12-04T12:53:11.012155+00:00",
+  "scope": "Local static and CPU behavioral review of the r2 allocation-observer repair; no remote/GPU execution and no science outcome review.",
+  "source_verdict": "PASS",
+  "scientific_runtime_verdict": "INCONCLUSIVE",
+  "baseline": {
+    "code_root": "private/frozen-code",
+    "leaf_count": 151,
+    "runtime_adapter_sha256": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19"
+  },
+  "candidate": {
+    "code_root": "revisions/r2",
+    "runtime_adapter_sha256": "8bf7f37c7b5aa844201a6c69505af353be880c6d216a08ed45e150ca7b213127",
+    "new_behavior_test_sha256": "01e132d8736f19980b6bf18b05bcd6ee7e9a3ffc2c0a354f6f0a5cd130ff2a36"
+  },
+  "increment": {
+    "changed_existing_leaves": [
+      "harness/runtime_adapter.py"
+    ],
+    "removed_existing_leaves": [],
+    "added_leaves_at_review": [
+      "harness/test_runtime_adapter_r2.py"
+    ],
+    "all_other_existing_leaves_byte_identical": true
+  },
+  "failure_evidence": {
+    "artifact": "private/captures/attempt-1/root/results/profiles/frontend_png_o8/common/A/encoder-1.log",
+    "sha256": "ad7847d92184e0d1d48c7bd309392de8f3c84126e1afe36781ef4c8266d6c40a",
+    "UnboundLocalError_and_num_encoder_token_present": true,
+    "raw_log_content_disclosed": false
+  },
+  "checks": [
+    {
+      "name": "minimal source delta",
+      "verdict": "PASS",
+      "detail": "Move cache_allocation observation from immediately after mm_hash assignment to immediately after num_encoder_token assignment. No source-input or policy change."
+    },
+    {
+      "name": "actual generated connector method behavior",
+      "verdict": "PASS",
+      "detail": "Old immutable producer path reproduces UnboundLocalError. New producer returns without query/token/event; consumer miss returns without token/event; consumer hit reads token once, emits exact canonical allocation, then records original state. Query/token exceptions propagate with unchanged state and no allocation event."
+    },
+    {
+      "name": "independent CPU suite",
+      "verdict": "PASS",
+      "tests_run": 31,
+      "failures": 0,
+      "errors": 0,
+      "detail": "25 existing contract tests plus 6 actual generated-method behavioral tests; author implementation imported from the r2 tree."
+    }
+  ],
+  "limitations": [
+    "cache_allocation is a consumer-cache-hit allocation observation, not a generic producer actual-V event.",
+    "CPU regression does not qualify actual serving, calibration, PD-cache isolation, or future deployment success.",
+    "Old failed attempt and immutable frozen snapshot are retained; actual resource accounting/retry operator is a separate review."
+  ],
+  "blocking_findings": []
+}

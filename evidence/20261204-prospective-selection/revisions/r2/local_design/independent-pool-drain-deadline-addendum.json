@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "incremental_independent_runtime_review_addendum",
+  "prior_review_file": "independent-runtime-controller-PD-review-addendum.json",
+  "prior_review_sha256": "4b36aec20519c2c96472446eff5d6e1029de9769858a694c12ee4999b54302ac",
+  "prior_source_facts_preserved": true,
+  "new_author_report_sha256": "eaf2f7c9227fe02f38fb49c358b057206860a1e976b51cac34bafae8c46ce44a",
+  "changed_files": [
+    {
+      "file": "harness/pool.py",
+      "previous_review_sha256": "a887fee7326183c3af0866c3a9e53375eccb40dfd9b3021fcb7df535938d6468",
+      "new_sha256": "c9b11468e0144352e577a5c11d1459be63c5856035bc6c4f551b47dec8934c75"
+    },
+    {
+      "file": "harness/test_selection_harness.py",
+      "previous_review_sha256": "7d12f68145cf6a384d36ed0a34eac085234b3c79c55dadb5f149bd61216bacc0",
+      "new_sha256": "710a4e5d0341e4c033ce10fb3d5970c43067d97a8ef4160e5241791f3bdac0f6"
+    }
+  ],
+  "unchanged_previously_reviewed_sources": {
+    "harness/driver.py": "03f4b379f5ac5bf91141bfd48db24f871207ac6110112b71ef8cdf41d9b53da4",
+    "harness/runtime_hook.py": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+    "harness/runtime_adapter.py": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19",
+    "harness/qualification.py": "eab44688d4d6a575cfe69df5a76b7d47620077f61fbd72a40dfb524ad1a13234",
+    "harness/pd_profile.py": "56ceae3f2f9fb2961da37656146c3b4e087db51013306aa8bec1053e29009815",
+    "harness/proxy_observer.py": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+    "harness/exec_affinity.py": "6dd7c6a99ffcd5439c46c1039b9d34c1d4d8b2463a101008a2550baef0d9fea1",
+    "harness/cache_cleanup.py": "e5d3806539ed648e8836e26d3bdb77ddef656903b502149cd74d4a2b1851da73",
+    "harness/ownership.py": "c901ee151da4a17d570abce322682ed178fe5f932ffa8943286767b1e78bfdd4",
+    "harness/collect_environment.py": "5f2d46e0e6ecb08c23c20eea84e619ee001b737af80dd2b3887181ee257b6006",
+    "harness/README.md": "a767bbdf0b918186eef8be90d2a2d9ff892058ca5c728ab17cac344484109673"
+  },
+  "drain_change_review": "AfterallGETs andlight/proxy parsing, onefreshmonotonic timestamp mustbe <= absolutedrain deadline; lateobservation resetsconsecutive andcannotreturncomplete. Failureblocksnextwindow. No other scientificrulechanged.",
+  "independent_CPU_execution": {
+    "tests_run": 25,
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0,
+    "command": "python -B -m unittest discover -s harness -p test_selection_harness.py -v",
+    "new_negative_case": "Two6second snapshots against10second drain cap musttimeout, not claimtwoemptyobservationscomplete"
+  },
+  "static_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "blocking_findings_remaining": [],
+  "remote_operations": 0,
+  "GPU_operations": 0,
+  "new_scientific_outcomes_accessed": false
+}

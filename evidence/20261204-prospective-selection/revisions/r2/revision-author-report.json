@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "revision": "r2",
+  "acceptance_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/4",
+  "audit_verdict": "PASS",
+  "scope": "Author CPU regression and bounded source correction only",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "base": {
+    "directory": "private/frozen-code",
+    "code_manifest_sha256": "c91b1234167449e152200be75adbd838b8a84f15cbd301cee0a6ab6395f85cdd",
+    "base_manifest_leaves": 149,
+    "unchanged_base_leaves": 148,
+    "changed_base_leaves": ["harness/runtime_adapter.py"],
+    "old_adapter_sha256": "0b4cf4e1433a3d6eeee13b93666073c4200225690b5447f916d844a02c983e19",
+    "old_frozen_files_modified": false
+  },
+  "source_sha256": {
+    "harness/runtime_adapter.py": "8bf7f37c7b5aa844201a6c69505af353be880c6d216a08ed45e150ca7b213127",
+    "harness/test_runtime_adapter_r2.py": "01e132d8736f19980b6bf18b05bcd6ee7e9a3ffc2c0a354f6f0a5cd130ff2a36"
+  },
+  "generated_connector": {
+    "path": "vllm/distributed/ec_transfer/ec_connector/example_connector.py",
+    "r1_sha256": "4abf26490580b026826a0941bc20adf2e86eb1ef019e793fd5139f44f7bedefb",
+    "r2_sha256": "28bd600a3885008327c2f2fc061c6c97092f81bae891f7effbb6c0230864bc66",
+    "compiled_overlay_modules": 8,
+    "verified_actual_source_captures": 35
+  },
+  "root_cause": "The r1 adapter inserted cache_allocation immediately after mm_hash was read, before the consumer/cache-hit guard and before num_encoder_token was assigned. Python compilation did not catch the resulting runtime UnboundLocalError. The producer warm path encountered it before valid calibration.",
+  "correction": "Only r2 moves the event insertion after the original get_num_encoder_embeds assignment. The original producer and cache-miss early returns remain unchanged. No token getter or event is invoked on those skipped paths.",
+  "event_semantics": "cache_allocation is a consumer cache-hit allocation observation only. It is not a producer-wide visual-token source; the existing native actual_tokens observation is unchanged.",
+  "tests": {
+    "command": "python -B revisions/r2/harness/test_runtime_adapter_r2.py",
+    "passed": 31,
+    "failed": 0,
+    "skipped": 0,
+    "existing_contract_tests": 25,
+    "new_actual_patched_method_tests": 6,
+    "cases": [
+      "The actual r1 patched producer method reproduces UnboundLocalError",
+      "The r2 producer returns without cache query, token getter or event",
+      "The r2 consumer cache miss returns without token getter or event",
+      "The r2 consumer hit reads token count once, emits the correct canonical event, and registers the original state",
+      "A token getter failure propagates without a new event or state mutation",
+      "A cache query failure propagates without an early token getter or event"
+    ],
+    "method": "Extract and execute the allocation method from the generated actual connector source; no vLLM/model import. Copied25-contract tests import r2 implementations while reading unchanged local prepared-v2 fixtures. UTF8 source decoding matches the actual Linux source builder."
+  },
+  "operator_reported_first_attempt": {
+    "job_id": "849300",
+    "execution": "FAILED during warm before valid calibration",
+    "allocated_wall_seconds_at_four_GPUs": 231,
+    "reserved_GPU_seconds": 924,
+    "reserved_GPU_hours": 0.25666666666666665,
+    "cleanup_and_postflight": "PASS reported by owner; not independently re-audited by this CPU correction report",
+    "failed_attempt_erased_or_reclassified_as_success": false
+  },
+  "boundaries": {
+    "images_or_model_tensors_copied": false,
+    "policy_inputs_predictor_or_SLO_changed": false,
+    "remote_calls": false,
+    "GPU_or_model_execution": false,
+    "r2_actual_runtime_qualified": false,
+    "new_source_freeze_and_independent_review_required": true,
+    "cumulative_resource_ledger_must_include_failed_attempt": true,
+    "copied_r1_freeze_manifest_status": "Historical base identity only; owner must create a new r2 manifest before execution"
+  }
+}

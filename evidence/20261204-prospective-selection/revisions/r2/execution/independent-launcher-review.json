@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "reviewer": "independent delegated controller author, reviewing root-owned launcher only",
+  "audit_verdict": "PASS",
+  "scope": "Local source and CPU boundary review, no actual Slurm/container/GPU execution and no performance outcomes",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "execution/allocation.py": "0c773d433ce063686ce9eeb54549b38221f05bfcedc888c52d9c4c071b491174",
+    "execution/accounting.py": "148bd7510d978a01cbc79c416f2d24c4490775d51b2b9acbb875d66f2de6b0d6",
+    "execution/resource_guard.py": "892a281a65c8126095f383beec99d0a94c947be9b801c5027f4d69400946a1ca",
+    "execution/host.py": "d4f8adc2266c6c84563b40b2dddc6b202c7d2a829f530e53e984cf9934978008",
+    "execution/run_container.py": "001bd5122e0ff43c3f35812afa776ee5adde20adcd935a9d520a155fd29b87f5",
+    "execution/campaign.sbatch": "72d511ebbe4c59c198b01ced230e8fa4300aef475fc89b6aae5030b41b36ea6e",
+    "execution/test_allocation.py": "2d25b5d87a4bf01f9128aedbd4f46813d7306f60acc0f8c3ac84fff35169f754",
+    "execution/test_resource_guard.py": "418743c55d3ceb36828d52102db619639a09a1c4e8959bc2680d6005a4d64464"
+  },
+  "tests": {
+    "command": "python -B -m unittest discover -s execution -p test_*.py -v",
+    "run": 31,
+    "passed": 31,
+    "failed": 0,
+    "skipped": 0,
+    "bash_syntax": "campaign.sbatch bash -n PASS"
+  },
+  "resolved_findings": [
+    {
+      "id": "outer_driver_deadline",
+      "status": "resolved",
+      "evidence": "run_container passes actual end minus600 explicitly and driver uses it for complete-arm/freeze admissions"
+    },
+    {
+      "id": "preflight_container_startup_hang",
+      "status": "resolved",
+      "evidence": "shared600s host hash/startup/prepare deadline; unqualified container stopped by host independently of container entry"
+    },
+    {
+      "id": "allocation_record_read_race",
+      "status": "resolved",
+      "evidence": "fsync temporary file + os.replace for qualified allocation and finished records"
+    },
+    {
+      "id": "controller_client_CPU_partition",
+      "status": "resolved",
+      "evidence": "host and container parents restrict to server30 after original32 qualification; final probe restores32 after scientific descendants are stopped"
+    }
+  ],
+  "checks": {
+    "running_scalar_job_identity_4GPU_32CPU": true,
+    "actual_end_is_upper_cap_not_exact_10h_minimum": true,
+    "prior_failed_and_idle_resource_cost_retained": true,
+    "explicit_jobs_only_accounting_and_schema_translation": true,
+    "minimum_of_scheduler_calendar_remaining_grant": true,
+    "old_prior_and_mechanism_roots_read_only_bound": true,
+    "base_runtime_native_not_old_mechanism_overlay": true,
+    "fresh_SIF_hash_model_source_and_modules_before_science": true,
+    "one_owned_flock_no_nested_lock": true,
+    "owned_PID_birth_cleanup_and_host_calendar_watchdog": true,
+    "postflight_reserved_outside_driver_deadline": true,
+    "no_assert_guard_dependency": true
+  },
+  "integrity_exclusion": "execution/frozen-identities.json is deliberately excluded from the self-referential code manifest; its independent transport/publication binding remains the owner responsibility",
+  "limitations": [
+    "Authoring of the driver/pool is not independently reviewed by this launcher review",
+    "Actual Linux/Slurm/apptainer scheduling, signal/cgroup behavior, source/model/runtime identities and GPU cleanup must still be observed in the authorized allocation",
+    "PASS is source/CPU readiness only and does not approve a scientific gain, quality or production claim"
+  ],
+  "recorded_utc": "2026-12-04T12:10:23.826204+00:00"
+}

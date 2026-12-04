@@ -1,0 +1,77 @@
+{
+  "scope": "Read-only selective actual runtime source; whole SIF freshly hashed, no container execution, conversion, model import, GPU flag or inference.",
+  "whole_SIF_sha256": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0",
+  "recorded_utc": "2026-12-04T11:24:13.169049+00:00",
+  "files": [
+    {
+      "path": "inputs/data.py",
+      "status": "MISSING_IN_QUALIFIED_ACTUAL_PACKAGE"
+    },
+    {
+      "path": "multimodal/inputs.py",
+      "status": "captured",
+      "sha256": "3ce5d3cc5bedf0343d75e1a7cfbca10a0061b960de56a9fb6465cde0f14bc8b9",
+      "bytes": 33141,
+      "method": "selective_single_CPU_unsquashfs_offset49152",
+      "original_package_provenance": {
+        "path": "multimodal/inputs.py",
+        "kind": "container_symlink",
+        "link_target_sha256": "3e7915d1eabc10dff13cd35c38e870187e4a1b9581c3c05ca5fb6fc32fd13ffe"
+      }
+    },
+    {
+      "path": "multimodal/processing/inputs.py",
+      "status": "captured",
+      "sha256": "3ab9582ddfa78154d3edfc567812dc7e864b5ae2e81c5659f329ccfbc3855a5c",
+      "bytes": 4353,
+      "method": "selective_single_CPU_unsquashfs_offset49152",
+      "original_package_provenance": {
+        "path": "multimodal/processing/inputs.py",
+        "kind": "container_symlink",
+        "link_target_sha256": "5ce65833ea38fff8e3b8eaa3856c9c6c4f218fc5544c1ada85b77ec9deab926b"
+      }
+    },
+    {
+      "path": "multimodal/processing/processor.py",
+      "status": "captured",
+      "sha256": "816d53d8edb50c47b46e8f819cb73de4a42c132672dfcea94553bb20de9ef402",
+      "bytes": 64075,
+      "method": "selective_single_CPU_unsquashfs_offset49152",
+      "original_package_provenance": {
+        "path": "multimodal/processing/processor.py",
+        "kind": "container_symlink",
+        "link_target_sha256": "7ef49f20f6d2eaea29fd756a36b3a52b451a3ba8040cc5c14df9c110eeecf6b1"
+      }
+    },
+    {
+      "path": "multimodal/hasher.py",
+      "status": "captured",
+      "sha256": "5de69819f793f987d836bfdef30380254f939a9a62ee4ec32a8e7802d1083b36",
+      "bytes": 8025,
+      "method": "selective_single_CPU_unsquashfs_offset49152",
+      "original_package_provenance": {
+        "path": "multimodal/hasher.py",
+        "kind": "container_symlink",
+        "link_target_sha256": "4beefe8f7a6a538fd01f39975d168822175545a27df8d826c81da695c290ea41"
+      }
+    },
+    {
+      "path": "v1/engine/input_processor.py",
+      "status": "captured",
+      "sha256": "97f66659814177d3f7b72b959f09201cbdd1794de21ec1542fe8970f18a1a2b6",
+      "bytes": 28644,
+      "method": "selective_single_CPU_unsquashfs_offset49152",
+      "original_package_provenance": {
+        "path": "v1/engine/input_processor.py",
+        "kind": "container_symlink",
+        "link_target_sha256": "584ed17055fd6fb524a029192850f42ac788d2a91b53f50130e26212e03c7f03"
+      }
+    }
+  ],
+  "earlier_source_read_attempt": {
+    "method": "container exec without GPU flag",
+    "status": "timeout_before_capture_complete",
+    "timeout_seconds": 60,
+    "allocated_GPU_seconds": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "independent_selection_utility_source_review",
+  "acceptance_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/4",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "scope": "Read-only review of another author utility evaluator and local synthetic tests; no actual outcomes, remote calls, GPU/model execution or author code modifications",
+  "reviewed_source_sha256": {
+    "validator/evaluate_selection.py": "01e3e4d35c63a4d74bbdf3bcdec22dfa3fbe67bb114473e5edd7db9523bee971",
+    "validator/test_evaluate_selection.py": "aac4a3a23185a1bb6ffcd7ccdeca173c741a99357ff5c0611c9cebd22409bcd3",
+    "validator/SELECTION-EVALUATION.md": "04aaa542754399786a3a846ae34805f31acf4b36893b53518ab906bdf433bdc9"
+  },
+  "evaluation_version": "selection-evaluation-1.0.1",
+  "tests": {
+    "independently_executed_command": "python -B validator/test_evaluate_selection.py -v",
+    "run": 13,
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0,
+    "independent_additional_probes": {
+      "numeric_cases": 1000,
+      "random_seed": 12124099,
+      "stale_pre_window_drain_rejected": true,
+      "duplicate_indexed_arm_rejected": true,
+      "zero_denominators_undefined": true,
+      "missing_index_preserves48planned_slots": true
+    }
+  },
+  "checks": {
+    "24headline_deployments_48windows_explicit_grid": true,
+    "all4configurations_two_loads_required_for_block_oracle": true,
+    "incomplete_block_per_load_oracle_metrics_null": true,
+    "ABSTAIN_coverage_not_zero_or_diagnostic_fallback": true,
+    "duplicate_unknown_recommendation_and_arm_rejection": true,
+    "current_raw_leaf_and_auditor_source_bindings": true,
+    "candidate_allmethods_and_four_approval_SHA_bindings": true,
+    "exact_off_mode_role_config_and_source_qualification": true,
+    "strict_SSE_DONE_milestone_recount_and_planned_offer_SLO": true,
+    "backend_drain_lower_and_upper_time_bounds": true,
+    "inclusive900second_deployment_cap": true,
+    "equal_low_high_utility_and_finite_denominator_guards": true,
+    "three_blocks_are_deployment_replications_not_requests": true,
+    "negative_zero_failed_partial_and_unknown_outcomes_retained": true,
+    "no_new_improvement_PASS_or_significance_gate": true
+  },
+  "resolved_findings": [
+    "Independent compact SSE milestone recount prevents edited and rehashed PASS counts from changing utility",
+    "Any missing configuration/load makes all block oracle-relative metrics null, including each load",
+    "Duplicate workloads and unknown recommendation statuses are rejected; ABSTAIN is never replaced by a fallback",
+    "An attempted partial deployment with no audit is INCONCLUSIVE rather than NOT_RUN",
+    "Prior eb870e5e source accepted a stale empty drain before its own window start; independent synthetic reproduction qualified48 windows. Corrected v1.0.1 requires drain after admission cutoff, client end and every terminal clock, and the same mutation now unqualifies both deployment windows"
+  ],
+  "trust_boundary": [
+    "Native token, forward, cold-cache and runtime qualification consume the separately approved source-bound upstream audit; this utility is not an unforgeable attestation or a new native observer",
+    "The caller supplies immutable published candidate, all-methods, policy and four ready/reviewed SHA identities; public pre-validation chronology remains an operator/reviewer responsibility",
+    "This review certifies source/CPU readiness only. Actual future allocation identities, data completeness and scientific gains remain INCONCLUSIVE until independently audited"
+  ],
+  "outstanding_blockers": []
+}

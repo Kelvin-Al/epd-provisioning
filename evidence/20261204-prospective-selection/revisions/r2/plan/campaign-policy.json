@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "campaign_id": "20261204-prospective-selection",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/4",
+  "status": "POLICY_BEFORE_NEW_PERFORMANCE_OBSERVATIONS_EXECUTABLE_FREEZE_PENDING",
+  "grant": {
+    "maximum_simultaneous_H800": 4,
+    "cumulative_reserved_GPU_hours_cap": 40,
+    "authorization_end_utc": "2026-12-05T04:00:00Z",
+    "GPU_hard_stop_utc": "2026-12-05T03:30:00Z",
+    "latest_full_budget_actual_start_utc": "2026-12-04T17:30:00Z",
+    "maximum_allocation_seconds_total": 36000,
+    "accounting": "Top-level actual Slurm jobs; max(ElapsedRaw, UTC allocation interval), conservative minimum1second for an allocated subsecond attempt; count failed/idle/warmup/drain/cleanup. Old grants separate."
+  },
+  "resources": {
+    "allocated_logical_CPUs": 32,
+    "client_logical_CPUs": 2,
+    "server_and_controller_logical_CPUs": 30,
+    "host_memory_GiB": 96,
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "container_sha256": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0",
+    "min_pixels": 784,
+    "max_pixels": 1254400,
+    "actual_visual_tokens": "source-qualified native observation, positive and <=1600; never inferred solely from requested geometry",
+    "encoder_max_num_seqs": 1,
+    "PD_max_num_seqs": 128,
+    "PD_KV_cache_bytes_each": 8589934592,
+    "PD_chunk_tokens": 512,
+    "max_model_len": 8192,
+    "enforce_eager": true,
+    "prefix_cache": false,
+    "PD_async_scheduling": false,
+    "physical_CPU_exclusivity_claimed": false,
+    "qualification_preflight_seconds_max": 600,
+    "postflight_integrity_and_cleanup_seconds_max": 600
+  },
+  "workloads": [
+    "frontend_png_o8",
+    "decoder_jpeg_o64"
+  ],
+  "prepared_input_root": "prepared-v2",
+  "primary_method": "components_joint",
+  "configuration_ids": [
+    "e1m1",
+    "e1m4",
+    "e2m1",
+    "e2m4"
+  ],
+  "execution_order": {
+    "randomized_assignment_claimed": false,
+    "fully_position_balanced_claimed": false,
+    "load_ids_each_deployment": [
+      "low",
+      "high"
+    ],
+    "blocks": [
+      {
+        "block": 1,
+        "workloads": [
+          "frontend_png_o8",
+          "decoder_jpeg_o64"
+        ],
+        "configurations": [
+          "e1m1",
+          "e1m4",
+          "e2m1",
+          "e2m4"
+        ],
+        "diagnostic_position": "after_prediction_selected_main"
+      },
+      {
+        "block": 2,
+        "workloads": [
+          "decoder_jpeg_o64",
+          "frontend_png_o8"
+        ],
+        "configurations": [
+          "e1m4",
+          "e2m1",
+          "e2m4",
+          "e1m1"
+        ],
+        "diagnostic_position": "before_prediction_selected_main"
+      },
+      {
+        "block": 3,
+        "workloads": [
+          "frontend_png_o8",
+          "decoder_jpeg_o64"
+        ],
+        "configurations": [
+          "e2m1",
+          "e2m4",
+          "e1m1",
+          "e1m4"
+        ],
+        "diagnostic_position": "after_prediction_selected_main"
+      }
+    ],
+    "diagnostic_selector": {
+      "source": "candidate predictions frozen before empirical candidate exploration and before any heldout outcome",
+      "method": "components_joint",
+      "if_abstain_configuration": "e1m1",
+      "if_abstain_label": "baseline fallback diagnostic; not a model recommendation",
+      "all_pairs_fresh_deployments_and_cache_stores": true,
+      "shared_workload_block_load_arrival_and_request_identity": true,
+      "observer_interpretation": "Matched all-detailed-timing-on E+PD versus all-detailed-timing-off service; not an isolated estimate of the E-on/PD-off common calibration instrumentation cost."
+    }
+  },
+  "service": {
+    "primary_deployments": 24,
+    "additional_diagnostic_deployments": 6,
+    "arrival_seconds_each_window": 300,
+    "primary_interval_seconds": [
+      60,
+      240
+    ],
+    "full_interval_seconds": [
+      0,
+      300
+    ],
+    "deployment_inclusive_max_seconds": 900,
+    "combined_nonarrival_work_seconds_max": 300,
+    "startup_warmup_payload_preparation_transition_work_seconds_max": 180,
+    "backend_verified_empty_drain_seconds_max_each": 30,
+    "owned_process_and_GPU_cleanup_seconds_max": 60,
+    "max_client_inflight": 256,
+    "arrival_rate_factors": [
+      0.8,
+      1.1
+    ],
+    "arrival_rate_source": "timing-off common baseline20second cold completion clock; rule frozen before profiling, actual schedules hashed before validation",
+    "between_window_requirement": "All observed proxy/native E/PD in-flight and waiting/running work empty; client cancellation alone insufficient. No contaminated second window or window shortening.",
+    "headline_observers": "Detailed timing hooks off; common independent client and explicitly declared minimal identity/cache/forward audit retained",
+    "diagnostic_observers": "Detailed timing on at the prediction-selected configuration; local paired comparison only"
+  },
+  "reference_SLO": {
+    "TTFT_from_planned_offer_ms_max": 2000,
+    "SSE_mean_TPOT_ms_max": 50,
+    "E2E_gate": null,
+    "TPOT_formula": "(last_nonempty_content_arrival-first_nonempty_content_arrival)/(reported_output_tokens-1); unknown or <2 undefined",
+    "goodput_completion_boundary": "Valid SSE DONE clock, independent offline milestone recomputation; no HTTP EOF or native-ready substitution",
+    "strict_output_contract": "ignore_eos=true; reported output_tokens equal8 or64 per frozen entity; transport and generation qualification retained separately",
+    "ranking_on_unknown_or_nonconforming_success_usage": "INCONCLUSIVE; raw outcomes and descriptive strict-goodput remain visible",
+    "production_target_claimed": false
+  },
+  "profiles": {
+    "global_inclusive_minutes_max": 64,
+    "common_inclusive_minutes_each_workload_max": 16,
+    "common_A": "Fresh E-timing-on/PD-timing-off deployment;24 strictserial E requests with16equal entity weights;20s C32 cold backlog; two20s isolated PD references at C32/C64 per PD; explicit seeded embeddings and fresh actual hashes",
+    "common_B": "Fresh all-detailed-timing-off deployment;20s C32 cold reference determines rates;two30s open-arrival empirical baseline windows",
+    "other_empirical_configurations_total": 6,
+    "other_empirical_inclusive_minutes_each_max": 5,
+    "calibration_open_interval_seconds": [
+      0,
+      30
+    ],
+    "serialization_finalize_minutes_max": 2,
+    "PD_primary_outstanding_each_replica": 64,
+    "PD_secondary_outstanding_each_replica": 32,
+    "PD_reference_kind": "finite-C64 measured SSE reference, not physical maximum or stationary capacity",
+    "PD_waiting_zero_and_preemption_policy": "Retain as interpretation/sensitivity observations; not a result-dependent exclusion gate",
+    "PD_qualification": "Complete fixed protocol/source/role/cache/actual-hash/usage and20second clocks, source-consistent per-role metrics, no vision recomputation or unknown mapping; missing or contradictory evidence causes abstention",
+    "cost_reporting": [
+      "physical shared captures charged once globally",
+      "each method's consumed subcaptures and source information exposure",
+      "declared budget caps",
+      "no claim of measured standalone minimum cost without standalone executions"
+    ],
+    "review_wait_seconds_max_each": 1200,
+    "review_wait_charged_to": "66minute failure/review/exit reserve, not free profiling"
+  },
+  "freeze_gates": [
+    "Source/input/validator/policy manifests and independent source reviews before scientific profiling",
+    "Candidate/classic/X outputs use common profiles only and freeze before any other-configuration empirical probes",
+    "All candidate and empirical method outputs and final workload/block/load schedules freeze before independent heldout validation",
+    "Recommendations and fallback diagnostic targets fixed before any heldout outcome"
+  ],
+  "failure_policy": "Keep all attempted source qualification, phase outcomes, rejected/notdispatched/unknown/partial records and costs. No outcome-dependent case replacement, refit or scientific retry; any infrastructure correction needs separate source identity/review and cannot erase previous attempts.",
+  "scientific_campaign_verdict_default": "INCONCLUSIVE",
+  "claims_not_established_by_consistency_PASS": [
+    "unconditional attainable or stationary capacity",
+    "complete opaque-API structural discovery",
+    "universal superiority over classic trace or direct saturation",
+    "answer quality",
+    "production SLO guarantee",
+    "automatic ICML score change"
+  ],
+  "selection_evaluation": {
+    "utility": "Strict reference-SLO SSE good completions per second using the independent [60,240) completion-clock audit; equal arithmetic weight of low and high within each fresh deployment/block",
+    "oracle": "All four headline configurations must have source-qualified complete low/high arms in the same workload/block. Otherwise that block oracle and all oracle-relative rankings are INCONCLUSIVE; no missing configuration imputation.",
+    "baseline_configuration": "e1m1",
+    "configuration_tie_order": [
+      "e1m1",
+      "e1m4",
+      "e2m1",
+      "e2m4"
+    ],
+    "heldout_tie_absolute_tolerance_rps": 1e-12,
+    "calibration_prediction_ties": "Absolute1e-12 rps tolerance, then fixed configuration order; frozen before any performance observations and not refit after heldout",
+    "top1_correct": "Frozen recommendation utility is within1e-12 rps of the complete block oracle utility",
+    "relative_oracle_regret": "(oracle_utility-recommendation_utility)/oracle_utility, defined only if oracle_utility>0",
+    "baseline_ratio": "recommendation_utility/baseline_utility, defined only if baseline_utility>0; report absolute difference regardless",
+    "aggregation": "Per workload report all three deployment-block values; arithmetic mean only over complete blocks with explicit denominator. A complete campaign comparison requires3/3 blocks per workload. Also report each load separately.",
+    "abstention": "ABSTAIN remains a frozen output; report coverage and reasons; do not count fallback diagnostics as recommendations or impute zero utility",
+    "replication": "Two workload-level frozen recommendations per method; three fresh deployment blocks are validation replications, not six independent learned recommendations. Request counts are not replicate counts.",
+    "uncertainty": "Report all paired block effects and descriptive range; no automatic significance claim from three blocks or independent-hardware replication claim from one allocation",
+    "campaign_success_threshold": "No new numeric improvement PASS gate. Report prospective choices, coverage, heldout utility, oracle regret, failures and assumptions. Scientific verdict stays INCONCLUSIVE unless all declared evidence and claim scope are independently cleared."
+  },
+  "secondary_H_observation": {
+    "ranking_change_allowed": false,
+    "primary_misses_remain_misses": true,
+    "qualification": "Only source-qualified synchronous JSON parse/rewrite/serialize spans with demonstrated ownership can support a secondary H resource-demand envelope; awaiting E RPC, wall-time scopes and thread CPU across await cannot be treated as H demand.",
+    "if_unqualified": "H demand unknown. Preserve descriptive proxy payload bytes, source lifecycle, host/client CPU and offered-to-dispatch lag as available; no posthoc H-adjusted primary score or exclusion.",
+    "scope": "Diagnostic explanation of limitations, not additional prospective recommendation evidence"
+  }
+}

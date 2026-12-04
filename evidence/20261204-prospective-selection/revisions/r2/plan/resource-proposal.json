@@ -1,0 +1,94 @@
+{
+  "status": "OWNER_AUTHORIZED_RESOURCE_BOUNDS_SCIENTIFIC_EXECUTION_FREEZE_PENDING",
+  "scientific_scope_accepted_in_chat": true,
+  "resource_authority_pending": false,
+  "maximum_simultaneous_H800": 4,
+  "maximum_cumulative_reserved_gpu_hours_new_grant": 40,
+  "previous_grants_accounted_separately": true,
+  "allocation_minutes_total_max": 600,
+  "costs": [
+    {
+      "stage": "heldout_service_validation",
+      "deployments": 24,
+      "minutes_each_max": 15,
+      "minutes_total_max": 360
+    },
+    {
+      "stage": "paired_detailed_instrumentation_diagnostics",
+      "deployments": 6,
+      "minutes_each_max": 15,
+      "minutes_total_max": 90
+    },
+    {
+      "stage": "common_baseline_E_PD_profiles_and_empirical_search",
+      "minutes_total_max": 64
+    },
+    {
+      "stage": "qualification_integrity_and_final_cleanup",
+      "minutes_total_max": 20
+    },
+    {
+      "stage": "charged_failure_review_wait_and_exit_reserve",
+      "minutes_total_max": 66
+    }
+  ],
+  "authoritative_accounting": "Top-level Slurm actual allocated GPU count times max(ElapsedRaw, UTC end-start); qualification, failed, idle, warmup, drain and teardown included; never step double count.",
+  "proposed_authorization_end_HK": "2026-12-05T12:00:00+08:00",
+  "proposed_GPU_hard_stop_HK": "2026-12-05T11:30:00+08:00",
+  "latest_full_budget_actual_start_HK": "2026-12-05T01:30:00+08:00",
+  "entry_guard": "Full remaining frozen stage budgets plus cleanup must fit both remaining reservation hours and calendar; otherwise do not launch the stage. No shrink of windows or outcome-driven case replacement.",
+  "service_matrix": {
+    "natural_workloads": 2,
+    "candidate_configurations": [
+      "1E3PD/media1",
+      "1E3PD/media4",
+      "2E2PD/media1",
+      "2E2PD/media4"
+    ],
+    "fresh_deployment_blocks": 3,
+    "open_loop_windows_each_deployment": 2,
+    "seconds_per_window": 300,
+    "setup_warmup_drains_cleanup_seconds_combined_max": 300,
+    "headline_endpoint": "Independent SSE-derived goodput at pre-frozen TTFT/TPOT reference SLOs, common arrival traces and fixed output policy; no exact stationary-capacity or answer-quality inference.",
+    "headline_detailed_timing_hooks": "off; common client and declared minimal audit remain",
+    "diagnostic_targets": "Per-workload recommendation frozen before validation outcomes; one additional timing-on deployment per block; compare to matching main timing-off deployment.",
+    "overhead_breakdown_max_seconds": {
+      "parallel_startup_plus_warmup_and_isolated_checks": 180,
+      "two_backend_verified_empty_drains": 60,
+      "owned_process_GPU_cache_cleanup": 60
+    },
+    "main_validation_deployment_wall_cap_seconds": 900
+  },
+  "forecast_firewall": [
+    "Both workloads and candidate set locked before new scientific sampling.",
+    "Candidate and same-information classic/X forecasts use common baseline profile only, and freeze before empirical baseline probes other configurations.",
+    "Empirical saturation baseline may probe candidates within its declared equal budget cap; common shared physical captures charged once globally and attributed to every consuming method.",
+    "All models outputs/statuses, action demand assumptions, rankings, abstentions and recommendation frozen before independent heldout validation.",
+    "Full candidate evaluation acts only as heldout scoring oracle; cannot refit or replace predictions."
+  ],
+  "publication": {
+    "repository": "Kelvin-Al/epd-provisioning",
+    "new_branch_proposed": "evidence/prospective-selection-20261204",
+    "new_prefix_proposed": "evidence/20261204-prospective-selection/",
+    "old_PRs": "unchanged",
+    "previous_execution_sources": "read-only; any new client/launcher/validator lives in a separately versioned new freeze"
+  },
+  "outstanding_before_GPU_execution": [
+    "New governing acceptance Issue with actual scope/pins",
+    "Independent code and validator review",
+    "Explicit open-loop client and1/2E ownership qualification",
+    "Actual inputs/SLO/arrival schedules/rules freeze; per-method cost ledger",
+    "Fresh runtime/model/source and launcher guard qualification"
+  ],
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "independent_budget_review": "resource-budget-independent-review.md",
+  "implementation_gaps_before_freeze": [
+    "New explicitly versioned1E/2E role/trace/ownership mapping; do not execute old expired launchers.",
+    "New open-loop absolute-arrival and2-window ID/client/hook/validator contract with distinct per-window cache identities.",
+    "PD and shared CPU constraints plus a pre-frozen explicit recommendation heuristic; E necessary bound alone is insufficient.",
+    "No claim of native-ready per-request coverage for timing-off service endpoints.",
+    "Backend verified empty between load windows; bounded failure rather than client-only cancellation or window shortening."
+  ],
+  "authorization_source": "Owner explicitly agreed to new authorization in chat on2026-12-04",
+  "authorization_recorded_utc": "2026-12-04T10:37:49.677831+00:00"
+}
