@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "review_kind": "independent_source_and_synthetic_CPU_review",
+  "disposition": "PASS",
+  "scope": "Final descriptive diagnostics/S2 analysis source and CPU behavior only",
+  "runtime_and_actual_capture_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "analysis/describe_diagnostics_s2.py": "9101c314d702c6a7822600d1d93e04c02977f124ba5e2c210abe961df612fbd8",
+    "analysis/test_describe_diagnostics_s2.py": "3dc4bcfb3a44b4db8fc10ba9ab0923bd8c2e1a8e3a1820b4673a5349e3252923",
+    "analysis/DIAGNOSTICS-S2-DESCRIPTIVE.md": "4b2b895342932b1f6ad5a419f970cef3726abcfb4c257f157ee89f35f787e4a5",
+    "analysis/descriptive-S2-prerequisite-correction.json": "0b1ae7979f3e778f41718f33be8dd574241126f7b1dd6afc2c020ca54b5a05ae"
+  },
+  "independent_execution": {
+    "command": "python -B -X utf8 analysis/test_describe_diagnostics_s2.py",
+    "final_synthetic_tests": 18,
+    "passed": 18,
+    "failed": 0,
+    "final_wall_seconds": 0.098,
+    "original_preview_tests_independently_passed": 14,
+    "extra_reviewer_counterexample": "Before correction, with per-window source qualification mocked true, no primary status file and zero actual S2 attempts, the predecessor returned DESCRIPTIVE_COMPLETE and two qualified paired blocks. The final regression now preserves four raw observations but nulls paired differences and stays INCONCLUSIVE."
+  },
+  "findings": [
+    {
+      "id": "S2_actual_prerequisites_and_order",
+      "severity": "blocking_before_correction",
+      "status": "RESOLVED_BY_AUTHOR",
+      "initial_reviewed_preview_sha256": "70e2651cad27826f8c4afc2a2aed52999d18910f057413da5e638fa15b12005d",
+      "problem": "A completed S2/admission label and four qualified windows did not establish the actual primary24off+6on prerequisite, current-primary source identity, four actual S2 attempts or declared reverse order.",
+      "final_verification": "The final helper independently checks current completed primary24off+6on slots using the frozen prerequisite semantics, exact current primary_status SHA, four unique completed off S2 attempts in b1 e2m1/e2m4 then b2 e2m4/e2m1 order, actual attempt/deployment timestamp containment, nonoverlap and first S2 after primary finish. Missing/stale/duplicate/wrong-order proofs retain raw observations and prevent comparative qualification."
+    }
+  ],
+  "open_blockers": [],
+  "checks": [
+    {
+      "id": "frozen_source_and_runtime_contract",
+      "verdict": "PASS",
+      "detail": "Exact176-leaf R3 manifest0eaaa is checked before execution; legacy01e3 and auditorcc8 sources, actual global model/SIF identity, fresh runtime qualification and per-role deployment/config/runtime_ready mode and hook hashes are rebound. Frozen runtime_hook source confirms the ready-field interface. Only inert stdlib legacy helpers are imported for backend drain and time-window checks."
+    },
+    {
+      "id": "matched_diagnostic_treatments",
+      "verdict": "PASS",
+      "detail": "Exact unchanged candidate7f fixes frontend e2m4 and decoder e2m1. Each of three blocks compares all-E-and-PD timing-on with matching all-off primary, using identical frozen arrival manifest, schedule, entity/image/generation, rate and SLO identities. Actual before/after order is checked, with block2 on-before-off. This is not mislabeled as the E-on/PD-off common-calibration treatment."
+    },
+    {
+      "id": "client_goodput_and_upstream_bindings",
+      "verdict": "PASS",
+      "detail": "Raw SSE first/last-content/DONE/usage/finish rows and immutable last-content seal independently reconstruct planned-offer TTFT and reported-token TPOT. Primary[60,240) and full[0,300) use DONE completion clocks; post-cutoff successes, failures/drops/unknown generation remain separate. Current run/events/qualification and consumed raw tree hashes plus client/wire/input identities are checked against the approved upstream audit. No native-ready endpoint is substituted."
+    },
+    {
+      "id": "drain_cleanup_and_roles",
+      "verdict": "PASS",
+      "detail": "The actual2E/2PD layout and per-role off/on mode, settings8GiB/512/8192/MMcap, completed cleanup and900s deployment cap are checked. The unchanged legacy time/drain helpers require four-role empty queues and light/proxy quiescence, warm-before-low, low drain after cutoff/client/terminal clocks and before high, high drain before finish, and both existing30s drain deadlines."
+    },
+    {
+      "id": "S2_namespace_and_protocol",
+      "verdict": "PASS",
+      "detail": "S2 reads only results-s2 and secondary-prepared. Pinned2316 input inventory and fd9a plan bind the same original32 frontend heldout source/entity/generation bytes and separately frozen exact26.693333333333335/36.70333333333334 rates. Literal request IDs are never pooled across primary and S2 namespaces. Final prerequisite/order corrections are described above. S2 has two configurations/two reversed blocks and no four-configuration oracle."
+    },
+    {
+      "id": "statistics_and_claim_scope",
+      "verdict": "PASS",
+      "detail": "Utilities weight low/high equally. Diagnostic summaries report per-block on-minus-off and denominator-protected ratios with descriptive means/min/max over the same qualified pairs; S2 separately reports two e2m4-minus-e2m1 differences. Latency summaries explicitly condition on successful fixed-output DONE completion cohorts and disclose censoring. Missing values are not zero-imputed. There is no p-value/CI, request-level replication, H-adjusted ranking, quality, global-capacity, production-SLO or numeric-gain PASS assertion; scientific verdict is always INCONCLUSIVE."
+    }
+  ],
+  "trust_and_limits": [
+    "This independent reviewer did not author the reviewed analysis helper or its upstream client/auditor.",
+    "The helper author also authored the upstream client/auditor; native/cache qualification remains source-bound upstream evidence, not an independent second native or network observation.",
+    "No new heldout outcome, actual diagnostic or S2 capture was opened in this review. Actual final report execution and capture verification remain required.",
+    "Only the author's new analysis files were corrected. Frozen primary controller, forecasts, inputs, core auditor and legacy/migrated primary evaluator were not edited.",
+    "No remote, SSH, scheduler or GPU operation was made."
+  ]
+}
