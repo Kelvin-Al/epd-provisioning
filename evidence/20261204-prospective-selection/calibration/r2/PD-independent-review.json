@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "kind": "independent_r2_PD_reference_raw_replay",
+  "scope": "Local existing common-baseline captures only; no validation outcomes, remote calls, refit or GPU execution.",
+  "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+  "review_program_sha256": "b5bb4c3c5b2b79e5cb5a021d563d63c62747255345731084401384d8d09c3a18",
+  "workloads": [
+    {
+      "workload_id": "frontend_png_o8",
+      "source_seed_count": 16,
+      "seed_bytes_verified": 95028608,
+      "profile_sha256": "1290a7ced4830056ffe20c7071246bc2640a849d02fc94106304e89d14d480fb",
+      "seed_manifest_sha256": "0254ee12db08b8327e61c8be888826160334b525fa88fcb6f4d6270501775a9c",
+      "levels": [
+        {
+          "per_pd_concurrency": 32,
+          "duration_s": 20,
+          "no_E_calls_through_client_drain": true,
+          "no_PD_vision_through_client_drain": true,
+          "instances": [
+            {
+              "pd_instance": 1,
+              "offered": 351,
+              "terminal_counts": {
+                "success": 351
+              },
+              "completion_count_in_fixed_20s": 319,
+              "completion_rps": 15.95,
+              "drain_completions_after_cutoff": 32,
+              "fresh_actual_hashes": 351,
+              "client_inflight_peak": 32,
+              "fraction_primary_time_at_configured_C": 0.99610193885,
+              "waiting": {
+                "n": 19,
+                "min": 27.0,
+                "max": 29.0,
+                "mean": 27.894736842105264
+              },
+              "running": {
+                "n": 19,
+                "min": 3.0,
+                "max": 4.0,
+                "mean": 3.263157894736842
+              },
+              "KV_fraction": {
+                "n": 19,
+                "min": 0.015451174289246028,
+                "max": 0.0223183628622442,
+                "mean": 0.018310093321478406
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 2,
+              "offered": 357,
+              "terminal_counts": {
+                "success": 357
+              },
+              "completion_count_in_fixed_20s": 325,
+              "completion_rps": 16.25,
+              "drain_completions_after_cutoff": 32,
+              "fresh_actual_hashes": 357,
+              "client_inflight_peak": 32,
+              "fraction_primary_time_at_configured_C": 0.9958516222,
+              "waiting": {
+                "n": 19,
+                "min": 27.0,
+                "max": 29.0,
+                "mean": 28.263157894736842
+              },
+              "running": {
+                "n": 19,
+                "min": 3.0,
+                "max": 4.0,
+                "mean": 3.263157894736842
+              },
+              "KV_fraction": {
+                "n": 19,
+                "min": 0.01613789314654579,
+                "max": 0.02245570663370411,
+                "mean": 0.019564258813494387
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 3,
+              "offered": 357,
+              "terminal_counts": {
+                "success": 357
+              },
+              "completion_count_in_fixed_20s": 325,
+              "completion_rps": 16.25,
+              "drain_completions_after_cutoff": 32,
+              "fresh_actual_hashes": 357,
+              "client_inflight_peak": 32,
+              "fraction_primary_time_at_configured_C": 0.99556711705,
+              "waiting": {
+                "n": 19,
+                "min": 27.0,
+                "max": 29.0,
+                "mean": 28.157894736842106
+              },
+              "running": {
+                "n": 19,
+                "min": 2.0,
+                "max": 4.0,
+                "mean": 3.1052631578947367
+              },
+              "KV_fraction": {
+                "n": 19,
+                "min": 0.015931877489355872,
+                "max": 0.02238703474797421,
+                "mean": 0.019079941303609255
+              },
+              "preemptions_endpoint_delta": 0.0
+            }
+          ]
+        },
+        {
+          "per_pd_concurrency": 64,
+          "duration_s": 20,
+          "no_E_calls_through_client_drain": true,
+          "no_PD_vision_through_client_drain": true,
+          "instances": [
+            {
+              "pd_instance": 1,
+              "offered": 388,
+              "terminal_counts": {
+                "success": 388
+              },
+              "completion_count_in_fixed_20s": 324,
+              "completion_rps": 16.2,
+              "drain_completions_after_cutoff": 64,
+              "fresh_actual_hashes": 388,
+              "client_inflight_peak": 64,
+              "fraction_primary_time_at_configured_C": 0.9945036483,
+              "waiting": {
+                "n": 20,
+                "min": 59.0,
+                "max": 61.0,
+                "mean": 60.05
+              },
+              "running": {
+                "n": 20,
+                "min": 3.0,
+                "max": 4.0,
+                "mean": 3.35
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.015931877489355872,
+                "max": 0.021631644004944328,
+                "mean": 0.01881953028430161
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 2,
+              "offered": 400,
+              "terminal_counts": {
+                "success": 400
+              },
+              "completion_count_in_fixed_20s": 336,
+              "completion_rps": 16.8,
+              "drain_completions_after_cutoff": 64,
+              "fresh_actual_hashes": 400,
+              "client_inflight_peak": 64,
+              "fraction_primary_time_at_configured_C": 0.9948971037,
+              "waiting": {
+                "n": 20,
+                "min": 59.0,
+                "max": 61.0,
+                "mean": 60.05
+              },
+              "running": {
+                "n": 20,
+                "min": 3.0,
+                "max": 4.0,
+                "mean": 3.3
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.016000549375085882,
+                "max": 0.022181019090784182,
+                "mean": 0.019087350638648536
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 3,
+              "offered": 405,
+              "terminal_counts": {
+                "success": 405
+              },
+              "completion_count_in_fixed_20s": 341,
+              "completion_rps": 17.05,
+              "drain_completions_after_cutoff": 64,
+              "fresh_actual_hashes": 405,
+              "client_inflight_peak": 64,
+              "fraction_primary_time_at_configured_C": 0.99414476195,
+              "waiting": {
+                "n": 20,
+                "min": 59.0,
+                "max": 61.0,
+                "mean": 60.05
+              },
+              "running": {
+                "n": 20,
+                "min": 3.0,
+                "max": 4.0,
+                "mean": 3.25
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.015588518060705936,
+                "max": 0.02245570663370411,
+                "mean": 0.019028979535778055
+              },
+              "preemptions_endpoint_delta": 0.0
+            }
+          ]
+        }
+      ],
+      "candidate_reference_rps_per_PD": 16.683333333333334,
+      "candidate_PD_qualification_complete": true
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "source_seed_count": 16,
+      "seed_bytes_verified": 17298816,
+      "profile_sha256": "8d5fc0a8674c4170f45b5a01e832705a5758f4c857955cb29756523a25155ccd",
+      "seed_manifest_sha256": "96e1fa91d123d6ed3de43488f423edcbd15aa0d3632c191e3041462bc3b91abc",
+      "levels": [
+        {
+          "per_pd_concurrency": 32,
+          "duration_s": 20,
+          "no_E_calls_through_client_drain": true,
+          "no_PD_vision_through_client_drain": true,
+          "instances": [
+            {
+              "pd_instance": 1,
+              "offered": 495,
+              "terminal_counts": {
+                "success": 495
+              },
+              "completion_count_in_fixed_20s": 463,
+              "completion_rps": 23.15,
+              "drain_completions_after_cutoff": 32,
+              "fresh_actual_hashes": 495,
+              "client_inflight_peak": 32,
+              "fraction_primary_time_at_configured_C": 0.991956311,
+              "waiting": {
+                "n": 20,
+                "min": 0.0,
+                "max": 2.0,
+                "mean": 0.15
+              },
+              "running": {
+                "n": 20,
+                "min": 0.0,
+                "max": 32.0,
+                "mean": 28.8
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.0,
+                "max": 0.056791649498695196,
+                "mean": 0.04985922263425353
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 2,
+              "offered": 503,
+              "terminal_counts": {
+                "success": 503
+              },
+              "completion_count_in_fixed_20s": 471,
+              "completion_rps": 23.55,
+              "drain_completions_after_cutoff": 32,
+              "fresh_actual_hashes": 503,
+              "client_inflight_peak": 32,
+              "fraction_primary_time_at_configured_C": 0.9916777004,
+              "waiting": {
+                "n": 20,
+                "min": 0.0,
+                "max": 2.0,
+                "mean": 0.25
+              },
+              "running": {
+                "n": 20,
+                "min": 1.0,
+                "max": 32.0,
+                "mean": 28.9
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.0010300782859496982,
+                "max": 0.056928993270155215,
+                "mean": 0.04955363274275512
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 3,
+              "offered": 510,
+              "terminal_counts": {
+                "success": 510
+              },
+              "completion_count_in_fixed_20s": 478,
+              "completion_rps": 23.9,
+              "drain_completions_after_cutoff": 32,
+              "fresh_actual_hashes": 510,
+              "client_inflight_peak": 32,
+              "fraction_primary_time_at_configured_C": 0.9913073355,
+              "waiting": {
+                "n": 20,
+                "min": 0.0,
+                "max": 2.0,
+                "mean": 0.15
+              },
+              "running": {
+                "n": 20,
+                "min": 4.0,
+                "max": 32.0,
+                "mean": 29.3
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.002884219200659288,
+                "max": 0.056791649498695196,
+                "mean": 0.050223183628622436
+              },
+              "preemptions_endpoint_delta": 0.0
+            }
+          ]
+        },
+        {
+          "per_pd_concurrency": 64,
+          "duration_s": 20,
+          "no_E_calls_through_client_drain": true,
+          "no_PD_vision_through_client_drain": true,
+          "instances": [
+            {
+              "pd_instance": 1,
+              "offered": 753,
+              "terminal_counts": {
+                "success": 753
+              },
+              "completion_count_in_fixed_20s": 689,
+              "completion_rps": 34.45,
+              "drain_completions_after_cutoff": 64,
+              "fresh_actual_hashes": 753,
+              "client_inflight_peak": 64,
+              "fraction_primary_time_at_configured_C": 0.989369955,
+              "waiting": {
+                "n": 20,
+                "min": 0.0,
+                "max": 52.0,
+                "mean": 3.5
+              },
+              "running": {
+                "n": 20,
+                "min": 12.0,
+                "max": 64.0,
+                "mean": 58.6
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.01792336217552537,
+                "max": 0.11207251751133085,
+                "mean": 0.10143180881747013
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 2,
+              "offered": 785,
+              "terminal_counts": {
+                "success": 785
+              },
+              "completion_count_in_fixed_20s": 721,
+              "completion_rps": 36.05,
+              "drain_completions_after_cutoff": 64,
+              "fresh_actual_hashes": 785,
+              "client_inflight_peak": 64,
+              "fraction_primary_time_at_configured_C": 0.9884064091,
+              "waiting": {
+                "n": 20,
+                "min": 0.0,
+                "max": 51.0,
+                "mean": 2.9
+              },
+              "running": {
+                "n": 20,
+                "min": 13.0,
+                "max": 64.0,
+                "mean": 58.9
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.019159456118664986,
+                "max": 0.11028704848235138,
+                "mean": 0.10130476582886967
+              },
+              "preemptions_endpoint_delta": 0.0
+            },
+            {
+              "pd_instance": 3,
+              "offered": 770,
+              "terminal_counts": {
+                "success": 770
+              },
+              "completion_count_in_fixed_20s": 706,
+              "completion_rps": 35.3,
+              "drain_completions_after_cutoff": 64,
+              "fresh_actual_hashes": 770,
+              "client_inflight_peak": 64,
+              "fraction_primary_time_at_configured_C": 0.98802401625,
+              "waiting": {
+                "n": 20,
+                "min": 0.0,
+                "max": 50.0,
+                "mean": 2.9
+              },
+              "running": {
+                "n": 20,
+                "min": 14.0,
+                "max": 64.0,
+                "mean": 58.55
+              },
+              "KV_fraction": {
+                "n": 20,
+                "min": 0.019296799890125005,
+                "max": 0.10994368905370144,
+                "mean": 0.10111248454882571
+              },
+              "preemptions_endpoint_delta": 0.0
+            }
+          ]
+        }
+      ],
+      "candidate_reference_rps_per_PD": 35.266666666666666,
+      "candidate_PD_qualification_complete": true
+    }
+  ],
+  "checks_by_category": {
+    "source_roles": 28,
+    "trace_source_binding": 320752,
+    "PD_source_inventory": 100,
+    "PD_external_code_identity": 6,
+    "calibration_identity": 4,
+    "seed_source_occurrence": 160,
+    "seed_retained_bytes": 96,
+    "seed_metadata_only": 128,
+    "seed_usage": 32,
+    "level_generator": 28,
+    "window_protocol": 36,
+    "client_source_binding": 24,
+    "lifecycle_conservation": 24,
+    "request_lifecycle": 6074,
+    "request_payload": 12148,
+    "actual_render_route": 12148,
+    "cache_actual_route": 18222,
+    "SSE_usage": 24296,
+    "SSE_timestamps": 18222,
+    "fresh_hashes": 12,
+    "inflight_replay": 24,
+    "metrics_replay": 12,
+    "fixed_completion_window": 12,
+    "simultaneous_window": 4,
+    "no_encoder_or_PD_vision": 4,
+    "backend_drain": 12,
+    "backend_drain_raw_API": 8,
+    "backend_drain_raw_worker": 8,
+    "qualification_retained": 4,
+    "candidate_PD_basis": 4
+  },
+  "checks_total": 412632,
+  "issues": [],
+  "audit_verdict": "PASS",
+  "scientific_service_or_selection_verdict": "INCONCLUSIVE",
+  "limits": [
+    "PASS is scoped to these finite calibration reference captures and their numerical/source bindings; no heldout selection, quality, or service advantage was measured.",
+    "C64 is the predeclared primary finite20s cached-embedding empirical reference. C32 is retained as sensitivity, never substituted by observed score.",
+    "The source tensor bytes and shapes are independently rehashed. Runtime inode equality and render-derived routing are evidenced by source-qualified hook events; original runtime cache inodes/route files are not independently recreated by this offline review.",
+    "Metadata-only requests reuse the16 E-produced calibration feature contents but fresh actual render hashes and hardlink names per request. Clone/render/filesystem overhead is included; this is not physical maximum/stationary PD capacity.",
+    "Waiting, preemption, inflight and KV observations are reported without favorable-value exclusions. Transfer to cold joint deployments and unmodeled H/sharedCPU remains conditional."
+  ]
+}

@@ -1,6 +1,14 @@
 # Prospective selection: execution status
 
-Scientific verdict: **INCONCLUSIVE**. No valid common profile, prospective recommendation, heldout comparison, or gain exists yet under this grant.
+Scientific selection/service verdict: **INCONCLUSIVE**. Common calibration has now been independently replayed and a conditional recommendation is frozen; no heldout comparison or service gain exists yet under this grant.
+
+## Completed calibration and preserved candidate-review timeout
+
+Attempt849407 completed all four common A/B deployments and generated its unchanged common-only forecast before any other-configuration empirical probe or heldout measurement. Eight upstream client audits were exactly replayed; independent E and PD source/arithmetic reviews matched. See the [original forecast and limitations](calibration/r2/FORECAST.md), [E/common review](calibration/r2/common-independent-review.md), and [finite-PD review](calibration/r2/PD-independent-review.md).
+
+Frontend recommendations are components=e2m4, same-information classic=e2m4, and X-only=e2m1. Decoder recommendations are all e2m1. These are predictions awaiting validation; classic equivalence is not algorithmic superiority. The original primary loads and all scientific rules remain unchanged.
+
+The r2 allocation stopped after its bounded20minute candidate-review wait expired while monitoring access was unavailable. It consumed2004allocated seconds×4 =2.2266666667reserved GPU-hours. Together with the first failed attempt, the reconciled total is **2.4833333333 GPU-hours**, with **37.5166666667** remaining and no active allocation as of the reconciliation. No candidate token was issued in r2 and no heldout window ran. Its source, forecast, raw capture and timeout remain preserved; an explicitly reviewed provenance migration is required to continue.
 
 ## Initial attempt849300
 

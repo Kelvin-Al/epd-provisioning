@@ -1,0 +1,1539 @@
+{
+  "schema_version": 1,
+  "kind": "independent_common_calibration_arithmetic_and_identity_review",
+  "review_program_sha256": "d70773bf5f7df78b2c296e484680d2b6f2e98e4e65a864343261d115c45950f7",
+  "source_review_verdict": "PASS",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_independence_scope": "Reviewer did not author predictor/reducer/inputs. Independent stdlib arithmetic reimplementation imports no campaign client/auditor/predictor. Reviewer authored the upstream client/auditor, so their implementation is not claimed independently certified here; root separately replays all eight audits.",
+  "source_program_sha256": {
+    "predictor/predict.py": "487a74729e4511d6e8bd33425fd40b70ac20a10303207b2da89adb1a6c679599",
+    "predictor/reduce_common.py": "d79e08bbc749a4fda0907a7e5ef9561d3fae446766ac20660b75f48ead1f6207",
+    "predictor/rules-v1.json": "050ca6418374484afbae367a00ad1cd6458904a8f1ef16777ce78ea85d3397fa",
+    "harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "harness/runtime_hook.py": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+    "validator/selection_audit_v2.py": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "harness/driver.py": "03f4b379f5ac5bf91141bfd48db24f871207ac6110112b71ef8cdf41d9b53da4"
+  },
+  "capture_code_identity": {
+    "public_commit": "bb42cf095165c60719cfcd70bb22858e4839169c",
+    "revision": "r2",
+    "parent_source_commit": "d190e17233d86742e8ed4462be9848b4def800fd",
+    "code_manifest_sha256": "abed5d842124e160b2cc112f57b5f887996963688a3039e6c97da04d50b69490",
+    "policy_sha256": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+    "input_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+    "bundle_sha256": "4dc8c09d5db1ddb9ea0732c86a65bfc970c35e02105c0036ae979d7446fd911b",
+    "frozen_identities_sha256": "45a7b4c7820242c1d8475f8bbea9a342d4c0fba7a3c6f183cb64409a0ae444ff",
+    "source_leaves": 154,
+    "archive_bytes": 1333112
+  },
+  "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+  "candidate_ready_sha256": "232a8387a6a25c2784ae7c22e05d50cc99d36389282f076fb8c32afe97942b4c",
+  "workloads": [
+    {
+      "workload_id": "frontend_png_o8",
+      "serial_requests": 24,
+      "entity_count": 16,
+      "repeat_counts": {
+        "2": 8,
+        "1": 8
+      },
+      "resource_mean_ms_equal_entity": {
+        "media_pool": 84.81350453125,
+        "processor_slot": 16.00393809375,
+        "worker_slot": 39.59290359375,
+        "gpu": 28.816420048475266
+      },
+      "resource_mean_ms_request_weighted_DIAGNOSTIC_ONLY": {
+        "media_pool": 93.04143933333334,
+        "processor_slot": 16.343587125,
+        "worker_slot": 38.653188875,
+        "gpu": 27.81268537044525
+      },
+      "max_per_sample_replay_delta_ms": 0,
+      "phases": [
+        {
+          "cell": "A",
+          "phase": "profile_serial",
+          "duration_s": 120,
+          "planned_reserved_slots": 24,
+          "offered": 24,
+          "dispatched": 24,
+          "all_terminal_records": 24,
+          "admitted_terminal_statuses": {
+            "success": 24
+          },
+          "SSE_success": 24,
+          "SSE_goodput": 24,
+          "SSE_DONE_all_admitted": 24,
+          "DONE_after_window": 0,
+          "actual_V_min": 816,
+          "actual_V_max": 1575,
+          "bound_physical_E_forwards": 24,
+          "upstream_audit_sha256": "a4e1fa87b81370d0d94259ca6b33df1169b2a02a433d041818b2c1b4b9c03d2e"
+        },
+        {
+          "cell": "B",
+          "phase": "profile_backlog",
+          "duration_s": 20,
+          "planned_reserved_slots": 8192,
+          "offered": 263,
+          "dispatched": 263,
+          "all_terminal_records": 8192,
+          "admitted_terminal_statuses": {
+            "success": 263
+          },
+          "SSE_success": 231,
+          "SSE_goodput": 23,
+          "SSE_DONE_all_admitted": 263,
+          "DONE_after_window": 32,
+          "actual_V_min": 816,
+          "actual_V_max": 1575,
+          "bound_physical_E_forwards": 263,
+          "upstream_audit_sha256": "2296514aba60892a387d18d8eb1a8edeccb712ebd290e0a8120243491e0e039f"
+        },
+        {
+          "cell": "B",
+          "phase": "open-low",
+          "duration_s": 30,
+          "planned_reserved_slots": 268,
+          "offered": 268,
+          "dispatched": 268,
+          "all_terminal_records": 268,
+          "admitted_terminal_statuses": {
+            "success": 268
+          },
+          "SSE_success": 267,
+          "SSE_goodput": 267,
+          "SSE_DONE_all_admitted": 268,
+          "DONE_after_window": 1,
+          "actual_V_min": 816,
+          "actual_V_max": 1575,
+          "bound_physical_E_forwards": 268,
+          "upstream_audit_sha256": "86e6d1217b99b63671ff0ce8cb24d793e497a8b5feb0259b5110f3d9cde54a85"
+        },
+        {
+          "cell": "B",
+          "phase": "open-high",
+          "duration_s": 30,
+          "planned_reserved_slots": 379,
+          "offered": 379,
+          "dispatched": 379,
+          "all_terminal_records": 379,
+          "admitted_terminal_statuses": {
+            "success": 379
+          },
+          "SSE_success": 347,
+          "SSE_goodput": 53,
+          "SSE_DONE_all_admitted": 379,
+          "DONE_after_window": 32,
+          "actual_V_min": 816,
+          "actual_V_max": 1575,
+          "bound_physical_E_forwards": 379,
+          "upstream_audit_sha256": "4691c5383e0d477662359515e0f0d9c63c1bcf42a4e36158263c01c97b13968c"
+        }
+      ],
+      "cleanup": {
+        "A": {
+          "execution": "completed",
+          "children_reaped": true,
+          "allocated_gpus_idle": true,
+          "ec_directory_removed": true,
+          "cleanup_deadline_reached": false,
+          "metrics_collector_stopped": true
+        },
+        "B": {
+          "execution": "completed",
+          "children_reaped": true,
+          "allocated_gpus_idle": true,
+          "ec_directory_removed": true,
+          "cleanup_deadline_reached": false,
+          "metrics_collector_stopped": true
+        }
+      },
+      "conditional_PD_reference_rps_consumed": 16.683333333333334,
+      "PD_review_scope": "PD raw numerical qualification belongs to the separate independent PD reviewer; this replay binds and conditionally consumes the frozen C64 reference.",
+      "frozen_recommendations_replayed": {
+        "components_joint": {
+          "recommended_config": "e2m4",
+          "status": "conditional_recommendation",
+          "scores_rps": {
+            "e1m1": 11.790575162845021,
+            "e1m4": 25.257051371141582,
+            "e2m1": 23.581150325690043,
+            "e2m4": 33.36666666666667
+          },
+          "order": [
+            "e2m4",
+            "e1m4",
+            "e2m1",
+            "e1m1"
+          ]
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m4",
+          "status": "conditional_recommendation",
+          "scores_rps": {
+            "e1m1": 11.790575162845021,
+            "e1m4": 25.257051371141582,
+            "e2m1": 23.581150325690043,
+            "e2m4": 33.36666666666667
+          },
+          "order": [
+            "e2m4",
+            "e1m4",
+            "e2m1",
+            "e1m1"
+          ]
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "status": "conditional_recommendation",
+          "scores_rps": {
+            "e1m1": 25.257051371141582,
+            "e1m4": 25.257051371141582,
+            "e2m1": 33.36666666666667,
+            "e2m4": 33.36666666666667
+          },
+          "order": [
+            "e2m1",
+            "e2m4",
+            "e1m1",
+            "e1m4"
+          ]
+        }
+      },
+      "same_information_classic_max_score_difference": 0.0,
+      "serial_sample_replay": [
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000000",
+          "entity_id": "frontend_png_o8-calibration-001",
+          "independent_demands_ms": {
+            "media_pool": 132.362689,
+            "processor_slot": 23.389488,
+            "worker_slot": 39.427189,
+            "gpu": 28.64441680908203
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000001",
+          "entity_id": "frontend_png_o8-calibration-006",
+          "independent_demands_ms": {
+            "media_pool": 47.167972,
+            "processor_slot": 16.205123,
+            "worker_slot": 38.583633,
+            "gpu": 28.037696838378906
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000002",
+          "entity_id": "frontend_png_o8-calibration-012",
+          "independent_demands_ms": {
+            "media_pool": 20.351964,
+            "processor_slot": 12.877035,
+            "worker_slot": 38.758094,
+            "gpu": 28.071136474609375
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000003",
+          "entity_id": "frontend_png_o8-calibration-014",
+          "independent_demands_ms": {
+            "media_pool": 24.436462,
+            "processor_slot": 8.230134,
+            "worker_slot": 28.670515,
+            "gpu": 20.422975540161133
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000004",
+          "entity_id": "frontend_png_o8-calibration-004",
+          "independent_demands_ms": {
+            "media_pool": 131.886837,
+            "processor_slot": 20.144349,
+            "worker_slot": 39.042582,
+            "gpu": 28.260480880737305
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000005",
+          "entity_id": "frontend_png_o8-calibration-007",
+          "independent_demands_ms": {
+            "media_pool": 87.257475,
+            "processor_slot": 16.84386,
+            "worker_slot": 38.673026,
+            "gpu": 28.028703689575195
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000006",
+          "entity_id": "frontend_png_o8-calibration-015",
+          "independent_demands_ms": {
+            "media_pool": 27.36167,
+            "processor_slot": 7.271994,
+            "worker_slot": 24.067113,
+            "gpu": 15.975263595581055
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000007",
+          "entity_id": "frontend_png_o8-calibration-011",
+          "independent_demands_ms": {
+            "media_pool": 56.562117,
+            "processor_slot": 13.239058,
+            "worker_slot": 39.738293,
+            "gpu": 28.436031341552734
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000008",
+          "entity_id": "frontend_png_o8-calibration-005",
+          "independent_demands_ms": {
+            "media_pool": 94.011989,
+            "processor_slot": 17.631392,
+            "worker_slot": 39.211976,
+            "gpu": 28.428895950317383
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000009",
+          "entity_id": "frontend_png_o8-calibration-013",
+          "independent_demands_ms": {
+            "media_pool": 7.7858,
+            "processor_slot": 7.815388,
+            "worker_slot": 61.694023,
+            "gpu": 51.51811218261719
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000010",
+          "entity_id": "frontend_png_o8-calibration-002",
+          "independent_demands_ms": {
+            "media_pool": 152.944207,
+            "processor_slot": 20.635353,
+            "worker_slot": 39.47259,
+            "gpu": 28.817344665527344
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000011",
+          "entity_id": "frontend_png_o8-calibration-009",
+          "independent_demands_ms": {
+            "media_pool": 97.27354,
+            "processor_slot": 16.231944,
+            "worker_slot": 39.646636,
+            "gpu": 29.259872436523438
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000012",
+          "entity_id": "frontend_png_o8-calibration-000",
+          "independent_demands_ms": {
+            "media_pool": 159.519726,
+            "processor_slot": 21.584676,
+            "worker_slot": 38.576445,
+            "gpu": 28.106975555419922
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000013",
+          "entity_id": "frontend_png_o8-calibration-008",
+          "independent_demands_ms": {
+            "media_pool": 77.663967,
+            "processor_slot": 16.589025,
+            "worker_slot": 38.229312,
+            "gpu": 28.096384048461914
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000014",
+          "entity_id": "frontend_png_o8-calibration-010",
+          "independent_demands_ms": {
+            "media_pool": 44.733138,
+            "processor_slot": 14.761967,
+            "worker_slot": 44.025279,
+            "gpu": 33.48524856567383
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000015",
+          "entity_id": "frontend_png_o8-calibration-003",
+          "independent_demands_ms": {
+            "media_pool": 132.760654,
+            "processor_slot": 20.76094,
+            "worker_slot": 39.055772,
+            "gpu": 28.547487258911133
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000016",
+          "entity_id": "frontend_png_o8-calibration-007",
+          "independent_demands_ms": {
+            "media_pool": 86.577557,
+            "processor_slot": 15.688525,
+            "worker_slot": 53.441921,
+            "gpu": 28.04627227783203
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000017",
+          "entity_id": "frontend_png_o8-calibration-015",
+          "independent_demands_ms": {
+            "media_pool": 27.089335,
+            "processor_slot": 6.974629,
+            "worker_slot": 23.395624,
+            "gpu": 15.834336280822754
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000018",
+          "entity_id": "frontend_png_o8-calibration-001",
+          "independent_demands_ms": {
+            "media_pool": 135.51659,
+            "processor_slot": 22.118553,
+            "worker_slot": 38.922353,
+            "gpu": 28.445568084716797
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000019",
+          "entity_id": "frontend_png_o8-calibration-004",
+          "independent_demands_ms": {
+            "media_pool": 133.498828,
+            "processor_slot": 21.129841,
+            "worker_slot": 39.36081,
+            "gpu": 28.23142433166504
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000020",
+          "entity_id": "frontend_png_o8-calibration-014",
+          "independent_demands_ms": {
+            "media_pool": 32.240085,
+            "processor_slot": 9.156222,
+            "worker_slot": 28.30263,
+            "gpu": 20.14486312866211
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000021",
+          "entity_id": "frontend_png_o8-calibration-000",
+          "independent_demands_ms": {
+            "media_pool": 198.683724,
+            "processor_slot": 23.713655,
+            "worker_slot": 39.391022,
+            "gpu": 28.108543395996094
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000022",
+          "entity_id": "frontend_png_o8-calibration-002",
+          "independent_demands_ms": {
+            "media_pool": 194.114216,
+            "processor_slot": 22.397104,
+            "worker_slot": 39.412531,
+            "gpu": 28.5578556060791
+          }
+        },
+        {
+          "request_id": "sel4-profile-frontend_png_o8-serial-000023",
+          "entity_id": "frontend_png_o8-calibration-009",
+          "independent_demands_ms": {
+            "media_pool": 131.194002,
+            "processor_slot": 16.855836,
+            "worker_slot": 38.577164,
+            "gpu": 27.998559951782227
+          }
+        }
+      ]
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "serial_requests": 24,
+      "entity_count": 16,
+      "repeat_counts": {
+        "1": 8,
+        "2": 8
+      },
+      "resource_mean_ms_equal_entity": {
+        "media_pool": 1.13969353125,
+        "processor_slot": 3.38623884375,
+        "worker_slot": 25.68085671875,
+        "gpu": 18.27341914176941
+      },
+      "resource_mean_ms_request_weighted_DIAGNOSTIC_ONLY": {
+        "media_pool": 1.1259870833333332,
+        "processor_slot": 3.3297417916666667,
+        "worker_slot": 24.553678625,
+        "gpu": 17.47822682062785
+      },
+      "max_per_sample_replay_delta_ms": 0,
+      "phases": [
+        {
+          "cell": "A",
+          "phase": "profile_serial",
+          "duration_s": 120,
+          "planned_reserved_slots": 24,
+          "offered": 24,
+          "dispatched": 24,
+          "all_terminal_records": 24,
+          "admitted_terminal_statuses": {
+            "success": 24
+          },
+          "SSE_success": 24,
+          "SSE_goodput": 24,
+          "SSE_DONE_all_admitted": 24,
+          "DONE_after_window": 0,
+          "actual_V_min": 25,
+          "actual_V_max": 784,
+          "bound_physical_E_forwards": 24,
+          "upstream_audit_sha256": "0aab16ccfa710deecbda81e5b5866b97ae257dcfeefa98dd2a6a10181815f15c"
+        },
+        {
+          "cell": "B",
+          "phase": "profile_backlog",
+          "duration_s": 20,
+          "planned_reserved_slots": 8192,
+          "offered": 594,
+          "dispatched": 594,
+          "all_terminal_records": 8192,
+          "admitted_terminal_statuses": {
+            "success": 594
+          },
+          "SSE_success": 562,
+          "SSE_goodput": 562,
+          "SSE_DONE_all_admitted": 594,
+          "DONE_after_window": 32,
+          "actual_V_min": 25,
+          "actual_V_max": 784,
+          "bound_physical_E_forwards": 594,
+          "upstream_audit_sha256": "1dbc18bd8a74019760c581257718840dbe0aede47db2298a8dc11bb9e6e71f1b"
+        },
+        {
+          "cell": "B",
+          "phase": "open-low",
+          "duration_s": 30,
+          "planned_reserved_slots": 718,
+          "offered": 718,
+          "dispatched": 718,
+          "all_terminal_records": 718,
+          "admitted_terminal_statuses": {
+            "success": 718
+          },
+          "SSE_success": 693,
+          "SSE_goodput": 693,
+          "SSE_DONE_all_admitted": 718,
+          "DONE_after_window": 25,
+          "actual_V_min": 25,
+          "actual_V_max": 784,
+          "bound_physical_E_forwards": 718,
+          "upstream_audit_sha256": "2f3ffe2e21752a9eda8e687486d8a8b906b005c2f870571b5784704c3b384fa5"
+        },
+        {
+          "cell": "B",
+          "phase": "open-high",
+          "duration_s": 30,
+          "planned_reserved_slots": 906,
+          "offered": 906,
+          "dispatched": 906,
+          "all_terminal_records": 906,
+          "admitted_terminal_statuses": {
+            "success": 906
+          },
+          "SSE_success": 870,
+          "SSE_goodput": 870,
+          "SSE_DONE_all_admitted": 906,
+          "DONE_after_window": 36,
+          "actual_V_min": 25,
+          "actual_V_max": 784,
+          "bound_physical_E_forwards": 906,
+          "upstream_audit_sha256": "2c6cf65b898ed8c8dadc7ccbb41e8c35d0c5c015a0734b382a6b90e45b311338"
+        }
+      ],
+      "cleanup": {
+        "A": {
+          "execution": "completed",
+          "children_reaped": true,
+          "allocated_gpus_idle": true,
+          "ec_directory_removed": true,
+          "cleanup_deadline_reached": false,
+          "metrics_collector_stopped": true
+        },
+        "B": {
+          "execution": "completed",
+          "children_reaped": true,
+          "allocated_gpus_idle": true,
+          "ec_directory_removed": true,
+          "cleanup_deadline_reached": false,
+          "metrics_collector_stopped": true
+        }
+      },
+      "conditional_PD_reference_rps_consumed": 35.266666666666666,
+      "PD_review_scope": "PD raw numerical qualification belongs to the separate independent PD reviewer; this replay binds and conditionally consumes the frozen C64 reference.",
+      "frozen_recommendations_replayed": {
+        "components_joint": {
+          "recommended_config": "e2m1",
+          "status": "conditional_recommendation",
+          "scores_rps": {
+            "e1m1": 38.93951089528427,
+            "e1m4": 38.93951089528427,
+            "e2m1": 70.53333333333333,
+            "e2m4": 70.53333333333333
+          },
+          "order": [
+            "e2m1",
+            "e2m4",
+            "e1m1",
+            "e1m4"
+          ]
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m1",
+          "status": "conditional_recommendation",
+          "scores_rps": {
+            "e1m1": 38.93951089528427,
+            "e1m4": 38.93951089528427,
+            "e2m1": 70.53333333333333,
+            "e2m4": 70.53333333333333
+          },
+          "order": [
+            "e2m1",
+            "e2m4",
+            "e1m1",
+            "e1m4"
+          ]
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "status": "conditional_recommendation",
+          "scores_rps": {
+            "e1m1": 38.93951089528427,
+            "e1m4": 38.93951089528427,
+            "e2m1": 70.53333333333333,
+            "e2m4": 70.53333333333333
+          },
+          "order": [
+            "e2m1",
+            "e2m4",
+            "e1m1",
+            "e1m4"
+          ]
+        }
+      },
+      "same_information_classic_max_score_difference": 0.0,
+      "serial_sample_replay": [
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000000",
+          "entity_id": "decoder_jpeg_o64-calibration-000",
+          "independent_demands_ms": {
+            "media_pool": 2.644472,
+            "processor_slot": 7.413928,
+            "worker_slot": 40.00781,
+            "gpu": 16.287328720092773
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000001",
+          "entity_id": "decoder_jpeg_o64-calibration-007",
+          "independent_demands_ms": {
+            "media_pool": 1.325544,
+            "processor_slot": 3.549999,
+            "worker_slot": 19.428488,
+            "gpu": 13.395936012268066
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000002",
+          "entity_id": "decoder_jpeg_o64-calibration-013",
+          "independent_demands_ms": {
+            "media_pool": 0.482867,
+            "processor_slot": 1.909753,
+            "worker_slot": 19.497225,
+            "gpu": 13.755488395690918
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000003",
+          "entity_id": "decoder_jpeg_o64-calibration-004",
+          "independent_demands_ms": {
+            "media_pool": 1.595538,
+            "processor_slot": 4.0441,
+            "worker_slot": 20.068623,
+            "gpu": 13.279359817504883
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000004",
+          "entity_id": "decoder_jpeg_o64-calibration-010",
+          "independent_demands_ms": {
+            "media_pool": 0.625979,
+            "processor_slot": 2.25865,
+            "worker_slot": 18.787032,
+            "gpu": 13.272831916809082
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000005",
+          "entity_id": "decoder_jpeg_o64-calibration-008",
+          "independent_demands_ms": {
+            "media_pool": 1.037223,
+            "processor_slot": 2.815306,
+            "worker_slot": 19.746502,
+            "gpu": 13.603424072265625
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000006",
+          "entity_id": "decoder_jpeg_o64-calibration-015",
+          "independent_demands_ms": {
+            "media_pool": 0.418552,
+            "processor_slot": 1.491197,
+            "worker_slot": 18.413081,
+            "gpu": 13.004032135009766
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000007",
+          "entity_id": "decoder_jpeg_o64-calibration-006",
+          "independent_demands_ms": {
+            "media_pool": 1.324466,
+            "processor_slot": 3.375356,
+            "worker_slot": 19.84821,
+            "gpu": 13.495840072631836
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000008",
+          "entity_id": "decoder_jpeg_o64-calibration-005",
+          "independent_demands_ms": {
+            "media_pool": 1.153187,
+            "processor_slot": 3.333666,
+            "worker_slot": 35.153094,
+            "gpu": 27.76723289489746
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000009",
+          "entity_id": "decoder_jpeg_o64-calibration-003",
+          "independent_demands_ms": {
+            "media_pool": 1.510068,
+            "processor_slot": 4.395901,
+            "worker_slot": 33.742157,
+            "gpu": 26.202016830444336
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000010",
+          "entity_id": "decoder_jpeg_o64-calibration-014",
+          "independent_demands_ms": {
+            "media_pool": 0.484229,
+            "processor_slot": 1.692129,
+            "worker_slot": 30.145695,
+            "gpu": 24.506847381591797
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000011",
+          "entity_id": "decoder_jpeg_o64-calibration-012",
+          "independent_demands_ms": {
+            "media_pool": 0.679489,
+            "processor_slot": 2.437279,
+            "worker_slot": 28.965711,
+            "gpu": 23.371871948242188
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000012",
+          "entity_id": "decoder_jpeg_o64-calibration-009",
+          "independent_demands_ms": {
+            "media_pool": 0.701284,
+            "processor_slot": 2.649491,
+            "worker_slot": 30.728642,
+            "gpu": 25.0982723236084
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000013",
+          "entity_id": "decoder_jpeg_o64-calibration-001",
+          "independent_demands_ms": {
+            "media_pool": 2.188476,
+            "processor_slot": 5.734442,
+            "worker_slot": 35.018402,
+            "gpu": 27.345184326171875
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000014",
+          "entity_id": "decoder_jpeg_o64-calibration-011",
+          "independent_demands_ms": {
+            "media_pool": 0.746115,
+            "processor_slot": 2.496254,
+            "worker_slot": 29.528365,
+            "gpu": 23.755807876586914
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000015",
+          "entity_id": "decoder_jpeg_o64-calibration-002",
+          "independent_demands_ms": {
+            "media_pool": 1.594876,
+            "processor_slot": 4.503405,
+            "worker_slot": 30.548888,
+            "gpu": 22.976608276367188
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000016",
+          "entity_id": "decoder_jpeg_o64-calibration-015",
+          "independent_demands_ms": {
+            "media_pool": 0.475122,
+            "processor_slot": 1.805201,
+            "worker_slot": 18.641953,
+            "gpu": 13.312031745910645
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000017",
+          "entity_id": "decoder_jpeg_o64-calibration-009",
+          "independent_demands_ms": {
+            "media_pool": 0.776884,
+            "processor_slot": 2.669057,
+            "worker_slot": 19.351009,
+            "gpu": 13.678624153137207
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000018",
+          "entity_id": "decoder_jpeg_o64-calibration-005",
+          "independent_demands_ms": {
+            "media_pool": 1.241659,
+            "processor_slot": 3.72322,
+            "worker_slot": 20.246827,
+            "gpu": 13.319007873535156
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000019",
+          "entity_id": "decoder_jpeg_o64-calibration-004",
+          "independent_demands_ms": {
+            "media_pool": 1.333236,
+            "processor_slot": 3.999395,
+            "worker_slot": 20.264801,
+            "gpu": 13.446208000183105
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000020",
+          "entity_id": "decoder_jpeg_o64-calibration-003",
+          "independent_demands_ms": {
+            "media_pool": 1.472279,
+            "processor_slot": 4.408989,
+            "worker_slot": 20.370867,
+            "gpu": 13.547072410583496
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000021",
+          "entity_id": "decoder_jpeg_o64-calibration-008",
+          "independent_demands_ms": {
+            "media_pool": 0.863497,
+            "processor_slot": 2.869348,
+            "worker_slot": 19.862599,
+            "gpu": 13.735456466674805
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000022",
+          "entity_id": "decoder_jpeg_o64-calibration-007",
+          "independent_demands_ms": {
+            "media_pool": 1.260189,
+            "processor_slot": 3.008084,
+            "worker_slot": 20.304187,
+            "gpu": 13.775199890136719
+          }
+        },
+        {
+          "request_id": "sel4-profile-decoder_jpeg_o64-serial-000023",
+          "entity_id": "decoder_jpeg_o64-calibration-006",
+          "independent_demands_ms": {
+            "media_pool": 1.088459,
+            "processor_slot": 3.329653,
+            "worker_slot": 20.618119,
+            "gpu": 13.545760154724121
+          }
+        }
+      ]
+    }
+  ],
+  "checks_total": 36011,
+  "failed_checks": [],
+  "check_counts_by_category": {
+    "runtime_frozen_code_manifest": 1,
+    "frozen_code_leaf:.gitattributes": 1,
+    "frozen_code_leaf:execution/accounting.py": 1,
+    "frozen_code_leaf:execution/allocation.py": 1,
+    "frozen_code_leaf:execution/campaign.sbatch": 1,
+    "frozen_code_leaf:execution/host.py": 1,
+    "frozen_code_leaf:execution/independent-launcher-review.json": 1,
+    "frozen_code_leaf:execution/independent-launcher-review.md": 1,
+    "frozen_code_leaf:execution/README.md": 1,
+    "frozen_code_leaf:execution/resource_guard.py": 1,
+    "frozen_code_leaf:execution/run_container.py": 1,
+    "frozen_code_leaf:execution/test_allocation.py": 1,
+    "frozen_code_leaf:execution/test_resource_guard.py": 1,
+    "frozen_code_leaf:harness/author-validation-v1.json": 1,
+    "frozen_code_leaf:harness/author-validation-v2.json": 1,
+    "frozen_code_leaf:harness/author-validation-v3.json": 1,
+    "frozen_code_leaf:harness/author-validation.json": 1,
+    "frozen_code_leaf:harness/cache_cleanup.py": 1,
+    "frozen_code_leaf:harness/client.py": 1,
+    "frozen_code_leaf:harness/client_v2.py": 1,
+    "frozen_code_leaf:harness/collect_environment.py": 1,
+    "frozen_code_leaf:harness/driver.py": 1,
+    "frozen_code_leaf:harness/exec_affinity.py": 1,
+    "frozen_code_leaf:harness/ownership.py": 1,
+    "frozen_code_leaf:harness/pd_profile.py": 1,
+    "frozen_code_leaf:harness/pool.py": 1,
+    "frozen_code_leaf:harness/proxy_observer.py": 1,
+    "frozen_code_leaf:harness/qualification.py": 1,
+    "frozen_code_leaf:harness/README.md": 1,
+    "frozen_code_leaf:harness/runtime_adapter.py": 1,
+    "frozen_code_leaf:harness/runtime_hook.py": 1,
+    "frozen_code_leaf:harness/test_runtime_adapter_r2.py": 1,
+    "frozen_code_leaf:harness/test_selection_harness.py": 1,
+    "frozen_code_leaf:harness/wire.py": 1,
+    "frozen_code_leaf:harness/wire_v2.py": 1,
+    "frozen_code_leaf:input-identities/input-manifest.json": 1,
+    "frozen_code_leaf:input-identities/input-plan.json": 1,
+    "frozen_code_leaf:input-identities/profile-schedules-manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/decoder_jpeg_o64/backlog/manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/decoder_jpeg_o64/backlog/requests.jsonl": 1,
+    "frozen_code_leaf:input-identities/profiles/decoder_jpeg_o64/serial/manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/decoder_jpeg_o64/serial/requests.jsonl": 1,
+    "frozen_code_leaf:input-identities/profiles/decoder_jpeg_o64/warm/manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/decoder_jpeg_o64/warm/requests.jsonl": 1,
+    "frozen_code_leaf:input-identities/profiles/frontend_png_o8/backlog/manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/frontend_png_o8/backlog/requests.jsonl": 1,
+    "frozen_code_leaf:input-identities/profiles/frontend_png_o8/serial/manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/frontend_png_o8/serial/requests.jsonl": 1,
+    "frozen_code_leaf:input-identities/profiles/frontend_png_o8/warm/manifest.json": 1,
+    "frozen_code_leaf:input-identities/profiles/frontend_png_o8/warm/requests.jsonl": 1,
+    "frozen_code_leaf:input-identities/public-image-identities.jsonl": 1,
+    "frozen_code_leaf:inputs/arrival_windows.py": 1,
+    "frozen_code_leaf:inputs/original-metadata-review.json": 1,
+    "frozen_code_leaf:inputs/phase-input-contract-v2.json": 1,
+    "frozen_code_leaf:inputs/prepare.py": 1,
+    "frozen_code_leaf:inputs/prepare_v2.py": 1,
+    "frozen_code_leaf:inputs/README-v2.md": 1,
+    "frozen_code_leaf:inputs/README.md": 1,
+    "frozen_code_leaf:inputs/reference/old720-public-row-identities.json": 1,
+    "frozen_code_leaf:inputs/test_prepare.py": 1,
+    "frozen_code_leaf:inputs/test_prepare_v2.py": 1,
+    "frozen_code_leaf:inputs/v1-provisional-preservation.json": 1,
+    "frozen_code_leaf:inputs/vendor/cluster_data.py": 1,
+    "frozen_code_leaf:inputs/vendor/LICENSE": 1,
+    "frozen_code_leaf:local_design/feasibility-budget-note.txt": 1,
+    "frozen_code_leaf:local_design/frontend-workload-independent-review.json": 1,
+    "frozen_code_leaf:local_design/frontend-workload-independent-review.md": 1,
+    "frozen_code_leaf:local_design/independent-freeze-stage-source-review.json": 1,
+    "frozen_code_leaf:local_design/independent-pool-drain-deadline-addendum.json": 1,
+    "frozen_code_leaf:local_design/independent-runtime-adapter-r2-review-final.json": 1,
+    "frozen_code_leaf:local_design/independent-runtime-adapter-r2-review.json": 1,
+    "frozen_code_leaf:local_design/independent-runtime-controller-PD-review-addendum.json": 1,
+    "frozen_code_leaf:local_design/independent-runtime-controller-PD-review.json": 1,
+    "frozen_code_leaf:local_design/independent-runtime-controller-PD-review.md": 1,
+    "frozen_code_leaf:local_design/predictor-initial-review-witness.json": 1,
+    "frozen_code_leaf:local_design/predictor-input-independent-review.json": 1,
+    "frozen_code_leaf:local_design/predictor-input-independent-review.md": 1,
+    "frozen_code_leaf:local_design/resource-guard-independent-review.json": 1,
+    "frozen_code_leaf:plan/authority.json": 1,
+    "frozen_code_leaf:plan/campaign-policy.json": 1,
+    "frozen_code_leaf:plan/resource-budget-independent-review.md": 1,
+    "frozen_code_leaf:plan/resource-proposal-zh.md": 1,
+    "frozen_code_leaf:plan/resource-proposal.json": 1,
+    "frozen_code_leaf:plan/source-freeze-review.json": 1,
+    "frozen_code_leaf:predictor/author-validation.json": 1,
+    "frozen_code_leaf:predictor/cost-report-schema.json": 1,
+    "frozen_code_leaf:predictor/predict.py": 1,
+    "frozen_code_leaf:predictor/README.md": 1,
+    "frozen_code_leaf:predictor/reduce_common.py": 1,
+    "frozen_code_leaf:predictor/reduce_empirical.py": 1,
+    "frozen_code_leaf:predictor/rules-v1.json": 1,
+    "frozen_code_leaf:predictor/test_predict.py": 1,
+    "frozen_code_leaf:predictor/test_reduce_common.py": 1,
+    "frozen_code_leaf:predictor/test_reduce_empirical.py": 1,
+    "frozen_code_leaf:README.md": 1,
+    "frozen_code_leaf:revision-author-report.json": 1,
+    "frozen_code_leaf:REVISION.md": 1,
+    "frozen_code_leaf:source/container-base/config/parallel.py": 1,
+    "frozen_code_leaf:source/container-base/config/scheduler.py": 1,
+    "frozen_code_leaf:source/container-base/engine/arg_utils.py": 1,
+    "frozen_code_leaf:source/container-base/entrypoints/cli/serve.py": 1,
+    "frozen_code_leaf:source/container-base/entrypoints/openai/api_server.py": 1,
+    "frozen_code_leaf:source/container-base/multimodal/hasher.py": 1,
+    "frozen_code_leaf:source/container-base/multimodal/inputs.py": 1,
+    "frozen_code_leaf:source/container-base/multimodal/media/connector.py": 1,
+    "frozen_code_leaf:source/container-base/multimodal/processing/inputs.py": 1,
+    "frozen_code_leaf:source/container-base/multimodal/processing/processor.py": 1,
+    "frozen_code_leaf:source/container-base/multimodal/utils.py": 1,
+    "frozen_code_leaf:source/container-base/utils/async_utils.py": 1,
+    "frozen_code_leaf:source/container-base/v1/engine/input_processor.py": 1,
+    "frozen_code_leaf:source/container-base/v1/executor/abstract.py": 1,
+    "frozen_code_leaf:source/container-base/v1/executor/multiproc_executor.py": 1,
+    "frozen_code_leaf:source/container-base/v1/executor/uniproc_executor.py": 1,
+    "frozen_code_leaf:source/container-base/v1/worker/gpu_worker.py": 1,
+    "frozen_code_leaf:source/container-base/v1/worker/worker_base.py": 1,
+    "frozen_code_leaf:source/expected-environment.json": 1,
+    "frozen_code_leaf:source/proxy/disagg_epd_proxy.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/benchmarks/epd_capture.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/benchmarks/epd_demand.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/benchmarks/epd_plan.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/distributed/ec_transfer/ec_connector/example_connector.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/entrypoints/cli/benchmark/epd_calibrate.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/entrypoints/cli/benchmark/epd_plan.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/entrypoints/cli/benchmark/main.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/entrypoints/openai/chat_completion/api_router.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/entrypoints/openai/chat_completion/serving.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/envs.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/epd_profiling.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/multimodal/media/image.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/renderers/base.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/v1/core/sched/scheduler.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/v1/engine/core.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/v1/worker/gpu/mm/encoder_runner.py": 1,
+    "frozen_code_leaf:source/runtime-overlay/v1/worker/mm_encoder_model_runner.py": 1,
+    "frozen_code_leaf:source/serving-overlay-manifest.json": 1,
+    "frozen_code_leaf:source/source-base-manifest.json": 1,
+    "frozen_code_leaf:source/source-extra-manifest.json": 1,
+    "frozen_code_leaf:source/source-overlay-manifest.json": 1,
+    "frozen_code_leaf:validator/audit-v2-token-policy-author-validation.json": 1,
+    "frozen_code_leaf:validator/client-audit-author-validation-v2.json": 1,
+    "frozen_code_leaf:validator/client-audit-author-validation.json": 1,
+    "frozen_code_leaf:validator/CLIENT-AUDIT-v2.md": 1,
+    "frozen_code_leaf:validator/CLIENT-AUDIT.md": 1,
+    "frozen_code_leaf:validator/client-independent-review-v2.json": 1,
+    "frozen_code_leaf:validator/client-v2-contract-fix-validation.json": 1,
+    "frozen_code_leaf:validator/evaluate_selection.py": 1,
+    "frozen_code_leaf:validator/selection-evaluation-author-validation.json": 1,
+    "frozen_code_leaf:validator/selection-evaluation-independent-review.json": 1,
+    "frozen_code_leaf:validator/selection-evaluation-temporal-correction.json": 1,
+    "frozen_code_leaf:validator/SELECTION-EVALUATION.md": 1,
+    "frozen_code_leaf:validator/selection_audit.py": 1,
+    "frozen_code_leaf:validator/selection_audit_v2.py": 1,
+    "frozen_code_leaf:validator/test_evaluate_selection.py": 1,
+    "frozen_code_leaf:validator/test_selection.py": 1,
+    "frozen_code_leaf:validator/test_selection_v2.py": 1,
+    "frozen_predictor_source": 1,
+    "frozen_rules_source": 1,
+    "candidate_ready_identity": 1,
+    "candidate_ready_prevalidation": 1,
+    "common_only_no_probe_or_validation": 1,
+    "static_and_dynamic_input_identity": 1,
+    "common_index_identity": 1,
+    "prepared_leaf:entities/decoder_jpeg_o64/calibration.jsonl": 2,
+    "prepared_leaf:entities/decoder_jpeg_o64/heldout.jsonl": 2,
+    "prepared_leaf:entities/frontend_png_o8/calibration.jsonl": 2,
+    "prepared_leaf:entities/frontend_png_o8/heldout.jsonl": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/000.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/001.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/002.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/003.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/004.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/005.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/006.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/007.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/008.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/009.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/010.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/011.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/012.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/013.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/014.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/calibration/015.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/000.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/001.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/002.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/003.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/004.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/005.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/006.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/007.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/008.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/009.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/010.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/011.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/012.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/013.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/014.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/015.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/016.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/017.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/018.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/019.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/020.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/021.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/022.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/023.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/024.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/025.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/026.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/027.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/028.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/029.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/030.jpg": 2,
+    "prepared_leaf:images/decoder_jpeg_o64/heldout/031.jpg": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/000.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/001.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/002.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/003.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/004.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/005.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/006.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/007.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/008.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/009.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/010.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/011.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/012.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/013.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/014.png": 2,
+    "prepared_leaf:images/frontend_png_o8/calibration/015.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/000.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/001.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/002.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/003.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/004.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/005.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/006.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/007.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/008.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/009.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/010.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/011.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/012.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/013.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/014.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/015.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/016.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/017.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/018.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/019.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/020.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/021.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/022.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/023.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/024.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/025.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/026.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/027.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/028.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/029.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/030.png": 2,
+    "prepared_leaf:images/frontend_png_o8/heldout/031.png": 2,
+    "prepared_leaf:input-plan.json": 2,
+    "prepared_leaf:public-image-identities.jsonl": 2,
+    "prepared_leaf:arrival-freeze-decoder_jpeg_o64.json": 1,
+    "prepared_leaf:arrival-freeze-frontend_png_o8.json": 1,
+    "prepared_leaf:input-manifest.json": 1,
+    "prepared_leaf:profile-schedules-manifest.json": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/backlog/manifest.json": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/backlog/requests.jsonl": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/open-high/manifest.json": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/open-high/requests.jsonl": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/open-low/manifest.json": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/open-low/requests.jsonl": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/serial/manifest.json": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/serial/requests.jsonl": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/warm/manifest.json": 1,
+    "prepared_leaf:profiles/decoder_jpeg_o64/warm/requests.jsonl": 1,
+    "prepared_leaf:profiles/frontend_png_o8/backlog/manifest.json": 1,
+    "prepared_leaf:profiles/frontend_png_o8/backlog/requests.jsonl": 1,
+    "prepared_leaf:profiles/frontend_png_o8/open-high/manifest.json": 1,
+    "prepared_leaf:profiles/frontend_png_o8/open-high/requests.jsonl": 1,
+    "prepared_leaf:profiles/frontend_png_o8/open-low/manifest.json": 1,
+    "prepared_leaf:profiles/frontend_png_o8/open-low/requests.jsonl": 1,
+    "prepared_leaf:profiles/frontend_png_o8/serial/manifest.json": 1,
+    "prepared_leaf:profiles/frontend_png_o8/serial/requests.jsonl": 1,
+    "prepared_leaf:profiles/frontend_png_o8/warm/manifest.json": 1,
+    "prepared_leaf:profiles/frontend_png_o8/warm/requests.jsonl": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b1/high/manifest.json": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b1/high/requests.jsonl": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b1/low/manifest.json": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b1/low/requests.jsonl": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b2/high/manifest.json": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b2/high/requests.jsonl": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b2/low/manifest.json": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b2/low/requests.jsonl": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b3/high/manifest.json": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b3/high/requests.jsonl": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b3/low/manifest.json": 1,
+    "prepared_leaf:windows/decoder_jpeg_o64/b3/low/requests.jsonl": 1,
+    "prepared_leaf:windows/frontend_png_o8/b1/high/manifest.json": 1,
+    "prepared_leaf:windows/frontend_png_o8/b1/high/requests.jsonl": 1,
+    "prepared_leaf:windows/frontend_png_o8/b1/low/manifest.json": 1,
+    "prepared_leaf:windows/frontend_png_o8/b1/low/requests.jsonl": 1,
+    "prepared_leaf:windows/frontend_png_o8/b2/high/manifest.json": 1,
+    "prepared_leaf:windows/frontend_png_o8/b2/high/requests.jsonl": 1,
+    "prepared_leaf:windows/frontend_png_o8/b2/low/manifest.json": 1,
+    "prepared_leaf:windows/frontend_png_o8/b2/low/requests.jsonl": 1,
+    "prepared_leaf:windows/frontend_png_o8/b3/high/manifest.json": 1,
+    "prepared_leaf:windows/frontend_png_o8/b3/high/requests.jsonl": 1,
+    "prepared_leaf:windows/frontend_png_o8/b3/low/manifest.json": 1,
+    "prepared_leaf:windows/frontend_png_o8/b3/low/requests.jsonl": 1,
+    "frontend_png_o8:16_calibration_entities": 1,
+    "frontend_png_o8:profile_source": 1,
+    "frontend_png_o8:profile_qualification": 1,
+    "frontend_png_o8:profile_raw": 36,
+    "frontend_png_o8A:actual_e1m1_modes": 1,
+    "frontend_png_o8A:runtime_epoch": 1,
+    "frontend_png_o8A:qualification_config": 1,
+    "frontend_png_o8A:source_versions": 1,
+    "frontend_png_o8A:model_MM_runtime": 1,
+    "frontend_png_o8A:role_config": 4,
+    "frontend_png_o8A:four_roles": 1,
+    "frontend_png_o8A:trace_source_epoch": 1,
+    "frontend_png_o8A:cleanup": 1,
+    "frontend_png_o8B:actual_e1m1_modes": 1,
+    "frontend_png_o8B:runtime_epoch": 1,
+    "frontend_png_o8B:qualification_config": 1,
+    "frontend_png_o8B:source_versions": 1,
+    "frontend_png_o8B:model_MM_runtime": 1,
+    "frontend_png_o8B:role_config": 4,
+    "frontend_png_o8B:four_roles": 1,
+    "frontend_png_o8B:trace_source_epoch": 1,
+    "frontend_png_o8B:cleanup": 1,
+    "frontend_png_o8profile_serial:run_events_binding": 1,
+    "frontend_png_o8profile_serial:admitted_conservation": 1,
+    "frontend_png_o8profile_serial:frozen_auditor": 1,
+    "frontend_png_o8profile_serial:audit_raw": 15,
+    "frontend_png_o8profile_serial:DONE_unique": 24,
+    "frontend_png_o8profile_serial:fixed_output": 24,
+    "frontend_png_o8profile_serial:DONE_clock": 24,
+    "frontend_png_o8profile_serial:wire": 24,
+    "frontend_png_o8profile_serial:last_content_seal": 24,
+    "frontend_png_o8profile_serial:actual_token_coverage": 24,
+    "frontend_png_o8profile_serial:forward_coverage": 24,
+    "frontend_png_o8profile_serial:no_PD_request_forward": 24,
+    "frontend_png_o8profile_serial:cold_first_decision": 24,
+    "frontend_png_o8profile_serial:same_entity_V": 24,
+    "frontend_png_o8profile_serial:same_entity_V_across_phases": 24,
+    "frontend_png_o8profile_serial:SSE_success_recount": 1,
+    "frontend_png_o8profile_serial:SSE_goodput_recount": 1,
+    "frontend_png_o8profile_backlog:run_events_binding": 1,
+    "frontend_png_o8profile_backlog:admitted_conservation": 1,
+    "frontend_png_o8profile_backlog:frozen_auditor": 1,
+    "frontend_png_o8profile_backlog:audit_raw": 15,
+    "frontend_png_o8profile_backlog:DONE_unique": 263,
+    "frontend_png_o8profile_backlog:fixed_output": 263,
+    "frontend_png_o8profile_backlog:DONE_clock": 263,
+    "frontend_png_o8profile_backlog:wire": 263,
+    "frontend_png_o8profile_backlog:last_content_seal": 263,
+    "frontend_png_o8profile_backlog:actual_token_coverage": 263,
+    "frontend_png_o8profile_backlog:forward_coverage": 263,
+    "frontend_png_o8profile_backlog:no_PD_request_forward": 263,
+    "frontend_png_o8profile_backlog:cold_first_decision": 263,
+    "frontend_png_o8profile_backlog:same_entity_V": 263,
+    "frontend_png_o8profile_backlog:same_entity_V_across_phases": 263,
+    "frontend_png_o8profile_backlog:SSE_success_recount": 1,
+    "frontend_png_o8profile_backlog:SSE_goodput_recount": 1,
+    "frontend_png_o8:cold_rate_recount": 1,
+    "frontend_png_o8:arrival_rate_source": 1,
+    "frontend_png_o8:open_rate_low": 1,
+    "frontend_png_o8:open_rate_high": 1,
+    "frontend_png_o8open-low:run_events_binding": 1,
+    "frontend_png_o8open-low:admitted_conservation": 1,
+    "frontend_png_o8open-low:frozen_auditor": 1,
+    "frontend_png_o8open-low:audit_raw": 15,
+    "frontend_png_o8open-low:DONE_unique": 268,
+    "frontend_png_o8open-low:fixed_output": 268,
+    "frontend_png_o8open-low:DONE_clock": 268,
+    "frontend_png_o8open-low:wire": 268,
+    "frontend_png_o8open-low:last_content_seal": 268,
+    "frontend_png_o8open-low:actual_token_coverage": 268,
+    "frontend_png_o8open-low:forward_coverage": 268,
+    "frontend_png_o8open-low:no_PD_request_forward": 268,
+    "frontend_png_o8open-low:cold_first_decision": 268,
+    "frontend_png_o8open-low:same_entity_V": 268,
+    "frontend_png_o8open-low:same_entity_V_across_phases": 268,
+    "frontend_png_o8open-low:SSE_success_recount": 1,
+    "frontend_png_o8open-low:SSE_goodput_recount": 1,
+    "frontend_png_o8open-high:run_events_binding": 1,
+    "frontend_png_o8open-high:admitted_conservation": 1,
+    "frontend_png_o8open-high:frozen_auditor": 1,
+    "frontend_png_o8open-high:audit_raw": 15,
+    "frontend_png_o8open-high:DONE_unique": 379,
+    "frontend_png_o8open-high:fixed_output": 379,
+    "frontend_png_o8open-high:DONE_clock": 379,
+    "frontend_png_o8open-high:wire": 379,
+    "frontend_png_o8open-high:last_content_seal": 379,
+    "frontend_png_o8open-high:actual_token_coverage": 379,
+    "frontend_png_o8open-high:forward_coverage": 379,
+    "frontend_png_o8open-high:no_PD_request_forward": 379,
+    "frontend_png_o8open-high:cold_first_decision": 379,
+    "frontend_png_o8open-high:same_entity_V": 379,
+    "frontend_png_o8open-high:same_entity_V_across_phases": 379,
+    "frontend_png_o8open-high:SSE_success_recount": 1,
+    "frontend_png_o8open-high:SSE_goodput_recount": 1,
+    "frontend_png_o8:unique_native_bindings": 24,
+    "frontend_png_o8:actual_worker_ownership": 24,
+    "frontend_png_o8:native_media_pool1": 24,
+    "frontend_png_o8:sample_replay": 96,
+    "frontend_png_o8:all16_equal_entity_weights": 1,
+    "frontend_png_o8:equal_entity_mean": 4,
+    "frontend_png_o8:candidate_profile_identity": 1,
+    "frontend_png_o8:frozen_recommendation": 3,
+    "frontend_png_o8:frozen_ranking_order": 3,
+    "frontend_png_o8:all_frozen_scores": 3,
+    "decoder_jpeg_o64:16_calibration_entities": 1,
+    "decoder_jpeg_o64:profile_source": 1,
+    "decoder_jpeg_o64:profile_qualification": 1,
+    "decoder_jpeg_o64:profile_raw": 36,
+    "decoder_jpeg_o64A:actual_e1m1_modes": 1,
+    "decoder_jpeg_o64A:runtime_epoch": 1,
+    "decoder_jpeg_o64A:qualification_config": 1,
+    "decoder_jpeg_o64A:source_versions": 1,
+    "decoder_jpeg_o64A:model_MM_runtime": 1,
+    "decoder_jpeg_o64A:role_config": 4,
+    "decoder_jpeg_o64A:four_roles": 1,
+    "decoder_jpeg_o64A:trace_source_epoch": 1,
+    "decoder_jpeg_o64A:cleanup": 1,
+    "decoder_jpeg_o64B:actual_e1m1_modes": 1,
+    "decoder_jpeg_o64B:runtime_epoch": 1,
+    "decoder_jpeg_o64B:qualification_config": 1,
+    "decoder_jpeg_o64B:source_versions": 1,
+    "decoder_jpeg_o64B:model_MM_runtime": 1,
+    "decoder_jpeg_o64B:role_config": 4,
+    "decoder_jpeg_o64B:four_roles": 1,
+    "decoder_jpeg_o64B:trace_source_epoch": 1,
+    "decoder_jpeg_o64B:cleanup": 1,
+    "decoder_jpeg_o64profile_serial:run_events_binding": 1,
+    "decoder_jpeg_o64profile_serial:admitted_conservation": 1,
+    "decoder_jpeg_o64profile_serial:frozen_auditor": 1,
+    "decoder_jpeg_o64profile_serial:audit_raw": 15,
+    "decoder_jpeg_o64profile_serial:DONE_unique": 24,
+    "decoder_jpeg_o64profile_serial:fixed_output": 24,
+    "decoder_jpeg_o64profile_serial:DONE_clock": 24,
+    "decoder_jpeg_o64profile_serial:wire": 24,
+    "decoder_jpeg_o64profile_serial:last_content_seal": 24,
+    "decoder_jpeg_o64profile_serial:actual_token_coverage": 24,
+    "decoder_jpeg_o64profile_serial:forward_coverage": 24,
+    "decoder_jpeg_o64profile_serial:no_PD_request_forward": 24,
+    "decoder_jpeg_o64profile_serial:cold_first_decision": 24,
+    "decoder_jpeg_o64profile_serial:same_entity_V": 24,
+    "decoder_jpeg_o64profile_serial:same_entity_V_across_phases": 24,
+    "decoder_jpeg_o64profile_serial:SSE_success_recount": 1,
+    "decoder_jpeg_o64profile_serial:SSE_goodput_recount": 1,
+    "decoder_jpeg_o64profile_backlog:run_events_binding": 1,
+    "decoder_jpeg_o64profile_backlog:admitted_conservation": 1,
+    "decoder_jpeg_o64profile_backlog:frozen_auditor": 1,
+    "decoder_jpeg_o64profile_backlog:audit_raw": 15,
+    "decoder_jpeg_o64profile_backlog:DONE_unique": 594,
+    "decoder_jpeg_o64profile_backlog:fixed_output": 594,
+    "decoder_jpeg_o64profile_backlog:DONE_clock": 594,
+    "decoder_jpeg_o64profile_backlog:wire": 594,
+    "decoder_jpeg_o64profile_backlog:last_content_seal": 594,
+    "decoder_jpeg_o64profile_backlog:actual_token_coverage": 594,
+    "decoder_jpeg_o64profile_backlog:forward_coverage": 594,
+    "decoder_jpeg_o64profile_backlog:no_PD_request_forward": 594,
+    "decoder_jpeg_o64profile_backlog:cold_first_decision": 594,
+    "decoder_jpeg_o64profile_backlog:same_entity_V": 594,
+    "decoder_jpeg_o64profile_backlog:same_entity_V_across_phases": 594,
+    "decoder_jpeg_o64profile_backlog:SSE_success_recount": 1,
+    "decoder_jpeg_o64profile_backlog:SSE_goodput_recount": 1,
+    "decoder_jpeg_o64:cold_rate_recount": 1,
+    "decoder_jpeg_o64:arrival_rate_source": 1,
+    "decoder_jpeg_o64:open_rate_low": 1,
+    "decoder_jpeg_o64:open_rate_high": 1,
+    "decoder_jpeg_o64open-low:run_events_binding": 1,
+    "decoder_jpeg_o64open-low:admitted_conservation": 1,
+    "decoder_jpeg_o64open-low:frozen_auditor": 1,
+    "decoder_jpeg_o64open-low:audit_raw": 15,
+    "decoder_jpeg_o64open-low:DONE_unique": 718,
+    "decoder_jpeg_o64open-low:fixed_output": 718,
+    "decoder_jpeg_o64open-low:DONE_clock": 718,
+    "decoder_jpeg_o64open-low:wire": 718,
+    "decoder_jpeg_o64open-low:last_content_seal": 718,
+    "decoder_jpeg_o64open-low:actual_token_coverage": 718,
+    "decoder_jpeg_o64open-low:forward_coverage": 718,
+    "decoder_jpeg_o64open-low:no_PD_request_forward": 718,
+    "decoder_jpeg_o64open-low:cold_first_decision": 718,
+    "decoder_jpeg_o64open-low:same_entity_V": 718,
+    "decoder_jpeg_o64open-low:same_entity_V_across_phases": 718,
+    "decoder_jpeg_o64open-low:SSE_success_recount": 1,
+    "decoder_jpeg_o64open-low:SSE_goodput_recount": 1,
+    "decoder_jpeg_o64open-high:run_events_binding": 1,
+    "decoder_jpeg_o64open-high:admitted_conservation": 1,
+    "decoder_jpeg_o64open-high:frozen_auditor": 1,
+    "decoder_jpeg_o64open-high:audit_raw": 15,
+    "decoder_jpeg_o64open-high:DONE_unique": 906,
+    "decoder_jpeg_o64open-high:fixed_output": 906,
+    "decoder_jpeg_o64open-high:DONE_clock": 906,
+    "decoder_jpeg_o64open-high:wire": 906,
+    "decoder_jpeg_o64open-high:last_content_seal": 906,
+    "decoder_jpeg_o64open-high:actual_token_coverage": 906,
+    "decoder_jpeg_o64open-high:forward_coverage": 906,
+    "decoder_jpeg_o64open-high:no_PD_request_forward": 906,
+    "decoder_jpeg_o64open-high:cold_first_decision": 906,
+    "decoder_jpeg_o64open-high:same_entity_V": 906,
+    "decoder_jpeg_o64open-high:same_entity_V_across_phases": 906,
+    "decoder_jpeg_o64open-high:SSE_success_recount": 1,
+    "decoder_jpeg_o64open-high:SSE_goodput_recount": 1,
+    "decoder_jpeg_o64:unique_native_bindings": 24,
+    "decoder_jpeg_o64:actual_worker_ownership": 24,
+    "decoder_jpeg_o64:native_media_pool1": 24,
+    "decoder_jpeg_o64:sample_replay": 96,
+    "decoder_jpeg_o64:all16_equal_entity_weights": 1,
+    "decoder_jpeg_o64:equal_entity_mean": 4,
+    "decoder_jpeg_o64:candidate_profile_identity": 1,
+    "decoder_jpeg_o64:frozen_recommendation": 3,
+    "decoder_jpeg_o64:frozen_ranking_order": 3,
+    "decoder_jpeg_o64:all_frozen_scores": 3,
+    "no_heldout_or_other_empirical_attempts": 1
+  },
+  "source_sha256": {
+    "code-identity.json": "11ea6d441c38e6afcc6a68ce926c82906938cd7e526b647ed3ed1685aebe8b0b",
+    "results/candidate-freeze.json": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "code/predictor/rules-v1.json": "050ca6418374484afbae367a00ad1cd6458904a8f1ef16777ce78ea85d3397fa",
+    "results/common-index.json": "6d4265044bca3e18cc2f2d44d95f791cbaf62e13bfee86f43208f6dca4748f58",
+    "results/freezes/candidate-ready.json": "232a8387a6a25c2784ae7c22e05d50cc99d36389282f076fb8c32afe97942b4c",
+    "results/status.json": "b0c0a58849953d8f8aa513ec570dc595fc76041e9eb995a02a0bfa84795d21e8",
+    "qualification/preflight/runtime.json": "c881e19bdfada0b800895317d5a3c994b32049a544b39beb6f8a9864fda054eb",
+    "code/freeze-manifest.json": "abed5d842124e160b2cc112f57b5f887996963688a3039e6c97da04d50b69490",
+    "code/predictor/predict.py": "487a74729e4511d6e8bd33425fd40b70ac20a10303207b2da89adb1a6c679599",
+    "code/predictor/reduce_common.py": "d79e08bbc749a4fda0907a7e5ef9561d3fae446766ac20660b75f48ead1f6207",
+    "code/harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "code/harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "code/harness/runtime_hook.py": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+    "code/validator/selection_audit_v2.py": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "code/harness/driver.py": "03f4b379f5ac5bf91141bfd48db24f871207ac6110112b71ef8cdf41d9b53da4",
+    "prepared-v2/input-manifest.json": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+    "prepared-v2/prepared-manifest.json": "0ecad04c6130f161c026116e327b20bfb00026ef3a9509c40f5e8a352bde9f48",
+    "results/profiles/frontend_png_o8/common/common-profile.json": "c871d242308e22b9366d024f4c610c4f038f4447f96575a2fbfd7724a9b99e67",
+    "prepared-v2/entities/frontend_png_o8/calibration.jsonl": "cb1ef3540c51e797231ea13581a45927c06a3f74887bbf7144a5ec99b7cf1680",
+    "results/profiles/frontend_png_o8/common/A/traces/encoder-1/selection-2628039.jsonl": "d5a41913a32290cc17d4fed2a46d5979c5da5662a39f9d2d7ae4f692a008fecf",
+    "results/profiles/frontend_png_o8/common/A/traces/encoder-1/selection-2628936.jsonl": "1114aa296d9618c3a9b5d60914d28116ad29f5f694df0182e7033e00be5dd88f",
+    "results/profiles/frontend_png_o8/common/A/traces/pd-1/selection-2628041.jsonl": "5c49a9f3f1ee0eeee8a0ce14596134110ac4746b6121f62a72fe8ae0657fc312",
+    "results/profiles/frontend_png_o8/common/A/traces/pd-1/selection-2628952.jsonl": "93c940cd2781185c87bc0ea3b1d9324c48256823dce1476a99d3d262d3327755",
+    "results/profiles/frontend_png_o8/common/A/traces/pd-2/selection-2628043.jsonl": "3a14b98c642275587f3cac3118fd66a9f6057853da74f29fc8829dfc609f0af9",
+    "results/profiles/frontend_png_o8/common/A/traces/pd-2/selection-2629051.jsonl": "93690abb705b2407dc85bad74a2284dc7a1a9937e543757ff6afd8e1cc029519",
+    "results/profiles/frontend_png_o8/common/A/traces/pd-3/selection-2628044.jsonl": "6acc3e463a8fab1b573381704c11c3cf76f74cfeb48aa54373b5782afdb96eb6",
+    "results/profiles/frontend_png_o8/common/A/traces/pd-3/selection-2628944.jsonl": "ba9e436b4ccee75b734802564545d801f68c60c842057920ceb345a4d59b14ee",
+    "results/profiles/frontend_png_o8/common/A/epd-profile/encoder-1/epd-2628039.jsonl": "8196445981d175a040977f49bcdf87a7958222eace7e5d7bc36e63f59ffa4c00",
+    "results/profiles/frontend_png_o8/common/A/epd-profile/encoder-1/epd-2628936.jsonl": "d9a3475122b70a76f3cd99c99ac5b25345485d09a505fe5a4104004919ff2b0d",
+    "results/profiles/frontend_png_o8/common/A/profile_serial/run.json": "a8434c9413312c471df97a5ba37970e60eeddaf0ac105ad0cf36398f62a59402",
+    "results/profiles/frontend_png_o8/common/A/profile_serial/events.jsonl": "7684a2c72e67d6c56736e55b1f0a9a50ac61a3317005d02d530d521db647c4b3",
+    "results/profiles/frontend_png_o8/common/B/profile_backlog/run.json": "21f13d85df89be76f2b3024aab2c59321715d0194095d9da89f60de959504174",
+    "results/profiles/frontend_png_o8/common/B/profile_backlog/events.jsonl": "6901765be880b628b860b51fa8b612a8d7ccca26d8f9c92a413b05a862670d08",
+    "results/profiles/frontend_png_o8/common/A/serial-audit.json": "a4e1fa87b81370d0d94259ca6b33df1169b2a02a433d041818b2c1b4b9c03d2e",
+    "results/profiles/frontend_png_o8/common/A/ec-audit-encoder-1.jsonl": "3c8a65dc8b7c56032af5fa354b14177212d503aca9bfb4ecb7ebafc40425684f",
+    "results/profiles/frontend_png_o8/common/A/ec-audit-pd-1.jsonl": "29f42fdb3051d79db3587d0dc7ab8cb58fbb2628bad8c44ab61a7decf371aa63",
+    "results/profiles/frontend_png_o8/common/A/ec-audit-pd-2.jsonl": "820a34a5f67c145396421415080547417df638dd419232c64ee687e881624fed",
+    "results/profiles/frontend_png_o8/common/A/ec-audit-pd-3.jsonl": "fcb7ea1dcc0f7729be077dc79198aedfe2b394410496d37e64c29108cd811171",
+    "results/profiles/frontend_png_o8/common/A/source-qualification.json": "c3c661fe4e1ac49bc4e78aea7e439099ccbd3d1c375ddb3efaace5dff2c5af69",
+    "results/profiles/frontend_png_o8/common/B/backlog-audit.json": "2296514aba60892a387d18d8eb1a8edeccb712ebd290e0a8120243491e0e039f",
+    "results/profiles/frontend_png_o8/common/B/ec-audit-encoder-1.jsonl": "08cf88607f8c5280706fb7f5c604ca2378ec23764933f0225ab80cca13eb375c",
+    "results/profiles/frontend_png_o8/common/B/ec-audit-pd-1.jsonl": "62b430d5a837b3fd01438d7a7cfc01927083421eb5741f6f5cfad7a88aaea362",
+    "results/profiles/frontend_png_o8/common/B/ec-audit-pd-2.jsonl": "c835addc6a6d804c41f535577769b545699986271cc26e7a696d505add00923a",
+    "results/profiles/frontend_png_o8/common/B/ec-audit-pd-3.jsonl": "c6dec487da819ac717b2ad2e253b4e85e288b1b3da04bba30598f8aaeb972bcd",
+    "results/profiles/frontend_png_o8/common/B/source-qualification.json": "dfa07835e6bad9b822000d357b27db4fe287586ba92c498fb49ec048f07436ee",
+    "results/profiles/frontend_png_o8/common/B/traces/encoder-1/selection-2632956.jsonl": "65cb03b60e373a143ebeef50fc3c44b3f184c111a64ef8be69addfa486b9256e",
+    "results/profiles/frontend_png_o8/common/B/traces/encoder-1/selection-2634087.jsonl": "fd5b312ba170f598974edfc20049325be92eda61c56ce433610f71ca9fce777f",
+    "results/profiles/frontend_png_o8/common/B/traces/pd-1/selection-2632957.jsonl": "b5974e23ebe0d7a5eba74a0c991ad8cfd4af5d357b3fa37f985c79aa426b7ea3",
+    "results/profiles/frontend_png_o8/common/B/traces/pd-1/selection-2634124.jsonl": "84066ecc1536cf9b53d31cd2847ae74990933ddf8debf3c1d6bd65cb71fc5eef",
+    "results/profiles/frontend_png_o8/common/B/traces/pd-2/selection-2632958.jsonl": "5f7b65e90015bcd2f53a491c60504824b3b12792db41dcd8788ca4a1acb413ac",
+    "results/profiles/frontend_png_o8/common/B/traces/pd-2/selection-2634079.jsonl": "be08b360baea4259b2ea5c053128f188d9c4f8fee1328b4ff0aad78e76d0da67",
+    "results/profiles/frontend_png_o8/common/B/traces/pd-3/selection-2632960.jsonl": "c7543e08df27af2545d3e22a6d97b7a602d79f3f9ea141c76136b8eb8ec18699",
+    "results/profiles/frontend_png_o8/common/B/traces/pd-3/selection-2634070.jsonl": "2136e3583a7d69cdaa9daa2b2be6650684de15d424e17505814465220d3c327c",
+    "results/profiles/frontend_png_o8/common/B/profile_backlog/rate.json": "bea8977c4369237d6b8dda47d92bd18260f6f69c7fe3c07f6e3cc38b80be1362",
+    "results/profiles/frontend_png_o8/common/A/pd_isolation/pdprofile.json": "1290a7ced4830056ffe20c7071246bc2640a849d02fc94106304e89d14d480fb",
+    "results/profiles/frontend_png_o8/common/A/status.json": "3b47bb9cd7311e5cc165e9f46da1c040396aeb9afc8b7b028f139d497f93a17b",
+    "results/profiles/frontend_png_o8/common/A/deployment-config.json": "aeaf76a2e9346ac07bb5e4b382bb4bd5f98cfe7260686f11c4fac4ef4c1fbf3b",
+    "results/profiles/frontend_png_o8/common/A/configs/encoder-1.json": "b9bab3a1d901c9047a8214826421b9440853c9a254935814172d699888fd5431",
+    "results/profiles/frontend_png_o8/common/A/configs/pd-1.json": "a35eb25ef1f2324af588d49a545e91b5d67eecf0b4975d3ff9a37b4e555fd02a",
+    "results/profiles/frontend_png_o8/common/A/configs/pd-2.json": "7de56cf79c73a3403b471306fea1dd1259719c65e4d801614f94cc5c15361afc",
+    "results/profiles/frontend_png_o8/common/A/configs/pd-3.json": "50bfcc99847d57003f1b0c57ffb8b4e704d98531d78d5cc227e440c65a7e8088",
+    "results/profiles/frontend_png_o8/common/B/status.json": "eb8c2dd3d41201eb5dfd5a6b94530582fc0feb0950ef91c15679f167941a850e",
+    "results/profiles/frontend_png_o8/common/B/deployment-config.json": "17c81a9b0942087417acb337bd97b2291a580f5e314c2172a087e85f585dd01f",
+    "results/profiles/frontend_png_o8/common/B/configs/encoder-1.json": "38e78f05fa7e5826b91385098a7bdfd7938e9ec5abfdc1a7e7725cc768ac0cbd",
+    "results/profiles/frontend_png_o8/common/B/configs/pd-1.json": "d0ac2148dd363fa24f5cb4182d9d968bcd2f54190724315dd85b32de9a9f9bbf",
+    "results/profiles/frontend_png_o8/common/B/configs/pd-2.json": "4780e099345e71b33672d8da17add9e76b4e426987fc02718c03c5f7738c16c3",
+    "results/profiles/frontend_png_o8/common/B/configs/pd-3.json": "e555bf5e8245d7632955453ee88bd528fd07c25039a2f44dfcba33c56ca7067f",
+    "prepared-v2/arrival-freeze-frontend_png_o8.json": "f54f8eeab9f404e70d0150c54263a02dd6a9000788a0b9e164cbe6dc1a438fb5",
+    "prepared-v2/profiles/frontend_png_o8/open-low/manifest.json": "b67563c0ae1779fb24117727221eeef9d6a0c6d1937cfe8553cdbad8259a81d9",
+    "prepared-v2/profiles/frontend_png_o8/open-high/manifest.json": "f87242111d2a57c55ddf74ae76167fa8aeed6c5f149420157b1d68cb0a8cd606",
+    "results/profiles/frontend_png_o8/common/B/open-low/run.json": "d951aa2e3071320a2d0d563f05b706b67cbd3780ef6272693a50fadf65549c45",
+    "results/profiles/frontend_png_o8/common/B/open-low/events.jsonl": "51b20bf8ac20525fc65feabba8fd865eab2117d5a4ab1777583b03ba48a62d1a",
+    "results/profiles/frontend_png_o8/common/B/open-low-audit.json": "86e6d1217b99b63671ff0ce8cb24d793e497a8b5feb0259b5110f3d9cde54a85",
+    "results/profiles/frontend_png_o8/common/B/open-high/run.json": "fff2b5c2f4ff9bdea6778c3db35e3eb384c259bfee20168447521314794227ed",
+    "results/profiles/frontend_png_o8/common/B/open-high/events.jsonl": "18dc4819b266e4062ffe95827f8c6429b94abbb5b37e628a39ae0e05806f4584",
+    "results/profiles/frontend_png_o8/common/B/open-high-audit.json": "4691c5383e0d477662359515e0f0d9c63c1bcf42a4e36158263c01c97b13968c",
+    "results/profiles/decoder_jpeg_o64/common/common-profile.json": "134045646213078c44c59f1644687d2f443ea16bc4069091c916ed7525b60a20",
+    "prepared-v2/entities/decoder_jpeg_o64/calibration.jsonl": "10b591611dd3bb4c86bc6776c46a48bd66e5e001928afa85fdb35a5f78374fe6",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/encoder-1/selection-2638463.jsonl": "30ec3f799feb705c05e447cdbb9d9d769e8adc062fdfdfeefd455194d0c3d251",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/encoder-1/selection-2639231.jsonl": "5381f93a045318aebc6bed8de0f67c107d1a78d0e24b2cc8260d8ef6bf50dd1b",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/pd-1/selection-2638466.jsonl": "d905189d1f0fb3dc6ae4d525071a17382cb1d46e80bf0a30c830ce8c8bd49429",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/pd-1/selection-2639241.jsonl": "57d307d5545e5f7c27d9705108bf106110ae61fba33588ecdc2ddc07240b8e63",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/pd-2/selection-2638469.jsonl": "b2b8546acc70a74d397efbafbff02ba5588c453c53f0a4e88eff34335b7808d4",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/pd-2/selection-2639297.jsonl": "a27b3316467cb35f1aa39f32343950f1f5a9ea3e0229c1f7f2ac579827224846",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/pd-3/selection-2638471.jsonl": "c92e84b2a471572dca2b3e98aa2bcc38c0e2b346248f3a2e746f8b06961c9e0b",
+    "results/profiles/decoder_jpeg_o64/common/A/traces/pd-3/selection-2639379.jsonl": "3a09aa1fd6b69dc40d38b19a3c5fecf5e9b82aaf3670ada7f000b976030491af",
+    "results/profiles/decoder_jpeg_o64/common/A/epd-profile/encoder-1/epd-2638463.jsonl": "a3c5f2eefa9e3008f5014ff6239e0be25345328e8069fadcc0468a833ba5f463",
+    "results/profiles/decoder_jpeg_o64/common/A/epd-profile/encoder-1/epd-2639231.jsonl": "6b9865a429f4f2bda1a5ca258d10da19601be4534fce22f849018e1754f607f6",
+    "results/profiles/decoder_jpeg_o64/common/A/profile_serial/run.json": "f0ca46c5443b73b21abff29e961a6bcffd5d94d5a942f9858ec91fbeb9c32621",
+    "results/profiles/decoder_jpeg_o64/common/A/profile_serial/events.jsonl": "255c4d1766e2b588ab0294c4a52b57e5df49a8c8f98a968efc5ab59236b0515e",
+    "results/profiles/decoder_jpeg_o64/common/B/profile_backlog/run.json": "778facd2cc9a41d120f4c4eda72e120edbe8deda5cd99dcbeff517d5d675afe2",
+    "results/profiles/decoder_jpeg_o64/common/B/profile_backlog/events.jsonl": "d36a32db3d87abec1d0333404f9744b6031188d24b5edd4058c49b396c96c629",
+    "results/profiles/decoder_jpeg_o64/common/A/serial-audit.json": "0aab16ccfa710deecbda81e5b5866b97ae257dcfeefa98dd2a6a10181815f15c",
+    "results/profiles/decoder_jpeg_o64/common/A/ec-audit-encoder-1.jsonl": "d364377b2317b7f01b6ce6fddc47fce343e6aa57f34440ce2d707a4bb91c7755",
+    "results/profiles/decoder_jpeg_o64/common/A/ec-audit-pd-1.jsonl": "c2f065916fdc143106f008bc8ea01417d963db081d76c565a5f77f1715220ca4",
+    "results/profiles/decoder_jpeg_o64/common/A/ec-audit-pd-2.jsonl": "c6f9bbb6dc3c863511a249916e1c89dc1a86dcaabcddf4d32b50f505e225270c",
+    "results/profiles/decoder_jpeg_o64/common/A/ec-audit-pd-3.jsonl": "0e332497a0324aa2cbe55d87953ef73edcd6aa50e469bb2f0530fb97074d2a8f",
+    "results/profiles/decoder_jpeg_o64/common/A/source-qualification.json": "e81896eb4dad7659e175acdeb63dcb56c14c136439eb8c5d16feebbb8971cc09",
+    "results/profiles/decoder_jpeg_o64/common/B/backlog-audit.json": "1dbc18bd8a74019760c581257718840dbe0aede47db2298a8dc11bb9e6e71f1b",
+    "results/profiles/decoder_jpeg_o64/common/B/ec-audit-encoder-1.jsonl": "d0d746ef0660b10548f7237fb2150d3af9838005fe5d35b0c3e3ec2c3a3f2bec",
+    "results/profiles/decoder_jpeg_o64/common/B/ec-audit-pd-1.jsonl": "9f764654a463403f6add2f8a44b4326454489c092fad5de125e5bcbb58220a03",
+    "results/profiles/decoder_jpeg_o64/common/B/ec-audit-pd-2.jsonl": "52aaaa4ee9aaca43229ada7cf94cbe578a811254b7bc32966ff312da47d399f4",
+    "results/profiles/decoder_jpeg_o64/common/B/ec-audit-pd-3.jsonl": "2034ad3b992dad03d18dc03028a3cd99d1c262ec62d953badc5d179f9ed7d7c0",
+    "results/profiles/decoder_jpeg_o64/common/B/source-qualification.json": "ce7844c4bc057db4fad92efda4ffdeddf721a356930d4fb6abd20f2fdeb44514",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/encoder-1/selection-2643819.jsonl": "f379a0daa2f4c3ecd67dde8c27061d366c53b063154a48a4d096ac5cbc4ddbed",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/encoder-1/selection-2644337.jsonl": "58aaac0f96f3397e14cfdacec8d480b30bfbe5ed4037214db5ef457ad71ce5d0",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/pd-1/selection-2643820.jsonl": "d14d91dcd4fd31e81d1ed48fbae6253eeed227f1e84f7248f1cc66dfa93cb453",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/pd-1/selection-2644320.jsonl": "970c18247e0e98b15da89f7de75c6a42c6102300d48844f2d48575f2aba0698c",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/pd-2/selection-2643821.jsonl": "b41316916c5929376a8aee59f767cf25f9b4503e6c5622fd700531eabf8142fe",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/pd-2/selection-2644329.jsonl": "fd3a72eeec1e8977e3399d923ed051d2c05f2f455962c59df7cf691ef9f1cebf",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/pd-3/selection-2643822.jsonl": "dd7dbe3be4edbb4293fc7f1b7be26977971c7e875dac37487554b6a961e28592",
+    "results/profiles/decoder_jpeg_o64/common/B/traces/pd-3/selection-2644312.jsonl": "d4c0d13119c6fc07cd38e2da2c744056827ccd84e031bf3b21e490c9b2e37a78",
+    "results/profiles/decoder_jpeg_o64/common/B/profile_backlog/rate.json": "36f7e13338f6bc9924c1b09a9519935612064983cec717c0dbbc80d34d21be6c",
+    "results/profiles/decoder_jpeg_o64/common/A/pd_isolation/pdprofile.json": "8d5fc0a8674c4170f45b5a01e832705a5758f4c857955cb29756523a25155ccd",
+    "results/profiles/decoder_jpeg_o64/common/A/status.json": "a53ba843dffe765d1a4c0633091f447b37e2313c7034a50a2661110412d5beeb",
+    "results/profiles/decoder_jpeg_o64/common/A/deployment-config.json": "6855d9177a048b224a2fcc8a386424c0c4311864f436d5fc4ce01afbdd672e10",
+    "results/profiles/decoder_jpeg_o64/common/A/configs/encoder-1.json": "25c0dcc7bb11e86f8724f023360c186f79e2854e36cd98bae1c71b20fda1661a",
+    "results/profiles/decoder_jpeg_o64/common/A/configs/pd-1.json": "7ceeae91b122d49b1dee95fd57c22eb9a7e7b23c6b40a3e11852e20a0cfff4f3",
+    "results/profiles/decoder_jpeg_o64/common/A/configs/pd-2.json": "66a1cb188c4e006beb8393d6bd26028b6eb23c9fe1c861ad4f354e2e6243a4ac",
+    "results/profiles/decoder_jpeg_o64/common/A/configs/pd-3.json": "e7b95faf0d7884a32039cd38cc5ad10844b1c59340070182ce16281435e10140",
+    "results/profiles/decoder_jpeg_o64/common/B/status.json": "c36b5bff06f2b91abe7b2f8cc3364e060735399e3325b48fc63c16674d3cc84c",
+    "results/profiles/decoder_jpeg_o64/common/B/deployment-config.json": "e81c72f3123a32c57a4e8eb9fb51fdb626dad03238088e270d99667e81053c3b",
+    "results/profiles/decoder_jpeg_o64/common/B/configs/encoder-1.json": "535d6b7239b747ae449ade827f4700aa6674cb43450b52eadbdb234864519f48",
+    "results/profiles/decoder_jpeg_o64/common/B/configs/pd-1.json": "7d9a61b1c0b81779358908a8deb770d4765d4f3dc04e85d7cffa6828c2879ec1",
+    "results/profiles/decoder_jpeg_o64/common/B/configs/pd-2.json": "ec8e198f57192c6465eef90e8d61cfd3d729757612100958394763dd9eaa5f20",
+    "results/profiles/decoder_jpeg_o64/common/B/configs/pd-3.json": "821506dcb0512900da1714b5a3ff6ebd09e421dd5455dd84ee5aad18f0dcca79",
+    "prepared-v2/arrival-freeze-decoder_jpeg_o64.json": "fb70e81541ec0385b3c6542f1a97e7a5c94b2a5757ca0c29848a7926fac853ed",
+    "prepared-v2/profiles/decoder_jpeg_o64/open-low/manifest.json": "9a78d9f62a84f95bdbe46cebac2e9a362be146f6fa6cda2042995284161e4c5b",
+    "prepared-v2/profiles/decoder_jpeg_o64/open-high/manifest.json": "d80d2ad4f45356821bd9d81fcb8017c6eb5ee467770d93aea0874fb18d3a9450",
+    "results/profiles/decoder_jpeg_o64/common/B/open-low/run.json": "b973fa4d3cead586b0ed7332368644951c5e63c0246d5e805dae41583417a73d",
+    "results/profiles/decoder_jpeg_o64/common/B/open-low/events.jsonl": "0ebd5d66cfd3bac947e4cf5342be817337febee5e32b81d276f29a990dc048d7",
+    "results/profiles/decoder_jpeg_o64/common/B/open-low-audit.json": "2f3ffe2e21752a9eda8e687486d8a8b906b005c2f870571b5784704c3b384fa5",
+    "results/profiles/decoder_jpeg_o64/common/B/open-high/run.json": "0de0a26a6bd610fdbb05672148c29bbfdb74ae189783c4f993b6d2694f5c00bb",
+    "results/profiles/decoder_jpeg_o64/common/B/open-high/events.jsonl": "a3f355a7a89f0992b996d0536a3b77e3050189b945733690705faef326a00dab",
+    "results/profiles/decoder_jpeg_o64/common/B/open-high-audit.json": "2c6cf65b898ed8c8dadc7ccbb41e8c35d0c5c015a0734b382a6b90e45b311338"
+  },
+  "no_remote_or_GPU": true,
+  "no_heldout_read": true,
+  "limitations": [
+    "Only common calibration is present. No service utility, regret, configuration advantage or transfer validation can be concluded.",
+    "Resource measurements are heavy-on encoder calibration; timing-off serving transfer and action scaling remain assumptions.",
+    "Classic same-information formulation is equivalent, not algorithmic superiority.",
+    "Serial processor mapping is unique same-API-PID containment, not intrinsic per-request native labels.",
+    "Finite20s/30s completion rates are not stationary physical capacities."
+  ]
+}

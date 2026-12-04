@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "client_observed_common_rate_for_arrival_policy",
+  "workloads": {
+    "frontend_png_o8": {
+      "common_cold_baseline_sse_rps": 11.55
+    }
+  },
+  "fixed_seconds": 20,
+  "success_completion_count": 231,
+  "actual_dispatch_count": 263,
+  "source_sha256": {
+    "run.json": "21f13d85df89be76f2b3024aab2c59321715d0194095d9da89f60de959504174",
+    "events.jsonl": "6901765be880b628b860b51fa8b612a8d7ccca26d8f9c92a413b05a862670d08",
+    "calibration_entities": "cb1ef3540c51e797231ea13581a45927c06a3f74887bbf7144a5ec99b7cf1680"
+  },
+  "source_program_sha256": "487a74729e4511d6e8bd33425fd40b70ac20a10303207b2da89adb1a6c679599",
+  "scope": "Arrival policy uses only frozen common-baseline client observation. Final closed-deployment source/cache/token qualification and exact count replay remain required before candidate freeze.",
+  "validation_or_candidate_probe_access": false
+}
