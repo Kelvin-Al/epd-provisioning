@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "stage": "PRE_EXECUTION_FREEZE",
+  "frozen_utc": "2026-12-05T07:08:55.653255+00:00",
+  "issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/5",
+  "base_commit": "3ed184e3a83229806a9fa1adb2bc75f1744c6518",
+  "files": [
+    {
+      "path": "patch/generate_traces.py",
+      "bytes": 3606,
+      "sha256": "21a48efcaddb2b0c03340c7bc0b46e9120bb80aeeb002d8e03566845c8c184f7"
+    },
+    {
+      "path": "patch/replay.py",
+      "bytes": 20253,
+      "sha256": "e8d6dc1f63eb379808b2d4d9d3714f022c668af548fced031694f88cfcc0fb04"
+    },
+    {
+      "path": "patch/summarize.py",
+      "bytes": 5994,
+      "sha256": "a19bc8f046931b372f5614f56403307284f31091273cd0d4687966cfd95c0b12"
+    },
+    {
+      "path": "plan/config.json",
+      "bytes": 3415,
+      "sha256": "0510dfcd4d9ea229ce90131b1be10be1c21c962db3b316589b5fd975603666f5"
+    },
+    {
+      "path": "plan/inputs/response_tables.json",
+      "bytes": 9094,
+      "sha256": "16a5a07d5c5a1cadd9f6e486c94311a689299ab8dfe5c80ebb68e2c9de18fae2"
+    },
+    {
+      "path": "plan/inputs/source_scalar_extracts.json",
+      "bytes": 9588,
+      "sha256": "9cc3fae6b30cd87bd43d8c83c010ca75b4f434f647f429b5ba21c8e08c839ed6"
+    },
+    {
+      "path": "plan/inputs/traces.json",
+      "bytes": 1740976,
+      "sha256": "9e53338db29fe2b23f89e409a8ee60033a1ff6731764d797ff7e0e08c59af80f"
+    },
+    {
+      "path": "plan/README.md",
+      "bytes": 4455,
+      "sha256": "d96a796cf68bbde0b155cc9f6192aee59f4f157b9f7d65c12402e4b4e460ea58"
+    },
+    {
+      "path": "plan/source_verification.json",
+      "bytes": 1915,
+      "sha256": "84a32bfd17f476a19819205fa6a9421eb5be84ab7d5980af4aadbbda959d137b"
+    },
+    {
+      "path": "validator/check_replay.py",
+      "bytes": 22327,
+      "sha256": "ccd1ec5b3ae5ebdd0fb47b34d9de4d2839bc3c59a5c0a53e5900b69dfee2c0a3"
+    },
+    {
+      "path": "validator/independent-runner-source-review.json",
+      "bytes": 5097,
+      "sha256": "3ddae61c680cfc8c613f6417b454ffc14a4b761a4aafd40a3d087fb7d5064736"
+    },
+    {
+      "path": "validator/README.md",
+      "bytes": 1595,
+      "sha256": "0ff37dbff83bc724333ee901734b8693a8de7e938669d91bc8de182c33b9e44a"
+    },
+    {
+      "path": "validator/schema.json",
+      "bytes": 10091,
+      "sha256": "5097c05d37125d956ed44f93e620033b9193c756af79d52cfd916a1c8825df0f"
+    },
+    {
+      "path": "validator/test_check_replay.py",
+      "bytes": 9392,
+      "sha256": "f493ab5bfd2cabc05aef1a1484b88a5ecd0eb05cdf71cc4d08e7372684f02b9a"
+    },
+    {
+      "path": "validator/test_replay.py",
+      "bytes": 12277,
+      "sha256": "79a967de847c23454fa362ddafdc3b535d91684a92995344e90c1600bfa70e7f"
+    },
+    {
+      "path": "validator/verify_freeze.py",
+      "bytes": 822,
+      "sha256": "0e95365f62a0f0f372285a5464c3f14e5e1019be362d24efe4a5d090b23e2b0e"
+    }
+  ],
+  "real_anchor_replay_runs_at_freeze": 0,
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "no_performance_threshold_or_seed_selection": true,
+  "notes": [
+    "Only synthetic unit/tamper fixtures ran before freeze.",
+    "Baseline/candidate experiment provenance is issue-scoped; no shared CI changes.",
+    "The immutable Git commit containing this document is the external freeze reference."
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "kind": "finite_response_tables",
+  "platforms": [
+    {
+      "platform": "p4",
+      "gpu_count": 4,
+      "states": [
+        {
+          "state": "cold",
+          "lambda_actual": 34.27,
+          "muPD_ref": 13.71292023566119,
+          "r_ref": 1.8304319899224653,
+          "response_rates": {
+            "1:3": 23.52103851585284,
+            "2:2": 26.384004490938853,
+            "3:1": 13.287714796108865
+          },
+          "provenance": {
+            "measurement_status": "archived finite native PD completion rate; not stationary capacity or SLO goodput",
+            "lambda_status": "original configured nominal offered rps; not reconstructed arrival trace",
+            "forecast_reference_status": "frozen component-model estimates separate from response truth",
+            "sources": [
+              {
+                "immutable_public_url": "https://github.com/Kelvin-Al/epd-provisioning/blob/a0037f7ddc4b1af5f59fbef0a86b2a5627b69feb/experiments/ec-cache/results/cold-order-followup/results.json",
+                "commit": "a0037f7ddc4b1af5f59fbef0a86b2a5627b69feb",
+                "repository_path": "experiments/ec-cache/results/cold-order-followup/results.json",
+                "sha256": "dc4f3d4f492f60171a5124e0d97a1a52c8dd6134072251666f55b7ff157a9c24",
+                "bytes": 8721
+              },
+              {
+                "immutable_public_url": "https://github.com/Kelvin-Al/epd-provisioning/blob/a0037f7ddc4b1af5f59fbef0a86b2a5627b69feb/experiments/ec-cache/results/cold-order-followup/plan.json",
+                "commit": "a0037f7ddc4b1af5f59fbef0a86b2a5627b69feb",
+                "repository_path": "experiments/ec-cache/results/cold-order-followup/plan.json",
+                "sha256": "c7fe3d8cbd2cf4cabccfe38bf9a7428ab980af591ed76e423128a2031b42fb95",
+                "bytes": 1620
+              },
+              {
+                "commit": "1438e3ce4d7a2c26e6a9c9226e34562497e76277",
+                "git_blob_sha1": "dc412dfb2e362b778ec8f1fb3aa17d5c9aaff0bc",
+                "sha256": "93a5b729357464f9ae2d0b62c120e5e5f22ff2e82db92a3a6afa10eae773c7d5",
+                "bytes": 5353,
+                "repository_path": "experiments/four-gpu/results/mmmu/plan.json",
+                "immutable_public_url": "https://github.com/Kelvin-Al/epd-provisioning/blob/1438e3ce4d7a2c26e6a9c9226e34562497e76277/experiments/four-gpu/results/mmmu/plan.json"
+              }
+            ],
+            "repeats": {
+              "1:3": {
+                "n": 3,
+                "observed_values_rps": [
+                  23.594822305195784,
+                  23.52404426366203,
+                  23.44424897870071
+                ],
+                "mean_rps": 23.52103851585284,
+                "range_rps": [
+                  23.44424897870071,
+                  23.594822305195784
+                ]
+              },
+              "2:2": {
+                "n": 3,
+                "observed_values_rps": [
+                  26.442604536430153,
+                  26.036716950860008,
+                  26.6726919855264
+                ],
+                "mean_rps": 26.384004490938853,
+                "range_rps": [
+                  26.036716950860008,
+                  26.6726919855264
+                ]
+              },
+              "3:1": {
+                "n": 3,
+                "observed_values_rps": [
+                  12.99898916552935,
+                  13.554881936702195,
+                  13.309273286095051
+                ],
+                "mean_rps": 13.287714796108865,
+                "range_rps": [
+                  12.99898916552935,
+                  13.554881936702195
+                ]
+              }
+            }
+          }
+        },
+        {
+          "state": "mixed",
+          "lambda_actual": 15.034,
+          "muPD_ref": 4.008937874269575,
+          "r_ref": 5.573810468549304,
+          "response_rates": {
+            "2:2": 8.722067276557798,
+            "1:3": 12.948841561089106
+          },
+          "provenance": {
+            "measurement_status": "archived finite native PD completion rate; not stationary capacity or SLO goodput",
+            "lambda_status": "original configured nominal offered rps; not reconstructed arrival trace",
+            "forecast_reference_status": "frozen component-model estimates separate from response truth",
+            "sources": [
+              {
+                "commit": "1438e3ce4d7a2c26e6a9c9226e34562497e76277",
+                "git_blob_sha1": "6c3515ffd8aabfb1ba129432db33f207ac003166",
+                "sha256": "91ba345649a2f01a6154a25ebfcf01551e7a813d560371941057be6ac62ab8ba",
+                "bytes": 8457,
+                "repository_path": "experiments/four-gpu/results/synthetic/results.json",
+                "immutable_public_url": "https://github.com/Kelvin-Al/epd-provisioning/blob/1438e3ce4d7a2c26e6a9c9226e34562497e76277/experiments/four-gpu/results/synthetic/results.json"
+              },
+              {
+                "commit": "1438e3ce4d7a2c26e6a9c9226e34562497e76277",
+                "git_blob_sha1": "7457f41372306144771461f5aac128e0b6169e80",
+                "sha256": "e8e2e8b7861e5fa462a35dcd3fef057580c33b71e2c49ce6499909e036dd5182",
+                "bytes": 3495,
+                "repository_path": "experiments/four-gpu/results/synthetic/plan.json",
+                "immutable_public_url": "https://github.com/Kelvin-Al/epd-provisioning/blob/1438e3ce4d7a2c26e6a9c9226e34562497e76277/experiments/four-gpu/results/synthetic/plan.json"
+              }
+            ],
+            "repeats": {
+              "2:2": {
+                "n": 2,
+                "values_rps": [
+                  8.547987959912154,
+                  8.896146593203444
+                ],
+                "mean_rps": 8.722067276557798,
+                "range_rps": [
+                  8.547987959912154,
+                  8.896146593203444
+                ]
+              },
+              "1:3": {
+                "n": 2,
+                "values_rps": [
+                  12.912855021749774,
+                  12.984828100428437
+                ],
+                "mean_rps": 12.948841561089106,
+                "range_rps": [
+                  12.912855021749774,
+                  12.984828100428437
+                ]
+              }
+            }
+          }
+        },
+        {
+          "state": "low_cold",
+          "lambda_actual": 6.643857398054433,
+          "muPD_ref": 13.71292023566119,
+          "r_ref": 1.8304319899224653,
+          "response_rates": {
+            "1:3": 23.52103851585284,
+            "2:2": 26.384004490938853,
+            "3:1": 13.287714796108865
+          },
+          "provenance": {
+            "measurement_status": "synthetic arrival-limited negative control, not measured low-load response",
+            "response_rates_role": "copied cold response upper bounds under fluid min(lambda,response) assumption"
+          }
+        }
+      ],
+      "notes": [
+        "Only 1:3 and 2:2 share measured support across cold/mixed; exclude cold-only 3:1 from decisions and fixed references."
+      ]
+    },
+    {
+      "platform": "p8",
+      "gpu_count": 8,
+      "states": [
+        {
+          "state": "reported_single",
+          "lambda_actual": 103.0,
+          "muPD_ref": 14.3,
+          "r_ref": 3.986013986013986,
+          "response_rates": {
+            "2:6": 86.0,
+            "3:5": 74.2
+          },
+          "provenance": {
+            "measurement_status": "manuscript-reported rounded values only; raw lineage not located",
+            "source_document_sha256": "e170baeee9fce76b972065b316073e96c4434053842e4d1d55a29a8603e9dbdf",
+            "source_location": "Table 5 / section 5.4 of reviewed manuscript snapshot",
+            "lambda_status": "103 rps is an assumed common response-surrogate working point; original configurations used different offered rungs",
+            "forecast_reference_status": "reported approximate stage model muE=57, muPD=14.3; boundary2.5 stress is deliberately biased from nominal r=3.986",
+            "scope": "secondary reported-only sensitivity; not independent capacity validation or new measured traffic sequence"
+          }
+        },
+        {
+          "state": "low_reported_single",
+          "lambda_actual": 37.1,
+          "muPD_ref": 14.3,
+          "r_ref": 3.986013986013986,
+          "response_rates": {
+            "2:6": 86.0,
+            "3:5": 74.2
+          },
+          "provenance": {
+            "measurement_status": "synthetic arrival-limited negative control, not measured low-load response",
+            "response_rates_role": "copied reported response upper bounds under fluid min(lambda,response) assumption"
+          }
+        }
+      ],
+      "notes": [
+        "Only the declared pair is used; not a full physical action-space oracle."
+      ]
+    }
+  ],
+  "notes": [
+    "All dynamic ordering, forecast errors and switching costs are constructed, not measured.",
+    "Finite 12-19 second response observations are held constant over much longer assumed windows; this transfer is unvalidated."
+  ]
+}

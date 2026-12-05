@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "independent_runner_source_and_checker_synthetic_review",
+  "source_CPU_verdict": "PASS",
+  "actual_replay_consistency_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "replay.py": "e8d6dc1f63eb379808b2d4d9d3714f022c668af548fced031694f88cfcc0fb04",
+    "test_replay.py": "7ebaa356f41e0a8ca40577c106fe01738610ff5f405c720549dc7336d756bd0d",
+    "check_replay.py": "ccd1ec5b3ae5ebdd0fb47b34d9de4d2839bc3c59a5c0a53e5900b69dfee2c0a3",
+    "test_check_replay.py": "f493ab5bfd2cabc05aef1a1484b88a5ecd0eb05cdf71cc4d08e7372684f02b9a"
+  },
+  "runner_review": [
+    "Predicted capacity argmax candidate precedes lambda clipping; both adaptive policies compare the same useful-rate min(lambda_pred,C_hat).",
+    "Cost policy uses strict (W-T)*qnew>W*qold with W<=T hold, while eta1 ignores decision cost but pays the same scoring T.",
+    "Actual state/response/r_ref/muPD_ref are excluded from the decision function; truth enters only scoring.",
+    "Fixed alternatives pay for initial changes from a common incumbent; all mirror, declared sensitivity and32seed/case slots retained.",
+    "Ex-post nonbeneficial flags use independent stay-vs-switch finite-response arithmetic and do not feed decisions.",
+    "No queue/catch-up/cost carry-over/full-physical-oracle or online-service gain is claimed."
+  ],
+  "independent_checker_scope": [
+    "No runner or generator mathematical functions imported/executed in checker. Source file is hashed and its literal version read via AST only.",
+    "Enumerates supported predicted capacities, replays each adaptive/fixed trajectory, and recomputes all cost/stay volumes and summary ratios independently.",
+    "Reconstructs13 prespecified trace families via a dedicated Random(seed).random() stream; verifies6-window cold/mixed states, boundary amplitudes/noise, low-arrival and misleading inputs.",
+    "Checks all output SHA/size/inventory,416seed summaries, all primary/mirror/scenario branches, and primary per-window CSV rows.",
+    "External CLI pins for config and runner prevent self-declared output provenance from substituting source identity."
+  ],
+  "tests": {
+    "runner_author_suite_independently_rerun": {
+      "tests": 24,
+      "passed": 24,
+      "reported_seconds": 0.286
+    },
+    "independent_checker_suite": {
+      "tests": 10,
+      "passed": 10,
+      "reported_seconds": 24.066,
+      "synthetic_seed_summaries": 416,
+      "synthetic_primary_rows": 49920,
+      "known_answer_negative_cases": [
+        "Cost-aware policy loses over a two-window horizon",
+        "sameforecast/differenttruth leaves actions unchanged",
+        "fixed_other switchcost charged once",
+        "capacity candidate differs from first clipped-q candidate",
+        "zero-cost equivalence/light-arrival/short-window guard",
+        "zero denominator remains null",
+        "rehashed false net volume rejected",
+        "rehashed missing mirror rejected",
+        "missing seed/extra leaf rejected",
+        "wrong external config/source pin rejected"
+      ]
+    }
+  },
+  "resolved_findings": [
+    {
+      "finding": "Initial runner chose first useful-q argmax rather than capacity argmax before clipping.",
+      "resolution": "Author e8d6 runner now selects maximum predicted capacity first; root approved and a3-action synthetic regression verifies it."
+    },
+    {
+      "finding": "W/T-only sensitivities cannot silently implement low-arrival or misleading forecasts.",
+      "resolution": "Root generator and checker explicitly retain these as distinct frozen state/trace families among13cases; sensitivities remain W/T only."
+    },
+    {
+      "finding": "First checker probe assumed primary W/T summary envelope retained input integer type.",
+      "resolution": "Checker normalizes primary envelope to finite float as final runner does; actual source/result/scientific rules were not changed."
+    }
+  ],
+  "delivery": {
+    "checker_CLI": "python -B check_replay.py --config CONFIG --config-sha256 CONFIG_SHA --runner-source replay.py --runner-sha256 RUNNER_SHA --results CLOSED_RESULTS --output NEW_REVIEW_JSON",
+    "test_path_compatibility": "test_check_replay.py imports same-directory check_replay.py and locates SHA-pinned replay.py in same directory or ../patch/replay.py; safe for validator/ versus patch/ staging layout."
+  },
+  "limits": [
+    "All test responses are fictional synthetic fixtures; no actual input scenario was replayed by this author before freeze.",
+    "Input response-table source/metric/provenance audit is external; the checker does not newly certify original empirical curves. In particular8GPU raw-source re-audit remains INCONCLUSIVE/paper-reported only.",
+    "Numeric rounding comparison is rel_tol2e-12/abs_tol1e-8, never a scientific win threshold.",
+    "Reviewer wrote this checker and prior protocol, not the runner; root must independently review the checker.",
+    "No GPU/network/Git/auth or paper source modification."
+  ]
+}
