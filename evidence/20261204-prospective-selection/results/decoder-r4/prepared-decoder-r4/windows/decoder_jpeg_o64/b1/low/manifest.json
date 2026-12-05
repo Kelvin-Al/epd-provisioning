@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "workload_id": "decoder_jpeg_o64",
+  "block": 1,
+  "logical_block": 4,
+  "supplement_namespace": "supplement-decoder-r4",
+  "load_id": "low",
+  "phase": "service",
+  "duration_s": 300,
+  "primary_start_s": 60,
+  "primary_end_s": 240,
+  "entities_file": "entities/decoder_jpeg_o64/heldout.jsonl",
+  "entities_sha256": "55705d44b8204e328bfb8c618888dc00d9d1e5f73f57d85736217a85557db5a4",
+  "schedule_file": "windows/decoder_jpeg_o64/b1/low/requests.jsonl",
+  "schedule_sha256": "7eac840b18b6e08c6c63e99d5e439ba66d9b6aaf737ecb25fbb73a18718e59be",
+  "arrival_policy": "absolute_open_loop",
+  "rate_rps": 22.480000000000004,
+  "slo": {
+    "ttft_ms": 2000,
+    "tpot_ms": 50,
+    "e2e_ms": null,
+    "ttft_clock": "planned_offer"
+  },
+  "max_inflight": 256
+}

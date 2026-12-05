@@ -1,0 +1,204 @@
+{
+  "recorded_at_utc": "2026-12-04T16:42:49.815503+00:00",
+  "python": "3.12.3",
+  "torch": "2.14.0+cu130",
+  "vllm": "0.33.0",
+  "cuda_runtime": "13.0",
+  "gpu_count": 4,
+  "gpus": [
+    {
+      "logical_id": 0,
+      "name": "NVIDIA H800",
+      "memory_bytes": 85017493504,
+      "capability": [
+        9,
+        0
+      ]
+    },
+    {
+      "logical_id": 1,
+      "name": "NVIDIA H800",
+      "memory_bytes": 85017493504,
+      "capability": [
+        9,
+        0
+      ]
+    },
+    {
+      "logical_id": 2,
+      "name": "NVIDIA H800",
+      "memory_bytes": 85017493504,
+      "capability": [
+        9,
+        0
+      ]
+    },
+    {
+      "logical_id": 3,
+      "name": "NVIDIA H800",
+      "memory_bytes": 85017493504,
+      "capability": [
+        9,
+        0
+      ]
+    }
+  ],
+  "cpu_affinity_count": 32,
+  "model_repository": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "model_manifest": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 7387,
+      "sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50"
+    },
+    {
+      "path": "README.md",
+      "bytes": 18276,
+      "sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d"
+    },
+    {
+      "path": "chat_template.json",
+      "bytes": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1373,
+      "sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 216,
+      "sha256": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9"
+    },
+    {
+      "path": "merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "bytes": 3982649232,
+      "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8"
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "bytes": 3526688744,
+      "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 65448,
+      "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+    },
+    {
+      "path": "vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "overrides/vllm/benchmarks/epd_capture.py",
+      "sha256": "0628ca17ff1b4ad64d1217d169e2581f857857a3b9e791bf6283429b98ac6cea"
+    },
+    {
+      "path": "overrides/vllm/benchmarks/epd_demand.py",
+      "sha256": "f4eeec99e9e76bc71e358608e509554c2b4501175736f0dcbaee6aac1984cbbd"
+    },
+    {
+      "path": "overrides/vllm/benchmarks/epd_plan.py",
+      "sha256": "60ecb0f7f49c3112d11607eca11425794c7af4f57a528939719b105119e0969a"
+    },
+    {
+      "path": "overrides/vllm/distributed/ec_transfer/ec_connector/example_connector.py",
+      "sha256": "90317472003e89fdf2ad19d4fb23098c6b6b03fb8ca3894ec0bb0ac7d97951ed"
+    },
+    {
+      "path": "overrides/vllm/entrypoints/cli/benchmark/epd_calibrate.py",
+      "sha256": "5b0d3547e3964c889f7bf316b6213fb3bee397a34648c666a10f8fe2c01bb2e4"
+    },
+    {
+      "path": "overrides/vllm/entrypoints/cli/benchmark/epd_plan.py",
+      "sha256": "ffb5190f37fa22288b1ceb0808a5223ef3d5daba394b13aa6ad87edddc602ae8"
+    },
+    {
+      "path": "overrides/vllm/entrypoints/cli/benchmark/main.py",
+      "sha256": "cf422ed8a2d66767f6614c4b120f7a343a3585e6844f01e7d542c829c4485b48"
+    },
+    {
+      "path": "overrides/vllm/entrypoints/openai/chat_completion/api_router.py",
+      "sha256": "b7889d87c06d811ea181ffe411287ca68d9c43cbde6c8218400b4777aee3e103"
+    },
+    {
+      "path": "overrides/vllm/entrypoints/openai/chat_completion/serving.py",
+      "sha256": "91959477c04e2d6eaf215187797fd11e4fb12d3df34cffbe165f1c7eabbaba85"
+    },
+    {
+      "path": "overrides/vllm/envs.py",
+      "sha256": "6424076effbcc11c8768c0cf95f93693730420e70a4bfbf5273d2e212991bb61"
+    },
+    {
+      "path": "overrides/vllm/epd_profiling.py",
+      "sha256": "d07992ed5258aa54e894b56308fce2ccf2d2d6c489dd59223cbe02051e9ad643"
+    },
+    {
+      "path": "overrides/vllm/multimodal/media/image.py",
+      "sha256": "aa3481ebbce896cb3dab90b0d2664a10a1630e43b83ca0b120562cad2a06606c"
+    },
+    {
+      "path": "overrides/vllm/renderers/base.py",
+      "sha256": "e2754e26825d0f8f3e290c6246b293986fc62ee2f7e8e787bda1ca5302ac959e"
+    },
+    {
+      "path": "overrides/vllm/v1/core/sched/scheduler.py",
+      "sha256": "8ddbc308553d5ac3bbedb5df936a19abc0c224d7db291b5a0e81b82b7d4a9b07"
+    },
+    {
+      "path": "overrides/vllm/v1/engine/core.py",
+      "sha256": "63cedece7998ca93df9843790374169923922bc87ab566018b05c686f55f03ba"
+    },
+    {
+      "path": "overrides/vllm/v1/worker/gpu/mm/encoder_runner.py",
+      "sha256": "5a5fb81669ca05a599fd27b30ef3b99094854b1098621c3aa668e84b182ec0f8"
+    },
+    {
+      "path": "overrides/vllm/v1/worker/mm_encoder_model_runner.py",
+      "sha256": "204b7dc20739e8cb6a050846c7a002fc74733198bfe2a3df71e38627ae0aebf8"
+    },
+    {
+      "path": "run_epd_superpod.py",
+      "sha256": "418669ba08b099859d549672d58791a774290325a0059f0d3c979a2b5d412b98"
+    },
+    {
+      "path": "run_epd_calibration.py",
+      "sha256": "79f01f49523f000f6468ca19079f0d41f67d37f2c38c695322bcf23f37493a1b"
+    },
+    {
+      "path": "summarize_epd_superpod.py",
+      "sha256": "3e5bd58bcede35011a15f63e5730b80397efb4b7e661e0b3e77145e7101cb8f5"
+    }
+  ],
+  "gpu_probe_sum": 8.0
+}

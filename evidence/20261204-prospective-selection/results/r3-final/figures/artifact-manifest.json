@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "generator_version": "closed-r3-figures-1.0.0",
+  "generator_sha256": "d5676bb9e31c6e47d2747f365e9e27df51c97246a126c61cd3c0b576b963e0c2",
+  "input_sha256": {
+    "primary-selection.json": "614267b221223ccfa8e17c9432094c06c7dc7deedb6430e9ef157838e21c6687",
+    "diagnostics-and-S2.json": "e70c3ce851cf6a6d53dd873c844b20b34f875f44a45118d40fb1a0e3ca3f7d55"
+  },
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "arithmetic_and_serialization_check": "PASS",
+  "CSV_checks": {
+    "primary_summary.csv": {
+      "rows": 8,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "workload_id",
+        "method",
+        "planned_validation_blocks",
+        "complete_oracle_blocks",
+        "oracle_metric_blocks",
+        "recommendation_coverage",
+        "all3_oracle_blocks_complete",
+        "all3_selected_comparison_blocks_available",
+        "recommended_config",
+        "recommendation_status",
+        "recommendation_reasons_json",
+        "selected_utility_rps_n",
+        "selected_utility_rps_mean",
+        "selected_utility_rps_min",
+        "selected_utility_rps_max",
+        "baseline_absolute_difference_rps_n",
+        "baseline_absolute_difference_rps_mean",
+        "baseline_absolute_difference_rps_min",
+        "baseline_absolute_difference_rps_max",
+        "baseline_ratio_n",
+        "baseline_ratio_mean",
+        "baseline_ratio_min",
+        "baseline_ratio_max",
+        "relative_oracle_regret_n",
+        "relative_oracle_regret_mean",
+        "relative_oracle_regret_min",
+        "relative_oracle_regret_max",
+        "top1_correct_n",
+        "top1_correct_count",
+        "top1_correct_fraction",
+        "source_summary_exact_json"
+      ],
+      "exact_roundtrip": true
+    },
+    "primary_method_blocks.csv": {
+      "rows": 24,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "workload_id",
+        "block",
+        "method",
+        "status",
+        "recommended_config",
+        "reasons",
+        "recommendation_coverage",
+        "oracle_complete",
+        "eligible_for_oracle_relative_metrics",
+        "selected_utility_rps",
+        "oracle_utility_rps",
+        "top1_correct",
+        "absolute_oracle_regret_rps",
+        "relative_oracle_regret",
+        "baseline_ratio",
+        "baseline_absolute_difference_rps",
+        "observed_selected_utility_rps",
+        "baseline_utility_rps"
+      ],
+      "exact_roundtrip": true
+    },
+    "primary_method_loads.csv": {
+      "rows": 48,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "workload_id",
+        "block",
+        "method",
+        "load_id",
+        "recommended_config",
+        "whole_block_oracle_complete",
+        "selected_utility_rps",
+        "oracle_utility_rps",
+        "baseline_utility_rps",
+        "top1_correct",
+        "absolute_oracle_regret_rps",
+        "relative_oracle_regret",
+        "baseline_ratio",
+        "baseline_absolute_difference_rps",
+        "oracle_complete",
+        "load_capture_complete",
+        "configuration_observed_utility_rps"
+      ],
+      "exact_roundtrip": true
+    },
+    "primary_window_counts.csv": {
+      "rows": 96,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "workload_id",
+        "block",
+        "config_id",
+        "load_id",
+        "qualified",
+        "status",
+        "interval",
+        "source_arm_primary_utility_rps",
+        "completion_interval_start_s",
+        "completion_interval_end_s",
+        "completion_denominator_s",
+        "reported_SSE_goodput_count",
+        "reported_SSE_goodput_rps",
+        "reported_SSE_success_count",
+        "reported_SSE_success_rps",
+        "qualified_SSE_goodput_rps",
+        "qualified_SSE_success_rps",
+        "offered_TTFT_n_successful_DONE_cohort",
+        "offered_TTFT_p50_ms",
+        "offered_TTFT_p95_ms",
+        "TPOT_n_successful_DONE_cohort",
+        "TPOT_p50_ms",
+        "TPOT_p95_ms",
+        "latency_quantile_method",
+        "latency_missing_reason",
+        "offered_cohort_source",
+        "latency_scope",
+        "outcomes_full_arrival_run_plus_drain_json",
+        "unqualified_reason",
+        "dispatch_lag_p50_ms",
+        "dispatch_lag_p95_ms",
+        "audit_report_sha256"
+      ],
+      "exact_roundtrip": true
+    },
+    "diagnostic_window_details.csv": {
+      "rows": 48,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "namespace",
+        "deployment",
+        "workload_id",
+        "block",
+        "config_id",
+        "load_id",
+        "mode",
+        "qualified",
+        "status",
+        "offered_rate_rps",
+        "interval",
+        "completion_interval_start_s",
+        "completion_interval_end_s",
+        "completion_denominator_s",
+        "reported_SSE_goodput_count",
+        "reported_SSE_goodput_rps",
+        "reported_SSE_success_count",
+        "reported_SSE_success_rps",
+        "qualified_SSE_goodput_rps",
+        "qualified_SSE_success_rps",
+        "offered_TTFT_n_successful_DONE_cohort",
+        "offered_TTFT_p50_ms",
+        "offered_TTFT_p95_ms",
+        "TPOT_n_successful_DONE_cohort",
+        "TPOT_p50_ms",
+        "TPOT_p95_ms",
+        "latency_quantile_method",
+        "latency_missing_reason",
+        "offered_cohort_source",
+        "latency_scope",
+        "planned_full_run",
+        "offered_full_run",
+        "dispatched_full_run",
+        "terminals_full_run",
+        "outcomes_full_arrival_run_plus_drain_json",
+        "successful_DONE_after_admission_cutoff",
+        "upstream_audit_sha256",
+        "input_identity_json"
+      ],
+      "exact_roundtrip": true
+    },
+    "S2_window_details.csv": {
+      "rows": 16,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "namespace",
+        "deployment",
+        "workload_id",
+        "block",
+        "config_id",
+        "load_id",
+        "mode",
+        "qualified",
+        "status",
+        "offered_rate_rps",
+        "interval",
+        "completion_interval_start_s",
+        "completion_interval_end_s",
+        "completion_denominator_s",
+        "reported_SSE_goodput_count",
+        "reported_SSE_goodput_rps",
+        "reported_SSE_success_count",
+        "reported_SSE_success_rps",
+        "qualified_SSE_goodput_rps",
+        "qualified_SSE_success_rps",
+        "offered_TTFT_n_successful_DONE_cohort",
+        "offered_TTFT_p50_ms",
+        "offered_TTFT_p95_ms",
+        "TPOT_n_successful_DONE_cohort",
+        "TPOT_p50_ms",
+        "TPOT_p95_ms",
+        "latency_quantile_method",
+        "latency_missing_reason",
+        "offered_cohort_source",
+        "latency_scope",
+        "planned_full_run",
+        "offered_full_run",
+        "dispatched_full_run",
+        "terminals_full_run",
+        "outcomes_full_arrival_run_plus_drain_json",
+        "successful_DONE_after_admission_cutoff",
+        "upstream_audit_sha256",
+        "input_identity_json"
+      ],
+      "exact_roundtrip": true
+    },
+    "S2_metric_summary.csv": {
+      "rows": 8,
+      "columns": [
+        "source_file",
+        "source_sha256",
+        "source_json_pointer",
+        "config_id",
+        "load_id",
+        "offered_rate_rps",
+        "metric",
+        "n_deployment_blocks",
+        "mean",
+        "min",
+        "max",
+        "block1_value",
+        "block2_value",
+        "unit",
+        "aggregation"
+      ],
+      "exact_roundtrip": true
+    }
+  },
+  "primary_point_count": 8,
+  "S2_original_point_count": 8,
+  "no_zero_imputation": true,
+  "PNG_dpi": 300,
+  "image_formats": [
+    "PNG",
+    "SVG"
+  ],
+  "error_bars": "observed min–max; not CI",
+  "environment": {
+    "python": "3.14.6",
+    "matplotlib": "3.11.0"
+  },
+  "coverage": {
+    "planned_workload_recommendations_per_method": 2,
+    "methods": {
+      "components_joint": {
+        "recommended_workloads": 2,
+        "abstained_workloads": 0
+      },
+      "classic_same_information_joint": {
+        "recommended_workloads": 2,
+        "abstained_workloads": 0
+      },
+      "X_only_joint": {
+        "recommended_workloads": 2,
+        "abstained_workloads": 0
+      },
+      "empirical_short_goodput": {
+        "recommended_workloads": 2,
+        "abstained_workloads": 0
+      }
+    }
+  },
+  "artifacts": {
+    "diagnostic_window_details.csv": {
+      "sha256": "753894c0f9178fb7920a8c31b0c52b8bc00ca91f90450736add39feb0f75b46d",
+      "bytes": 52851
+    },
+    "figure1_primary_selection.png": {
+      "sha256": "f7bcdbef408583aa4426e74226384063b98928b7ca9cbf4acf58b4c1e5919f26",
+      "bytes": 418518
+    },
+    "figure1_primary_selection.svg": {
+      "sha256": "4faf34b2d2474d78c9a21ad92e3d491a1b4983dce6a50a5ab7586c4248dbd5ac",
+      "bytes": 31198
+    },
+    "figure2_S2_goodput_and_success.png": {
+      "sha256": "400171bdafeb48b87343af74dcfcfbcb7af85f92db13e1346206a774448108db",
+      "bytes": 344217
+    },
+    "figure2_S2_goodput_and_success.svg": {
+      "sha256": "17c219bfd6a28987afb92742ba20e0ce2b393a0b91bf65a309011d34dffa0a61",
+      "bytes": 32199
+    },
+    "generator.py": {
+      "sha256": "d5676bb9e31c6e47d2747f365e9e27df51c97246a126c61cd3c0b576b963e0c2",
+      "bytes": 28838
+    },
+    "plotted-points.json": {
+      "sha256": "cf99fe392e6341c1384eb1b4313fe4e8d47d6a4c342094d7fdbaf39ba78db8db",
+      "bytes": 8982
+    },
+    "primary_method_blocks.csv": {
+      "sha256": "ef002aec6b5ffcdf3e98ea3c24a2457fea930ae01ebc49f087da95fe0f769c95",
+      "bytes": 8279
+    },
+    "primary_method_loads.csv": {
+      "sha256": "6416b10abd506f932721a777c496f9a7e6388aee0c2eb7fbcc6133779f2e04fb",
+      "bytes": 14483
+    },
+    "primary_summary.csv": {
+      "sha256": "d4da2640d71a2fec9a93d61a29c1c0789147f31fcbc50a129e8b1b6aeb1f988c",
+      "bytes": 11381
+    },
+    "primary_window_counts.csv": {
+      "sha256": "e4897abca4eebf3ac4bb73d5fed26b4e7836ffb2ccffb411cdb3bc17a4120b18",
+      "bytes": 49845
+    },
+    "README.md": {
+      "sha256": "3a96b5eda73e0f2c01a69cc67dae764787a0b42e6f6c9552885f17ea2b5f2ae7",
+      "bytes": 2599
+    },
+    "S2_metric_summary.csv": {
+      "sha256": "9481aa04896bd367cd6957ecaaabc3a2c757b5368edda4dcbdd0e2a69afc1228",
+      "bytes": 2571
+    },
+    "S2_window_details.csv": {
+      "sha256": "06a45321379ecbd284b5a336f1e6096478ce5b5f9d881864b72b159566a57988",
+      "bytes": 18810
+    },
+    "verification.json": {
+      "sha256": "9a4b6b8dd2ccbd099c27e1933edb7b40b92cd01ecb96b9efdede140ee79a8728",
+      "bytes": 1239
+    }
+  },
+  "limits": [
+    "Report-derived figures only; no scientific re-evaluation or numeric gain PASS.",
+    "No new native observer or independent hardware run.",
+    "Main decoder n=2/3 remains incomplete; S2 is separate two-configuration evidence."
+  ]
+}

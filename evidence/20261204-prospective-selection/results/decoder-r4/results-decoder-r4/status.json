@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "kind": "independent_postplanned_decoder_logical_block4",
+  "logical_block": 4,
+  "native_block": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "original_primary_unchanged": true,
+  "phase": "finished",
+  "execution": "completed",
+  "allocation_id": "853458",
+  "attempts": [
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e2m4",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1377407470353176,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1378104024058271
+    },
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e1m1",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1378104505605172,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1378800902715644
+    },
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e1m4",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1378801370531545,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1379498411802622
+    },
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e2m1",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1379498874613373,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1380194684206277
+    },
+    {
+      "deployment": "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e2m1",
+      "mode": "on",
+      "status": "completed",
+      "started_mono_ns": 1380195150669963,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1380891618689243
+    }
+  ],
+  "cost_intervals": [
+    {
+      "label": "off/b1/decoder_jpeg_o64/e2m4",
+      "start_mono_ns": 1377407470353176,
+      "end_mono_ns": 1378104024058271,
+      "allocated_gpu_count": 4,
+      "reserved_gpu_hours": 0.7739485612166668
+    },
+    {
+      "label": "off/b1/decoder_jpeg_o64/e1m1",
+      "start_mono_ns": 1378104505605172,
+      "end_mono_ns": 1378800902715644,
+      "allocated_gpu_count": 4,
+      "reserved_gpu_hours": 0.7737745671911112
+    },
+    {
+      "label": "off/b1/decoder_jpeg_o64/e1m4",
+      "start_mono_ns": 1378801370531545,
+      "end_mono_ns": 1379498411802622,
+      "allocated_gpu_count": 4,
+      "reserved_gpu_hours": 0.7744903011966667
+    },
+    {
+      "label": "off/b1/decoder_jpeg_o64/e2m1",
+      "start_mono_ns": 1379498874613373,
+      "end_mono_ns": 1380194684206277,
+      "allocated_gpu_count": 4,
+      "reserved_gpu_hours": 0.7731217698933334
+    },
+    {
+      "label": "on/b1/decoder_jpeg_o64/e2m1",
+      "start_mono_ns": 1380195150669963,
+      "end_mono_ns": 1380891618689243,
+      "allocated_gpu_count": 4,
+      "reserved_gpu_hours": 0.7738533547555556
+    }
+  ],
+  "planned_attempts": [
+    {
+      "ordinal": 1,
+      "config_id": "e2m4",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e2m4",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "config_id": "e1m1",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e1m1",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "config_id": "e1m4",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e1m4",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "config_id": "e2m1",
+      "mode": "off",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "off/b1/decoder_jpeg_o64/e2m1",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "config_id": "e2m1",
+      "mode": "on",
+      "native_block": 1,
+      "logical_block": 4,
+      "relative_result": "on/b1/decoder_jpeg_o64/e2m1",
+      "duration_cap_s": 900,
+      "setup_warm_cap_s": 180,
+      "load_order": [
+        "low",
+        "high"
+      ]
+    }
+  ],
+  "started_mono_ns": 1377406975585999,
+  "deadline_utc": "2026-12-05T01:25:49+00:00",
+  "forecast_public_commit": "51054e809fd19a7d06c03f91a0a4049ff99f1563",
+  "plan_sha256": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+  "prepared_manifest_sha256": "8e46f4cce48763b224c749ab53c7ee37f5d066af90b1d2893dd64f6f9e2f9497",
+  "source_sha256": {
+    "aux_control": "8082f8023e624cbe85ecc1d174b5ee7b950dec34455e59f94d4233e5cfad85b0",
+    "aux_manifest": "d3430cb931321582b71e73584dd5258400f5c60951ee10d724f31d03b13aedfb",
+    "core_manifest": "0eaaa5f125f6de7ea19b1901c32c753027eb9f1e7ca36a5c5261eaaf2dc62b7c",
+    "core_control": "1a9966eaf720373d33df299df7ddb3bbc1844a52b4d11b23ac7d5e86c2dad836",
+    "policy": "a07570b84f39297c097e04565331084121ea39e737bc8dc439ccea6360d5d13e",
+    "source_approval": "521e53ba2ddb01e3c09c81a7b0587412ecd31b3251ba76711be2b7b40ea37473",
+    "candidate": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "all_methods": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+    "runtime": "7f89de2e56c1deab55ee26ff62909e165667b8ec5137395e421a2fdbaa55914d",
+    "prior_ledger": "876f4720f19eac483e5295ede33c6c529688c0749cea76673a87bcce51588a1a",
+    "runner": "55085514500e68d38542712b54c70da1c9fa227a049afcae47b5d54955848f99",
+    "qualified_driver": "bb7487d3c0ac523adf28e8e2b511ecff406560b5c471f61576945a8e77728cf1"
+  },
+  "audit_planned": [
+    "off/b1/decoder_jpeg_o64/e2m4/low-audit.json",
+    "off/b1/decoder_jpeg_o64/e2m4/high-audit.json",
+    "off/b1/decoder_jpeg_o64/e1m1/low-audit.json",
+    "off/b1/decoder_jpeg_o64/e1m1/high-audit.json",
+    "off/b1/decoder_jpeg_o64/e1m4/low-audit.json",
+    "off/b1/decoder_jpeg_o64/e1m4/high-audit.json",
+    "off/b1/decoder_jpeg_o64/e2m1/low-audit.json",
+    "off/b1/decoder_jpeg_o64/e2m1/high-audit.json",
+    "on/b1/decoder_jpeg_o64/e2m1/low-audit.json",
+    "on/b1/decoder_jpeg_o64/e2m1/high-audit.json"
+  ],
+  "audit_reports": [
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/low-audit.json",
+      "sha256": "9f5db2a2de6819ee1b7cf4a8b4b11ed5440b09ff625d82645f00c3ba689c1ced",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/high-audit.json",
+      "sha256": "3458987d0b364841503176113b3cea1684a16442453e5491e7715f7f0871748f",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/low-audit.json",
+      "sha256": "7e850fdb3fd4eee0508f145c9b50f437c34293f47827a1199efac8a3fdb46929",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/high-audit.json",
+      "sha256": "45dbaecf35a6e41e07029e36243377033db9bff9128c49c055e5e6a1d5c9b144",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/low-audit.json",
+      "sha256": "0ef016f01fcfbdeff84e774bf12c500bed4acf76f839aa8ad10c181ba0558556",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/high-audit.json",
+      "sha256": "8cab4dda346098e69903b281cc77429e36a376e66c0d996a6756c6b7c96960ae",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/low-audit.json",
+      "sha256": "f0c7926b3214a2e8383cb94e663d7469f31f88dbc5a082f7a0f59a82d5b23c0a",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/high-audit.json",
+      "sha256": "80d00d0f9fd1993b59a5a9ab55d55e9bd35558a505d7fdabb00b396706a9acf8",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/low-audit.json",
+      "sha256": "fe8fc92ec1c76a05a5eb611deae8f8f88e85f1646f6adf8b1fd14e1bb1628108",
+      "audit_verdict": "PASS",
+      "qualified": true
+    },
+    {
+      "file": "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/high-audit.json",
+      "sha256": "e30cc2a0b257719b60a658068d5cadbe72efe1eecf0b5ede814a11e40eb404dd",
+      "audit_verdict": "PASS",
+      "qualified": true
+    }
+  ],
+  "finished_mono_ns": 1380950009272450,
+  "not_started": []
+}

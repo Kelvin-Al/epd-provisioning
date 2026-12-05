@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "kind": "independent_original_M_T_recommendation_projection_crosscheck",
+  "created_utc": "2026-12-05T00:14:48.460369+00:00",
+  "audit_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "candidate": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "all_methods": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+    "primary_selection": "614267b221223ccfa8e17c9432094c06c7dc7deedb6430e9ef157838e21c6687"
+  },
+  "eight_exact_recommendation_projections": [
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "components_joint",
+      "status": "conditional_recommendation",
+      "recommended_config": "e2m4",
+      "reasons": []
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "classic_same_information_joint",
+      "status": "conditional_recommendation",
+      "recommended_config": "e2m4",
+      "reasons": []
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "X_only_joint",
+      "status": "conditional_recommendation",
+      "recommended_config": "e2m1",
+      "reasons": []
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "components_joint",
+      "status": "conditional_recommendation",
+      "recommended_config": "e2m1",
+      "reasons": []
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "classic_same_information_joint",
+      "status": "conditional_recommendation",
+      "recommended_config": "e2m1",
+      "reasons": []
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "X_only_joint",
+      "status": "conditional_recommendation",
+      "recommended_config": "e2m1",
+      "reasons": []
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "empirical_short_goodput",
+      "status": "frozen_calibration_recommendation",
+      "recommended_config": "e2m1",
+      "reasons": []
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "empirical_short_goodput",
+      "status": "frozen_calibration_recommendation",
+      "recommended_config": "e1m1",
+      "reasons": []
+    }
+  ],
+  "abstentions_observed": 0,
+  "coverage_flags_exact": true,
+  "scope": "Direct data projection check without importing any campaign prediction/scoring function; no new network observation or algorithm change."
+}

@@ -1,0 +1,3137 @@
+{
+  "schema_version": 1,
+  "kind": "independent_closed_R3_diagnostics_S2_arithmetic_review",
+  "created_utc": "2026-12-05T00:13:09.002057+00:00",
+  "audit_verdict": "PASS",
+  "arithmetic_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_program_sha256": "fa5f938daed371c59753523bff7d569e1032c14a80934a1600c98e6eeb6a385f",
+  "independent_primary_helper_sha256": "73cc7d886d84de9edb3ce1f7d2ed38e200f39cd421332c012f2cba079907ed49",
+  "source_analysis_sha256": "e70c3ce851cf6a6d53dd873c844b20b34f875f44a45118d40fb1a0e3ca3f7d55",
+  "diagnostic_pairs": [
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e2m4",
+      "actual_order_matches_policy": true,
+      "modes": {
+        "off": {
+          "qualified": true,
+          "utility_rps": 11.17222222222222,
+          "windows": {
+            "low": {
+              "run_sha256": "711544562288503bcfaf6675d39a1fa2c063e97b0e3b49cbc79799df26efddf3",
+              "events_sha256": "f053f80305067b2814f38d8586128a5fba05e22386f5c6982f03d0ce71ba812b",
+              "audit_sha256": "94f8696662e5b7e41d0caf123a1790f45e42372ba1b93420b4888ea73510f625",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 2843
+              },
+              "planned": 2843,
+              "offered": 2843,
+              "rate_rps": 9.24,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 2837,
+                  "SSE_goodput_count": 2837,
+                  "SSE_transport_success_count": 2837,
+                  "SSE_goodput_rps": 9.456666666666667,
+                  "SSE_success_rps": 9.456666666666667,
+                  "planned_arrival_cohort_count": 2843,
+                  "cohort_good_count": 2843,
+                  "cohort_statuses": {
+                    "success": 2843
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 1654,
+                  "SSE_goodput_count": 1654,
+                  "SSE_transport_success_count": 1654,
+                  "SSE_goodput_rps": 9.188888888888888,
+                  "SSE_success_rps": 9.188888888888888,
+                  "planned_arrival_cohort_count": 1652,
+                  "cohort_good_count": 1652,
+                  "cohort_statuses": {
+                    "success": 1652
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 2837,
+                    "mean": 263.83948300775467,
+                    "min": 99.820646,
+                    "max": 628.313632,
+                    "p50": 258.079904,
+                    "p95": 393.420226
+                  },
+                  "TPOT_ms": {
+                    "n": 2837,
+                    "mean": 14.237750189032681,
+                    "min": 8.246425,
+                    "max": 25.157823142857143,
+                    "p50": 14.640683285714285,
+                    "p95": 18.454047285714285
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 1654,
+                    "mean": 262.00851261487304,
+                    "min": 102.879385,
+                    "max": 558.955613,
+                    "p50": 256.217725,
+                    "p95": 390.186636
+                  },
+                  "TPOT_ms": {
+                    "n": 1654,
+                    "mean": 14.235068446795646,
+                    "min": 9.51570657142857,
+                    "max": 24.610965,
+                    "p50": 14.772276714285713,
+                    "p95": 18.01841357142857
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "3ae6e90d31931884cd5096ea5d613aaeb96786cee5d4122b8f295519b211e05f",
+              "events_sha256": "984854487fcca738cac3725edfee2469365a435571230628fb3c8bd942e2efd5",
+              "audit_sha256": "9d1e12098067e7a9cb5cef27c163011c3a8d7160a840fadd87a182cc3b96b5aa",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 3921
+              },
+              "planned": 3921,
+              "offered": 3921,
+              "rate_rps": 12.705000000000002,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 3916,
+                  "SSE_goodput_count": 3916,
+                  "SSE_transport_success_count": 3916,
+                  "SSE_goodput_rps": 13.053333333333333,
+                  "SSE_success_rps": 13.053333333333333,
+                  "planned_arrival_cohort_count": 3921,
+                  "cohort_good_count": 3921,
+                  "cohort_statuses": {
+                    "success": 3921
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 2368,
+                  "SSE_goodput_count": 2368,
+                  "SSE_transport_success_count": 2368,
+                  "SSE_goodput_rps": 13.155555555555555,
+                  "SSE_success_rps": 13.155555555555555,
+                  "planned_arrival_cohort_count": 2365,
+                  "cohort_good_count": 2365,
+                  "cohort_statuses": {
+                    "success": 2365
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 3916,
+                    "mean": 276.94786492313585,
+                    "min": 103.975815,
+                    "max": 629.162514,
+                    "p50": 273.502981,
+                    "p95": 413.256182
+                  },
+                  "TPOT_ms": {
+                    "n": 3916,
+                    "mean": 14.254268295491025,
+                    "min": 8.923313,
+                    "max": 24.654965428571426,
+                    "p50": 14.771522571428573,
+                    "p95": 17.877344714285716
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 2368,
+                    "mean": 276.4932129349662,
+                    "min": 103.975815,
+                    "max": 606.104224,
+                    "p50": 272.27015,
+                    "p95": 411.892226
+                  },
+                  "TPOT_ms": {
+                    "n": 2368,
+                    "mean": 14.197590510195464,
+                    "min": 8.923313,
+                    "max": 23.40765114285714,
+                    "p50": 14.740070428571428,
+                    "p95": 17.65761057142857
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 269.2508627749196,
+          "TPOT_mean_ms_equal_loads": 14.216329478495556
+        },
+        "on": {
+          "qualified": true,
+          "utility_rps": 11.169444444444444,
+          "windows": {
+            "low": {
+              "run_sha256": "1b27eebbc3efcbba614070aa37d87f52d5be01c82ec2622a0338d499459121c5",
+              "events_sha256": "47d67b0d7026bf85f44a289f0cbf18476f4a83ea4f3161b4f96029c8da10b9e1",
+              "audit_sha256": "fefe1648626de3871bd72f25d35665a26d2e43a41dceed35b99be82c0d3a8153",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 2843
+              },
+              "planned": 2843,
+              "offered": 2843,
+              "rate_rps": 9.24,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 2837,
+                  "SSE_goodput_count": 2837,
+                  "SSE_transport_success_count": 2837,
+                  "SSE_goodput_rps": 9.456666666666667,
+                  "SSE_success_rps": 9.456666666666667,
+                  "planned_arrival_cohort_count": 2843,
+                  "cohort_good_count": 2843,
+                  "cohort_statuses": {
+                    "success": 2843
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 1654,
+                  "SSE_goodput_count": 1654,
+                  "SSE_transport_success_count": 1654,
+                  "SSE_goodput_rps": 9.188888888888888,
+                  "SSE_success_rps": 9.188888888888888,
+                  "planned_arrival_cohort_count": 1652,
+                  "cohort_good_count": 1652,
+                  "cohort_statuses": {
+                    "success": 1652
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 2837,
+                    "mean": 263.2190553877335,
+                    "min": 100.877976,
+                    "max": 547.249539,
+                    "p50": 259.284449,
+                    "p95": 391.475908
+                  },
+                  "TPOT_ms": {
+                    "n": 2837,
+                    "mean": 14.125545642529834,
+                    "min": 8.652345428571428,
+                    "max": 26.620851285714284,
+                    "p50": 14.621274142857143,
+                    "p95": 17.849445285714285
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 1654,
+                    "mean": 262.605498576179,
+                    "min": 100.877976,
+                    "max": 547.249539,
+                    "p50": 259.742467,
+                    "p95": 390.625664
+                  },
+                  "TPOT_ms": {
+                    "n": 1654,
+                    "mean": 14.145987595439626,
+                    "min": 8.656828571428571,
+                    "max": 26.127184571428568,
+                    "p50": 14.573115142857144,
+                    "p95": 18.015778714285712
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "cfc500b462a2e9ce946cb2185985dc1b9ba9b62d87a00873c38d04a2e063f7ba",
+              "events_sha256": "06a0116c1e6d48c0a8658b37030ddb1a236798ea58a0168fba6c24cb48b23cfb",
+              "audit_sha256": "917ab25849f94fb6ab0fdbaed8126627461a370d5f89d0996e6a62c57b8f9131",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 3921
+              },
+              "planned": 3921,
+              "offered": 3921,
+              "rate_rps": 12.705000000000002,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 3916,
+                  "SSE_goodput_count": 3916,
+                  "SSE_transport_success_count": 3916,
+                  "SSE_goodput_rps": 13.053333333333333,
+                  "SSE_success_rps": 13.053333333333333,
+                  "planned_arrival_cohort_count": 3921,
+                  "cohort_good_count": 3921,
+                  "cohort_statuses": {
+                    "success": 3921
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 2367,
+                  "SSE_goodput_count": 2367,
+                  "SSE_transport_success_count": 2367,
+                  "SSE_goodput_rps": 13.15,
+                  "SSE_success_rps": 13.15,
+                  "planned_arrival_cohort_count": 2365,
+                  "cohort_good_count": 2365,
+                  "cohort_statuses": {
+                    "success": 2365
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 3916,
+                    "mean": 279.2832783488254,
+                    "min": 104.597793,
+                    "max": 680.299433,
+                    "p50": 273.753075,
+                    "p95": 420.066468
+                  },
+                  "TPOT_ms": {
+                    "n": 3916,
+                    "mean": 14.364831774004086,
+                    "min": 7.390473571428571,
+                    "max": 28.919094857142856,
+                    "p50": 14.709462142857143,
+                    "p95": 18.581513285714287
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 2367,
+                    "mean": 278.1082133413604,
+                    "min": 104.597793,
+                    "max": 680.299433,
+                    "p50": 273.771994,
+                    "p95": 420.700324
+                  },
+                  "TPOT_ms": {
+                    "n": 2367,
+                    "mean": 14.244124017743978,
+                    "min": 7.390473571428571,
+                    "max": 28.919094857142856,
+                    "p50": 14.672468714285714,
+                    "p95": 17.992035142857144
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 270.3568559587697,
+          "TPOT_mean_ms_equal_loads": 14.195055806591803
+        }
+      },
+      "paired_qualified": true,
+      "on_minus_off_utility_rps": -0.0027777777777764356,
+      "on_over_off_utility_ratio": 0.9997513674788664
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e2m4",
+      "actual_order_matches_policy": true,
+      "modes": {
+        "off": {
+          "qualified": true,
+          "utility_rps": 10.905555555555555,
+          "windows": {
+            "low": {
+              "run_sha256": "6ca020635fc5d8ae13a47ed05b81076661909fb157a847e478564d87207ae80b",
+              "events_sha256": "4f58a2abb6282208a2babf8f99a376dd30ffd562202c9d27a92299ee0c00a2fe",
+              "audit_sha256": "17d34309e03c283ad36007c6d11ddba86e469a244384bf7e9e0c521ceb4ec000",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 2666
+              },
+              "planned": 2666,
+              "offered": 2666,
+              "rate_rps": 9.24,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 2661,
+                  "SSE_goodput_count": 2661,
+                  "SSE_transport_success_count": 2661,
+                  "SSE_goodput_rps": 8.87,
+                  "SSE_success_rps": 8.87,
+                  "planned_arrival_cohort_count": 2666,
+                  "cohort_good_count": 2666,
+                  "cohort_statuses": {
+                    "success": 2666
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 1616,
+                  "SSE_goodput_count": 1616,
+                  "SSE_transport_success_count": 1616,
+                  "SSE_goodput_rps": 8.977777777777778,
+                  "SSE_success_rps": 8.977777777777778,
+                  "planned_arrival_cohort_count": 1612,
+                  "cohort_good_count": 1612,
+                  "cohort_statuses": {
+                    "success": 1612
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 2661,
+                    "mean": 259.0386132604284,
+                    "min": 102.121518,
+                    "max": 573.660419,
+                    "p50": 254.371873,
+                    "p95": 384.514984
+                  },
+                  "TPOT_ms": {
+                    "n": 2661,
+                    "mean": 13.72849204880013,
+                    "min": 8.395516428571428,
+                    "max": 27.548563142857144,
+                    "p50": 14.301819857142858,
+                    "p95": 17.31516257142857
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 1616,
+                    "mean": 256.11570752351486,
+                    "min": 102.121518,
+                    "max": 534.286045,
+                    "p50": 249.907942,
+                    "p95": 381.852153
+                  },
+                  "TPOT_ms": {
+                    "n": 1616,
+                    "mean": 13.557349239391796,
+                    "min": 8.569989857142856,
+                    "max": 27.548563142857144,
+                    "p50": 14.264075142857143,
+                    "p95": 16.62818342857143
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "a67b128c82b2ae6f7265f7e50491e1876df214ed31ef16226c75cc6e7a223e34",
+              "events_sha256": "46445b0f4415600326384dabed15693f013acc28ae5aa39f8e7a0555a73dc3c4",
+              "audit_sha256": "9a676a0a96eabc151d7f70a836c84441c856f3f11827e35ac3b7fe40cdf2535d",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 3882
+              },
+              "planned": 3882,
+              "offered": 3882,
+              "rate_rps": 12.705000000000002,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 3873,
+                  "SSE_goodput_count": 3873,
+                  "SSE_transport_success_count": 3873,
+                  "SSE_goodput_rps": 12.91,
+                  "SSE_success_rps": 12.91,
+                  "planned_arrival_cohort_count": 3882,
+                  "cohort_good_count": 3882,
+                  "cohort_statuses": {
+                    "success": 3882
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 2310,
+                  "SSE_goodput_count": 2310,
+                  "SSE_transport_success_count": 2310,
+                  "SSE_goodput_rps": 12.833333333333334,
+                  "SSE_success_rps": 12.833333333333334,
+                  "planned_arrival_cohort_count": 2311,
+                  "cohort_good_count": 2311,
+                  "cohort_statuses": {
+                    "success": 2311
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 3873,
+                    "mean": 282.38527180660986,
+                    "min": 104.401188,
+                    "max": 600.943625,
+                    "p50": 277.547364,
+                    "p95": 426.920295
+                  },
+                  "TPOT_ms": {
+                    "n": 3873,
+                    "mean": 14.658370690052008,
+                    "min": 8.413763571428571,
+                    "max": 26.11222357142857,
+                    "p50": 14.747124571428571,
+                    "p95": 19.57742771428571
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 2310,
+                    "mean": 284.5934041575758,
+                    "min": 104.401188,
+                    "max": 587.052555,
+                    "p50": 280.705324,
+                    "p95": 432.252167
+                  },
+                  "TPOT_ms": {
+                    "n": 2310,
+                    "mean": 14.71790252183055,
+                    "min": 8.80170757142857,
+                    "max": 26.11222357142857,
+                    "p50": 14.726037142857143,
+                    "p95": 19.80199657142857
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 270.35455584054534,
+          "TPOT_mean_ms_equal_loads": 14.137625880611173
+        },
+        "on": {
+          "qualified": true,
+          "utility_rps": 10.905555555555555,
+          "windows": {
+            "low": {
+              "run_sha256": "f0771b396ae2c6cbcc2c912dd62732103441234159d0fb1d8565539d670ab4af",
+              "events_sha256": "d09bb1d9f01fff51325233b5ff7b03e67bfe23fac100b4165fc3ed459aee7e38",
+              "audit_sha256": "bf288dd8b3a38d03cca0156433c5b4b2ceda5a58f3c556d16ba03cfdd4c20853",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 2666
+              },
+              "planned": 2666,
+              "offered": 2666,
+              "rate_rps": 9.24,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 2661,
+                  "SSE_goodput_count": 2661,
+                  "SSE_transport_success_count": 2661,
+                  "SSE_goodput_rps": 8.87,
+                  "SSE_success_rps": 8.87,
+                  "planned_arrival_cohort_count": 2666,
+                  "cohort_good_count": 2666,
+                  "cohort_statuses": {
+                    "success": 2666
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 1615,
+                  "SSE_goodput_count": 1615,
+                  "SSE_transport_success_count": 1615,
+                  "SSE_goodput_rps": 8.972222222222221,
+                  "SSE_success_rps": 8.972222222222221,
+                  "planned_arrival_cohort_count": 1612,
+                  "cohort_good_count": 1612,
+                  "cohort_statuses": {
+                    "success": 1612
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 2661,
+                    "mean": 263.1172306407365,
+                    "min": 105.005534,
+                    "max": 541.592487,
+                    "p50": 259.162634,
+                    "p95": 389.565091
+                  },
+                  "TPOT_ms": {
+                    "n": 2661,
+                    "mean": 14.319340765931175,
+                    "min": 9.174589142857142,
+                    "max": 22.56311942857143,
+                    "p50": 14.96089542857143,
+                    "p95": 17.580034285714284
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 1615,
+                    "mean": 262.3324966260062,
+                    "min": 105.005534,
+                    "max": 541.592487,
+                    "p50": 257.199058,
+                    "p95": 388.811241
+                  },
+                  "TPOT_ms": {
+                    "n": 1615,
+                    "mean": 14.254387071118975,
+                    "min": 9.174589142857142,
+                    "max": 22.56311942857143,
+                    "p50": 14.970785428571428,
+                    "p95": 17.387087
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "be9d051061e47f4c6a0a35d27b10afd81d135573b921f5f5cfe46d3056f03a67",
+              "events_sha256": "cdae21a3cd609ec4cea64b046d3dd943c586cfc79919082d25512470f58d4427",
+              "audit_sha256": "7946d8f58b111f65b6a15531c8265cba9e8b577716e54a3bf95667b9bbbb44fb",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 3882
+              },
+              "planned": 3882,
+              "offered": 3882,
+              "rate_rps": 12.705000000000002,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 3873,
+                  "SSE_goodput_count": 3873,
+                  "SSE_transport_success_count": 3873,
+                  "SSE_goodput_rps": 12.91,
+                  "SSE_success_rps": 12.91,
+                  "planned_arrival_cohort_count": 3882,
+                  "cohort_good_count": 3882,
+                  "cohort_statuses": {
+                    "success": 3882
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 2311,
+                  "SSE_goodput_count": 2311,
+                  "SSE_transport_success_count": 2311,
+                  "SSE_goodput_rps": 12.838888888888889,
+                  "SSE_success_rps": 12.838888888888889,
+                  "planned_arrival_cohort_count": 2311,
+                  "cohort_good_count": 2311,
+                  "cohort_statuses": {
+                    "success": 2311
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 3873,
+                    "mean": 278.25254117505807,
+                    "min": 103.181702,
+                    "max": 595.717702,
+                    "p50": 274.879064,
+                    "p95": 418.614316
+                  },
+                  "TPOT_ms": {
+                    "n": 3873,
+                    "mean": 14.653715921175905,
+                    "min": 8.887286142857143,
+                    "max": 24.534588857142857,
+                    "p50": 15.080084571428571,
+                    "p95": 18.73941142857143
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 2311,
+                    "mean": 279.263598636521,
+                    "min": 105.157417,
+                    "max": 595.717702,
+                    "p50": 277.018658,
+                    "p95": 419.11563
+                  },
+                  "TPOT_ms": {
+                    "n": 2311,
+                    "mean": 14.632171551894666,
+                    "min": 8.951233142857143,
+                    "max": 24.534588857142857,
+                    "p50": 15.009603857142858,
+                    "p95": 18.73756857142857
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 270.7980476312636,
+          "TPOT_mean_ms_equal_loads": 14.44327931150682
+        }
+      },
+      "paired_qualified": true,
+      "on_minus_off_utility_rps": 0.0,
+      "on_over_off_utility_ratio": 1.0
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e2m4",
+      "actual_order_matches_policy": true,
+      "modes": {
+        "off": {
+          "qualified": true,
+          "utility_rps": 11.038888888888888,
+          "windows": {
+            "low": {
+              "run_sha256": "66d7c7e5003d6ae42c7fb955e3ff346e4f5db593e6dabe15d9a3dd27b070167f",
+              "events_sha256": "b1e39f1701ce10497b5631b998fbcc145efbe82907cf1199ef683918beb80bff",
+              "audit_sha256": "f596fc04a271b64e97723f6d45280f328542835fd29c0b371d961866e0aa14d9",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 2779
+              },
+              "planned": 2779,
+              "offered": 2779,
+              "rate_rps": 9.24,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 2775,
+                  "SSE_goodput_count": 2775,
+                  "SSE_transport_success_count": 2775,
+                  "SSE_goodput_rps": 9.25,
+                  "SSE_success_rps": 9.25,
+                  "planned_arrival_cohort_count": 2779,
+                  "cohort_good_count": 2779,
+                  "cohort_statuses": {
+                    "success": 2779
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 1647,
+                  "SSE_goodput_count": 1647,
+                  "SSE_transport_success_count": 1647,
+                  "SSE_goodput_rps": 9.15,
+                  "SSE_success_rps": 9.15,
+                  "planned_arrival_cohort_count": 1642,
+                  "cohort_good_count": 1642,
+                  "cohort_statuses": {
+                    "success": 1642
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 2775,
+                    "mean": 264.237116092973,
+                    "min": 102.592703,
+                    "max": 615.295341,
+                    "p50": 259.623297,
+                    "p95": 389.598704
+                  },
+                  "TPOT_ms": {
+                    "n": 2775,
+                    "mean": 14.358639234285715,
+                    "min": 8.505460571428571,
+                    "max": 26.93796714285714,
+                    "p50": 14.896846428571427,
+                    "p95": 17.92781342857143
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 1647,
+                    "mean": 262.038046099575,
+                    "min": 103.033504,
+                    "max": 615.295341,
+                    "p50": 255.938134,
+                    "p95": 385.263618
+                  },
+                  "TPOT_ms": {
+                    "n": 1647,
+                    "mean": 14.327320125856536,
+                    "min": 8.505460571428571,
+                    "max": 20.626595714285713,
+                    "p50": 14.915513571428573,
+                    "p95": 17.87089842857143
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "3d73db1247ccc0c1af7c9f0a016b3db0e1890268378ff9c3ec4ffd5660d2a61e",
+              "events_sha256": "7eb8122425bcf5b89a48660a3c5e7a7144b1a07a8109a092abd3bcef7c55f897",
+              "audit_sha256": "66aeca3858ce2e81102038ff0601f731583bb99a073626147ee5cfc532cee440",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 3811
+              },
+              "planned": 3811,
+              "offered": 3811,
+              "rate_rps": 12.705000000000002,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 3801,
+                  "SSE_goodput_count": 3801,
+                  "SSE_transport_success_count": 3801,
+                  "SSE_goodput_rps": 12.67,
+                  "SSE_success_rps": 12.67,
+                  "planned_arrival_cohort_count": 3811,
+                  "cohort_good_count": 3811,
+                  "cohort_statuses": {
+                    "success": 3811
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 2327,
+                  "SSE_goodput_count": 2327,
+                  "SSE_transport_success_count": 2327,
+                  "SSE_goodput_rps": 12.927777777777777,
+                  "SSE_success_rps": 12.927777777777777,
+                  "planned_arrival_cohort_count": 2320,
+                  "cohort_good_count": 2320,
+                  "cohort_statuses": {
+                    "success": 2320
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 3801,
+                    "mean": 283.0048691176006,
+                    "min": 103.802559,
+                    "max": 665.416571,
+                    "p50": 276.749339,
+                    "p95": 425.996141
+                  },
+                  "TPOT_ms": {
+                    "n": 3801,
+                    "mean": 15.114799105385801,
+                    "min": 9.149219571428572,
+                    "max": 26.44375971428571,
+                    "p50": 15.447948,
+                    "p95": 19.325174428571426
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 2327,
+                    "mean": 281.90335078470133,
+                    "min": 105.283334,
+                    "max": 600.025793,
+                    "p50": 276.14486,
+                    "p95": 422.286713
+                  },
+                  "TPOT_ms": {
+                    "n": 2327,
+                    "mean": 14.979200108600898,
+                    "min": 9.149219571428572,
+                    "max": 24.83782185714286,
+                    "p50": 15.361264714285713,
+                    "p95": 18.817401142857143
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 271.9706984421382,
+          "TPOT_mean_ms_equal_loads": 14.653260117228717
+        },
+        "on": {
+          "qualified": true,
+          "utility_rps": 11.033333333333333,
+          "windows": {
+            "low": {
+              "run_sha256": "827494e04762a7f3bf2665b6ae52fbdb2e1d1bbc5c7e5690ab995cc475d21ee2",
+              "events_sha256": "484e228d4c387826fa317c63d1af1e7a98f0dba35c24d4f084d728448bb62c00",
+              "audit_sha256": "4017b104b6c2a0d4049f522fb196e73d090650e38a8ded4e65b8f323fc03935b",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 2779
+              },
+              "planned": 2779,
+              "offered": 2779,
+              "rate_rps": 9.24,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 2775,
+                  "SSE_goodput_count": 2775,
+                  "SSE_transport_success_count": 2775,
+                  "SSE_goodput_rps": 9.25,
+                  "SSE_success_rps": 9.25,
+                  "planned_arrival_cohort_count": 2779,
+                  "cohort_good_count": 2779,
+                  "cohort_statuses": {
+                    "success": 2779
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 1647,
+                  "SSE_goodput_count": 1647,
+                  "SSE_transport_success_count": 1647,
+                  "SSE_goodput_rps": 9.15,
+                  "SSE_success_rps": 9.15,
+                  "planned_arrival_cohort_count": 1642,
+                  "cohort_good_count": 1642,
+                  "cohort_statuses": {
+                    "success": 1642
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 2775,
+                    "mean": 270.46436520756754,
+                    "min": 104.14535,
+                    "max": 563.520849,
+                    "p50": 265.872033,
+                    "p95": 399.949587
+                  },
+                  "TPOT_ms": {
+                    "n": 2775,
+                    "mean": 15.215216007310167,
+                    "min": 9.621224285714286,
+                    "max": 31.048321285714284,
+                    "p50": 15.584190428571429,
+                    "p95": 19.809957142857144
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 1647,
+                    "mean": 267.7312803661202,
+                    "min": 104.14535,
+                    "max": 563.520849,
+                    "p50": 262.869789,
+                    "p95": 396.381368
+                  },
+                  "TPOT_ms": {
+                    "n": 1647,
+                    "mean": 15.14997498386677,
+                    "min": 10.12389957142857,
+                    "max": 31.048321285714284,
+                    "p50": 15.581959857142857,
+                    "p95": 19.62591157142857
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "593caa159183d2b957f9029464626b95f46b716dc4753be4ab0c7912d01eb431",
+              "events_sha256": "684efe5761d285aaea1ed606b07a39a233f32f4aa8c0efb912dd6b4fd38b249f",
+              "audit_sha256": "4bbf4f708242973274cfa0ad5384f7f9f670a00f1e7eb6b7b25beb0c9eb6c716",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 3811
+              },
+              "planned": 3811,
+              "offered": 3811,
+              "rate_rps": 12.705000000000002,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 3801,
+                  "SSE_goodput_count": 3801,
+                  "SSE_transport_success_count": 3801,
+                  "SSE_goodput_rps": 12.67,
+                  "SSE_success_rps": 12.67,
+                  "planned_arrival_cohort_count": 3811,
+                  "cohort_good_count": 3811,
+                  "cohort_statuses": {
+                    "success": 3811
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 2325,
+                  "SSE_goodput_count": 2325,
+                  "SSE_transport_success_count": 2325,
+                  "SSE_goodput_rps": 12.916666666666666,
+                  "SSE_success_rps": 12.916666666666666,
+                  "planned_arrival_cohort_count": 2320,
+                  "cohort_good_count": 2320,
+                  "cohort_statuses": {
+                    "success": 2320
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 3801,
+                    "mean": 280.06323447513813,
+                    "min": 105.924832,
+                    "max": 616.36227,
+                    "p50": 274.30927,
+                    "p95": 419.373739
+                  },
+                  "TPOT_ms": {
+                    "n": 3801,
+                    "mean": 15.126707532341113,
+                    "min": 8.443865714285714,
+                    "max": 27.691745142857144,
+                    "p50": 15.432922571428572,
+                    "p95": 19.544765857142856
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 2325,
+                    "mean": 282.30832319784946,
+                    "min": 106.898524,
+                    "max": 616.36227,
+                    "p50": 275.899714,
+                    "p95": 423.928124
+                  },
+                  "TPOT_ms": {
+                    "n": 2325,
+                    "mean": 15.191065694930874,
+                    "min": 9.624212285714284,
+                    "max": 27.691745142857144,
+                    "p50": 15.493927714285714,
+                    "p95": 19.587506714285716
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 275.0198017819848,
+          "TPOT_mean_ms_equal_loads": 15.170520339398822
+        }
+      },
+      "paired_qualified": true,
+      "on_minus_off_utility_rps": -0.005555555555554648,
+      "on_over_off_utility_ratio": 0.9994967287367892
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m1",
+      "actual_order_matches_policy": null,
+      "modes": {
+        "off": {
+          "qualified": false,
+          "utility_rps": null,
+          "windows": {
+            "low": {
+              "run_sha256": "8a7e01a15bb58a4cf70f9857a66d0c64ae499d67e07be3cd8357a3af702accfe",
+              "events_sha256": "9325367724c833d14efbe7183001293017c5ec383a4cc7da5f0e462428f73274",
+              "audit_sha256": "5a62947a69df1421b9fa3ba6dc5b2369c32798ceafe87b32ac34be608a040d8e",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 6609
+              },
+              "planned": 6609,
+              "offered": 6609,
+              "rate_rps": 22.480000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 6581,
+                  "SSE_goodput_count": 6581,
+                  "SSE_transport_success_count": 6581,
+                  "SSE_goodput_rps": 21.936666666666667,
+                  "SSE_success_rps": 21.936666666666667,
+                  "planned_arrival_cohort_count": 6609,
+                  "cohort_good_count": 6609,
+                  "cohort_statuses": {
+                    "success": 6609
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 3895,
+                  "SSE_goodput_count": 3895,
+                  "SSE_transport_success_count": 3895,
+                  "SSE_goodput_rps": 21.63888888888889,
+                  "SSE_success_rps": 21.63888888888889,
+                  "planned_arrival_cohort_count": 3895,
+                  "cohort_good_count": 3895,
+                  "cohort_statuses": {
+                    "success": 3895
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 6581,
+                    "mean": 72.61751814374715,
+                    "min": 46.648933,
+                    "max": 154.276093,
+                    "p50": 68.56896,
+                    "p95": 99.631783
+                  },
+                  "TPOT_ms": {
+                    "n": 6581,
+                    "mean": 15.671186666068504,
+                    "min": 14.435940253968255,
+                    "max": 17.467068142857144,
+                    "p50": 15.608718428571429,
+                    "p95": 16.619278333333334
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 3895,
+                    "mean": 72.02220460462131,
+                    "min": 47.270091,
+                    "max": 145.532024,
+                    "p50": 67.902832,
+                    "p95": 98.198218
+                  },
+                  "TPOT_ms": {
+                    "n": 3895,
+                    "mean": 15.610947032601828,
+                    "min": 14.435940253968255,
+                    "max": 16.918256682539685,
+                    "p50": 15.559512095238096,
+                    "p95": 16.439744666666666
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "8358e67f837fc233c8a72a9930e4a574a0b23be61c5221b803cbae9430454192",
+              "events_sha256": "29bd642d2ddde917e63ca477b9b02cf3b6dab53ae62bc28ac4118da2e936c8fe",
+              "audit_sha256": "d4aac383f2516f52a08935f088a62b913633c9e24ef5507264515ef26c0c5031",
+              "audit_qualified": false,
+              "audit_capture_complete": false,
+              "original_audit_verdict": "INCONCLUSIVE",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": false,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [
+                "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+              ],
+              "outcomes": {
+                "success": 9212,
+                "not_dispatched_deadline": 1
+              },
+              "planned": 9213,
+              "offered": 9212,
+              "rate_rps": 30.910000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 9177,
+                  "SSE_goodput_count": 9177,
+                  "SSE_transport_success_count": 9177,
+                  "SSE_goodput_rps": 30.59,
+                  "SSE_success_rps": 30.59,
+                  "planned_arrival_cohort_count": 9213,
+                  "cohort_good_count": 9212,
+                  "cohort_statuses": {
+                    "success": 9212,
+                    "not_dispatched_deadline": 1
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 5467,
+                  "SSE_goodput_count": 5467,
+                  "SSE_transport_success_count": 5467,
+                  "SSE_goodput_rps": 30.372222222222224,
+                  "SSE_success_rps": 30.372222222222224,
+                  "planned_arrival_cohort_count": 5483,
+                  "cohort_good_count": 5483,
+                  "cohort_statuses": {
+                    "success": 5483
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 9177,
+                    "mean": 75.18649080745341,
+                    "min": 47.831105,
+                    "max": 168.566032,
+                    "p50": 71.952646,
+                    "p95": 105.385829
+                  },
+                  "TPOT_ms": {
+                    "n": 9177,
+                    "mean": 16.129914098965497,
+                    "min": 14.573965031746033,
+                    "max": 19.079422174603174,
+                    "p50": 15.946303746031745,
+                    "p95": 17.406373015873015
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 5467,
+                    "mean": 75.29148494512529,
+                    "min": 47.831105,
+                    "max": 166.929736,
+                    "p50": 72.078959,
+                    "p95": 105.170124
+                  },
+                  "TPOT_ms": {
+                    "n": 5467,
+                    "mean": 16.22254437666983,
+                    "min": 14.573965031746033,
+                    "max": 19.079422174603174,
+                    "p50": 16.020817571428573,
+                    "p95": 17.580421952380952
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": null,
+          "TPOT_mean_ms_equal_loads": null
+        },
+        "on": {
+          "qualified": false,
+          "utility_rps": null,
+          "windows": {
+            "low": {
+              "run_sha256": "bf28afdce5ce747bc05f92c4928ce3ad2b935ad3f2538f9a02a7826f85d68811",
+              "events_sha256": "e595a505ae1ee984076990ef2e65f264aa78592002173fdaf4cf16237e2c97c5",
+              "audit_sha256": "772f995e34ad487f763798ffd9fd4f5b69db3bfc9f0f450b37679bc7a2752264",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 6609
+              },
+              "planned": 6609,
+              "offered": 6609,
+              "rate_rps": 22.480000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 6581,
+                  "SSE_goodput_count": 6581,
+                  "SSE_transport_success_count": 6581,
+                  "SSE_goodput_rps": 21.936666666666667,
+                  "SSE_success_rps": 21.936666666666667,
+                  "planned_arrival_cohort_count": 6609,
+                  "cohort_good_count": 6609,
+                  "cohort_statuses": {
+                    "success": 6609
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 3896,
+                  "SSE_goodput_count": 3896,
+                  "SSE_transport_success_count": 3896,
+                  "SSE_goodput_rps": 21.644444444444446,
+                  "SSE_success_rps": 21.644444444444446,
+                  "planned_arrival_cohort_count": 3895,
+                  "cohort_good_count": 3895,
+                  "cohort_statuses": {
+                    "success": 3895
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 6581,
+                    "mean": 73.93997305120803,
+                    "min": 48.573199,
+                    "max": 175.463663,
+                    "p50": 69.679055,
+                    "p95": 102.653895
+                  },
+                  "TPOT_ms": {
+                    "n": 6581,
+                    "mean": 15.70378908948078,
+                    "min": 14.485640873015873,
+                    "max": 18.153295,
+                    "p50": 15.66454219047619,
+                    "p95": 16.524602634920637
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 3896,
+                    "mean": 73.83803344301847,
+                    "min": 48.573199,
+                    "max": 168.8476,
+                    "p50": 69.231044,
+                    "p95": 102.760622
+                  },
+                  "TPOT_ms": {
+                    "n": 3896,
+                    "mean": 15.68028459282618,
+                    "min": 14.485640873015873,
+                    "max": 18.153295,
+                    "p50": 15.636298111111111,
+                    "p95": 16.532740142857143
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "5612f602ec3504e140240a8ddb602bf655966c75964f4764a1e9dbf9e90772c6",
+              "events_sha256": "3704dd3a8552d2fde4936d2e40d9c52eb581005607b53dbb0ade4e909e6ff279",
+              "audit_sha256": "6ee6887e6170b84f9d0908399b269de92c2d9f9663d8976bf3978e2a7767ffa9",
+              "audit_qualified": false,
+              "audit_capture_complete": false,
+              "original_audit_verdict": "INCONCLUSIVE",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": false,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [
+                "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+              ],
+              "outcomes": {
+                "success": 9212,
+                "not_dispatched_deadline": 1
+              },
+              "planned": 9213,
+              "offered": 9212,
+              "rate_rps": 30.910000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 9174,
+                  "SSE_goodput_count": 9174,
+                  "SSE_transport_success_count": 9174,
+                  "SSE_goodput_rps": 30.58,
+                  "SSE_success_rps": 30.58,
+                  "planned_arrival_cohort_count": 9213,
+                  "cohort_good_count": 9212,
+                  "cohort_statuses": {
+                    "success": 9212,
+                    "not_dispatched_deadline": 1
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 5466,
+                  "SSE_goodput_count": 5466,
+                  "SSE_transport_success_count": 5466,
+                  "SSE_goodput_rps": 30.366666666666667,
+                  "SSE_success_rps": 30.366666666666667,
+                  "planned_arrival_cohort_count": 5483,
+                  "cohort_good_count": 5483,
+                  "cohort_statuses": {
+                    "success": 5483
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 9174,
+                    "mean": 77.5969821028995,
+                    "min": 49.312996,
+                    "max": 198.512683,
+                    "p50": 74.337744,
+                    "p95": 109.914896
+                  },
+                  "TPOT_ms": {
+                    "n": 9174,
+                    "mean": 16.094316968279923,
+                    "min": 14.513988349206349,
+                    "max": 20.061720095238094,
+                    "p50": 16.033464095238095,
+                    "p95": 17.090119174603174
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 5466,
+                    "mean": 77.94015694456641,
+                    "min": 49.631145,
+                    "max": 198.512683,
+                    "p50": 74.661248,
+                    "p95": 110.339831
+                  },
+                  "TPOT_ms": {
+                    "n": 5466,
+                    "mean": 16.03382450622608,
+                    "min": 14.513988349206349,
+                    "max": 20.061720095238094,
+                    "p50": 15.974766444444445,
+                    "p95": 16.952047412698413
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": null,
+          "TPOT_mean_ms_equal_loads": null
+        }
+      },
+      "paired_qualified": false
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e2m1",
+      "actual_order_matches_policy": true,
+      "modes": {
+        "off": {
+          "qualified": true,
+          "utility_rps": 26.4,
+          "windows": {
+            "low": {
+              "run_sha256": "eb7f65910a40f345c66ffec8594d92de7723dbd7c412170065550c0039555dd2",
+              "events_sha256": "cff250bc7cce621bb41e307755a85911def2dbfcb627987c3149e8e3032aff27",
+              "audit_sha256": "3be14a23eb7223383c1cb1a60d1ec1b6518383229674a23d86c0d92e65068f12",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 6647
+              },
+              "planned": 6647,
+              "offered": 6647,
+              "rate_rps": 22.480000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 6630,
+                  "SSE_goodput_count": 6630,
+                  "SSE_transport_success_count": 6630,
+                  "SSE_goodput_rps": 22.1,
+                  "SSE_success_rps": 22.1,
+                  "planned_arrival_cohort_count": 6647,
+                  "cohort_good_count": 6647,
+                  "cohort_statuses": {
+                    "success": 6647
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 4031,
+                  "SSE_goodput_count": 4031,
+                  "SSE_transport_success_count": 4031,
+                  "SSE_goodput_rps": 22.394444444444446,
+                  "SSE_success_rps": 22.394444444444446,
+                  "planned_arrival_cohort_count": 4033,
+                  "cohort_good_count": 4033,
+                  "cohort_statuses": {
+                    "success": 4033
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 6630,
+                    "mean": 72.07253715897436,
+                    "min": 46.84467,
+                    "max": 152.163052,
+                    "p50": 67.906763,
+                    "p95": 99.889489
+                  },
+                  "TPOT_ms": {
+                    "n": 6630,
+                    "mean": 16.189063633029278,
+                    "min": 14.746251428571428,
+                    "max": 18.836219714285715,
+                    "p50": 15.996176634920635,
+                    "p95": 17.42290950793651
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 4031,
+                    "mean": 71.79577035102953,
+                    "min": 46.84467,
+                    "max": 146.14194,
+                    "p50": 67.675921,
+                    "p95": 99.23814
+                  },
+                  "TPOT_ms": {
+                    "n": 4031,
+                    "mean": 16.11612378262513,
+                    "min": 14.746251428571428,
+                    "max": 18.608169936507934,
+                    "p50": 15.936643015873015,
+                    "p95": 17.31024496825397
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "a74e54d4762193d95d1282b75ac0bc51c3c50951457269fc9cae2b87e316103d",
+              "events_sha256": "b39352ab953fbee5ae0ae811fa8f2ce67bb2c89aa5b421fc4d9bfb1bb09d2c70",
+              "audit_sha256": "374d4e39af3acca688b2253fb1675554c57808837f12b678addad4f3ac3016d2",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 9265
+              },
+              "planned": 9265,
+              "offered": 9265,
+              "rate_rps": 30.910000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 9226,
+                  "SSE_goodput_count": 9226,
+                  "SSE_transport_success_count": 9226,
+                  "SSE_goodput_rps": 30.753333333333334,
+                  "SSE_success_rps": 30.753333333333334,
+                  "planned_arrival_cohort_count": 9265,
+                  "cohort_good_count": 9265,
+                  "cohort_statuses": {
+                    "success": 9265
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 5473,
+                  "SSE_goodput_count": 5473,
+                  "SSE_transport_success_count": 5473,
+                  "SSE_goodput_rps": 30.405555555555555,
+                  "SSE_success_rps": 30.405555555555555,
+                  "planned_arrival_cohort_count": 5472,
+                  "cohort_good_count": 5472,
+                  "cohort_statuses": {
+                    "success": 5472
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 9226,
+                    "mean": 76.07779983210492,
+                    "min": 48.430262,
+                    "max": 190.138669,
+                    "p50": 72.736975,
+                    "p95": 106.434252
+                  },
+                  "TPOT_ms": {
+                    "n": 9226,
+                    "mean": 16.39428092381262,
+                    "min": 14.96313146031746,
+                    "max": 23.51741153968254,
+                    "p50": 16.16415134920635,
+                    "p95": 17.71634703174603
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 5473,
+                    "mean": 75.72418307509592,
+                    "min": 48.430262,
+                    "max": 190.138669,
+                    "p50": 72.197236,
+                    "p95": 106.008568
+                  },
+                  "TPOT_ms": {
+                    "n": 5473,
+                    "mean": 16.48870631569697,
+                    "min": 15.083898968253967,
+                    "max": 23.51741153968254,
+                    "p50": 16.160209412698414,
+                    "p95": 18.093170984126985
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 73.75997671306273,
+          "TPOT_mean_ms_equal_loads": 16.30241504916105
+        },
+        "on": {
+          "qualified": true,
+          "utility_rps": 26.40833333333333,
+          "windows": {
+            "low": {
+              "run_sha256": "f4403d0e7ffc36956a5ee841bb466cc2fd88d5cce1cead963fcec158b0b8f7e1",
+              "events_sha256": "023acc2028259729ba3945a907069031cd5e35a16d82a54ae85bcaf57c54d5e4",
+              "audit_sha256": "f460fb6372670fff9d26979ab2840c396243dbf8e6e0e7a11c66706c1b2a557c",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 6647
+              },
+              "planned": 6647,
+              "offered": 6647,
+              "rate_rps": 22.480000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 6628,
+                  "SSE_goodput_count": 6628,
+                  "SSE_transport_success_count": 6628,
+                  "SSE_goodput_rps": 22.093333333333334,
+                  "SSE_success_rps": 22.093333333333334,
+                  "planned_arrival_cohort_count": 6647,
+                  "cohort_good_count": 6647,
+                  "cohort_statuses": {
+                    "success": 6647
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 4030,
+                  "SSE_goodput_count": 4030,
+                  "SSE_transport_success_count": 4030,
+                  "SSE_goodput_rps": 22.38888888888889,
+                  "SSE_success_rps": 22.38888888888889,
+                  "planned_arrival_cohort_count": 4033,
+                  "cohort_good_count": 4033,
+                  "cohort_statuses": {
+                    "success": 4033
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 6628,
+                    "mean": 72.07718148687387,
+                    "min": 48.246957,
+                    "max": 156.292824,
+                    "p50": 68.029396,
+                    "p95": 98.72875
+                  },
+                  "TPOT_ms": {
+                    "n": 6628,
+                    "mean": 15.733684017484746,
+                    "min": 14.476737031746032,
+                    "max": 18.1682266984127,
+                    "p50": 15.638827682539683,
+                    "p95": 16.86791006349206
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 4030,
+                    "mean": 71.75945955483871,
+                    "min": 48.410665,
+                    "max": 156.292824,
+                    "p50": 67.851907,
+                    "p95": 97.999445
+                  },
+                  "TPOT_ms": {
+                    "n": 4030,
+                    "mean": 15.654685159450944,
+                    "min": 14.476737031746032,
+                    "max": 18.1682266984127,
+                    "p50": 15.62122373015873,
+                    "p95": 16.533565015873013
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "da309bed83f6a8eeb447e1576706aebc5268fdad2552a03916ef025b7bcc5cd2",
+              "events_sha256": "8c0aaee10055e037f6b9746211a8a16c078b96df02326bc33e2c58325a520b78",
+              "audit_sha256": "0f0fbe29ccd3a03d693391f8f4238d0a3b97945a22eb7f30919145662cca6664",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 9265
+              },
+              "planned": 9265,
+              "offered": 9265,
+              "rate_rps": 30.910000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 9224,
+                  "SSE_goodput_count": 9224,
+                  "SSE_transport_success_count": 9224,
+                  "SSE_goodput_rps": 30.746666666666666,
+                  "SSE_success_rps": 30.746666666666666,
+                  "planned_arrival_cohort_count": 9265,
+                  "cohort_good_count": 9265,
+                  "cohort_statuses": {
+                    "success": 9265
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 5477,
+                  "SSE_goodput_count": 5477,
+                  "SSE_transport_success_count": 5477,
+                  "SSE_goodput_rps": 30.427777777777777,
+                  "SSE_success_rps": 30.427777777777777,
+                  "planned_arrival_cohort_count": 5472,
+                  "cohort_good_count": 5472,
+                  "cohort_statuses": {
+                    "success": 5472
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 9224,
+                    "mean": 76.13515395782741,
+                    "min": 49.046878,
+                    "max": 168.415679,
+                    "p50": 73.114236,
+                    "p95": 105.819399
+                  },
+                  "TPOT_ms": {
+                    "n": 9224,
+                    "mean": 16.23512697750692,
+                    "min": 14.617404285714287,
+                    "max": 19.98258365079365,
+                    "p50": 16.122258015873015,
+                    "p95": 17.551978666666667
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 5477,
+                    "mean": 75.52040721471609,
+                    "min": 49.047297,
+                    "max": 168.415679,
+                    "p50": 72.248584,
+                    "p95": 105.085062
+                  },
+                  "TPOT_ms": {
+                    "n": 5477,
+                    "mean": 16.109121179228577,
+                    "min": 14.617404285714287,
+                    "max": 19.98258365079365,
+                    "p50": 16.036818571428572,
+                    "p95": 17.208883523809526
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 73.63993338477741,
+          "TPOT_mean_ms_equal_loads": 15.881903169339761
+        }
+      },
+      "paired_qualified": true,
+      "on_minus_off_utility_rps": 0.00833333333333286,
+      "on_over_off_utility_ratio": 1.0003156565656566
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e2m1",
+      "actual_order_matches_policy": true,
+      "modes": {
+        "off": {
+          "qualified": true,
+          "utility_rps": 26.48611111111111,
+          "windows": {
+            "low": {
+              "run_sha256": "54c2b82a8ac7567c20e818c8c39a5b9cf4ae6e4f32847269ae5575fe67b66510",
+              "events_sha256": "a7c23cf0966ec7e2610c4f1478048d9b6edca0fd6d1eaa2c1c5411e2781abe05",
+              "audit_sha256": "4e92bfcf029d3626f573973195cb51aacba160f7809d131b6adf5522f0183d5f",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 6757
+              },
+              "planned": 6757,
+              "offered": 6757,
+              "rate_rps": 22.480000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 6733,
+                  "SSE_goodput_count": 6733,
+                  "SSE_transport_success_count": 6733,
+                  "SSE_goodput_rps": 22.44333333333333,
+                  "SSE_success_rps": 22.44333333333333,
+                  "planned_arrival_cohort_count": 6757,
+                  "cohort_good_count": 6757,
+                  "cohort_statuses": {
+                    "success": 6757
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 4004,
+                  "SSE_goodput_count": 4004,
+                  "SSE_transport_success_count": 4004,
+                  "SSE_goodput_rps": 22.244444444444444,
+                  "SSE_success_rps": 22.244444444444444,
+                  "planned_arrival_cohort_count": 4006,
+                  "cohort_good_count": 4006,
+                  "cohort_statuses": {
+                    "success": 4006
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 6733,
+                    "mean": 74.20052338600921,
+                    "min": 48.292735,
+                    "max": 171.503109,
+                    "p50": 70.010738,
+                    "p95": 103.081132
+                  },
+                  "TPOT_ms": {
+                    "n": 6733,
+                    "mean": 16.0883524352785,
+                    "min": 14.53246892063492,
+                    "max": 18.601259666666667,
+                    "p50": 15.986133555555554,
+                    "p95": 17.26895641269841
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 4004,
+                    "mean": 73.8315065949051,
+                    "min": 49.073117,
+                    "max": 138.405109,
+                    "p50": 69.73684,
+                    "p95": 102.524043
+                  },
+                  "TPOT_ms": {
+                    "n": 4004,
+                    "mean": 16.07345563139638,
+                    "min": 14.676241476190476,
+                    "max": 18.601259666666667,
+                    "p50": 15.975846825396825,
+                    "p95": 17.31346241269841
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "c07afcdb69116fc742af7197ec9d4c2839d1980240c0fff033c9c25ba654ba53",
+              "events_sha256": "8c4725fef48a0d6a3582cdbfd39caa41aa78994ca6fd14b9dcd9a933a48355b6",
+              "audit_sha256": "3249fc90ce052227b803cbfec01017c6d9dc45ea34f495514af1b7443d6d2961",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 9293
+              },
+              "planned": 9293,
+              "offered": 9293,
+              "rate_rps": 30.910000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 9260,
+                  "SSE_goodput_count": 9260,
+                  "SSE_transport_success_count": 9260,
+                  "SSE_goodput_rps": 30.866666666666667,
+                  "SSE_success_rps": 30.866666666666667,
+                  "planned_arrival_cohort_count": 9293,
+                  "cohort_good_count": 9293,
+                  "cohort_statuses": {
+                    "success": 9293
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 5531,
+                  "SSE_goodput_count": 5531,
+                  "SSE_transport_success_count": 5531,
+                  "SSE_goodput_rps": 30.727777777777778,
+                  "SSE_success_rps": 30.727777777777778,
+                  "planned_arrival_cohort_count": 5533,
+                  "cohort_good_count": 5533,
+                  "cohort_statuses": {
+                    "success": 5533
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 9260,
+                    "mean": 76.83577469956803,
+                    "min": 48.347643,
+                    "max": 241.160134,
+                    "p50": 73.321114,
+                    "p95": 107.471856
+                  },
+                  "TPOT_ms": {
+                    "n": 9260,
+                    "mean": 16.16359359563749,
+                    "min": 14.78068192063492,
+                    "max": 18.37845246031746,
+                    "p50": 16.101319476190476,
+                    "p95": 17.254919682539683
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 5531,
+                    "mean": 76.56930805243175,
+                    "min": 48.347643,
+                    "max": 171.185732,
+                    "p50": 73.199285,
+                    "p95": 107.260739
+                  },
+                  "TPOT_ms": {
+                    "n": 5531,
+                    "mean": 16.216876679655506,
+                    "min": 14.89371346031746,
+                    "max": 18.37845246031746,
+                    "p50": 16.152149825396826,
+                    "p95": 17.390626063492064
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 75.20040732366843,
+          "TPOT_mean_ms_equal_loads": 16.145166155525942
+        },
+        "on": {
+          "qualified": true,
+          "utility_rps": 26.494444444444444,
+          "windows": {
+            "low": {
+              "run_sha256": "dafd32983159f356c4bf2696e9bfa197def736afb474088a1954972269180645",
+              "events_sha256": "288b7da9c0fa908fa2a9b37c3ea3ad893bebfc6cc6aa423df6df36e2f9f46186",
+              "audit_sha256": "c4e0ebd3658166054400f4dc9c10305830b4335c63579c520d5f3f59e05054ce",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 6757
+              },
+              "planned": 6757,
+              "offered": 6757,
+              "rate_rps": 22.480000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 6733,
+                  "SSE_goodput_count": 6733,
+                  "SSE_transport_success_count": 6733,
+                  "SSE_goodput_rps": 22.44333333333333,
+                  "SSE_success_rps": 22.44333333333333,
+                  "planned_arrival_cohort_count": 6757,
+                  "cohort_good_count": 6757,
+                  "cohort_statuses": {
+                    "success": 6757
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 4005,
+                  "SSE_goodput_count": 4005,
+                  "SSE_transport_success_count": 4005,
+                  "SSE_goodput_rps": 22.25,
+                  "SSE_success_rps": 22.25,
+                  "planned_arrival_cohort_count": 4006,
+                  "cohort_good_count": 4006,
+                  "cohort_statuses": {
+                    "success": 4006
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 6733,
+                    "mean": 74.98047722293182,
+                    "min": 48.467569,
+                    "max": 159.375195,
+                    "p50": 70.80402,
+                    "p95": 104.339002
+                  },
+                  "TPOT_ms": {
+                    "n": 6733,
+                    "mean": 16.018522798054594,
+                    "min": 14.642934761904762,
+                    "max": 21.786040920634917,
+                    "p50": 15.894185301587301,
+                    "p95": 17.23344346031746
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 4005,
+                    "mean": 74.00658006741574,
+                    "min": 49.616967,
+                    "max": 139.361079,
+                    "p50": 69.96763,
+                    "p95": 101.784915
+                  },
+                  "TPOT_ms": {
+                    "n": 4005,
+                    "mean": 15.981726953042823,
+                    "min": 14.677124063492064,
+                    "max": 18.964583333333334,
+                    "p50": 15.85473876190476,
+                    "p95": 17.179012
+                  }
+                }
+              }
+            },
+            "high": {
+              "run_sha256": "b09060730d7a1060642790c8fc855e28346ca923e4f4d9b21cb9b5263713d8af",
+              "events_sha256": "74935d6933c22841b2b03dfc583435762361e908baf193c5de4e81f3ee0440a4",
+              "audit_sha256": "13f44ac0e65f6fbfc579d0038c075f473e3d14e41effc381ac0a66f15ef6e1a5",
+              "audit_qualified": true,
+              "audit_capture_complete": true,
+              "original_audit_verdict": "PASS",
+              "qualification_checks": {
+                "actual_tokens": true,
+                "cold_cache": true,
+                "complete_capture": true,
+                "input_identity": true,
+                "physical_forward": true,
+                "source_runtime_identity": true
+              },
+              "missing_or_unknown": [],
+              "outcomes": {
+                "success": 9293
+              },
+              "planned": 9293,
+              "offered": 9293,
+              "rate_rps": 30.910000000000004,
+              "windows": {
+                "full": {
+                  "SSE_success_count": 9259,
+                  "SSE_goodput_count": 9259,
+                  "SSE_transport_success_count": 9259,
+                  "SSE_goodput_rps": 30.863333333333333,
+                  "SSE_success_rps": 30.863333333333333,
+                  "planned_arrival_cohort_count": 9293,
+                  "cohort_good_count": 9293,
+                  "cohort_statuses": {
+                    "success": 9293
+                  },
+                  "seconds": 300
+                },
+                "primary": {
+                  "SSE_success_count": 5533,
+                  "SSE_goodput_count": 5533,
+                  "SSE_transport_success_count": 5533,
+                  "SSE_goodput_rps": 30.738888888888887,
+                  "SSE_success_rps": 30.738888888888887,
+                  "planned_arrival_cohort_count": 5533,
+                  "cohort_good_count": 5533,
+                  "cohort_statuses": {
+                    "success": 5533
+                  },
+                  "seconds": 180
+                }
+              },
+              "timing": {
+                "full": {
+                  "offered_TTFT_ms": {
+                    "n": 9259,
+                    "mean": 78.61865207398206,
+                    "min": 49.241076,
+                    "max": 263.51835,
+                    "p50": 75.626772,
+                    "p95": 111.019183
+                  },
+                  "TPOT_ms": {
+                    "n": 9259,
+                    "mean": 16.5941513872457,
+                    "min": 14.783993841269842,
+                    "max": 20.565385206349205,
+                    "p50": 16.441107888888887,
+                    "p95": 18.150222285714285
+                  }
+                },
+                "primary": {
+                  "offered_TTFT_ms": {
+                    "n": 5533,
+                    "mean": 79.1041225093078,
+                    "min": 49.241076,
+                    "max": 263.51835,
+                    "p50": 75.938511,
+                    "p95": 112.393256
+                  },
+                  "TPOT_ms": {
+                    "n": 5533,
+                    "mean": 16.655131297734517,
+                    "min": 14.783993841269842,
+                    "max": 20.565385206349205,
+                    "p50": 16.55523504761905,
+                    "p95": 18.349352269841273
+                  }
+                }
+              }
+            }
+          },
+          "offered_TTFT_mean_ms_equal_loads": 76.55535128836178,
+          "TPOT_mean_ms_equal_loads": 16.31842912538867
+        }
+      },
+      "paired_qualified": true,
+      "on_minus_off_utility_rps": 0.00833333333333286,
+      "on_over_off_utility_ratio": 1.0003146303093864
+    }
+  ],
+  "diagnostic_eligible_pair_counts": {
+    "frontend_png_o8": 3,
+    "decoder_jpeg_o64": 2
+  },
+  "secondary_S2": {
+    "deployments": [
+      {
+        "block": 1,
+        "config_id": "e2m1",
+        "utility_rps": 0.0,
+        "windows": {
+          "low": {
+            "run_sha256": "8badfbdf0c91d0a2a71a56b0add73edf6514af243b88f2615cb931264605c109",
+            "events_sha256": "81f7951202ea21a61b83c2305dab5898f33413f8b2689b08eb125b894ca49c7e",
+            "audit_sha256": "6e2a949db52c4ac4e41a0764e466963e1b87dd76f93fc746bc7ff58bacf66b12",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 7316,
+              "rejected_overflow": 768
+            },
+            "planned": 8084,
+            "offered": 8084,
+            "rate_rps": 26.693333333333335,
+            "windows": {
+              "full": {
+                "SSE_success_count": 7064,
+                "SSE_goodput_count": 125,
+                "SSE_transport_success_count": 7064,
+                "SSE_goodput_rps": 0.4166666666666667,
+                "SSE_success_rps": 23.546666666666667,
+                "planned_arrival_cohort_count": 8084,
+                "cohort_good_count": 125,
+                "cohort_statuses": {
+                  "success": 7316,
+                  "rejected_overflow": 768
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 4276,
+                "SSE_goodput_count": 0,
+                "SSE_transport_success_count": 4276,
+                "SSE_goodput_rps": 0.0,
+                "SSE_success_rps": 23.755555555555556,
+                "planned_arrival_cohort_count": 4828,
+                "cohort_good_count": 0,
+                "cohort_statuses": {
+                  "success": 4324,
+                  "rejected_overflow": 504
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 7064,
+                  "mean": 9149.751028565543,
+                  "min": 211.029417,
+                  "max": 13730.825057,
+                  "p50": 9164.030054,
+                  "p95": 13001.990836
+                },
+                "TPOT_ms": {
+                  "n": 7064,
+                  "mean": 15.37050133833522,
+                  "min": 6.872197428571428,
+                  "max": 30.385056428571428,
+                  "p50": 15.80310357142857,
+                  "p95": 19.437918571428572
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 4276,
+                  "mean": 10239.106801930075,
+                  "min": 6707.272127,
+                  "max": 13730.825057,
+                  "p50": 9459.002298,
+                  "p95": 13139.448868
+                },
+                "TPOT_ms": {
+                  "n": 4276,
+                  "mean": 15.3906152282507,
+                  "min": 7.598957857142857,
+                  "max": 25.92515957142857,
+                  "p50": 15.828978428571428,
+                  "p95": 19.432354714285715
+                }
+              }
+            }
+          },
+          "high": {
+            "run_sha256": "d9a4b0a953504d70a8a22bb7f2ac9b5821b7dc4f35597e664488ed1c262c1595",
+            "events_sha256": "73f1b206ecf20580a6bf7cd4d7f9cf3459ce630c73371f11a4a5573158d26be6",
+            "audit_sha256": "fb60f5d6a5141f80eb03201161ff498b5ee9784eee63253ef6c875f2cd083c08",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 7379,
+              "rejected_overflow": 3641
+            },
+            "planned": 11020,
+            "offered": 11020,
+            "rate_rps": 36.70333333333334,
+            "windows": {
+              "full": {
+                "SSE_success_count": 7125,
+                "SSE_goodput_count": 128,
+                "SSE_transport_success_count": 7125,
+                "SSE_goodput_rps": 0.4266666666666667,
+                "SSE_success_rps": 23.75,
+                "planned_arrival_cohort_count": 11020,
+                "cohort_good_count": 128,
+                "cohort_statuses": {
+                  "success": 7379,
+                  "rejected_overflow": 3641
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 4267,
+                "SSE_goodput_count": 0,
+                "SSE_transport_success_count": 4267,
+                "SSE_goodput_rps": 0.0,
+                "SSE_success_rps": 23.705555555555556,
+                "planned_arrival_cohort_count": 6628,
+                "cohort_good_count": 0,
+                "cohort_statuses": {
+                  "success": 4266,
+                  "rejected_overflow": 2362
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 7125,
+                  "mean": 10048.735635617964,
+                  "min": 172.158667,
+                  "max": 15399.064026,
+                  "p50": 10015.287539,
+                  "p95": 14358.752349
+                },
+                "TPOT_ms": {
+                  "n": 7125,
+                  "mean": 15.904229854015037,
+                  "min": 7.235826428571428,
+                  "max": 28.09230542857143,
+                  "p50": 16.12375742857143,
+                  "p95": 20.50858385714286
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 4267,
+                  "mean": 10592.858118712678,
+                  "min": 6310.658986,
+                  "max": 15399.064026,
+                  "p50": 10241.107801,
+                  "p95": 14650.182922
+                },
+                "TPOT_ms": {
+                  "n": 4267,
+                  "mean": 15.91150393337574,
+                  "min": 7.235826428571428,
+                  "max": 28.09230542857143,
+                  "p50": 16.150475285714286,
+                  "p95": 20.390873
+                }
+              }
+            }
+          }
+        },
+        "deployment_interval_mono_ns": [
+          1891981844988299,
+          1892706448368587
+        ]
+      },
+      {
+        "block": 1,
+        "config_id": "e2m4",
+        "utility_rps": 13.441666666666666,
+        "windows": {
+          "low": {
+            "run_sha256": "cece5ed5ccf29fccd62844c604ded9f086b8eefc3cc0f373b743eac3cda831c2",
+            "events_sha256": "27155040ab61befd950a90236f050ae02f3b85133c249838024b27052213e7c7",
+            "audit_sha256": "ecc580257661ec235055ab93b96c8410eb3482ac8296b3fdff8f12fef4295e81",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 8084
+            },
+            "planned": 8084,
+            "offered": 8084,
+            "rate_rps": 26.693333333333335,
+            "windows": {
+              "full": {
+                "SSE_success_count": 8074,
+                "SSE_goodput_count": 8071,
+                "SSE_transport_success_count": 8074,
+                "SSE_goodput_rps": 26.903333333333332,
+                "SSE_success_rps": 26.913333333333334,
+                "planned_arrival_cohort_count": 8084,
+                "cohort_good_count": 8081,
+                "cohort_statuses": {
+                  "success": 8084
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 4826,
+                "SSE_goodput_count": 4826,
+                "SSE_transport_success_count": 4826,
+                "SSE_goodput_rps": 26.81111111111111,
+                "SSE_success_rps": 26.81111111111111,
+                "planned_arrival_cohort_count": 4828,
+                "cohort_good_count": 4828,
+                "cohort_statuses": {
+                  "success": 4828
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 8074,
+                  "mean": 497.1221853242507,
+                  "min": 109.424827,
+                  "max": 2037.52441,
+                  "p50": 430.342146,
+                  "p95": 1015.674345
+                },
+                "TPOT_ms": {
+                  "n": 8074,
+                  "mean": 17.13775001852507,
+                  "min": 2.312387857142857,
+                  "max": 47.39542742857143,
+                  "p50": 17.475072,
+                  "p95": 23.157739142857142
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 4826,
+                  "mean": 485.77883453626197,
+                  "min": 109.424827,
+                  "max": 1711.258431,
+                  "p50": 426.286704,
+                  "p95": 1008.106674
+                },
+                "TPOT_ms": {
+                  "n": 4826,
+                  "mean": 17.133347729885738,
+                  "min": 10.038460285714285,
+                  "max": 31.661177857142857,
+                  "p50": 17.504787714285715,
+                  "p95": 22.89891642857143
+                }
+              }
+            }
+          },
+          "high": {
+            "run_sha256": "c3a52acfae0f7bc44825c8bf0eef50291242fbfc22fce33b6bf07dc9c3cd62f4",
+            "events_sha256": "6812123e550268ad276fce69b54479164066b66b0a0a2a9cb5dd276b948c1703",
+            "audit_sha256": "c75bba497dc02cc60f94087374417b4d3ddbac3cfb3f57713c451f85ce50c77e",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 9754,
+              "rejected_overflow": 1266
+            },
+            "planned": 11020,
+            "offered": 11020,
+            "rate_rps": 36.70333333333334,
+            "windows": {
+              "full": {
+                "SSE_success_count": 9500,
+                "SSE_goodput_count": 499,
+                "SSE_transport_success_count": 9500,
+                "SSE_goodput_rps": 1.6633333333333333,
+                "SSE_success_rps": 31.666666666666668,
+                "planned_arrival_cohort_count": 11020,
+                "cohort_good_count": 499,
+                "cohort_statuses": {
+                  "success": 9754,
+                  "rejected_overflow": 1266
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 5697,
+                "SSE_goodput_count": 13,
+                "SSE_transport_success_count": 5697,
+                "SSE_goodput_rps": 0.07222222222222222,
+                "SSE_success_rps": 31.65,
+                "planned_arrival_cohort_count": 6628,
+                "cohort_good_count": 13,
+                "cohort_statuses": {
+                  "success": 5712,
+                  "rejected_overflow": 916
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 9500,
+                  "mean": 7061.563111296421,
+                  "min": 158.566004,
+                  "max": 13977.450175,
+                  "p50": 5142.665253,
+                  "p95": 12762.883679
+                },
+                "TPOT_ms": {
+                  "n": 9500,
+                  "mean": 17.841967909233084,
+                  "min": 9.650283,
+                  "max": 32.76518171428571,
+                  "p50": 18.21546742857143,
+                  "p95": 23.984485714285714
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 5697,
+                  "mean": 7772.514291341232,
+                  "min": 1758.968774,
+                  "max": 13977.450175,
+                  "p50": 4959.762713,
+                  "p95": 13082.511999
+                },
+                "TPOT_ms": {
+                  "n": 5697,
+                  "mean": 17.91089601186088,
+                  "min": 10.195047142857144,
+                  "max": 32.49002014285714,
+                  "p50": 18.266681428571427,
+                  "p95": 23.961559714285716
+                }
+              }
+            }
+          }
+        },
+        "deployment_interval_mono_ns": [
+          1892717908518417,
+          1893435868867141
+        ]
+      },
+      {
+        "block": 2,
+        "config_id": "e2m1",
+        "utility_rps": 0.0,
+        "windows": {
+          "low": {
+            "run_sha256": "6fa843577f2aef81e2d9d5b8f8d3afe00a0de9628292ccbd1034a3e25ac89776",
+            "events_sha256": "7d1a242e0dbafc3fc1dbd6d0ebc07af7b01fc6ceee55dff43228b83c3fd9b8fa",
+            "audit_sha256": "97103e505dbb476dfbaa50e448fe4c6e508f1b305b25ed0bbb213ce1be03ec74",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 7488,
+              "rejected_overflow": 495
+            },
+            "planned": 7983,
+            "offered": 7983,
+            "rate_rps": 26.693333333333335,
+            "windows": {
+              "full": {
+                "SSE_success_count": 7233,
+                "SSE_goodput_count": 734,
+                "SSE_transport_success_count": 7233,
+                "SSE_goodput_rps": 2.4466666666666668,
+                "SSE_success_rps": 24.11,
+                "planned_arrival_cohort_count": 7983,
+                "cohort_good_count": 734,
+                "cohort_statuses": {
+                  "success": 7488,
+                  "rejected_overflow": 495
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 4382,
+                "SSE_goodput_count": 0,
+                "SSE_transport_success_count": 4382,
+                "SSE_goodput_rps": 0.0,
+                "SSE_success_rps": 24.344444444444445,
+                "planned_arrival_cohort_count": 4828,
+                "cohort_good_count": 0,
+                "cohort_statuses": {
+                  "success": 4540,
+                  "rejected_overflow": 288
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 7233,
+                  "mean": 7475.096410151942,
+                  "min": 129.506028,
+                  "max": 15505.624766,
+                  "p50": 7242.945477,
+                  "p95": 14581.236817
+                },
+                "TPOT_ms": {
+                  "n": 7233,
+                  "mean": 16.558039841500268,
+                  "min": 9.423277142857144,
+                  "max": 33.853699999999996,
+                  "p50": 17.095810142857143,
+                  "p95": 21.297376714285715
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 4382,
+                  "mean": 8222.966764734369,
+                  "min": 2726.686147,
+                  "max": 14985.775382,
+                  "p50": 7973.706159,
+                  "p95": 13759.526544
+                },
+                "TPOT_ms": {
+                  "n": 4382,
+                  "mean": 16.544881707472125,
+                  "min": 9.423277142857144,
+                  "max": 32.012562714285714,
+                  "p50": 17.07319342857143,
+                  "p95": 21.205149714285714
+                }
+              }
+            }
+          },
+          "high": {
+            "run_sha256": "81cf0b9eee8dba84cab3cfffd4ca8c23640fadefbaf4ee80b08c9320c6e2745f",
+            "events_sha256": "bf6374cc3ecb67fabed2ef2a18e7f011f4b34812e7761a511d7936798b52642e",
+            "audit_sha256": "63ffe95cb418a68e721853ffca9554bf3d46d34da71572164c10ba5323af2b5f",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 7412,
+              "rejected_overflow": 3701
+            },
+            "planned": 11113,
+            "offered": 11113,
+            "rate_rps": 36.70333333333334,
+            "windows": {
+              "full": {
+                "SSE_success_count": 7160,
+                "SSE_goodput_count": 111,
+                "SSE_transport_success_count": 7160,
+                "SSE_goodput_rps": 0.37,
+                "SSE_success_rps": 23.866666666666667,
+                "planned_arrival_cohort_count": 11113,
+                "cohort_good_count": 111,
+                "cohort_statuses": {
+                  "success": 7412,
+                  "rejected_overflow": 3701
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 4308,
+                "SSE_goodput_count": 0,
+                "SSE_transport_success_count": 4308,
+                "SSE_goodput_rps": 0.0,
+                "SSE_success_rps": 23.933333333333334,
+                "planned_arrival_cohort_count": 6705,
+                "cohort_good_count": 0,
+                "cohort_statuses": {
+                  "success": 4313,
+                  "rejected_overflow": 2392
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 7160,
+                  "mean": 10016.296783640224,
+                  "min": 132.958768,
+                  "max": 16858.270389,
+                  "p50": 8555.520906,
+                  "p95": 15726.904013
+                },
+                "TPOT_ms": {
+                  "n": 7160,
+                  "mean": 15.471610862769353,
+                  "min": 7.268815571428571,
+                  "max": 29.875700571428574,
+                  "p50": 15.969111714285715,
+                  "p95": 19.281840857142857
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 4308,
+                  "mean": 10467.358570092387,
+                  "min": 4477.830283,
+                  "max": 16858.270389,
+                  "p50": 8742.844217,
+                  "p95": 16137.785899
+                },
+                "TPOT_ms": {
+                  "n": 4308,
+                  "mean": 15.372011376243533,
+                  "min": 7.268815571428571,
+                  "max": 27.42497242857143,
+                  "p50": 15.893087857142858,
+                  "p95": 19.184794
+                }
+              }
+            }
+          }
+        },
+        "deployment_interval_mono_ns": [
+          1894181061513747,
+          1894907929077159
+        ]
+      },
+      {
+        "block": 2,
+        "config_id": "e2m4",
+        "utility_rps": 13.36111111111111,
+        "windows": {
+          "low": {
+            "run_sha256": "4ffd2f79e2416a140ed5bc617941a78d92f2dc7f1507701a7dfb11e0d30ded9b",
+            "events_sha256": "5ef501a27ac4fdebf7cdd7dd4f2ff78e2804167cdb8c07ebc2da6d20afe77fa0",
+            "audit_sha256": "295927be2d930d65a1099cfcf411da66a7ee7652a6189d13447402fbba645497",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 7983
+            },
+            "planned": 7983,
+            "offered": 7983,
+            "rate_rps": 26.693333333333335,
+            "windows": {
+              "full": {
+                "SSE_success_count": 7972,
+                "SSE_goodput_count": 7972,
+                "SSE_transport_success_count": 7972,
+                "SSE_goodput_rps": 26.573333333333334,
+                "SSE_success_rps": 26.573333333333334,
+                "planned_arrival_cohort_count": 7983,
+                "cohort_good_count": 7983,
+                "cohort_statuses": {
+                  "success": 7983
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 4810,
+                "SSE_goodput_count": 4810,
+                "SSE_transport_success_count": 4810,
+                "SSE_goodput_rps": 26.72222222222222,
+                "SSE_success_rps": 26.72222222222222,
+                "planned_arrival_cohort_count": 4828,
+                "cohort_good_count": 4828,
+                "cohort_statuses": {
+                  "success": 4828
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 7972,
+                  "mean": 451.8490852870045,
+                  "min": 103.776,
+                  "max": 1788.949825,
+                  "p50": 396.403238,
+                  "p95": 914.907967
+                },
+                "TPOT_ms": {
+                  "n": 7972,
+                  "mean": 16.766736140885957,
+                  "min": 0.0,
+                  "max": 42.820902714285715,
+                  "p50": 17.089101714285714,
+                  "p95": 22.568929999999998
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 4810,
+                  "mean": 463.7023938137214,
+                  "min": 103.776,
+                  "max": 1788.949825,
+                  "p50": 407.346392,
+                  "p95": 933.177865
+                },
+                "TPOT_ms": {
+                  "n": 4810,
+                  "mean": 16.85058901731512,
+                  "min": 0.0,
+                  "max": 42.820902714285715,
+                  "p50": 17.20108114285714,
+                  "p95": 22.50904514285714
+                }
+              }
+            }
+          },
+          "high": {
+            "run_sha256": "8539a273b17709aaf268db2f1b523177828b452f4d20c6941c539287533ebbdc",
+            "events_sha256": "37a89f0c0d059e4528a50907fcfcd5255c8a2b295188e129051ae90e333c9d1e",
+            "audit_sha256": "9626cbbb83ebbf48d1bc060f55cdf5d1bfe2775f52c47bdc3d3546bf98a00f21",
+            "audit_qualified": true,
+            "audit_capture_complete": true,
+            "original_audit_verdict": "PASS",
+            "qualification_checks": {
+              "actual_tokens": true,
+              "cold_cache": true,
+              "complete_capture": true,
+              "input_identity": true,
+              "physical_forward": true,
+              "source_runtime_identity": true
+            },
+            "missing_or_unknown": [],
+            "outcomes": {
+              "success": 10159,
+              "rejected_overflow": 954
+            },
+            "planned": 11113,
+            "offered": 11113,
+            "rate_rps": 36.70333333333334,
+            "windows": {
+              "full": {
+                "SSE_success_count": 9911,
+                "SSE_goodput_count": 369,
+                "SSE_transport_success_count": 9911,
+                "SSE_goodput_rps": 1.23,
+                "SSE_success_rps": 33.03666666666667,
+                "planned_arrival_cohort_count": 11113,
+                "cohort_good_count": 369,
+                "cohort_statuses": {
+                  "success": 10159,
+                  "rejected_overflow": 954
+                },
+                "seconds": 300
+              },
+              "primary": {
+                "SSE_success_count": 5942,
+                "SSE_goodput_count": 0,
+                "SSE_transport_success_count": 5942,
+                "SSE_goodput_rps": 0.0,
+                "SSE_success_rps": 33.01111111111111,
+                "planned_arrival_cohort_count": 6705,
+                "cohort_good_count": 0,
+                "cohort_statuses": {
+                  "success": 5951,
+                  "rejected_overflow": 754
+                },
+                "seconds": 180
+              }
+            },
+            "timing": {
+              "full": {
+                "offered_TTFT_ms": {
+                  "n": 9911,
+                  "mean": 6684.53831128988,
+                  "min": 133.101065,
+                  "max": 12532.774269,
+                  "p50": 5425.1871,
+                  "p95": 11311.821878
+                },
+                "TPOT_ms": {
+                  "n": 9911,
+                  "mean": 17.097435036308863,
+                  "min": 3.038335857142857,
+                  "max": 33.532601,
+                  "p50": 17.699612714285713,
+                  "p95": 22.452197857142856
+                }
+              },
+              "primary": {
+                "offered_TTFT_ms": {
+                  "n": 5942,
+                  "mean": 7416.451597877818,
+                  "min": 2992.610357,
+                  "max": 12532.774269,
+                  "p50": 6347.574472,
+                  "p95": 11567.244323
+                },
+                "TPOT_ms": {
+                  "n": 5942,
+                  "mean": 17.150779576357166,
+                  "min": 10.002279142857143,
+                  "max": 33.36176771428571,
+                  "p50": 17.761367142857143,
+                  "p95": 22.452197857142856
+                }
+              }
+            }
+          }
+        },
+        "deployment_interval_mono_ns": [
+          1893449398599296,
+          1894167693703272
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "block": 1,
+        "observed_order": [
+          "e2m1",
+          "e2m4"
+        ],
+        "e2m4_minus_e2m1_utility_rps": 13.441666666666666,
+        "ratio": null
+      },
+      {
+        "block": 2,
+        "observed_order": [
+          "e2m4",
+          "e2m1"
+        ],
+        "e2m4_minus_e2m1_utility_rps": 13.36111111111111,
+        "ratio": null
+      }
+    ],
+    "rates_rps_exact": {
+      "low": 26.693333333333335,
+      "high": 36.70333333333334
+    },
+    "qualification_complete": true,
+    "not_original_primary_evidence": true,
+    "four_configuration_oracle": false,
+    "new_image_cohort": false
+  },
+  "scope": [
+    "All added raw reads are closed R3 diagnostics or explicitly completed S2 only. No R4 active result read.",
+    "No author client/auditor/scorer imported; counts and successful-completion conditional TTFT/TPOT reconstructed on the same observer. Original source/native qualification retained, not independently re-inferred from physical traces.",
+    "The reviewer authored the candidate predictor/reducer and some inputs/controllers; this is independent score arithmetic, not independent network observations.",
+    "Primary near-ties and S2 pressure effects are separate. Classic same-information recommendation is the same; no automatic graph discovery or broad empirical-search superiority.",
+    "S2 contains2configs,2fresh counterordered blocks, original32 images and calibration-informed higher rates, not four-config oracle/new-image generalization.",
+    "Zero strict-SLO goodput is not zero server throughput; ratios with zero denominator undefined, no infinite speedup. High36.703rps is not reference-SLO attainment.",
+    "Timing-on diagnostic instruments allE+allPD and differs from calibrationA Eon/PDoff. Underloaded utility does not establish zero observer overhead. Missing decoder block1high and every original INCONCLUSIVE remains unchanged."
+  ],
+  "blocking_discrepancies": []
+}

@@ -1,0 +1,1511 @@
+{
+  "schema_version": 1,
+  "analysis_version": "independent-decoder-R4-descriptive-1.0.1",
+  "analysis_source_sha256": "03eaca0cdedbc4dfeab15a8072beac0694626c69f92bb39147886fcc9f48bc00",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "kind": "isolated_postplanned_decoder_supplement",
+  "namespace": "results-decoder-r4 + prepared-decoder-r4",
+  "logical_block": 4,
+  "native_block": 1,
+  "original_C1_not_modified_or_requalified": true,
+  "controller_execution": "completed",
+  "controller_phase": "finished",
+  "actual_attempts_retained": [
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e2m4",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1377407470353176,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1378104024058271
+    },
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e1m1",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1378104505605172,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1378800902715644
+    },
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e1m4",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1378801370531545,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1379498411802622
+    },
+    {
+      "deployment": "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e2m1",
+      "mode": "off",
+      "status": "completed",
+      "started_mono_ns": 1379498874613373,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1380194684206277
+    },
+    {
+      "deployment": "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1",
+      "workload_id": "decoder_jpeg_o64",
+      "config_id": "e2m1",
+      "mode": "on",
+      "status": "completed",
+      "started_mono_ns": 1380195150669963,
+      "cap_seconds": 900,
+      "finished_mono_ns": 1380891618689243
+    }
+  ],
+  "not_started_retained": [],
+  "original_candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+  "original_all_methods_sha256": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+  "source_sha256": {
+    "code/aux-code-manifest.json": "d3430cb931321582b71e73584dd5258400f5c60951ee10d724f31d03b13aedfb",
+    "code/aux-frozen-identities.json": "8082f8023e624cbe85ecc1d174b5ee7b950dec34455e59f94d4233e5cfad85b0",
+    "r4-approval.json": "521e53ba2ddb01e3c09c81a7b0587412ecd31b3251ba76711be2b7b40ea37473",
+    "code/supplement-decoder-r4/plan.json": "e7b5451ce1724d9b1f45fa686ff21d40a2fd260087f119f7c5b5d604f99420e3",
+    "prepared-decoder-r4/prepared-manifest.json": "8e46f4cce48763b224c749ab53c7ee37f5d066af90b1d2893dd64f6f9e2f9497",
+    "forecasts/candidate-freeze.json": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+    "forecasts/all-methods-freeze.json": "b41438775c4a7073dca8a76e69530764af78fe2e13d9667a9c178b4ad8df8991",
+    "execution/allocation.json": "7a2a436c1662d245e3d3588e59b158340ce0503d56eafe8f82ea66fc1e2ed743",
+    "execution/prior-resource-ledger.json": "876f4720f19eac483e5295ede33c6c529688c0749cea76673a87bcce51588a1a",
+    "qualification/preflight/runtime.json": "7f89de2e56c1deab55ee26ff62909e165667b8ec5137395e421a2fdbaa55914d",
+    "results-decoder-r4/status.json": "e4dec09a2da1266ee3720b4c65012faa5f0ad864e4e35d5622e7f0e572bd1851",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/configs/encoder-1.json": "44bd6daef510f5547cc607d93ea14e5e5a496108c8dfa79e1fa5265d48d54b12",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/configs/pd-1.json": "8d3d7926f2ecf34c08b9b60078c7275b8e887f2a3a4e187e0fba9101d628d863",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/configs/pd-2.json": "c7df248eaad9f60bc64a1e289e02325d30f236708bb6b921fe973775584b65d0",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/configs/pd-3.json": "9a9b1c29d64364b3cbcb4f1ac55a60fcc331f069e9896fecacbb5234cccaceed",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/configs/proxy.json": "fd69a528531e1c846ec2f408b994293b032137501af8925e951938faf6935f47",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/deployment-config.json": "e8fc088383e76f2b8a5c0ce27bb5af3c0c4cbdee576629b86e58fed903a13a9b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/drains/high.json": "cc64a86041d3305adc3618a9420023b79a5c61f6fa4beb81a5d9fb1a9f1fa64d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/drains/low.json": "73165a07027bcdf2d5fe625a40233e5adcf8e43dea36020e323f0daf8dc607b9",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/drains/warm.json": "5e07746122377ed94bf3071b69f43b7d817f95ada8d2c011588c50a43abc20b7",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/ec-audit-encoder-1.jsonl": "ef4c94f3ebe256bfe19e3edc1073d75771dd71b30026f24790e0e5f4d3026338",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/ec-audit-pd-1.jsonl": "12e0cc7f01e9d9f23897c416714e5a16f73db794237bc4f2497cfec67c51002b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/ec-audit-pd-2.jsonl": "feb5a1736021705dc2b5109d394a778e28b005ab60116da02ac14b7db084727a",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/ec-audit-pd-3.jsonl": "f9fd35b38a6fe41a441093900733be62cb07fe0905bf72e7d4df50c8b1df36e9",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/encoder-1.log": "4391fce537a76b301c9df3b650d8b8131016af93262453d61e5bcc0e798b0717",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/high/events.jsonl": "14800e90381dcd14542943ed4336902c70678dc4fe7b98f1ada9e10945d85e14",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/high/run.json": "257cc3947a97cab64f48dd4ece32a9113192b0ace4d4e6209ecaea42579fce98",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/high-audit.json": "45dbaecf35a6e41e07029e36243377033db9bff9128c49c055e5e6a1d5c9b144",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/initial-gpu-idle.json": "3a420257505659aa99a0efdffc8b455d966ea2d72d6174434f674fc7b1115611",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/low/events.jsonl": "fb407973621e129ed25832d45a6c6921f41db163789c72c43c04763c5c5264d9",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/low/run.json": "564ae99b42651033de9881df49346aed9d701f659b2fa870ed70866230d77663",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/low-audit.json": "7e850fdb3fd4eee0508f145c9b50f437c34293f47827a1199efac8a3fdb46929",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/metrics.jsonl": "03f25167951beb7fa4da28bfe28b4cda9171556da40d3917bfa86ff1e89f406d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/pd-1.log": "5ffe134c51d4c3ec9d44418f7591f75b9cd2f81d6a67be57031e1bf2dedfc2a9",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/pd-2.log": "ae83f2578c26046da5e9d69b9e28efb28a5469e57ea0efbe4394a3fc84a4af24",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/pd-3.log": "f770bcf5b9f0950e1bfae449c9382fd8360591164117e5d2a2ac6980039d615b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/proxy-observer.jsonl": "d10c2c1e0d9919bef9ff8225406ba628542bca02c661a2013f05c962aa33b2df",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/proxy.log": "2693c9237b42afce5ac35d2c09c84b71b24151e81a10fbb66b47adc3a1603995",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/proxy.py": "94d133ae43958c5b2ca4b0037e1aa15c53da0acbcf4d0c5d22ab18fc8e192780",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/source-qualification.json": "028ce147fec3c9368f893c720bdd58cf53196f61b5dea41bec696eeb54adb56c",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/status.json": "ebd900ea4d3b883292129a103ffd899b3f80b3b0bb76bbfd647d4955b464d5c6",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/encoder-1/selection-3758541.jsonl": "c08f3168817e5b716039d4bdf053ee1ba666094090f3aa727163a300cb71f6eb",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/encoder-1/selection-3758960.jsonl": "883fec4f32a14d25fadce2e26ceb1074d5b3f11cdcfedb24b98ce852f39012de",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/pd-1/selection-3758542.jsonl": "ea0b60cac60eb6d881a6a321bb01bb3562a62492584ce98e8b62886ac9f59374",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/pd-1/selection-3758949.jsonl": "5a280875fc7ad34e0798d09960928c8ff315ab72933e692c064917cdc3ba7a9e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/pd-2/selection-3758543.jsonl": "dbc83a667cac9b3de87697f2f048b68670cfc909de1b82d053980a0be46e0d88",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/pd-2/selection-3759228.jsonl": "c1ed40da6b52ed4271978a15f6d3d12a036e8cf8f62705c00e24683590a856ce",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/pd-3/selection-3758544.jsonl": "8e9a5906b0edbd073ad3afd99fc519efcdf770c20befc4851a1b6a1b51b072c3",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/traces/pd-3/selection-3758972.jsonl": "59f94b6aa539cdda7f883054aaae933601c92f0371bc626f59ff4349a9d8ba10",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/warm/events.jsonl": "9a5c4230bfa12562f9bd0116233fe7a04abe9b48b775f45b8254a4013e8e4ec8",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m1/warm/run.json": "643c8fda4e3331f7798d7c9c12f1889884a0fd5531776918cdbab308945e6edb",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/configs/encoder-1.json": "53de168f851ae0fe04fe74256bc5ad7a4d3bdf508c652b5757177f3bd5853e3b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/configs/pd-1.json": "94ac8b9638c0010979fbfe1b436dfb297156003be009b68ad0e99e1227c466e8",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/configs/pd-2.json": "8d1bcaf1be4f0d001e8b1339009c090a3d57289b882a674278ad78c711040574",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/configs/pd-3.json": "4e7ddf4378b3d8fd4656e4bc28858b2460afecb098a10d506a0845abe5f9b289",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/configs/proxy.json": "b850e41dcea7282a95ee2880e182ae96958279523c7aeb99a45015c93a4cca74",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/deployment-config.json": "a4374b717611df438e429123a5bbb55b4b7568165197ff06369401c6915501a1",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/drains/high.json": "fa04ae965a455323670a0f0f2a1dcb870f127f4efaa7113afdda0e54cf35e8c7",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/drains/low.json": "121db92ef96263c482d354f34c124809028e10225106914359d1e9673b68e72e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/drains/warm.json": "095dfc7a7f5ae48cc56db8e45d9152b291c27501f0f3532fdd8822b506740350",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/ec-audit-encoder-1.jsonl": "b37b597636a042ce7c7bed35b4a5f489e797100000b3f5a508da41fe8011afe6",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/ec-audit-pd-1.jsonl": "9be76115c076105da93de05e43d9329d44bef8830820cd2c39decaafc2222c24",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/ec-audit-pd-2.jsonl": "cc07c4020233e00a9ef40e75bae5a0a2458c7f72a0b0a24fb1304482c8f3ccda",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/ec-audit-pd-3.jsonl": "69bcbca326c633dabce6b11630d941122e97cbbc8b620c3f3c29ceaeb3195d1b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/encoder-1.log": "ee8570cefaa8b6b4238f601357eeb85b876d89abd1d335bf73030c814dd5726d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/high/events.jsonl": "03df466fd444374baa1984de787e1c10e656de1c0a344cfb8c003cc85fb8be65",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/high/run.json": "0761f8d35509eb8829dd242efa2fbb696ba8f8b0395d41e063ae1b1bf254612d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/high-audit.json": "8cab4dda346098e69903b281cc77429e36a376e66c0d996a6756c6b7c96960ae",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/initial-gpu-idle.json": "d8134a009f23c4fa9a553c0874629c160e61d80c9dce299a2ab6bd8e904004e0",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/low/events.jsonl": "19e0e3b20d88402a10733a872cc11109f068002a9532f5f765430d0d15f269ad",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/low/run.json": "daa36330bf9054eb132471389c543356b45dcded645ee1d71d1337da439d8ed4",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/low-audit.json": "0ef016f01fcfbdeff84e774bf12c500bed4acf76f839aa8ad10c181ba0558556",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/metrics.jsonl": "d575972682f92b60894009d8bbdf486674441a4fb05fb359b3937b53d329de42",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/pd-1.log": "a6f32461428fb3950082494c27f34dd62b3713df6a24211d675e0238f40a4e7b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/pd-2.log": "6083b5ad0bc5fc2f526dfed315c31fe29cdbe74ee646a74c047ff6ea00f83bd2",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/pd-3.log": "e6e109a309bdcb1dbe5341d44cecf7773f438a86f2c24eb74f662d2f9c1fb3ce",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/proxy-observer.jsonl": "84af5bc917763a4d13d939c6cd268a243402808bb171896bd63e0d6dd38ca63e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/proxy.log": "e1bf85527d0b6c54fad84d98cedfe91447272b6adb82e96553d7c1bc53ac4bab",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/proxy.py": "94d133ae43958c5b2ca4b0037e1aa15c53da0acbcf4d0c5d22ab18fc8e192780",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/source-qualification.json": "3fa444ea41a4d6764e289f38bfd3d308bac5c9b1bf665e9cf98c0da94ad3d21b",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/status.json": "882f14577abae2926cd2bf05f371032bf9ac3b319bcaeb456ea8f43f398c9a30",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/encoder-1/selection-3779012.jsonl": "10fcfc2d4a4545f42a7e68881e6b4e3a44b4e2e48e309ea14521ad0e887b797e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/encoder-1/selection-3779631.jsonl": "17df9a099b52e25ec919a2d8df73a8264f77defae8ea1269472466c8595b02f8",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/pd-1/selection-3779013.jsonl": "2aa40275a43fc7a3e9f8178b6376bd8d0ce9272fcfa5ce5674572c918a42eff6",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/pd-1/selection-3779647.jsonl": "0b0a9da09532078d6a5d8d2cf4769b99361456a3b431c4e84a83b12c38527529",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/pd-2/selection-3779015.jsonl": "f170b5b04c269553a42ba0bcc582702e26431ce999362147f7eedaceed204262",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/pd-2/selection-3779639.jsonl": "1a92670d0ecd6139ae7477829b41f8cfc65f786ea33fdcfda742e4bb86a9c9b9",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/pd-3/selection-3779016.jsonl": "27587502503c5f523c882c9d821a60adf01f6a6b4cfefcfbcf4054eeb7f24988",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/traces/pd-3/selection-3779623.jsonl": "1ba1a5c56886fc38fb6dd685e122e34c6b8ea232d9a8b426476fdb855bcdbf33",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/warm/events.jsonl": "04381fce4918acb726a5da34642dc49188afffc089c196d49e1d90157f613163",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e1m4/warm/run.json": "8d007df78732eaf248d3b12fd597d4457ef982bc6f679d3b2f026fe5bac9f1ba",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/configs/encoder-1.json": "800c890f1accf8e5de7d3cb3a516921743b55346c23ce486d36d723b0d4724c0",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/configs/encoder-2.json": "5a7af8804979aa605aafa6ef2bb66b4e6bcfb720bf073e3b70b18fd44ef9cfb9",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/configs/pd-1.json": "5f4abc87fd3ca2d0437d5e069b0464284254b6e294e41b9e068a8fd8fd4fc5af",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/configs/pd-2.json": "12008c7857a949b2ab3ce07fc828ffb49315774b99078cf66e871f5db87acc12",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/configs/proxy.json": "337ae199acbbae5552125ccd892e6cc61b6227cba4f84197ba69272fc516edde",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/deployment-config.json": "025082661aa5a4a9eb51d3c9dfebfbdcfe7a8324eccb4e99825dd1326eb63da4",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/drains/high.json": "44ecd6e45c4dce63b5970ee6e847a291abcd78e89b2c13ffa5d834a9a20ccfd6",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/drains/low.json": "1cfd33031579063ae667e17aec5efec341b612c2a70d02b24ae5cf8235bd2ffd",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/drains/warm.json": "406e5ecfcdc050c7ffb5574a8a4df14683853de51425a300dc98b3e69a134199",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/ec-audit-encoder-1.jsonl": "1e891f56b2e0bd03792c52f4177f539d14911df6208f2189f0896d9fb32a1575",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/ec-audit-encoder-2.jsonl": "2c574bda0461f15c02295771f6e4c361ea72f7d2b6d231d769b7a0f83e636464",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/ec-audit-pd-1.jsonl": "71f7d1364225795c82e3ef9e0d3c4e8a6b81affd69f605553410f159d66e6aba",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/ec-audit-pd-2.jsonl": "9eb08f1c0f531c6acd91d41e30afd90d00f21d8f2bd32612515f10047933292c",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/encoder-1.log": "d58c9e3370c02333b7fd7c21f3bdd709bf0d7818b1b2d636a6b46a094e3221c8",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/encoder-2.log": "e87acfca9ce5d723371b0d6219d43cd6899164cd809dd12c22950ef8da191382",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/high/events.jsonl": "1b8caa1cec8e5db0e555f1c68984e39d0ed562842f7cf2130fa87d693380af34",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/high/run.json": "5564d8e2576aab0368b2c0f10bd72da8de75e70b2977d8e0251c69958fa4b641",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/high-audit.json": "80d00d0f9fd1993b59a5a9ab55d55e9bd35558a505d7fdabb00b396706a9acf8",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/initial-gpu-idle.json": "1c82dab42abec630953b09937670ca08400b03bd67690b3b0b47f534286fc868",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/low/events.jsonl": "7ff599701419feb0bf271fc5614da7f1e08e87d2779cf05393af9202c3438674",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/low/run.json": "496fd2a0988010dfee94c0e7af84e7cd049eb583b3af7ce2504e9b4cbafe3020",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/low-audit.json": "f0c7926b3214a2e8383cb94e663d7469f31f88dbc5a082f7a0f59a82d5b23c0a",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/metrics.jsonl": "0bab25648ceae084410aaae458e990173e28e630ddef9801dcacb33c22198148",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/pd-1.log": "2325c67ffdb04df899397b3e29ab099d3aeee872501da86344d4a982c9fb8680",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/pd-2.log": "aaf1d3c044e32c3e6a47056b39bdfebc9d07542d15c0dcb1922673d232c6c10d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/proxy-observer.jsonl": "e77e96309e796cb8828ccf1783e6a0d0ab005d15026e30bbe6dd4cb4888566e4",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/proxy.log": "9a51e08f16a816f9c8391a1637711a3c15e791c8b5df0b88ed1baa2bfa39cb0d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/proxy.py": "94d133ae43958c5b2ca4b0037e1aa15c53da0acbcf4d0c5d22ab18fc8e192780",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/source-qualification.json": "9b9e62af8bf204ce07a5a9d61853566000ab2e0f65038bd1ba8d3f2faf6a4b55",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/status.json": "fa857ec51fdeca1958c21fd83c42dc0eebc38a3ff7c5a3dc1d5450a25f92668c",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/encoder-1/selection-3796152.jsonl": "1d4707e2ca27be351d8391109903bcf7e79d3cf6a75f1f9e526af46912457152",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/encoder-1/selection-3796624.jsonl": "9dffba860f9eb5aeec82e67591a2acb8e09c50da6ebd109392c3ab2d5757bb13",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/encoder-2/selection-3796154.jsonl": "5f44215aac39846a99e041021971488864d13a5ce9935a798512032855888abd",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/encoder-2/selection-3796756.jsonl": "f5cdd89e196cee2f853469b0737c3615b10d8abce6089c9acb77bd13846c1ded",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/pd-1/selection-3796155.jsonl": "3c74ee6801cc2de0e8fb918cc9d77750ee4260d88695233f54cbf3dba001c4bb",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/pd-1/selection-3796644.jsonl": "63f1b153dfb3aed3adba5e34f5ce3ec731ce3e099f709818ff98ed3faa365aa5",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/pd-2/selection-3796172.jsonl": "0de7ebf6694a159337dc18c0a008247dbb424ca87b9e8f4cc455934abc6eac6a",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/traces/pd-2/selection-3796635.jsonl": "913f619ac19800acf2d13cbc85e3e2c943b4892cfb54cb582abc58ae7d4753d5",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/warm/events.jsonl": "5d96b77e208a862c350c5baf6a1308a3466a6662ddce62fe9eef6f854b187d83",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m1/warm/run.json": "e6277b0e0c9a27e309ad8f71f4a469b28cae52954c4d9f2b98a8da90b6169e27",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/configs/encoder-1.json": "bd14a344001feed0008e438e3e0914639aa25efe418a1d1ffbb8fe840ae86695",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/configs/encoder-2.json": "6eebc8ff26b682e200a009150049d117ac15120b009597ae9a238c88c835f80e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/configs/pd-1.json": "c921708a8e86764def15dba8d8f0fbd28ef48a2fbffcd1fc3b92a42cfca46672",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/configs/pd-2.json": "d8bfd05d358e720bd1c473a221b6a2bdf1dcbc1276f2a5701bde927b48902b6a",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/configs/proxy.json": "a6ec9bf8ab6a186ef048c7a6f82192e270b8880613a0e4dd65caf71e3624a41d",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/deployment-config.json": "6942920f5935874127ddbbc5e265df9836ab3f5040624abf83fc3ed3f3eaff4a",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/drains/high.json": "d0b28568826486f8b6c0075576d58c2ceb6121b50bbc81992d3376f4f72976a0",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/drains/low.json": "8d3144717f0960ed9cbe58fd01e26449711e4de501da60206fd445339bd358d0",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/drains/warm.json": "c94ea7889d66eddaae7edd30a8785099b0fcced6ad71bd1925dddff77371e09e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/ec-audit-encoder-1.jsonl": "924f9cb7b0d58d9e85890d6579c8e651e9ec5e85dce91c29cf9ad51064eaf071",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/ec-audit-encoder-2.jsonl": "d0e106507290153e6e3b0eb939c9eb35df5db9fb5da25c0ae306e2bd09b87c03",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/ec-audit-pd-1.jsonl": "c2277b507f769a04d1d9b1f7d77b71fcf2978ade47057dbe052e31224b696ac4",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/ec-audit-pd-2.jsonl": "1f65b2c0d9d5fd4c0fde29f64cfc461ec4541632e92e880acffc8cf9045001e4",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/encoder-1.log": "63dd441f974dc6213547ea9c03caf46daa926d5b0fac73525c3229a7ae72feea",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/encoder-2.log": "702926c9cd509695df42fbbe4c9aa6af539db5617cc6ff102b6c0522c6107de4",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/high/events.jsonl": "1983b9025d5416dd9364d36ad299ce1a10fe64b50b806c95bf3eb2a7509a8604",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/high/run.json": "c7e308ca3295a279f80c5e5a3abc5004b8d5ec716b2a58ee931c9ebd6652317f",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/high-audit.json": "3458987d0b364841503176113b3cea1684a16442453e5491e7715f7f0871748f",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/initial-gpu-idle.json": "d6b3a08bf0ee69cb1ec097ddd554714894d8a9c40bc21b40fe793ba5a50da89c",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/low/events.jsonl": "b6745489d10a90c4c998cda7e94a5e82519f1322880b2c7cb5880a31baa74f31",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/low/run.json": "099a35fce689bf71a140c70a6d40fa55daa5824d6be7d61779d8d0112e856d22",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/low-audit.json": "9f5db2a2de6819ee1b7cf4a8b4b11ed5440b09ff625d82645f00c3ba689c1ced",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/metrics.jsonl": "7bc5b16f075978c5a9bb07214e94611fc9092a30d5392bbecc94a6518aa218ce",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/pd-1.log": "7e15100387406a60ec6a0151a2739e517ef2ace858c5ef2ac2538537a86aa87e",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/pd-2.log": "6501e9a78df6f36655f7a239212e77bebe5d74d6bb5018a24ae46439dfda3ff3",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/proxy-observer.jsonl": "f32bd68bf658175af4c800319e4586a9895f32d90e77e13b4476f7501caa0fe1",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/proxy.log": "e5686ce9990fcadfa8f10686dc4c8be30bea5e634f27d063a44c4744c1ae1604",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/proxy.py": "94d133ae43958c5b2ca4b0037e1aa15c53da0acbcf4d0c5d22ab18fc8e192780",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/source-qualification.json": "1b765b64b470b665d617a80044d2a6539261d99503f4ec9245506580caf89311",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/status.json": "eb0e6ec6670cf893d72c552c402de7ba112ab90766a3fc0df6432f2a97c2bbb2",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/encoder-1/selection-3741116.jsonl": "397d5f2e38dcfba5e71f226fcc3af6598568e2cec49151f1dbd9a703c73c1b21",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/encoder-1/selection-3742148.jsonl": "cee1b48240344c4291a690d853cd8521cd1da642430b9c0c1608cb84adbcde17",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/encoder-2/selection-3741118.jsonl": "8a566ad1148b7e87d0ca977dd5ae8be20897f5d204937f8e80498601e7dd1468",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/encoder-2/selection-3742156.jsonl": "f6b3adf6a0cca2fc29e62405355ddc2d0d5ad5d64df2d75027df7a4e17df3c42",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/pd-1/selection-3741119.jsonl": "435d235e82dfcdcccae8c60245ace89465c58082f22c1f74e859f91f18890e84",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/pd-1/selection-3742137.jsonl": "7a617905c51be07249f841151c4e51522e63fb88b0e9dda81c5e9ec96b148e36",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/pd-2/selection-3741120.jsonl": "ea65bc4c89b9baf41ceb1196bba5482b398a5f4b8841712189a7abf33669e066",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/traces/pd-2/selection-3742138.jsonl": "3f5e5a65dfa82a77633f05c6f3ff1b88ece7378fa47795096a187c77033cf146",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/warm/events.jsonl": "57416948e7a6ff0693865d1af4bdb805369e7d56600996184fecec978e2722fd",
+    "results-decoder-r4/off/b1/decoder_jpeg_o64/e2m4/warm/run.json": "759183aadc30637f8bf48a059dc54676272fde648357655afa2553f51e275c30",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/configs/encoder-1.json": "faa1f19564da50e6c345c31999187cb0fde51d64ecca20a43f14febbd99665bc",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/configs/encoder-2.json": "7648e36169c597b988b43de16926607cb6903d34743fccf663f9593f5b5c4bc5",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/configs/pd-1.json": "06cfd1ec93b328f78a2b9784dfa2e7d875e19acebd93b49fed90104abeb88360",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/configs/pd-2.json": "e6541c7c3f0cf72b74c42b6f8c10dff98331493086d8690d02a87e667611b2d2",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/configs/proxy.json": "885e5aea230295e2419b47e9b26ff2d4e2797297ebce945d00a594202e4a163c",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/deployment-config.json": "631d2e415699f9efef8ba52c4234b1d43252ee0fd8d67daa335b159cccd51467",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/drains/high.json": "82252b381e13f76c7a9e3ae8617e1e3d271ce158791414e38549e46ced036faf",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/drains/low.json": "7e2d15f25559067ae29cbfd51a97e45ddc4eb13ef5e7b669d5de902ccd582370",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/drains/warm.json": "c5ffcedb287cfe7d367cbd252413fe5b1693a2bd7e9c925a8e0a9ee2b99e1570",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/ec-audit-encoder-1.jsonl": "14177864ab5719d5ca01bd5496f228a640f3788cff9b9372cb5d7e57f084ea83",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/ec-audit-encoder-2.jsonl": "5d7e316e63641c574d3f945b7839dafaf02ef226f7e216b35eb17601c05008fb",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/ec-audit-pd-1.jsonl": "7d8e5d64cd268634f26cbd1f06170713dc9847ae98a8886de1c13aabeef6b2b4",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/ec-audit-pd-2.jsonl": "f544cf2d474085901575f5801ec395c1d5aaef74825f9bd67feb8e2ca6de472d",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/encoder-1.log": "56ca49970d153628d6b0545ead3a119f215aba629c5b0bd8d2ca0272d1073ac2",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/encoder-2.log": "432e84d837629a0bc5d15c2bb2f68213b1416b18ec68af81195028c7703f88ea",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/encoder-1/epd-3813098.jsonl": "89724d63c63f4ff7458d5f14d6a5784ad9eaf36b46a4c3037652557898cac8e9",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/encoder-1/epd-3813881.jsonl": "e398060535c99942fb338794ca4226bdabc6803013453fae3c07297d5ad84fcf",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/encoder-2/epd-3813099.jsonl": "52ca29dee56a0abebd66a311d4470857cb069eb4307ca47ba4aed0ea6938830c",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/encoder-2/epd-3813878.jsonl": "149f08a120e422cbd194926992fe475801e6ec6170c5e54ff65fa9f2c9346fc4",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/pd-1/epd-3813100.jsonl": "11dd448a335aea50ec15bf731f7051629ee082f6bbb3afa6e022d57947e2d6d0",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/pd-1/epd-3813891.jsonl": "bc55a0d21c30b424925d99cab4a81b44cbfbfe831c3247dbbfe06e03596548bf",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/pd-2/epd-3813119.jsonl": "0944aa3794417f19f1cc02ef69fcd326e6ca8b22665545632179a367fc664cdf",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/epd-profile/pd-2/epd-3813861.jsonl": "41c641026dc501bbde1bfd48ef187b10c6f0db48c3cea6146f4267d545bb331d",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/high/events.jsonl": "8745d4873e3f363030c6c058b6ab8412fcb8cf615b0e931aade5f4407d45031a",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/high/run.json": "07a8ce19456042927cf81548cdd0255306604c838f1944035be4611198b6a63e",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/high-audit.json": "e30cc2a0b257719b60a658068d5cadbe72efe1eecf0b5ede814a11e40eb404dd",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/initial-gpu-idle.json": "0fb1ee95feb92cf854dc82fbda1b3f5878562809be9d71a9a6063b7225e6203f",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/low/events.jsonl": "391a0f67b86822eb464b38caa3097a7d3e8858ef96cb46ab01e04276ee24781d",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/low/run.json": "ace900d6dcfb66d7abfb0028eccb727c83e3f318c5428b5564422a9d559121c2",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/low-audit.json": "fe8fc92ec1c76a05a5eb611deae8f8f88e85f1646f6adf8b1fd14e1bb1628108",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/metrics.jsonl": "ce0b02e322b6b08e24cc45f95cded627406fb317f859fbc88cd990a40db094fa",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/pd-1.log": "9c44bb619c6f89d5ac08a16b7017d7e643d0a32ff29d33256f171a7d2af7bd22",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/pd-2.log": "0985d876630f08f58a7e4833fc2c1823e45bee801f7f60bf0f344772429c43a3",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/proxy-observer.jsonl": "b0813ec038836566bd0c84cfe8fd9e7a97e0d29dab7568174351e5c56889ab3d",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/proxy.log": "0efa92ffabaf7fe935c3208dcf23f1fae0a3b5950a03da579f4afa615b3b1bd4",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/proxy.py": "94d133ae43958c5b2ca4b0037e1aa15c53da0acbcf4d0c5d22ab18fc8e192780",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/source-qualification.json": "1a9a55abfb5cb0b4e8f0b09b08035b5329af8c0391cabc55e0d041c543ab336c",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/status.json": "d868c06ef79f9adb4b172ab912bfcae3cbb22d667a41bc78fe1f50f276933760",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/encoder-1/selection-3813098.jsonl": "c587e0d1efe07f6f7456b74d1f905e3230523d33b8cd9710e4cd355a1a2c2542",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/encoder-1/selection-3813881.jsonl": "ac45e850bdef321054244a7c02e19a0e759d17e9660da12ee051c5aaa319900a",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/encoder-2/selection-3813099.jsonl": "0c151fb0579ee58aeb9b08af72233868651efb8e8a51e5cb1019e2c1989e6a9b",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/encoder-2/selection-3813878.jsonl": "d00cd6889b49c44e5fb286c9ccea994ab80de95b9dae46a8be2a51a6db548da2",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/pd-1/selection-3813100.jsonl": "23a7232b40430d55c285a610e770a102d641c9f576593a0ccc78b0b25699e634",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/pd-1/selection-3813891.jsonl": "f5385c545a3a85e7a72638ede8f358197de77f438e364173782e68b9f51a1c20",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/pd-2/selection-3813119.jsonl": "9c933d515cbd2c88602cc8a57d789c9e37ef91fc0b2d036a54387cb2a7ff0897",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/traces/pd-2/selection-3813861.jsonl": "9d57f840269e2b5df7e10f92bc25ff16970390ffb5ce9e0193d47429edd242e5",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/warm/events.jsonl": "cbe4d80f148b2423df4b5620ea88eabaa560f1911fe1f8aa07f60004c1613c30",
+    "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1/warm/run.json": "03fab0b7e16dc5271b7093d5ef307e8b9e04e7b9be568ff1d8411b5bf392ffe1"
+  },
+  "actual_attempt_order_issues": {
+    "off_order_issues": [],
+    "diagnostic_order_issues": [],
+    "cross_contamination_issues": []
+  },
+  "off_windows": {
+    "e1m1": {
+      "low": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e1m1",
+        "mode": "off",
+        "load_id": "low",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 3991,
+              "SSE_goodput_count": 3991,
+              "offered_TTFT_ms": {
+                "n": 3991,
+                "mean": 83.43462895314457,
+                "min": 49.17087,
+                "max": 208.75926,
+                "p50": 80.122215,
+                "p95": 124.834063,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 3991,
+                "mean": 15.865951074934477,
+                "min": 14.265610015873015,
+                "max": 19.785324317460315,
+                "p50": 15.641038571428572,
+                "p95": 17.64632673015873,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.17222222222222
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 6695,
+              "SSE_goodput_count": 6695,
+              "offered_TTFT_ms": {
+                "n": 6695,
+                "mean": 83.07522406213593,
+                "min": 49.17087,
+                "max": 208.75926,
+                "p50": 79.478504,
+                "p95": 124.431561,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 6695,
+                "mean": 15.852245885894472,
+                "min": 14.170606904761906,
+                "max": 20.280798031746034,
+                "p50": 15.627581650793651,
+                "p95": 17.5519706984127,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.316666666666666
+            }
+          },
+          "outcomes": {
+            "success": 6726
+          },
+          "planned": 6726,
+          "offered": 6726,
+          "dispatched": 6726,
+          "terminals": 6726,
+          "valid_fixed_generation_success": 6726,
+          "successful_DONE_after_admission_cutoff": 31,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "89c1a8d49fa2901c0fb3ef32a94d01ade77bdb146de49cdac9f802c63b90369d",
+        "utility_rps": 22.17222222222222,
+        "full_goodput_rps": 22.316666666666666,
+        "outcomes": {
+          "success": 6726
+        },
+        "dispatch_lag_ms": {
+          "max": 3.613751,
+          "median": 0.6407715,
+          "min": 0.079226,
+          "n": 6726,
+          "p95": 1.167127,
+          "p99": 1.830129
+        },
+        "audit_sha256": "7e850fdb3fd4eee0508f145c9b50f437c34293f47827a1199efac8a3fdb46929",
+        "raw_sources_bound": 15
+      },
+      "high": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e1m1",
+        "mode": "off",
+        "load_id": "high",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 5485,
+              "SSE_goodput_count": 5485,
+              "offered_TTFT_ms": {
+                "n": 5485,
+                "mean": 101.81599423354604,
+                "min": 49.486819,
+                "max": 361.759966,
+                "p50": 91.165655,
+                "p95": 185.504812,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 5485,
+                "mean": 15.538374830579793,
+                "min": 14.44590934920635,
+                "max": 17.876398206349208,
+                "p50": 15.359132952380952,
+                "p95": 16.879484793650793,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.47222222222222
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 9128,
+              "SSE_goodput_count": 9128,
+              "offered_TTFT_ms": {
+                "n": 9128,
+                "mean": 101.55437080915863,
+                "min": 49.486819,
+                "max": 368.98705,
+                "p50": 91.302963,
+                "p95": 181.480559,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 9128,
+                "mean": 15.570719886756951,
+                "min": 14.321890714285715,
+                "max": 20.129772603174604,
+                "p50": 15.38952592063492,
+                "p95": 16.914428650793653,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.426666666666666
+            }
+          },
+          "outcomes": {
+            "success": 9162
+          },
+          "planned": 9162,
+          "offered": 9162,
+          "dispatched": 9162,
+          "terminals": 9162,
+          "valid_fixed_generation_success": 9162,
+          "successful_DONE_after_admission_cutoff": 34,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "4afacc7581bf32e422a447999888f803976aeceeeb09d99d3bdb92e87417124d",
+        "utility_rps": 30.47222222222222,
+        "full_goodput_rps": 30.426666666666666,
+        "outcomes": {
+          "success": 9162
+        },
+        "dispatch_lag_ms": {
+          "max": 10.424609,
+          "median": 0.6321595,
+          "min": 0.07889,
+          "n": 9162,
+          "p95": 1.1871,
+          "p99": 1.847946
+        },
+        "audit_sha256": "45dbaecf35a6e41e07029e36243377033db9bff9128c49c055e5e6a1d5c9b144",
+        "raw_sources_bound": 15
+      }
+    },
+    "e1m4": {
+      "low": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e1m4",
+        "mode": "off",
+        "load_id": "low",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 3993,
+              "SSE_goodput_count": 3993,
+              "offered_TTFT_ms": {
+                "n": 3993,
+                "mean": 85.32774522614575,
+                "min": 49.238569,
+                "max": 213.17653,
+                "p50": 81.396651,
+                "p95": 132.173484,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 3993,
+                "mean": 15.856086744743777,
+                "min": 14.66306465079365,
+                "max": 18.598232095238092,
+                "p50": 15.756600888888888,
+                "p95": 16.93352038095238,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.183333333333334
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 6696,
+              "SSE_goodput_count": 6696,
+              "offered_TTFT_ms": {
+                "n": 6696,
+                "mean": 85.54786650313619,
+                "min": 49.238569,
+                "max": 232.240998,
+                "p50": 81.511532,
+                "p95": 131.121721,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 6696,
+                "mean": 15.938434482159451,
+                "min": 14.66306465079365,
+                "max": 18.598232095238092,
+                "p50": 15.809194000000002,
+                "p95": 17.089610095238097,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.32
+            }
+          },
+          "outcomes": {
+            "success": 6726
+          },
+          "planned": 6726,
+          "offered": 6726,
+          "dispatched": 6726,
+          "terminals": 6726,
+          "valid_fixed_generation_success": 6726,
+          "successful_DONE_after_admission_cutoff": 30,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "89c1a8d49fa2901c0fb3ef32a94d01ade77bdb146de49cdac9f802c63b90369d",
+        "utility_rps": 22.183333333333334,
+        "full_goodput_rps": 22.32,
+        "outcomes": {
+          "success": 6726
+        },
+        "dispatch_lag_ms": {
+          "max": 2.86323,
+          "median": 0.632868,
+          "min": 0.069806,
+          "n": 6726,
+          "p95": 1.145995,
+          "p99": 1.851775
+        },
+        "audit_sha256": "0ef016f01fcfbdeff84e774bf12c500bed4acf76f839aa8ad10c181ba0558556",
+        "raw_sources_bound": 15
+      },
+      "high": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e1m4",
+        "mode": "off",
+        "load_id": "high",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 5485,
+              "SSE_goodput_count": 5485,
+              "offered_TTFT_ms": {
+                "n": 5485,
+                "mean": 98.85284216408387,
+                "min": 49.250004,
+                "max": 321.243078,
+                "p50": 89.744483,
+                "p95": 173.65941,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 5485,
+                "mean": 16.270284286466698,
+                "min": 14.804020111111111,
+                "max": 19.386068126984128,
+                "p50": 16.14437973015873,
+                "p95": 17.507225793650793,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.47222222222222
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 9126,
+              "SSE_goodput_count": 9126,
+              "offered_TTFT_ms": {
+                "n": 9126,
+                "mean": 99.63124952553144,
+                "min": 49.250004,
+                "max": 321.243078,
+                "p50": 90.336823,
+                "p95": 174.993936,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 9126,
+                "mean": 16.353624837766855,
+                "min": 14.804020111111111,
+                "max": 21.343478238095237,
+                "p50": 16.187811666666665,
+                "p95": 17.817059365079366,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.42
+            }
+          },
+          "outcomes": {
+            "success": 9162
+          },
+          "planned": 9162,
+          "offered": 9162,
+          "dispatched": 9162,
+          "terminals": 9162,
+          "valid_fixed_generation_success": 9162,
+          "successful_DONE_after_admission_cutoff": 36,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "4afacc7581bf32e422a447999888f803976aeceeeb09d99d3bdb92e87417124d",
+        "utility_rps": 30.47222222222222,
+        "full_goodput_rps": 30.42,
+        "outcomes": {
+          "success": 9162
+        },
+        "dispatch_lag_ms": {
+          "max": 9.253407,
+          "median": 0.6088415,
+          "min": 0.076198,
+          "n": 9162,
+          "p95": 1.151935,
+          "p99": 1.828993
+        },
+        "audit_sha256": "8cab4dda346098e69903b281cc77429e36a376e66c0d996a6756c6b7c96960ae",
+        "raw_sources_bound": 15
+      }
+    },
+    "e2m1": {
+      "low": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e2m1",
+        "mode": "off",
+        "load_id": "low",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 3991,
+              "SSE_goodput_count": 3991,
+              "offered_TTFT_ms": {
+                "n": 3991,
+                "mean": 77.83163322325231,
+                "min": 48.608318,
+                "max": 165.412448,
+                "p50": 74.464671,
+                "p95": 107.611784,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 3991,
+                "mean": 16.512338785771956,
+                "min": 14.605934428571429,
+                "max": 19.65194965079365,
+                "p50": 16.41619692063492,
+                "p95": 18.040505904761904,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.17222222222222
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 6696,
+              "SSE_goodput_count": 6696,
+              "offered_TTFT_ms": {
+                "n": 6696,
+                "mean": 77.83621238635006,
+                "min": 48.608318,
+                "max": 178.070885,
+                "p50": 74.227626,
+                "p95": 107.443924,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 6696,
+                "mean": 16.51027167350088,
+                "min": 14.605934428571429,
+                "max": 19.65194965079365,
+                "p50": 16.414388047619045,
+                "p95": 17.934917365079365,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.32
+            }
+          },
+          "outcomes": {
+            "success": 6726
+          },
+          "planned": 6726,
+          "offered": 6726,
+          "dispatched": 6726,
+          "terminals": 6726,
+          "valid_fixed_generation_success": 6726,
+          "successful_DONE_after_admission_cutoff": 30,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "89c1a8d49fa2901c0fb3ef32a94d01ade77bdb146de49cdac9f802c63b90369d",
+        "utility_rps": 22.17222222222222,
+        "full_goodput_rps": 22.32,
+        "outcomes": {
+          "success": 6726
+        },
+        "dispatch_lag_ms": {
+          "max": 3.758334,
+          "median": 0.6881665,
+          "min": 0.07969,
+          "n": 6726,
+          "p95": 1.342138,
+          "p99": 2.003119
+        },
+        "audit_sha256": "f0c7926b3214a2e8383cb94e663d7469f31f88dbc5a082f7a0f59a82d5b23c0a",
+        "raw_sources_bound": 15
+      },
+      "high": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e2m1",
+        "mode": "off",
+        "load_id": "high",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 5485,
+              "SSE_goodput_count": 5485,
+              "offered_TTFT_ms": {
+                "n": 5485,
+                "mean": 78.98302095551504,
+                "min": 50.850335,
+                "max": 160.201051,
+                "p50": 76.10475,
+                "p95": 109.922676,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 5485,
+                "mean": 16.585296333298608,
+                "min": 15.338570111111112,
+                "max": 21.637130857142857,
+                "p50": 16.506799650793653,
+                "p95": 17.472622317460317,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.47222222222222
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 9125,
+              "SSE_goodput_count": 9125,
+              "offered_TTFT_ms": {
+                "n": 9125,
+                "mean": 79.62077512723287,
+                "min": 50.381268,
+                "max": 183.240782,
+                "p50": 76.644631,
+                "p95": 110.904478,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 9125,
+                "mean": 16.63567948371907,
+                "min": 15.338570111111112,
+                "max": 21.637130857142857,
+                "p50": 16.544443904761906,
+                "p95": 17.61555312698413,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.416666666666668
+            }
+          },
+          "outcomes": {
+            "success": 9162
+          },
+          "planned": 9162,
+          "offered": 9162,
+          "dispatched": 9162,
+          "terminals": 9162,
+          "valid_fixed_generation_success": 9162,
+          "successful_DONE_after_admission_cutoff": 37,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "4afacc7581bf32e422a447999888f803976aeceeeb09d99d3bdb92e87417124d",
+        "utility_rps": 30.47222222222222,
+        "full_goodput_rps": 30.416666666666668,
+        "outcomes": {
+          "success": 9162
+        },
+        "dispatch_lag_ms": {
+          "max": 2.795487,
+          "median": 0.6327959999999999,
+          "min": 0.071905,
+          "n": 9162,
+          "p95": 1.26238,
+          "p99": 1.986956
+        },
+        "audit_sha256": "80d00d0f9fd1993b59a5a9ab55d55e9bd35558a505d7fdabb00b396706a9acf8",
+        "raw_sources_bound": 15
+      }
+    },
+    "e2m4": {
+      "low": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e2m4",
+        "mode": "off",
+        "load_id": "low",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 3994,
+              "SSE_goodput_count": 3994,
+              "offered_TTFT_ms": {
+                "n": 3994,
+                "mean": 74.21102151101653,
+                "min": 48.432905,
+                "max": 142.221341,
+                "p50": 70.164654,
+                "p95": 102.248641,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 3994,
+                "mean": 15.916919764476079,
+                "min": 14.37643853968254,
+                "max": 18.373565714285714,
+                "p50": 15.87498953968254,
+                "p95": 16.890597015873016,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.18888888888889
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 6696,
+              "SSE_goodput_count": 6696,
+              "offered_TTFT_ms": {
+                "n": 6696,
+                "mean": 74.41307342114696,
+                "min": 48.432905,
+                "max": 282.960001,
+                "p50": 70.391851,
+                "p95": 102.185735,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 6696,
+                "mean": 15.951751983852002,
+                "min": 14.37643853968254,
+                "max": 18.534133761904762,
+                "p50": 15.883451238095239,
+                "p95": 17.026221412698412,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.32
+            }
+          },
+          "outcomes": {
+            "success": 6726
+          },
+          "planned": 6726,
+          "offered": 6726,
+          "dispatched": 6726,
+          "terminals": 6726,
+          "valid_fixed_generation_success": 6726,
+          "successful_DONE_after_admission_cutoff": 30,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "89c1a8d49fa2901c0fb3ef32a94d01ade77bdb146de49cdac9f802c63b90369d",
+        "utility_rps": 22.18888888888889,
+        "full_goodput_rps": 22.32,
+        "outcomes": {
+          "success": 6726
+        },
+        "dispatch_lag_ms": {
+          "max": 2.338401,
+          "median": 0.6496875,
+          "min": 0.081583,
+          "n": 6726,
+          "p95": 1.262761,
+          "p99": 1.98792
+        },
+        "audit_sha256": "9f5db2a2de6819ee1b7cf4a8b4b11ed5440b09ff625d82645f00c3ba689c1ced",
+        "raw_sources_bound": 15
+      },
+      "high": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "config_id": "e2m4",
+        "mode": "off",
+        "load_id": "high",
+        "logical_block": 4,
+        "native_block": 1,
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 5485,
+              "SSE_goodput_count": 5485,
+              "offered_TTFT_ms": {
+                "n": 5485,
+                "mean": 80.02718748422971,
+                "min": 49.438484,
+                "max": 159.837738,
+                "p50": 77.139055,
+                "p95": 111.436426,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 5485,
+                "mean": 16.49410467250076,
+                "min": 14.701398444444443,
+                "max": 21.978862746031748,
+                "p50": 16.383731634920636,
+                "p95": 17.891907968253967,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.47222222222222
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 9124,
+              "SSE_goodput_count": 9124,
+              "offered_TTFT_ms": {
+                "n": 9124,
+                "mean": 80.25770937417799,
+                "min": 49.438484,
+                "max": 182.505094,
+                "p50": 77.216939,
+                "p95": 112.262809,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 9124,
+                "mean": 16.43154597079219,
+                "min": 14.600789206349207,
+                "max": 21.978862746031748,
+                "p50": 16.340527015873015,
+                "p95": 17.72055004761905,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.413333333333334
+            }
+          },
+          "outcomes": {
+            "success": 9162
+          },
+          "planned": 9162,
+          "offered": 9162,
+          "dispatched": 9162,
+          "terminals": 9162,
+          "valid_fixed_generation_success": 9162,
+          "successful_DONE_after_admission_cutoff": 38,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "upstream_verdict_retained": "PASS",
+        "input_manifest_sha256": "4afacc7581bf32e422a447999888f803976aeceeeb09d99d3bdb92e87417124d",
+        "utility_rps": 30.47222222222222,
+        "full_goodput_rps": 30.413333333333334,
+        "outcomes": {
+          "success": 9162
+        },
+        "dispatch_lag_ms": {
+          "max": 3.346127,
+          "median": 0.6445285000000001,
+          "min": 0.075635,
+          "n": 9162,
+          "p95": 1.245022,
+          "p99": 1.965243
+        },
+        "audit_sha256": "3458987d0b364841503176113b3cea1684a16442453e5491e7715f7f0871748f",
+        "raw_sources_bound": 15
+      }
+    }
+  },
+  "selection_descriptive": {
+    "oracle_complete": true,
+    "configuration_utility_rps": {
+      "e1m1": 26.322222222222223,
+      "e1m4": 26.327777777777776,
+      "e2m1": 26.322222222222223,
+      "e2m4": 26.330555555555556
+    },
+    "oracle_utility_rps": 26.330555555555556,
+    "oracle_ties_in_original_order": [
+      "e2m4"
+    ],
+    "methods": {
+      "components_joint": {
+        "frozen_status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "recommendation_coverage": true,
+        "observed_selected_utility_rps": 26.322222222222223,
+        "eligible_for_oracle_relative_metrics": true,
+        "selected_utility_rps": 26.322222222222223,
+        "oracle_utility_rps": 26.330555555555556,
+        "baseline_utility_rps": 26.322222222222223,
+        "top1_correct": false,
+        "absolute_oracle_regret_rps": 0.00833333333333286,
+        "relative_oracle_regret": 0.00031648908112668316,
+        "baseline_ratio": 1.0,
+        "baseline_absolute_difference_rps": 0.0,
+        "per_load": {
+          "low": {
+            "observed_selected_utility_rps": 22.17222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 22.17222222222222,
+            "oracle_utility_rps": 22.18888888888889,
+            "baseline_utility_rps": 22.17222222222222,
+            "top1_correct": false,
+            "absolute_oracle_regret_rps": 0.016666666666669272,
+            "relative_oracle_regret": 0.0007511266900351699,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          },
+          "high": {
+            "observed_selected_utility_rps": 30.47222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 30.47222222222222,
+            "oracle_utility_rps": 30.47222222222222,
+            "baseline_utility_rps": 30.47222222222222,
+            "top1_correct": true,
+            "absolute_oracle_regret_rps": 0,
+            "relative_oracle_regret": 0.0,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          }
+        }
+      },
+      "classic_same_information_joint": {
+        "frozen_status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "recommendation_coverage": true,
+        "observed_selected_utility_rps": 26.322222222222223,
+        "eligible_for_oracle_relative_metrics": true,
+        "selected_utility_rps": 26.322222222222223,
+        "oracle_utility_rps": 26.330555555555556,
+        "baseline_utility_rps": 26.322222222222223,
+        "top1_correct": false,
+        "absolute_oracle_regret_rps": 0.00833333333333286,
+        "relative_oracle_regret": 0.00031648908112668316,
+        "baseline_ratio": 1.0,
+        "baseline_absolute_difference_rps": 0.0,
+        "per_load": {
+          "low": {
+            "observed_selected_utility_rps": 22.17222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 22.17222222222222,
+            "oracle_utility_rps": 22.18888888888889,
+            "baseline_utility_rps": 22.17222222222222,
+            "top1_correct": false,
+            "absolute_oracle_regret_rps": 0.016666666666669272,
+            "relative_oracle_regret": 0.0007511266900351699,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          },
+          "high": {
+            "observed_selected_utility_rps": 30.47222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 30.47222222222222,
+            "oracle_utility_rps": 30.47222222222222,
+            "baseline_utility_rps": 30.47222222222222,
+            "top1_correct": true,
+            "absolute_oracle_regret_rps": 0,
+            "relative_oracle_regret": 0.0,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          }
+        }
+      },
+      "X_only_joint": {
+        "frozen_status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "recommendation_coverage": true,
+        "observed_selected_utility_rps": 26.322222222222223,
+        "eligible_for_oracle_relative_metrics": true,
+        "selected_utility_rps": 26.322222222222223,
+        "oracle_utility_rps": 26.330555555555556,
+        "baseline_utility_rps": 26.322222222222223,
+        "top1_correct": false,
+        "absolute_oracle_regret_rps": 0.00833333333333286,
+        "relative_oracle_regret": 0.00031648908112668316,
+        "baseline_ratio": 1.0,
+        "baseline_absolute_difference_rps": 0.0,
+        "per_load": {
+          "low": {
+            "observed_selected_utility_rps": 22.17222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 22.17222222222222,
+            "oracle_utility_rps": 22.18888888888889,
+            "baseline_utility_rps": 22.17222222222222,
+            "top1_correct": false,
+            "absolute_oracle_regret_rps": 0.016666666666669272,
+            "relative_oracle_regret": 0.0007511266900351699,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          },
+          "high": {
+            "observed_selected_utility_rps": 30.47222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 30.47222222222222,
+            "oracle_utility_rps": 30.47222222222222,
+            "baseline_utility_rps": 30.47222222222222,
+            "top1_correct": true,
+            "absolute_oracle_regret_rps": 0,
+            "relative_oracle_regret": 0.0,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          }
+        }
+      },
+      "empirical_short_goodput": {
+        "frozen_status": "frozen_calibration_recommendation",
+        "recommended_config": "e1m1",
+        "recommendation_coverage": true,
+        "observed_selected_utility_rps": 26.322222222222223,
+        "eligible_for_oracle_relative_metrics": true,
+        "selected_utility_rps": 26.322222222222223,
+        "oracle_utility_rps": 26.330555555555556,
+        "baseline_utility_rps": 26.322222222222223,
+        "top1_correct": false,
+        "absolute_oracle_regret_rps": 0.00833333333333286,
+        "relative_oracle_regret": 0.00031648908112668316,
+        "baseline_ratio": 1.0,
+        "baseline_absolute_difference_rps": 0.0,
+        "per_load": {
+          "low": {
+            "observed_selected_utility_rps": 22.17222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 22.17222222222222,
+            "oracle_utility_rps": 22.18888888888889,
+            "baseline_utility_rps": 22.17222222222222,
+            "top1_correct": false,
+            "absolute_oracle_regret_rps": 0.016666666666669272,
+            "relative_oracle_regret": 0.0007511266900351699,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          },
+          "high": {
+            "observed_selected_utility_rps": 30.47222222222222,
+            "eligible_for_oracle_relative_metrics": true,
+            "selected_utility_rps": 30.47222222222222,
+            "oracle_utility_rps": 30.47222222222222,
+            "baseline_utility_rps": 30.47222222222222,
+            "top1_correct": true,
+            "absolute_oracle_regret_rps": 0,
+            "relative_oracle_regret": 0.0,
+            "baseline_ratio": 1.0,
+            "baseline_absolute_difference_rps": 0.0
+          }
+        }
+      }
+    },
+    "replication": "One extra logical deployment block; no p-value, CI, old-block pooling or claim of original3/3 completeness."
+  },
+  "on_e2m1_diagnostic": {
+    "windows": {
+      "low": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "namespace": "prepared-decoder-r4",
+        "workload_id": "decoder_jpeg_o64",
+        "block": 1,
+        "config_id": "e2m1",
+        "load_id": "low",
+        "mode": "on",
+        "deployment": "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1",
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 3993,
+              "SSE_goodput_count": 3993,
+              "offered_TTFT_ms": {
+                "n": 3993,
+                "mean": 76.51380174330077,
+                "min": 50.586491,
+                "max": 161.023416,
+                "p50": 72.664532,
+                "p95": 103.797078,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 3993,
+                "mean": 15.550370425013616,
+                "min": 14.494945666666666,
+                "max": 18.326830365079363,
+                "p50": 15.422172619047618,
+                "p95": 16.681480142857144,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.183333333333334
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 6696,
+              "SSE_goodput_count": 6696,
+              "offered_TTFT_ms": {
+                "n": 6696,
+                "mean": 76.94973265919953,
+                "min": 50.282177,
+                "max": 161.023416,
+                "p50": 73.194191,
+                "p95": 104.892007,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 6696,
+                "mean": 15.70884236710379,
+                "min": 14.494945666666666,
+                "max": 20.45440158730159,
+                "p50": 15.503823396825396,
+                "p95": 17.203639603174604,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 22.32
+            }
+          },
+          "outcomes": {
+            "success": 6726
+          },
+          "planned": 6726,
+          "offered": 6726,
+          "dispatched": 6726,
+          "terminals": 6726,
+          "valid_fixed_generation_success": 6726,
+          "successful_DONE_after_admission_cutoff": 30,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "raw_event_counts": {
+          "offered": 6726,
+          "dispatch": 6726,
+          "sse_first_content": 6726,
+          "sse_finish": 6726,
+          "sse_usage": 6726,
+          "final_last_content": 6726,
+          "sse_done": 6726,
+          "result": 6726
+        },
+        "input_identity": {
+          "manifest": "89c1a8d49fa2901c0fb3ef32a94d01ade77bdb146de49cdac9f802c63b90369d",
+          "schedule": "7eac840b18b6e08c6c63e99d5e439ba66d9b6aaf737ecb25fbb73a18718e59be",
+          "entities": "55705d44b8204e328bfb8c618888dc00d9d1e5f73f57d85736217a85557db5a4",
+          "slo": {
+            "ttft_ms": 2000,
+            "tpot_ms": 50,
+            "e2e_ms": null,
+            "ttft_clock": "planned_offer"
+          },
+          "rate_rps": 22.480000000000004
+        },
+        "upstream_audit": {
+          "audit_verdict": "PASS",
+          "qualified": true,
+          "capture_complete": true,
+          "sha256": "fe8fc92ec1c76a05a5eb611deae8f8f88e85f1646f6adf8b1fd14e1bb1628108"
+        },
+        "deployment_timing": {
+          "started_mono_ns": 1380195152045360,
+          "finished_mono_ns": 1380891617123900
+        },
+        "audit_sha256": "fe8fc92ec1c76a05a5eb611deae8f8f88e85f1646f6adf8b1fd14e1bb1628108"
+      },
+      "high": {
+        "status": "QUALIFIED",
+        "qualified": true,
+        "namespace": "prepared-decoder-r4",
+        "workload_id": "decoder_jpeg_o64",
+        "block": 1,
+        "config_id": "e2m1",
+        "load_id": "high",
+        "mode": "on",
+        "deployment": "results-decoder-r4/on/b1/decoder_jpeg_o64/e2m1",
+        "observed": {
+          "windows": {
+            "primary": {
+              "interval_s": [
+                60,
+                240
+              ],
+              "seconds": 180,
+              "SSE_success_count": 5484,
+              "SSE_goodput_count": 5484,
+              "offered_TTFT_ms": {
+                "n": 5484,
+                "mean": 81.69428847738877,
+                "min": 50.340944,
+                "max": 179.162004,
+                "p50": 79.191717,
+                "p95": 113.498815,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 5484,
+                "mean": 15.905836362008383,
+                "min": 14.550511761904762,
+                "max": 19.457136428571427,
+                "p50": 15.783928825396826,
+                "p95": 17.343657380952383,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.466666666666665
+            },
+            "full": {
+              "interval_s": [
+                0,
+                300
+              ],
+              "seconds": 300,
+              "SSE_success_count": 9126,
+              "SSE_goodput_count": 9126,
+              "offered_TTFT_ms": {
+                "n": 9126,
+                "mean": 81.52166948586456,
+                "min": 50.340944,
+                "max": 179.162004,
+                "p50": 78.789816,
+                "p95": 113.197775,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "TPOT_ms": {
+                "n": 9126,
+                "mean": 15.907588773255549,
+                "min": 14.550511761904762,
+                "max": 19.501716396825397,
+                "p50": 15.81918761904762,
+                "p95": 17.02768284126984,
+                "quantile_method": "nearest_rank; successful DONE completion cohort only"
+              },
+              "SSE_goodput_rps": 30.42
+            }
+          },
+          "outcomes": {
+            "success": 9162
+          },
+          "planned": 9162,
+          "offered": 9162,
+          "dispatched": 9162,
+          "terminals": 9162,
+          "valid_fixed_generation_success": 9162,
+          "successful_DONE_after_admission_cutoff": 36,
+          "successful_generation_unknown_or_deviation": 0,
+          "latency_scope": "Conditional on successful fixed-output DONE within each completion window; failures/drops/unfinished retained in outcomes, never imputed latency zero."
+        },
+        "raw_event_counts": {
+          "offered": 9162,
+          "dispatch": 9162,
+          "sse_first_content": 9162,
+          "sse_finish": 9162,
+          "sse_usage": 9162,
+          "final_last_content": 9162,
+          "sse_done": 9162,
+          "result": 9162
+        },
+        "input_identity": {
+          "manifest": "4afacc7581bf32e422a447999888f803976aeceeeb09d99d3bdb92e87417124d",
+          "schedule": "cb9862b7950a111f35699be0bd973842de093637579d9ee09fd63d9aabd22e6b",
+          "entities": "55705d44b8204e328bfb8c618888dc00d9d1e5f73f57d85736217a85557db5a4",
+          "slo": {
+            "ttft_ms": 2000,
+            "tpot_ms": 50,
+            "e2e_ms": null,
+            "ttft_clock": "planned_offer"
+          },
+          "rate_rps": 30.910000000000004
+        },
+        "upstream_audit": {
+          "audit_verdict": "PASS",
+          "qualified": true,
+          "capture_complete": true,
+          "sha256": "e30cc2a0b257719b60a658068d5cadbe72efe1eecf0b5ede814a11e40eb404dd"
+        },
+        "deployment_timing": {
+          "started_mono_ns": 1380195152045360,
+          "finished_mono_ns": 1380891617123900
+        },
+        "audit_sha256": "e30cc2a0b257719b60a658068d5cadbe72efe1eecf0b5ede814a11e40eb404dd"
+      }
+    },
+    "deployment": {
+      "qualified": true,
+      "utility_rps": 26.325,
+      "offered_TTFT_mean_ms_equal_loads": 79.10404511034477,
+      "TPOT_mean_ms_equal_loads": 15.728103393510999
+    },
+    "paired_with_R4_off_e2m1": {
+      "qualified": true,
+      "on_minus_off_utility_rps": 0.0027777777777764356,
+      "on_over_off_utility_ratio": 1.0001055297593922
+    }
+  },
+  "limitations": [
+    "One postplanned extra deployment replicate on original32 heldout images, not originally prescribed3/3 completeness or independent images.",
+    "Old b1 INCONCLUSIVE and every original gate remain unchanged; no merge, p-value, CI, gain threshold or H repair.",
+    "Upstream client/audit and support share this evaluator author; root/protocol independently review source and actual reports.",
+    "Finite strict-SLO utility/oracle is conditional on all four supplemental off configurations having both qualified windows. Missing/failed/ABSTAIN preserved; no request pseudoreplication or quality/production claim."
+  ]
+}

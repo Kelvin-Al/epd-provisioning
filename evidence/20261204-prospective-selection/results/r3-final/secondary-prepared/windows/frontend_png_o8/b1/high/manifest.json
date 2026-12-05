@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "workload_id": "frontend_png_o8",
+  "block": 1,
+  "load_id": "high",
+  "phase": "service",
+  "duration_s": 300,
+  "primary_start_s": 60,
+  "primary_end_s": 240,
+  "entities_file": "entities/frontend_png_o8/heldout.jsonl",
+  "entities_sha256": "dad3cc637f37b1250780d4f7ea612365b66a569ee83e1f8bcb6325b9a316226e",
+  "schedule_file": "windows/frontend_png_o8/b1/high/requests.jsonl",
+  "schedule_sha256": "6e68e7264d0b75b62e02640d9d6d8b03d401d63543a941df49514109a65f1b42",
+  "arrival_policy": "absolute_open_loop",
+  "rate_rps": 36.70333333333334,
+  "slo": {
+    "ttft_ms": 2000,
+    "tpot_ms": 50,
+    "e2e_ms": null,
+    "ttft_clock": "planned_offer"
+  },
+  "max_inflight": 256
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "kind": "OPTIONAL_calibration_informed_secondary_S2",
+  "original_primary_unchanged": true,
+  "declared_after_common_calibration_before_other_config_probes_and_all_heldout": true,
+  "candidate_sha256": "7f1cdc2f462d158e56d625d59fcdbb902a587e685303e6af33ae2b2739da5b7a",
+  "rate_basis": {
+    "method": "components_joint",
+    "workload_id": "frontend_png_o8",
+    "config_id": "e2m4",
+    "conditional_score_rps": 33.36666666666667,
+    "factors": [
+      0.8,
+      1.1
+    ],
+    "score_is_attainable_forecast": false
+  },
+  "orders": [
+    {
+      "block": 1,
+      "configs": [
+        "e2m1",
+        "e2m4"
+      ]
+    },
+    {
+      "block": 2,
+      "configs": [
+        "e2m4",
+        "e2m1"
+      ]
+    }
+  ],
+  "load_order": [
+    "low",
+    "high"
+  ],
+  "windows": [
+    {
+      "block": 1,
+      "load_id": "low",
+      "seed": 22124010,
+      "rate_rps": 26.693333333333335,
+      "requests": 8084,
+      "manifest": "windows/frontend_png_o8/b1/low/manifest.json",
+      "manifest_sha256": "340e6ad13fdea9c2b5442a44be1cd44de9ccf0f5e96dea52738abdc27d369046",
+      "schedule_sha256": "57025b65f5e76c9320dd7194914f05780fd9af93782f08f6a77cd6d3c5b280ec"
+    },
+    {
+      "block": 1,
+      "load_id": "high",
+      "seed": 22124011,
+      "rate_rps": 36.70333333333334,
+      "requests": 11020,
+      "manifest": "windows/frontend_png_o8/b1/high/manifest.json",
+      "manifest_sha256": "4e23aa19d20191dc367c41ee365d8c4b2df1d81d923d440f1873650a991d0973",
+      "schedule_sha256": "6e68e7264d0b75b62e02640d9d6d8b03d401d63543a941df49514109a65f1b42"
+    },
+    {
+      "block": 2,
+      "load_id": "low",
+      "seed": 22124020,
+      "rate_rps": 26.693333333333335,
+      "requests": 7983,
+      "manifest": "windows/frontend_png_o8/b2/low/manifest.json",
+      "manifest_sha256": "66b97d6168d23cf38f96a57d48d6959516167998586943b12e87aac46d3d212b",
+      "schedule_sha256": "71a5e9de10c34ff9625f5f9f4d146b89a2cc42f45f57cf0cea032c3d0a0c8803"
+    },
+    {
+      "block": 2,
+      "load_id": "high",
+      "seed": 22124021,
+      "rate_rps": 36.70333333333334,
+      "requests": 11113,
+      "manifest": "windows/frontend_png_o8/b2/high/manifest.json",
+      "manifest_sha256": "9f1aed608669c32a9ddbd70603d8c0f24a48135fab05d718dbab68771dba5f93",
+      "schedule_sha256": "ef827e6b87b834d0f687c5b8357538f83842a89faf06411a4b920ef9fd7196fb"
+    }
+  ],
+  "duration_s": 300,
+  "primary_interval_s": [
+    60,
+    240
+  ],
+  "deployment_cap_seconds": 900,
+  "complete_four_deployments_seconds": 3600,
+  "admission_required_seconds": 3660,
+  "prerequisites": {
+    "all_original_24_main_completed": true,
+    "all_original_6_diagnostics_completed": true,
+    "full_stage_plus_cleanup_fits_remaining_whole_grant_and_calendar": true,
+    "selection_depends_on_main_outcomes": false
+  },
+  "input_policy": "Exact original static image/entity bytes and generation; same32 frontend heldout sources. New Poisson schedules and fresh deployment/cache roots. Legal native b1/b2 IDs are reused only in this independent S2 input/result namespace; never join S2 to primary by request_id alone.",
+  "arrival_RNG": "random.Random(22124000+block*10+load_index).expovariate(rate); round cumulative seconds*1e9",
+  "entity_RNG": "independent Random(seed XOR0x5EED) shuffled cycles",
+  "same_schedule_across_pair": true,
+  "scope": "Secondary pre-validation calibration-informed stress comparison; not original-primary evidence, no new superiority threshold or p-value, no outcome-dependent retry/shortening. All incomplete/failed observations retained; NOT_RUN if admission fails before sampling.",
+  "source_program_sha256": "0f5382dbb732839be68f3ddfcb05f5f7cfbf8ca767d6dec4a6f1133610c82c47",
+  "original_static_input_manifest_sha256": "6c47d913de11f4be827abe5cee48746ba03c68dc6d784da8e811b98ebdca61fc",
+  "heldout_entities_sha256": "dad3cc637f37b1250780d4f7ea612365b66a569ee83e1f8bcb6325b9a316226e"
+}

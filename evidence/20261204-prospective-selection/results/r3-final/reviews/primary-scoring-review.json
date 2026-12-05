@@ -1,0 +1,3449 @@
+{
+  "schema_version": 1,
+  "kind": "independent_closed_R3_primary_SSE_scoring_review",
+  "created_utc": "2026-12-05T00:09:20.427047+00:00",
+  "audit_verdict": "PASS",
+  "arithmetic_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_program_sha256": "73cc7d886d84de9edb3ce1f7d2ed38e200f39cd421332c012f2cba079907ed49",
+  "primary_selection_sha256": "614267b221223ccfa8e17c9432094c06c7dc7deedb6430e9ef157838e21c6687",
+  "primary_index_sha256": "cffc72557c4946060f8f9bc12cf6108e3fa238c70423a25a224044419f7edf33",
+  "source_core_manifest_sha256": "0eaaa5f125f6de7ea19b1901c32c753027eb9f1e7ca36a5c5261eaaf2dc62b7c",
+  "all176_source_rows_rehashed": true,
+  "planned_main_windows": 48,
+  "qualified_main_windows": 44,
+  "complete_oracle_blocks": {
+    "frontend_png_o8": 3,
+    "decoder_jpeg_o64": 2
+  },
+  "frozen_recommendations": {
+    "frontend_png_o8": {
+      "components_joint": {
+        "status": "conditional_recommendation",
+        "recommended_config": "e2m4",
+        "reasons": []
+      },
+      "classic_same_information_joint": {
+        "status": "conditional_recommendation",
+        "recommended_config": "e2m4",
+        "reasons": []
+      },
+      "X_only_joint": {
+        "status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "reasons": []
+      },
+      "empirical_short_goodput": {
+        "status": "frozen_calibration_recommendation",
+        "recommended_config": "e2m1",
+        "reasons": []
+      }
+    },
+    "decoder_jpeg_o64": {
+      "components_joint": {
+        "status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "reasons": []
+      },
+      "classic_same_information_joint": {
+        "status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "reasons": []
+      },
+      "X_only_joint": {
+        "status": "conditional_recommendation",
+        "recommended_config": "e2m1",
+        "reasons": []
+      },
+      "empirical_short_goodput": {
+        "status": "frozen_calibration_recommendation",
+        "recommended_config": "e1m1",
+        "reasons": []
+      }
+    }
+  },
+  "components_classic_same_information_complete_method_objects_exact": true,
+  "unqualified_windows_preserved": [
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "audit_verdict": "INCONCLUSIVE",
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "audit_verdict": "INCONCLUSIVE",
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "audit_verdict": "INCONCLUSIVE",
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "audit_verdict": "INCONCLUSIVE",
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212
+    }
+  ],
+  "window_arithmetic": [
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e1m1",
+      "load_id": "low",
+      "run_sha256": "ddc22e7dc3507291a22f1e07126cde9fa266ca8c98924152cfae6a3e4f48322b",
+      "events_sha256": "71930509e3b72131f34e08993b9868485cb2ce517deb0d7bbdb08d78174fbd20",
+      "audit_sha256": "ed33f4e6a81a56a13999511dc9063a21cb713dd0424d1d7ec2fddab347df9b66",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2843
+      },
+      "planned": 2843,
+      "offered": 2843,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2837,
+          "SSE_goodput_count": 2837,
+          "SSE_transport_success_count": 2837,
+          "SSE_goodput_rps": 9.456666666666667,
+          "SSE_success_rps": 9.456666666666667,
+          "planned_arrival_cohort_count": 2843,
+          "cohort_good_count": 2843,
+          "cohort_statuses": {
+            "success": 2843
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1654,
+          "SSE_goodput_count": 1654,
+          "SSE_transport_success_count": 1654,
+          "SSE_goodput_rps": 9.188888888888888,
+          "SSE_success_rps": 9.188888888888888,
+          "planned_arrival_cohort_count": 1652,
+          "cohort_good_count": 1652,
+          "cohort_statuses": {
+            "success": 1652
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "run_sha256": "e06deeaa5aa0ba1569c592d1b566fc7c25269c5e9f5ed8ec63f1031093eb88c9",
+      "events_sha256": "baf30251c87cfd94125dd89b2214675a6a159a3df52429f75f6d58fd34c60379",
+      "audit_sha256": "46fce8d7b4e00fb4bb242bb4f4403e2eb0ea46293b43e965c2b2de8a2023aa20",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3921
+      },
+      "planned": 3921,
+      "offered": 3921,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3722,
+          "SSE_goodput_count": 378,
+          "SSE_transport_success_count": 3722,
+          "SSE_goodput_rps": 1.26,
+          "SSE_success_rps": 12.406666666666666,
+          "planned_arrival_cohort_count": 3921,
+          "cohort_good_count": 378,
+          "cohort_statuses": {
+            "success": 3921
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2264,
+          "SSE_goodput_count": 0,
+          "SSE_transport_success_count": 2264,
+          "SSE_goodput_rps": 0.0,
+          "SSE_success_rps": 12.577777777777778,
+          "planned_arrival_cohort_count": 2365,
+          "cohort_good_count": 0,
+          "cohort_statuses": {
+            "success": 2365
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e1m4",
+      "load_id": "low",
+      "run_sha256": "f8e6e293ab18dd13852651bd5974b4422185cda3782b4fd5b051a16b5ac600b0",
+      "events_sha256": "dc29d5316fde810a338abba06dc620fdc006e098212b4e77e545cad355c2dd6a",
+      "audit_sha256": "90c3471fbc653d1f16a7bd6d9708dabaf33223799d7de4bb51ab6eb70aa60b71",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2843
+      },
+      "planned": 2843,
+      "offered": 2843,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2837,
+          "SSE_goodput_count": 2837,
+          "SSE_transport_success_count": 2837,
+          "SSE_goodput_rps": 9.456666666666667,
+          "SSE_success_rps": 9.456666666666667,
+          "planned_arrival_cohort_count": 2843,
+          "cohort_good_count": 2843,
+          "cohort_statuses": {
+            "success": 2843
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1654,
+          "SSE_goodput_count": 1654,
+          "SSE_transport_success_count": 1654,
+          "SSE_goodput_rps": 9.188888888888888,
+          "SSE_success_rps": 9.188888888888888,
+          "planned_arrival_cohort_count": 1652,
+          "cohort_good_count": 1652,
+          "cohort_statuses": {
+            "success": 1652
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "run_sha256": "800263f52757fd3e25ecaf1cb6c7b71e7bb3f451c3d92e35dd94c02361d0a75c",
+      "events_sha256": "ed7758cf5f46a09ca9e7979a0c07850f78fe524c0879ab25f1e9f4e44b4fba62",
+      "audit_sha256": "6448365353f4e5f6108660fed74f09f2a68ac08438d00c2ddc7077ba8dcc54ef",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3921
+      },
+      "planned": 3921,
+      "offered": 3921,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3916,
+          "SSE_goodput_count": 3916,
+          "SSE_transport_success_count": 3916,
+          "SSE_goodput_rps": 13.053333333333333,
+          "SSE_success_rps": 13.053333333333333,
+          "planned_arrival_cohort_count": 3921,
+          "cohort_good_count": 3921,
+          "cohort_statuses": {
+            "success": 3921
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2367,
+          "SSE_goodput_count": 2367,
+          "SSE_transport_success_count": 2367,
+          "SSE_goodput_rps": 13.15,
+          "SSE_success_rps": 13.15,
+          "planned_arrival_cohort_count": 2365,
+          "cohort_good_count": 2365,
+          "cohort_statuses": {
+            "success": 2365
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e2m1",
+      "load_id": "low",
+      "run_sha256": "21dfd75699b8a1e6d79262a6affe3306a65bc77976deff4906b985b05f0c900e",
+      "events_sha256": "48616e54206e6326c8e6c145e9db97b5f8cb00721f9b0b5363d9ec0cb8ba430f",
+      "audit_sha256": "86bb551c27749c8f8b3e5381e39cc76e44f20c285ac25043036ae70ab5106aef",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2843
+      },
+      "planned": 2843,
+      "offered": 2843,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2837,
+          "SSE_goodput_count": 2837,
+          "SSE_transport_success_count": 2837,
+          "SSE_goodput_rps": 9.456666666666667,
+          "SSE_success_rps": 9.456666666666667,
+          "planned_arrival_cohort_count": 2843,
+          "cohort_good_count": 2843,
+          "cohort_statuses": {
+            "success": 2843
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1654,
+          "SSE_goodput_count": 1654,
+          "SSE_transport_success_count": 1654,
+          "SSE_goodput_rps": 9.188888888888888,
+          "SSE_success_rps": 9.188888888888888,
+          "planned_arrival_cohort_count": 1652,
+          "cohort_good_count": 1652,
+          "cohort_statuses": {
+            "success": 1652
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "run_sha256": "b94432d63ceaf0d3054c112b6839624fcab4948f8dab270dac9a5cfabac70323",
+      "events_sha256": "e01e56f31bfaaf5b5b04bd7cb720c0b18693e4900128a4be8598df1ffc18dbc5",
+      "audit_sha256": "eaa1538cf0b1836a7303671b7f9c48ed2fcde0ba76fbd7e9b343200956cc839c",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3921
+      },
+      "planned": 3921,
+      "offered": 3921,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3916,
+          "SSE_goodput_count": 3916,
+          "SSE_transport_success_count": 3916,
+          "SSE_goodput_rps": 13.053333333333333,
+          "SSE_success_rps": 13.053333333333333,
+          "planned_arrival_cohort_count": 3921,
+          "cohort_good_count": 3921,
+          "cohort_statuses": {
+            "success": 3921
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2366,
+          "SSE_goodput_count": 2366,
+          "SSE_transport_success_count": 2366,
+          "SSE_goodput_rps": 13.144444444444444,
+          "SSE_success_rps": 13.144444444444444,
+          "planned_arrival_cohort_count": 2365,
+          "cohort_good_count": 2365,
+          "cohort_statuses": {
+            "success": 2365
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e2m4",
+      "load_id": "low",
+      "run_sha256": "711544562288503bcfaf6675d39a1fa2c063e97b0e3b49cbc79799df26efddf3",
+      "events_sha256": "f053f80305067b2814f38d8586128a5fba05e22386f5c6982f03d0ce71ba812b",
+      "audit_sha256": "94f8696662e5b7e41d0caf123a1790f45e42372ba1b93420b4888ea73510f625",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2843
+      },
+      "planned": 2843,
+      "offered": 2843,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2837,
+          "SSE_goodput_count": 2837,
+          "SSE_transport_success_count": 2837,
+          "SSE_goodput_rps": 9.456666666666667,
+          "SSE_success_rps": 9.456666666666667,
+          "planned_arrival_cohort_count": 2843,
+          "cohort_good_count": 2843,
+          "cohort_statuses": {
+            "success": 2843
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1654,
+          "SSE_goodput_count": 1654,
+          "SSE_transport_success_count": 1654,
+          "SSE_goodput_rps": 9.188888888888888,
+          "SSE_success_rps": 9.188888888888888,
+          "planned_arrival_cohort_count": 1652,
+          "cohort_good_count": 1652,
+          "cohort_statuses": {
+            "success": 1652
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "run_sha256": "3ae6e90d31931884cd5096ea5d613aaeb96786cee5d4122b8f295519b211e05f",
+      "events_sha256": "984854487fcca738cac3725edfee2469365a435571230628fb3c8bd942e2efd5",
+      "audit_sha256": "9d1e12098067e7a9cb5cef27c163011c3a8d7160a840fadd87a182cc3b96b5aa",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3921
+      },
+      "planned": 3921,
+      "offered": 3921,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3916,
+          "SSE_goodput_count": 3916,
+          "SSE_transport_success_count": 3916,
+          "SSE_goodput_rps": 13.053333333333333,
+          "SSE_success_rps": 13.053333333333333,
+          "planned_arrival_cohort_count": 3921,
+          "cohort_good_count": 3921,
+          "cohort_statuses": {
+            "success": 3921
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2368,
+          "SSE_goodput_count": 2368,
+          "SSE_transport_success_count": 2368,
+          "SSE_goodput_rps": 13.155555555555555,
+          "SSE_success_rps": 13.155555555555555,
+          "planned_arrival_cohort_count": 2365,
+          "cohort_good_count": 2365,
+          "cohort_statuses": {
+            "success": 2365
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e1m1",
+      "load_id": "low",
+      "run_sha256": "c5b95d39a478c74541cb602aba10848b3982c41e96b02297fc0c4bd134590c2c",
+      "events_sha256": "6689d63979d3c1960da4f95d9d3f288e0f31f30acdbb0cd42c64416397dfd290",
+      "audit_sha256": "198748c255597e088a8b52c24f381534d3dd2c4bbab331e05078fccdf91a5634",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2666
+      },
+      "planned": 2666,
+      "offered": 2666,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2658,
+          "SSE_goodput_count": 2658,
+          "SSE_transport_success_count": 2658,
+          "SSE_goodput_rps": 8.86,
+          "SSE_success_rps": 8.86,
+          "planned_arrival_cohort_count": 2666,
+          "cohort_good_count": 2666,
+          "cohort_statuses": {
+            "success": 2666
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1615,
+          "SSE_goodput_count": 1615,
+          "SSE_transport_success_count": 1615,
+          "SSE_goodput_rps": 8.972222222222221,
+          "SSE_success_rps": 8.972222222222221,
+          "planned_arrival_cohort_count": 1612,
+          "cohort_good_count": 1612,
+          "cohort_statuses": {
+            "success": 1612
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "run_sha256": "ef7945bdef9d1dbd55a454f9da4dc4a5084be508de017be125ac5ff97cf7356f",
+      "events_sha256": "823b522f9c2bf0a285acf290082f0b94c9042f023d2868a7b5d88acbafcc460d",
+      "audit_sha256": "ee799b1b97aa687c8da356459909b102d48d78d3849b26229bec0f66465103c4",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3868,
+        "rejected_overflow": 14
+      },
+      "planned": 3882,
+      "offered": 3882,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3612,
+          "SSE_goodput_count": 128,
+          "SSE_transport_success_count": 3612,
+          "SSE_goodput_rps": 0.4266666666666667,
+          "SSE_success_rps": 12.04,
+          "planned_arrival_cohort_count": 3882,
+          "cohort_good_count": 128,
+          "cohort_statuses": {
+            "success": 3868,
+            "rejected_overflow": 14
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2173,
+          "SSE_goodput_count": 0,
+          "SSE_transport_success_count": 2173,
+          "SSE_goodput_rps": 0.0,
+          "SSE_success_rps": 12.072222222222223,
+          "planned_arrival_cohort_count": 2311,
+          "cohort_good_count": 0,
+          "cohort_statuses": {
+            "success": 2311
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e1m4",
+      "load_id": "low",
+      "run_sha256": "52e14fef2ed5f24c855446052e6a844f7a02b819ffa0f1fa9b996d02c488af05",
+      "events_sha256": "8a0eb1fe327f735cba0238525201af4e661e70690215f778eed694a72ef5fe18",
+      "audit_sha256": "909fd1917eb5f5a1b7bbeeba5086aeafd9b3924f3fd89fb5ba80ec4a2fd3a86e",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2666
+      },
+      "planned": 2666,
+      "offered": 2666,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2660,
+          "SSE_goodput_count": 2660,
+          "SSE_transport_success_count": 2660,
+          "SSE_goodput_rps": 8.866666666666667,
+          "SSE_success_rps": 8.866666666666667,
+          "planned_arrival_cohort_count": 2666,
+          "cohort_good_count": 2666,
+          "cohort_statuses": {
+            "success": 2666
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1616,
+          "SSE_goodput_count": 1616,
+          "SSE_transport_success_count": 1616,
+          "SSE_goodput_rps": 8.977777777777778,
+          "SSE_success_rps": 8.977777777777778,
+          "planned_arrival_cohort_count": 1612,
+          "cohort_good_count": 1612,
+          "cohort_statuses": {
+            "success": 1612
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "run_sha256": "75e5ed4c0dcb3d50058dd1813a4801d3a8342275e704002c656c0501dcc99033",
+      "events_sha256": "f48c22d3e7a9dc760384ca0037f0758af47fad628caf0b30f943c6cd20c03ab2",
+      "audit_sha256": "5925838fe5bdeb1d3af9bf59dfa50d82638d28cd409127cbc4de1e56231e2be4",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3882
+      },
+      "planned": 3882,
+      "offered": 3882,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3873,
+          "SSE_goodput_count": 3873,
+          "SSE_transport_success_count": 3873,
+          "SSE_goodput_rps": 12.91,
+          "SSE_success_rps": 12.91,
+          "planned_arrival_cohort_count": 3882,
+          "cohort_good_count": 3882,
+          "cohort_statuses": {
+            "success": 3882
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2308,
+          "SSE_goodput_count": 2308,
+          "SSE_transport_success_count": 2308,
+          "SSE_goodput_rps": 12.822222222222223,
+          "SSE_success_rps": 12.822222222222223,
+          "planned_arrival_cohort_count": 2311,
+          "cohort_good_count": 2311,
+          "cohort_statuses": {
+            "success": 2311
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e2m1",
+      "load_id": "low",
+      "run_sha256": "1a8691b9e1231c251cdc0ec1848dafb449093ede21564b6a53fb6f74abc2edb9",
+      "events_sha256": "e482074c3e658645ddb4a08f482bbbe9b7e959aee345758cafab273774dc39c4",
+      "audit_sha256": "8d0173b9c28ae68a74dee862e0ee0e9690fcb0421aee55ca47dd884c7ae79c3f",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2666
+      },
+      "planned": 2666,
+      "offered": 2666,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2662,
+          "SSE_goodput_count": 2662,
+          "SSE_transport_success_count": 2662,
+          "SSE_goodput_rps": 8.873333333333333,
+          "SSE_success_rps": 8.873333333333333,
+          "planned_arrival_cohort_count": 2666,
+          "cohort_good_count": 2666,
+          "cohort_statuses": {
+            "success": 2666
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1616,
+          "SSE_goodput_count": 1616,
+          "SSE_transport_success_count": 1616,
+          "SSE_goodput_rps": 8.977777777777778,
+          "SSE_success_rps": 8.977777777777778,
+          "planned_arrival_cohort_count": 1612,
+          "cohort_good_count": 1612,
+          "cohort_statuses": {
+            "success": 1612
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "run_sha256": "c94ed8fce33c1cb9454077c026f189e73431e4d0338f49db3c5e5f3fc333741b",
+      "events_sha256": "a8af30e9bd0b8f6267825447827dade19b632072c8cc7c63ab647247c2565e61",
+      "audit_sha256": "3d9aba7f10bd68c9f51849cc84573846d793478e10de0757058299b7a1947f26",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3882
+      },
+      "planned": 3882,
+      "offered": 3882,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3873,
+          "SSE_goodput_count": 3873,
+          "SSE_transport_success_count": 3873,
+          "SSE_goodput_rps": 12.91,
+          "SSE_success_rps": 12.91,
+          "planned_arrival_cohort_count": 3882,
+          "cohort_good_count": 3882,
+          "cohort_statuses": {
+            "success": 3882
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2310,
+          "SSE_goodput_count": 2310,
+          "SSE_transport_success_count": 2310,
+          "SSE_goodput_rps": 12.833333333333334,
+          "SSE_success_rps": 12.833333333333334,
+          "planned_arrival_cohort_count": 2311,
+          "cohort_good_count": 2311,
+          "cohort_statuses": {
+            "success": 2311
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e2m4",
+      "load_id": "low",
+      "run_sha256": "6ca020635fc5d8ae13a47ed05b81076661909fb157a847e478564d87207ae80b",
+      "events_sha256": "4f58a2abb6282208a2babf8f99a376dd30ffd562202c9d27a92299ee0c00a2fe",
+      "audit_sha256": "17d34309e03c283ad36007c6d11ddba86e469a244384bf7e9e0c521ceb4ec000",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2666
+      },
+      "planned": 2666,
+      "offered": 2666,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2661,
+          "SSE_goodput_count": 2661,
+          "SSE_transport_success_count": 2661,
+          "SSE_goodput_rps": 8.87,
+          "SSE_success_rps": 8.87,
+          "planned_arrival_cohort_count": 2666,
+          "cohort_good_count": 2666,
+          "cohort_statuses": {
+            "success": 2666
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1616,
+          "SSE_goodput_count": 1616,
+          "SSE_transport_success_count": 1616,
+          "SSE_goodput_rps": 8.977777777777778,
+          "SSE_success_rps": 8.977777777777778,
+          "planned_arrival_cohort_count": 1612,
+          "cohort_good_count": 1612,
+          "cohort_statuses": {
+            "success": 1612
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "run_sha256": "a67b128c82b2ae6f7265f7e50491e1876df214ed31ef16226c75cc6e7a223e34",
+      "events_sha256": "46445b0f4415600326384dabed15693f013acc28ae5aa39f8e7a0555a73dc3c4",
+      "audit_sha256": "9a676a0a96eabc151d7f70a836c84441c856f3f11827e35ac3b7fe40cdf2535d",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3882
+      },
+      "planned": 3882,
+      "offered": 3882,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3873,
+          "SSE_goodput_count": 3873,
+          "SSE_transport_success_count": 3873,
+          "SSE_goodput_rps": 12.91,
+          "SSE_success_rps": 12.91,
+          "planned_arrival_cohort_count": 3882,
+          "cohort_good_count": 3882,
+          "cohort_statuses": {
+            "success": 3882
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2310,
+          "SSE_goodput_count": 2310,
+          "SSE_transport_success_count": 2310,
+          "SSE_goodput_rps": 12.833333333333334,
+          "SSE_success_rps": 12.833333333333334,
+          "planned_arrival_cohort_count": 2311,
+          "cohort_good_count": 2311,
+          "cohort_statuses": {
+            "success": 2311
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e1m1",
+      "load_id": "low",
+      "run_sha256": "b7a434a3ccc9dae6787816d9a362558b847702ca633f9555edbf92507e21c357",
+      "events_sha256": "b88ad68c8c8332a9103bbf49a3270bfacde31fa749e8dc261b440da983b06735",
+      "audit_sha256": "78fc197222f8a267ad34f46dafb044fa48c61d78e27000f872113b6f09d8f556",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2779
+      },
+      "planned": 2779,
+      "offered": 2779,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2774,
+          "SSE_goodput_count": 2774,
+          "SSE_transport_success_count": 2774,
+          "SSE_goodput_rps": 9.246666666666666,
+          "SSE_success_rps": 9.246666666666666,
+          "planned_arrival_cohort_count": 2779,
+          "cohort_good_count": 2779,
+          "cohort_statuses": {
+            "success": 2779
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1646,
+          "SSE_goodput_count": 1646,
+          "SSE_transport_success_count": 1646,
+          "SSE_goodput_rps": 9.144444444444444,
+          "SSE_success_rps": 9.144444444444444,
+          "planned_arrival_cohort_count": 1642,
+          "cohort_good_count": 1642,
+          "cohort_statuses": {
+            "success": 1642
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "run_sha256": "b5abd54842f0f86df848ee442e5fcf919ce029daf7bbb8a06f16d8ec4cdec57e",
+      "events_sha256": "bd1fd952bc566450982088c72db833020e56782f7f1a2cae04d0ef0ed9f89c78",
+      "audit_sha256": "bad6fbbee72242843f09953ba889b1d3ffe92c2b29257ca547ab312f25279cf9",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3811
+      },
+      "planned": 3811,
+      "offered": 3811,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3694,
+          "SSE_goodput_count": 242,
+          "SSE_transport_success_count": 3694,
+          "SSE_goodput_rps": 0.8066666666666666,
+          "SSE_success_rps": 12.313333333333333,
+          "planned_arrival_cohort_count": 3811,
+          "cohort_good_count": 242,
+          "cohort_statuses": {
+            "success": 3811
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2238,
+          "SSE_goodput_count": 89,
+          "SSE_transport_success_count": 2238,
+          "SSE_goodput_rps": 0.49444444444444446,
+          "SSE_success_rps": 12.433333333333334,
+          "planned_arrival_cohort_count": 2320,
+          "cohort_good_count": 89,
+          "cohort_statuses": {
+            "success": 2320
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e1m4",
+      "load_id": "low",
+      "run_sha256": "7c4bce154e216351ac1632953212d535bea569675953dfa7eb0fcbcb4efe695b",
+      "events_sha256": "7d6ee1765120ab25769b41a849229e4fc2a9413b221c4d5832df30a073d553f8",
+      "audit_sha256": "6a8fc7b08d445e167f109a448d5b11e9ef2d302501779f6a801a3f40b9fba476",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2779
+      },
+      "planned": 2779,
+      "offered": 2779,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2775,
+          "SSE_goodput_count": 2775,
+          "SSE_transport_success_count": 2775,
+          "SSE_goodput_rps": 9.25,
+          "SSE_success_rps": 9.25,
+          "planned_arrival_cohort_count": 2779,
+          "cohort_good_count": 2779,
+          "cohort_statuses": {
+            "success": 2779
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1647,
+          "SSE_goodput_count": 1647,
+          "SSE_transport_success_count": 1647,
+          "SSE_goodput_rps": 9.15,
+          "SSE_success_rps": 9.15,
+          "planned_arrival_cohort_count": 1642,
+          "cohort_good_count": 1642,
+          "cohort_statuses": {
+            "success": 1642
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "run_sha256": "db88553e1e64d60713ad029b41eb500fe8c264c7bb7b54410b2adcf438e74a37",
+      "events_sha256": "44b8730ee1edf4bd6804bfda9e01f094f68ece5c800026864456d29a8af55cd4",
+      "audit_sha256": "db25fe1c34883a7fdbb5658f3318d47cd3ccf6e46261e63d0864c1e0a369b815",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3811
+      },
+      "planned": 3811,
+      "offered": 3811,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3802,
+          "SSE_goodput_count": 3802,
+          "SSE_transport_success_count": 3802,
+          "SSE_goodput_rps": 12.673333333333334,
+          "SSE_success_rps": 12.673333333333334,
+          "planned_arrival_cohort_count": 3811,
+          "cohort_good_count": 3811,
+          "cohort_statuses": {
+            "success": 3811
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2326,
+          "SSE_goodput_count": 2326,
+          "SSE_transport_success_count": 2326,
+          "SSE_goodput_rps": 12.922222222222222,
+          "SSE_success_rps": 12.922222222222222,
+          "planned_arrival_cohort_count": 2320,
+          "cohort_good_count": 2320,
+          "cohort_statuses": {
+            "success": 2320
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e2m1",
+      "load_id": "low",
+      "run_sha256": "cea29097fa35d6b141d36d1eb2977c9f30c39d191df957dc4a0e671fe6a10c7a",
+      "events_sha256": "c7121af67fc695c9cda4c8c42919bda16fd07da7a717484b8b99d34e656f083c",
+      "audit_sha256": "0128896e8859888fc26b40997280631a8a7423e7fe3191460544f6745d998be4",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2779
+      },
+      "planned": 2779,
+      "offered": 2779,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2775,
+          "SSE_goodput_count": 2775,
+          "SSE_transport_success_count": 2775,
+          "SSE_goodput_rps": 9.25,
+          "SSE_success_rps": 9.25,
+          "planned_arrival_cohort_count": 2779,
+          "cohort_good_count": 2779,
+          "cohort_statuses": {
+            "success": 2779
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1646,
+          "SSE_goodput_count": 1646,
+          "SSE_transport_success_count": 1646,
+          "SSE_goodput_rps": 9.144444444444444,
+          "SSE_success_rps": 9.144444444444444,
+          "planned_arrival_cohort_count": 1642,
+          "cohort_good_count": 1642,
+          "cohort_statuses": {
+            "success": 1642
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "run_sha256": "ddfb3e57a8afe52d9de587d10703563147b1473dbf92b9267479177e74edd844",
+      "events_sha256": "5554d2a97e6b78fad5dee5968fb6ef47476ab828a8b412adc13909a33bc0cd51",
+      "audit_sha256": "b7728fb33289d708f3f5f9e24be865461662811a6627ffa5d6e154f51bc06f5b",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3811
+      },
+      "planned": 3811,
+      "offered": 3811,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3801,
+          "SSE_goodput_count": 3801,
+          "SSE_transport_success_count": 3801,
+          "SSE_goodput_rps": 12.67,
+          "SSE_success_rps": 12.67,
+          "planned_arrival_cohort_count": 3811,
+          "cohort_good_count": 3811,
+          "cohort_statuses": {
+            "success": 3811
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2325,
+          "SSE_goodput_count": 2325,
+          "SSE_transport_success_count": 2325,
+          "SSE_goodput_rps": 12.916666666666666,
+          "SSE_success_rps": 12.916666666666666,
+          "planned_arrival_cohort_count": 2320,
+          "cohort_good_count": 2320,
+          "cohort_statuses": {
+            "success": 2320
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e2m4",
+      "load_id": "low",
+      "run_sha256": "66d7c7e5003d6ae42c7fb955e3ff346e4f5db593e6dabe15d9a3dd27b070167f",
+      "events_sha256": "b1e39f1701ce10497b5631b998fbcc145efbe82907cf1199ef683918beb80bff",
+      "audit_sha256": "f596fc04a271b64e97723f6d45280f328542835fd29c0b371d961866e0aa14d9",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 2779
+      },
+      "planned": 2779,
+      "offered": 2779,
+      "rate_rps": 9.24,
+      "windows": {
+        "full": {
+          "SSE_success_count": 2775,
+          "SSE_goodput_count": 2775,
+          "SSE_transport_success_count": 2775,
+          "SSE_goodput_rps": 9.25,
+          "SSE_success_rps": 9.25,
+          "planned_arrival_cohort_count": 2779,
+          "cohort_good_count": 2779,
+          "cohort_statuses": {
+            "success": 2779
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 1647,
+          "SSE_goodput_count": 1647,
+          "SSE_transport_success_count": 1647,
+          "SSE_goodput_rps": 9.15,
+          "SSE_success_rps": 9.15,
+          "planned_arrival_cohort_count": 1642,
+          "cohort_good_count": 1642,
+          "cohort_statuses": {
+            "success": 1642
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "run_sha256": "3d73db1247ccc0c1af7c9f0a016b3db0e1890268378ff9c3ec4ffd5660d2a61e",
+      "events_sha256": "7eb8122425bcf5b89a48660a3c5e7a7144b1a07a8109a092abd3bcef7c55f897",
+      "audit_sha256": "66aeca3858ce2e81102038ff0601f731583bb99a073626147ee5cfc532cee440",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 3811
+      },
+      "planned": 3811,
+      "offered": 3811,
+      "rate_rps": 12.705000000000002,
+      "windows": {
+        "full": {
+          "SSE_success_count": 3801,
+          "SSE_goodput_count": 3801,
+          "SSE_transport_success_count": 3801,
+          "SSE_goodput_rps": 12.67,
+          "SSE_success_rps": 12.67,
+          "planned_arrival_cohort_count": 3811,
+          "cohort_good_count": 3811,
+          "cohort_statuses": {
+            "success": 3811
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 2327,
+          "SSE_goodput_count": 2327,
+          "SSE_transport_success_count": 2327,
+          "SSE_goodput_rps": 12.927777777777777,
+          "SSE_success_rps": 12.927777777777777,
+          "planned_arrival_cohort_count": 2320,
+          "cohort_good_count": 2320,
+          "cohort_statuses": {
+            "success": 2320
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e1m1",
+      "load_id": "low",
+      "run_sha256": "57b4658cf5e6615fca1207f0a5a4f09cf906f2461ff194207b291f9c648eceb2",
+      "events_sha256": "95d0b002ff55d3c7465744fc5be596003f4d5fbf704cc472fde823aaec73786e",
+      "audit_sha256": "a7413587f1cda46b4e2fbd4e5215fcb0bc672529db0363cfc1e17ac72881baa4",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6609
+      },
+      "planned": 6609,
+      "offered": 6609,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6582,
+          "SSE_goodput_count": 6582,
+          "SSE_transport_success_count": 6582,
+          "SSE_goodput_rps": 21.94,
+          "SSE_success_rps": 21.94,
+          "planned_arrival_cohort_count": 6609,
+          "cohort_good_count": 6609,
+          "cohort_statuses": {
+            "success": 6609
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 3898,
+          "SSE_goodput_count": 3898,
+          "SSE_transport_success_count": 3898,
+          "SSE_goodput_rps": 21.655555555555555,
+          "SSE_success_rps": 21.655555555555555,
+          "planned_arrival_cohort_count": 3895,
+          "cohort_good_count": 3895,
+          "cohort_statuses": {
+            "success": 3895
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "run_sha256": "eb320fc1f8558581f738b5637dc13f32af08a7f6829ec5da0298ca334abb34f9",
+      "events_sha256": "3f7a652585633b68a7faa62183b72082e6369ecdddbfca1200153e3ab31575e6",
+      "audit_sha256": "943396253666e0ec7575daf03df856ed32dfd5423299661d8b1743b12c7b6d54",
+      "audit_qualified": false,
+      "audit_capture_complete": false,
+      "original_audit_verdict": "INCONCLUSIVE",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": false,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9174,
+          "SSE_goodput_count": 9174,
+          "SSE_transport_success_count": 9174,
+          "SSE_goodput_rps": 30.58,
+          "SSE_success_rps": 30.58,
+          "planned_arrival_cohort_count": 9213,
+          "cohort_good_count": 9212,
+          "cohort_statuses": {
+            "success": 9212,
+            "not_dispatched_deadline": 1
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5467,
+          "SSE_goodput_count": 5467,
+          "SSE_transport_success_count": 5467,
+          "SSE_goodput_rps": 30.372222222222224,
+          "SSE_success_rps": 30.372222222222224,
+          "planned_arrival_cohort_count": 5483,
+          "cohort_good_count": 5483,
+          "cohort_statuses": {
+            "success": 5483
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e1m4",
+      "load_id": "low",
+      "run_sha256": "ee3f393471cd761db4f2380d69321a05e8e6a0469d64f171aca15fda7057fb39",
+      "events_sha256": "1de8c649c5264a1c47e34d164589816f6f3f8587b5871ab2e9bd7c4f5cb09340",
+      "audit_sha256": "e13bcb97057e6c10059a07cf0b70c9d1a8b8e0464f5fcd08b3c294ef1da5dc08",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6609
+      },
+      "planned": 6609,
+      "offered": 6609,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6581,
+          "SSE_goodput_count": 6581,
+          "SSE_transport_success_count": 6581,
+          "SSE_goodput_rps": 21.936666666666667,
+          "SSE_success_rps": 21.936666666666667,
+          "planned_arrival_cohort_count": 6609,
+          "cohort_good_count": 6609,
+          "cohort_statuses": {
+            "success": 6609
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 3896,
+          "SSE_goodput_count": 3896,
+          "SSE_transport_success_count": 3896,
+          "SSE_goodput_rps": 21.644444444444446,
+          "SSE_success_rps": 21.644444444444446,
+          "planned_arrival_cohort_count": 3895,
+          "cohort_good_count": 3895,
+          "cohort_statuses": {
+            "success": 3895
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "run_sha256": "4fb3b36ec78c4d1d859cb02f3bc33a2da750cd21f5a8362003a9ca845a36f0cf",
+      "events_sha256": "b8be8795fecc5c09b4a8d2c48beaba6af01fc587883333cf628ce3c98a72150e",
+      "audit_sha256": "a9b8c4c6f42a847664a5337e59b42ee193bcd417af522cabf31344b9d9d920d5",
+      "audit_qualified": false,
+      "audit_capture_complete": false,
+      "original_audit_verdict": "INCONCLUSIVE",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": false,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9176,
+          "SSE_goodput_count": 9176,
+          "SSE_transport_success_count": 9176,
+          "SSE_goodput_rps": 30.586666666666666,
+          "SSE_success_rps": 30.586666666666666,
+          "planned_arrival_cohort_count": 9213,
+          "cohort_good_count": 9212,
+          "cohort_statuses": {
+            "success": 9212,
+            "not_dispatched_deadline": 1
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5466,
+          "SSE_goodput_count": 5466,
+          "SSE_transport_success_count": 5466,
+          "SSE_goodput_rps": 30.366666666666667,
+          "SSE_success_rps": 30.366666666666667,
+          "planned_arrival_cohort_count": 5483,
+          "cohort_good_count": 5483,
+          "cohort_statuses": {
+            "success": 5483
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m1",
+      "load_id": "low",
+      "run_sha256": "8a7e01a15bb58a4cf70f9857a66d0c64ae499d67e07be3cd8357a3af702accfe",
+      "events_sha256": "9325367724c833d14efbe7183001293017c5ec383a4cc7da5f0e462428f73274",
+      "audit_sha256": "5a62947a69df1421b9fa3ba6dc5b2369c32798ceafe87b32ac34be608a040d8e",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6609
+      },
+      "planned": 6609,
+      "offered": 6609,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6581,
+          "SSE_goodput_count": 6581,
+          "SSE_transport_success_count": 6581,
+          "SSE_goodput_rps": 21.936666666666667,
+          "SSE_success_rps": 21.936666666666667,
+          "planned_arrival_cohort_count": 6609,
+          "cohort_good_count": 6609,
+          "cohort_statuses": {
+            "success": 6609
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 3895,
+          "SSE_goodput_count": 3895,
+          "SSE_transport_success_count": 3895,
+          "SSE_goodput_rps": 21.63888888888889,
+          "SSE_success_rps": 21.63888888888889,
+          "planned_arrival_cohort_count": 3895,
+          "cohort_good_count": 3895,
+          "cohort_statuses": {
+            "success": 3895
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "run_sha256": "8358e67f837fc233c8a72a9930e4a574a0b23be61c5221b803cbae9430454192",
+      "events_sha256": "29bd642d2ddde917e63ca477b9b02cf3b6dab53ae62bc28ac4118da2e936c8fe",
+      "audit_sha256": "d4aac383f2516f52a08935f088a62b913633c9e24ef5507264515ef26c0c5031",
+      "audit_qualified": false,
+      "audit_capture_complete": false,
+      "original_audit_verdict": "INCONCLUSIVE",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": false,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9177,
+          "SSE_goodput_count": 9177,
+          "SSE_transport_success_count": 9177,
+          "SSE_goodput_rps": 30.59,
+          "SSE_success_rps": 30.59,
+          "planned_arrival_cohort_count": 9213,
+          "cohort_good_count": 9212,
+          "cohort_statuses": {
+            "success": 9212,
+            "not_dispatched_deadline": 1
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5467,
+          "SSE_goodput_count": 5467,
+          "SSE_transport_success_count": 5467,
+          "SSE_goodput_rps": 30.372222222222224,
+          "SSE_success_rps": 30.372222222222224,
+          "planned_arrival_cohort_count": 5483,
+          "cohort_good_count": 5483,
+          "cohort_statuses": {
+            "success": 5483
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m4",
+      "load_id": "low",
+      "run_sha256": "14528a7973812791bb2d52dad083ed8d26c0f98b8351add0352f3386f6514353",
+      "events_sha256": "4fd30c5c6558482824dd6606d1c74d6f9dac3f1bad34f7451f778fabfd1d78ca",
+      "audit_sha256": "12e24b039501dccf871ba14dbbba2c32a7210ee3a0e040e3ef5148173f289783",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6609
+      },
+      "planned": 6609,
+      "offered": 6609,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6581,
+          "SSE_goodput_count": 6581,
+          "SSE_transport_success_count": 6581,
+          "SSE_goodput_rps": 21.936666666666667,
+          "SSE_success_rps": 21.936666666666667,
+          "planned_arrival_cohort_count": 6609,
+          "cohort_good_count": 6609,
+          "cohort_statuses": {
+            "success": 6609
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 3895,
+          "SSE_goodput_count": 3895,
+          "SSE_transport_success_count": 3895,
+          "SSE_goodput_rps": 21.63888888888889,
+          "SSE_success_rps": 21.63888888888889,
+          "planned_arrival_cohort_count": 3895,
+          "cohort_good_count": 3895,
+          "cohort_statuses": {
+            "success": 3895
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "run_sha256": "40b224195483f9279c18346413fcd98db1c55b19fe5984b551d61024f2e223f2",
+      "events_sha256": "a9f9240ed3642579cdfb07c89e500c90217a786c75464c1c290959eb421ca0b3",
+      "audit_sha256": "80b7fbd82f2eb5d47272ea64d699f3959a1834a5c5ea6e5e4ba1224610ac7505",
+      "audit_qualified": false,
+      "audit_capture_complete": false,
+      "original_audit_verdict": "INCONCLUSIVE",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": false,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [
+        "not every frozen open-loop arrival was offered; unoffered scheduled slots retained"
+      ],
+      "outcomes": {
+        "success": 9212,
+        "not_dispatched_deadline": 1
+      },
+      "planned": 9213,
+      "offered": 9212,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9174,
+          "SSE_goodput_count": 9174,
+          "SSE_transport_success_count": 9174,
+          "SSE_goodput_rps": 30.58,
+          "SSE_success_rps": 30.58,
+          "planned_arrival_cohort_count": 9213,
+          "cohort_good_count": 9212,
+          "cohort_statuses": {
+            "success": 9212,
+            "not_dispatched_deadline": 1
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5467,
+          "SSE_goodput_count": 5467,
+          "SSE_transport_success_count": 5467,
+          "SSE_goodput_rps": 30.372222222222224,
+          "SSE_success_rps": 30.372222222222224,
+          "planned_arrival_cohort_count": 5483,
+          "cohort_good_count": 5483,
+          "cohort_statuses": {
+            "success": 5483
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e1m1",
+      "load_id": "low",
+      "run_sha256": "ae97a71b8b05554d31699672dad08faaec1e46ba12652dd85bfefdd466b3afbc",
+      "events_sha256": "396fb3ffe6b8262ecadcc26de0bd9332fe5f31fd49e820a26f0855a20bbc9be7",
+      "audit_sha256": "75e057cf686304ab01fa78df4c13e95113faf7460f0ed8016cb3a78a78d09cee",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6647
+      },
+      "planned": 6647,
+      "offered": 6647,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6631,
+          "SSE_goodput_count": 6631,
+          "SSE_transport_success_count": 6631,
+          "SSE_goodput_rps": 22.10333333333333,
+          "SSE_success_rps": 22.10333333333333,
+          "planned_arrival_cohort_count": 6647,
+          "cohort_good_count": 6647,
+          "cohort_statuses": {
+            "success": 6647
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4029,
+          "SSE_goodput_count": 4029,
+          "SSE_transport_success_count": 4029,
+          "SSE_goodput_rps": 22.383333333333333,
+          "SSE_success_rps": 22.383333333333333,
+          "planned_arrival_cohort_count": 4033,
+          "cohort_good_count": 4033,
+          "cohort_statuses": {
+            "success": 4033
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "run_sha256": "e347ddbebda4839415f67e7a4726d9473dc18b516e9119ddc5e6f08d9270e473",
+      "events_sha256": "422037bba2ad771ea3dc2e36bf13d3afcb862839f465297269ce16cb0bacf8be",
+      "audit_sha256": "49075315519d3f49f83f90e9071aead4f8ab78dd66d3f9cce46663e42eae0256",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9265
+      },
+      "planned": 9265,
+      "offered": 9265,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9225,
+          "SSE_goodput_count": 9225,
+          "SSE_transport_success_count": 9225,
+          "SSE_goodput_rps": 30.75,
+          "SSE_success_rps": 30.75,
+          "planned_arrival_cohort_count": 9265,
+          "cohort_good_count": 9265,
+          "cohort_statuses": {
+            "success": 9265
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5473,
+          "SSE_goodput_count": 5473,
+          "SSE_transport_success_count": 5473,
+          "SSE_goodput_rps": 30.405555555555555,
+          "SSE_success_rps": 30.405555555555555,
+          "planned_arrival_cohort_count": 5472,
+          "cohort_good_count": 5472,
+          "cohort_statuses": {
+            "success": 5472
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e1m4",
+      "load_id": "low",
+      "run_sha256": "2179ef0f141e93a8dd9ef7d9515a34723f277ddd34618c104e15aed1f345777d",
+      "events_sha256": "2a4dbdee05a8b224e270231331075ee07936f45d90cd45fddac4bacc802e58d2",
+      "audit_sha256": "32641d4dc48bee170c45ea862f5f6915b4b8a2fa6fbc772dd22d5b601b105705",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6647
+      },
+      "planned": 6647,
+      "offered": 6647,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6628,
+          "SSE_goodput_count": 6628,
+          "SSE_transport_success_count": 6628,
+          "SSE_goodput_rps": 22.093333333333334,
+          "SSE_success_rps": 22.093333333333334,
+          "planned_arrival_cohort_count": 6647,
+          "cohort_good_count": 6647,
+          "cohort_statuses": {
+            "success": 6647
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4030,
+          "SSE_goodput_count": 4030,
+          "SSE_transport_success_count": 4030,
+          "SSE_goodput_rps": 22.38888888888889,
+          "SSE_success_rps": 22.38888888888889,
+          "planned_arrival_cohort_count": 4033,
+          "cohort_good_count": 4033,
+          "cohort_statuses": {
+            "success": 4033
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "run_sha256": "3383bda6a06494f0276294ec7b9bbbc9582222c7c477c1d16de32f83a9f4f50d",
+      "events_sha256": "b182d16eb6fcc4d4645cbd21823504957228e496afae615f894d0f28b88d4501",
+      "audit_sha256": "49bf297309bbf1d6e264707e6fdda79614a2a917d59e82604f7b09f100ea1334",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9265
+      },
+      "planned": 9265,
+      "offered": 9265,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9225,
+          "SSE_goodput_count": 9225,
+          "SSE_transport_success_count": 9225,
+          "SSE_goodput_rps": 30.75,
+          "SSE_success_rps": 30.75,
+          "planned_arrival_cohort_count": 9265,
+          "cohort_good_count": 9265,
+          "cohort_statuses": {
+            "success": 9265
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5473,
+          "SSE_goodput_count": 5473,
+          "SSE_transport_success_count": 5473,
+          "SSE_goodput_rps": 30.405555555555555,
+          "SSE_success_rps": 30.405555555555555,
+          "planned_arrival_cohort_count": 5472,
+          "cohort_good_count": 5472,
+          "cohort_statuses": {
+            "success": 5472
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e2m1",
+      "load_id": "low",
+      "run_sha256": "eb7f65910a40f345c66ffec8594d92de7723dbd7c412170065550c0039555dd2",
+      "events_sha256": "cff250bc7cce621bb41e307755a85911def2dbfcb627987c3149e8e3032aff27",
+      "audit_sha256": "3be14a23eb7223383c1cb1a60d1ec1b6518383229674a23d86c0d92e65068f12",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6647
+      },
+      "planned": 6647,
+      "offered": 6647,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6630,
+          "SSE_goodput_count": 6630,
+          "SSE_transport_success_count": 6630,
+          "SSE_goodput_rps": 22.1,
+          "SSE_success_rps": 22.1,
+          "planned_arrival_cohort_count": 6647,
+          "cohort_good_count": 6647,
+          "cohort_statuses": {
+            "success": 6647
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4031,
+          "SSE_goodput_count": 4031,
+          "SSE_transport_success_count": 4031,
+          "SSE_goodput_rps": 22.394444444444446,
+          "SSE_success_rps": 22.394444444444446,
+          "planned_arrival_cohort_count": 4033,
+          "cohort_good_count": 4033,
+          "cohort_statuses": {
+            "success": 4033
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "run_sha256": "a74e54d4762193d95d1282b75ac0bc51c3c50951457269fc9cae2b87e316103d",
+      "events_sha256": "b39352ab953fbee5ae0ae811fa8f2ce67bb2c89aa5b421fc4d9bfb1bb09d2c70",
+      "audit_sha256": "374d4e39af3acca688b2253fb1675554c57808837f12b678addad4f3ac3016d2",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9265
+      },
+      "planned": 9265,
+      "offered": 9265,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9226,
+          "SSE_goodput_count": 9226,
+          "SSE_transport_success_count": 9226,
+          "SSE_goodput_rps": 30.753333333333334,
+          "SSE_success_rps": 30.753333333333334,
+          "planned_arrival_cohort_count": 9265,
+          "cohort_good_count": 9265,
+          "cohort_statuses": {
+            "success": 9265
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5473,
+          "SSE_goodput_count": 5473,
+          "SSE_transport_success_count": 5473,
+          "SSE_goodput_rps": 30.405555555555555,
+          "SSE_success_rps": 30.405555555555555,
+          "planned_arrival_cohort_count": 5472,
+          "cohort_good_count": 5472,
+          "cohort_statuses": {
+            "success": 5472
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e2m4",
+      "load_id": "low",
+      "run_sha256": "575aa8909592672255e93e94b798bad86e9e4b008de7987c9c14f495f62bb04c",
+      "events_sha256": "5387f04ac0800aa9cc5f33cbe15cb70a8fba352e5a1f134d31abda2c8f18ba54",
+      "audit_sha256": "3d94c3aa11126bb34cdec69f7acb1c92d1a8c1b77592160de24c2e93b927e181",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6647
+      },
+      "planned": 6647,
+      "offered": 6647,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6629,
+          "SSE_goodput_count": 6629,
+          "SSE_transport_success_count": 6629,
+          "SSE_goodput_rps": 22.096666666666668,
+          "SSE_success_rps": 22.096666666666668,
+          "planned_arrival_cohort_count": 6647,
+          "cohort_good_count": 6647,
+          "cohort_statuses": {
+            "success": 6647
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4028,
+          "SSE_goodput_count": 4028,
+          "SSE_transport_success_count": 4028,
+          "SSE_goodput_rps": 22.377777777777776,
+          "SSE_success_rps": 22.377777777777776,
+          "planned_arrival_cohort_count": 4033,
+          "cohort_good_count": 4033,
+          "cohort_statuses": {
+            "success": 4033
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "run_sha256": "49dc85c325ca422337b357f7be8fb49f837afa100e88bc429b247b13512c27d6",
+      "events_sha256": "cf2b4d173a19f538aa686c83ad3e202d8617f0fdae1322cbca77be717117f026",
+      "audit_sha256": "5384b84e6d77c7685c77724aaced6ff2d4b90191cef92fee80985f956c59c436",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9265
+      },
+      "planned": 9265,
+      "offered": 9265,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9223,
+          "SSE_goodput_count": 9223,
+          "SSE_transport_success_count": 9223,
+          "SSE_goodput_rps": 30.743333333333332,
+          "SSE_success_rps": 30.743333333333332,
+          "planned_arrival_cohort_count": 9265,
+          "cohort_good_count": 9265,
+          "cohort_statuses": {
+            "success": 9265
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5471,
+          "SSE_goodput_count": 5471,
+          "SSE_transport_success_count": 5471,
+          "SSE_goodput_rps": 30.394444444444446,
+          "SSE_success_rps": 30.394444444444446,
+          "planned_arrival_cohort_count": 5472,
+          "cohort_good_count": 5472,
+          "cohort_statuses": {
+            "success": 5472
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e1m1",
+      "load_id": "low",
+      "run_sha256": "6424553a3dca09c48de4805f0014eda12645a400a6a3fe571db853a0708c29f5",
+      "events_sha256": "f372490b684e8f66a72440fe4328ce12df3aab090f7a26b74bca8ebf77cb9569",
+      "audit_sha256": "6cb88476516f170aa4672b479a609cbc1404ceb270621869e80d8955726ed091",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6757
+      },
+      "planned": 6757,
+      "offered": 6757,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6732,
+          "SSE_goodput_count": 6732,
+          "SSE_transport_success_count": 6732,
+          "SSE_goodput_rps": 22.44,
+          "SSE_success_rps": 22.44,
+          "planned_arrival_cohort_count": 6757,
+          "cohort_good_count": 6757,
+          "cohort_statuses": {
+            "success": 6757
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4005,
+          "SSE_goodput_count": 4005,
+          "SSE_transport_success_count": 4005,
+          "SSE_goodput_rps": 22.25,
+          "SSE_success_rps": 22.25,
+          "planned_arrival_cohort_count": 4006,
+          "cohort_good_count": 4006,
+          "cohort_statuses": {
+            "success": 4006
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e1m1",
+      "load_id": "high",
+      "run_sha256": "4a91f0cb2f5cd20c2211fbb4b7b400e2d11dd73a1fabbcb298a63ede1a6e5ad9",
+      "events_sha256": "ddbeae4b7663284f206c12905c0d33368ce9a1cbb05792ff84e15aeaacc77866",
+      "audit_sha256": "37fa74de8cd91f044cbf503268d350c19970456509a280f991b0c343b7f85c31",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9293
+      },
+      "planned": 9293,
+      "offered": 9293,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9257,
+          "SSE_goodput_count": 9257,
+          "SSE_transport_success_count": 9257,
+          "SSE_goodput_rps": 30.856666666666666,
+          "SSE_success_rps": 30.856666666666666,
+          "planned_arrival_cohort_count": 9293,
+          "cohort_good_count": 9293,
+          "cohort_statuses": {
+            "success": 9293
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5537,
+          "SSE_goodput_count": 5537,
+          "SSE_transport_success_count": 5537,
+          "SSE_goodput_rps": 30.761111111111113,
+          "SSE_success_rps": 30.761111111111113,
+          "planned_arrival_cohort_count": 5533,
+          "cohort_good_count": 5533,
+          "cohort_statuses": {
+            "success": 5533
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e1m4",
+      "load_id": "low",
+      "run_sha256": "42454907838a09004b1736929bc761d52b07cc8a3d847243053e327c4988712f",
+      "events_sha256": "80101f98cb69147b40aecfac9b5410dd4d541c6c727532b0b8453f8ad415249b",
+      "audit_sha256": "db7a07f050994ac6a7ec347a1c483248b2c30ae87279d714ddb8b098a0fcbcd1",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6757
+      },
+      "planned": 6757,
+      "offered": 6757,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6732,
+          "SSE_goodput_count": 6732,
+          "SSE_transport_success_count": 6732,
+          "SSE_goodput_rps": 22.44,
+          "SSE_success_rps": 22.44,
+          "planned_arrival_cohort_count": 6757,
+          "cohort_good_count": 6757,
+          "cohort_statuses": {
+            "success": 6757
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4005,
+          "SSE_goodput_count": 4005,
+          "SSE_transport_success_count": 4005,
+          "SSE_goodput_rps": 22.25,
+          "SSE_success_rps": 22.25,
+          "planned_arrival_cohort_count": 4006,
+          "cohort_good_count": 4006,
+          "cohort_statuses": {
+            "success": 4006
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e1m4",
+      "load_id": "high",
+      "run_sha256": "50d6bdee2f42d7d37704c700bb963645b383c3ac4fa038c72a882eb343febd6d",
+      "events_sha256": "b2f301feb5be744eac09ae73c72fdcc9a3e9e4fef38fdce90e44b50f37cc903b",
+      "audit_sha256": "39dac19b8fda219b7acb87bf3db8154623b59f36021a46945c3528b58beb216a",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9293
+      },
+      "planned": 9293,
+      "offered": 9293,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9258,
+          "SSE_goodput_count": 9258,
+          "SSE_transport_success_count": 9258,
+          "SSE_goodput_rps": 30.86,
+          "SSE_success_rps": 30.86,
+          "planned_arrival_cohort_count": 9293,
+          "cohort_good_count": 9293,
+          "cohort_statuses": {
+            "success": 9293
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5535,
+          "SSE_goodput_count": 5535,
+          "SSE_transport_success_count": 5535,
+          "SSE_goodput_rps": 30.75,
+          "SSE_success_rps": 30.75,
+          "planned_arrival_cohort_count": 5533,
+          "cohort_good_count": 5533,
+          "cohort_statuses": {
+            "success": 5533
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e2m1",
+      "load_id": "low",
+      "run_sha256": "54c2b82a8ac7567c20e818c8c39a5b9cf4ae6e4f32847269ae5575fe67b66510",
+      "events_sha256": "a7c23cf0966ec7e2610c4f1478048d9b6edca0fd6d1eaa2c1c5411e2781abe05",
+      "audit_sha256": "4e92bfcf029d3626f573973195cb51aacba160f7809d131b6adf5522f0183d5f",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6757
+      },
+      "planned": 6757,
+      "offered": 6757,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6733,
+          "SSE_goodput_count": 6733,
+          "SSE_transport_success_count": 6733,
+          "SSE_goodput_rps": 22.44333333333333,
+          "SSE_success_rps": 22.44333333333333,
+          "planned_arrival_cohort_count": 6757,
+          "cohort_good_count": 6757,
+          "cohort_statuses": {
+            "success": 6757
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4004,
+          "SSE_goodput_count": 4004,
+          "SSE_transport_success_count": 4004,
+          "SSE_goodput_rps": 22.244444444444444,
+          "SSE_success_rps": 22.244444444444444,
+          "planned_arrival_cohort_count": 4006,
+          "cohort_good_count": 4006,
+          "cohort_statuses": {
+            "success": 4006
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e2m1",
+      "load_id": "high",
+      "run_sha256": "c07afcdb69116fc742af7197ec9d4c2839d1980240c0fff033c9c25ba654ba53",
+      "events_sha256": "8c4725fef48a0d6a3582cdbfd39caa41aa78994ca6fd14b9dcd9a933a48355b6",
+      "audit_sha256": "3249fc90ce052227b803cbfec01017c6d9dc45ea34f495514af1b7443d6d2961",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9293
+      },
+      "planned": 9293,
+      "offered": 9293,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9260,
+          "SSE_goodput_count": 9260,
+          "SSE_transport_success_count": 9260,
+          "SSE_goodput_rps": 30.866666666666667,
+          "SSE_success_rps": 30.866666666666667,
+          "planned_arrival_cohort_count": 9293,
+          "cohort_good_count": 9293,
+          "cohort_statuses": {
+            "success": 9293
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5531,
+          "SSE_goodput_count": 5531,
+          "SSE_transport_success_count": 5531,
+          "SSE_goodput_rps": 30.727777777777778,
+          "SSE_success_rps": 30.727777777777778,
+          "planned_arrival_cohort_count": 5533,
+          "cohort_good_count": 5533,
+          "cohort_statuses": {
+            "success": 5533
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e2m4",
+      "load_id": "low",
+      "run_sha256": "afac74789c323c8da678c7caf8a387275adc46551d188d73ba97686e90ffed16",
+      "events_sha256": "34570df0637ddb15566a3dec389542a615edc1f4b31507967a951d61c6f7d157",
+      "audit_sha256": "323722b6785aa021bb7f0458c8b10c94de40ead8a857e4a436ce0a2d6c640dd7",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 6757
+      },
+      "planned": 6757,
+      "offered": 6757,
+      "rate_rps": 22.480000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 6733,
+          "SSE_goodput_count": 6733,
+          "SSE_transport_success_count": 6733,
+          "SSE_goodput_rps": 22.44333333333333,
+          "SSE_success_rps": 22.44333333333333,
+          "planned_arrival_cohort_count": 6757,
+          "cohort_good_count": 6757,
+          "cohort_statuses": {
+            "success": 6757
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 4005,
+          "SSE_goodput_count": 4005,
+          "SSE_transport_success_count": 4005,
+          "SSE_goodput_rps": 22.25,
+          "SSE_success_rps": 22.25,
+          "planned_arrival_cohort_count": 4006,
+          "cohort_good_count": 4006,
+          "cohort_statuses": {
+            "success": 4006
+          },
+          "seconds": 180
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "config_id": "e2m4",
+      "load_id": "high",
+      "run_sha256": "2a27e36a1e9a54ded65905c804b0c7bc9d3c5e36553381fd610eb224b1820824",
+      "events_sha256": "c1fa9de8a2128d6a3b28ef6949fd949ecc52813fd46c0d05ec65f762bc71a223",
+      "audit_sha256": "fb8ce6c04a8bac3fd8c51c1985c46fa9df32e0c337cbadc00140deb8dc19d80a",
+      "audit_qualified": true,
+      "audit_capture_complete": true,
+      "original_audit_verdict": "PASS",
+      "qualification_checks": {
+        "actual_tokens": true,
+        "cold_cache": true,
+        "complete_capture": true,
+        "input_identity": true,
+        "physical_forward": true,
+        "source_runtime_identity": true
+      },
+      "missing_or_unknown": [],
+      "outcomes": {
+        "success": 9293
+      },
+      "planned": 9293,
+      "offered": 9293,
+      "rate_rps": 30.910000000000004,
+      "windows": {
+        "full": {
+          "SSE_success_count": 9261,
+          "SSE_goodput_count": 9261,
+          "SSE_transport_success_count": 9261,
+          "SSE_goodput_rps": 30.87,
+          "SSE_success_rps": 30.87,
+          "planned_arrival_cohort_count": 9293,
+          "cohort_good_count": 9293,
+          "cohort_statuses": {
+            "success": 9293
+          },
+          "seconds": 300
+        },
+        "primary": {
+          "SSE_success_count": 5536,
+          "SSE_goodput_count": 5536,
+          "SSE_transport_success_count": 5536,
+          "SSE_goodput_rps": 30.755555555555556,
+          "SSE_success_rps": 30.755555555555556,
+          "planned_arrival_cohort_count": 5533,
+          "cohort_good_count": 5533,
+          "cohort_statuses": {
+            "success": 5533
+          },
+          "seconds": 180
+        }
+      }
+    }
+  ],
+  "blocks_independent_arithmetic": [
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 1,
+      "oracle_complete": true,
+      "configuration_utility_rps": {
+        "e1m1": 4.594444444444444,
+        "e1m4": 11.169444444444444,
+        "e2m1": 11.166666666666666,
+        "e2m4": 11.17222222222222
+      },
+      "oracle_utility_rps": 11.17222222222222,
+      "methods": {
+        "components_joint": {
+          "recommended_config": "e2m4",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.17222222222222,
+          "selected_utility_rps": 11.17222222222222,
+          "oracle_utility_rps": 11.17222222222222,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.4316807738814994,
+          "baseline_absolute_difference_rps": 6.577777777777777
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m4",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.17222222222222,
+          "selected_utility_rps": 11.17222222222222,
+          "oracle_utility_rps": 11.17222222222222,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.4316807738814994,
+          "baseline_absolute_difference_rps": 6.577777777777777
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.166666666666666,
+          "selected_utility_rps": 11.166666666666666,
+          "oracle_utility_rps": 11.17222222222222,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.005555555555554648,
+          "relative_oracle_regret": 0.0004972650422674473,
+          "baseline_ratio": 2.430471584038694,
+          "baseline_absolute_difference_rps": 6.572222222222222
+        },
+        "empirical_short_goodput": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.166666666666666,
+          "selected_utility_rps": 11.166666666666666,
+          "oracle_utility_rps": 11.17222222222222,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.005555555555554648,
+          "relative_oracle_regret": 0.0004972650422674473,
+          "baseline_ratio": 2.430471584038694,
+          "baseline_absolute_difference_rps": 6.572222222222222
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 2,
+      "oracle_complete": true,
+      "configuration_utility_rps": {
+        "e1m1": 4.486111111111111,
+        "e1m4": 10.9,
+        "e2m1": 10.905555555555555,
+        "e2m4": 10.905555555555555
+      },
+      "oracle_utility_rps": 10.905555555555555,
+      "methods": {
+        "components_joint": {
+          "recommended_config": "e2m4",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 10.905555555555555,
+          "selected_utility_rps": 10.905555555555555,
+          "oracle_utility_rps": 10.905555555555555,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.4309597523219817,
+          "baseline_absolute_difference_rps": 6.419444444444444
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m4",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 10.905555555555555,
+          "selected_utility_rps": 10.905555555555555,
+          "oracle_utility_rps": 10.905555555555555,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.4309597523219817,
+          "baseline_absolute_difference_rps": 6.419444444444444
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 10.905555555555555,
+          "selected_utility_rps": 10.905555555555555,
+          "oracle_utility_rps": 10.905555555555555,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.4309597523219817,
+          "baseline_absolute_difference_rps": 6.419444444444444
+        },
+        "empirical_short_goodput": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 10.905555555555555,
+          "selected_utility_rps": 10.905555555555555,
+          "oracle_utility_rps": 10.905555555555555,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.4309597523219817,
+          "baseline_absolute_difference_rps": 6.419444444444444
+        }
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "block": 3,
+      "oracle_complete": true,
+      "configuration_utility_rps": {
+        "e1m1": 4.819444444444445,
+        "e1m4": 11.036111111111111,
+        "e2m1": 11.030555555555555,
+        "e2m4": 11.038888888888888
+      },
+      "oracle_utility_rps": 11.038888888888888,
+      "methods": {
+        "components_joint": {
+          "recommended_config": "e2m4",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.038888888888888,
+          "selected_utility_rps": 11.038888888888888,
+          "oracle_utility_rps": 11.038888888888888,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.2904899135446684,
+          "baseline_absolute_difference_rps": 6.219444444444443
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m4",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.038888888888888,
+          "selected_utility_rps": 11.038888888888888,
+          "oracle_utility_rps": 11.038888888888888,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 2.2904899135446684,
+          "baseline_absolute_difference_rps": 6.219444444444443
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.030555555555555,
+          "selected_utility_rps": 11.030555555555555,
+          "oracle_utility_rps": 11.038888888888888,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.00833333333333286,
+          "relative_oracle_regret": 0.0007549068948162631,
+          "baseline_ratio": 2.2887608069164265,
+          "baseline_absolute_difference_rps": 6.21111111111111
+        },
+        "empirical_short_goodput": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 11.030555555555555,
+          "selected_utility_rps": 11.030555555555555,
+          "oracle_utility_rps": 11.038888888888888,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.00833333333333286,
+          "relative_oracle_regret": 0.0007549068948162631,
+          "baseline_ratio": 2.2887608069164265,
+          "baseline_absolute_difference_rps": 6.21111111111111
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 1,
+      "oracle_complete": false,
+      "configuration_utility_rps": {},
+      "oracle_utility_rps": null,
+      "methods": {
+        "components_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": false,
+          "observed_selected_utility_rps": null
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": false,
+          "observed_selected_utility_rps": null
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": false,
+          "observed_selected_utility_rps": null
+        },
+        "empirical_short_goodput": {
+          "recommended_config": "e1m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": false,
+          "observed_selected_utility_rps": null
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 2,
+      "oracle_complete": true,
+      "configuration_utility_rps": {
+        "e1m1": 26.394444444444446,
+        "e1m4": 26.397222222222222,
+        "e2m1": 26.4,
+        "e2m4": 26.386111111111113
+      },
+      "oracle_utility_rps": 26.4,
+      "methods": {
+        "components_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.4,
+          "selected_utility_rps": 26.4,
+          "oracle_utility_rps": 26.4,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 1.0002104820037885,
+          "baseline_absolute_difference_rps": 0.005555555555552871
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.4,
+          "selected_utility_rps": 26.4,
+          "oracle_utility_rps": 26.4,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 1.0002104820037885,
+          "baseline_absolute_difference_rps": 0.005555555555552871
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.4,
+          "selected_utility_rps": 26.4,
+          "oracle_utility_rps": 26.4,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 1.0002104820037885,
+          "baseline_absolute_difference_rps": 0.005555555555552871
+        },
+        "empirical_short_goodput": {
+          "recommended_config": "e1m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.394444444444446,
+          "selected_utility_rps": 26.394444444444446,
+          "oracle_utility_rps": 26.4,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.005555555555552871,
+          "relative_oracle_regret": 0.00021043771043760878,
+          "baseline_ratio": 1.0,
+          "baseline_absolute_difference_rps": 0.0
+        }
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "block": 3,
+      "oracle_complete": true,
+      "configuration_utility_rps": {
+        "e1m1": 26.505555555555556,
+        "e1m4": 26.5,
+        "e2m1": 26.48611111111111,
+        "e2m4": 26.50277777777778
+      },
+      "oracle_utility_rps": 26.505555555555556,
+      "methods": {
+        "components_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.48611111111111,
+          "selected_utility_rps": 26.48611111111111,
+          "oracle_utility_rps": 26.505555555555556,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.019444444444445708,
+          "relative_oracle_regret": 0.0007335988262419257,
+          "baseline_ratio": 0.9992664011737581,
+          "baseline_absolute_difference_rps": -0.019444444444445708
+        },
+        "classic_same_information_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.48611111111111,
+          "selected_utility_rps": 26.48611111111111,
+          "oracle_utility_rps": 26.505555555555556,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.019444444444445708,
+          "relative_oracle_regret": 0.0007335988262419257,
+          "baseline_ratio": 0.9992664011737581,
+          "baseline_absolute_difference_rps": -0.019444444444445708
+        },
+        "X_only_joint": {
+          "recommended_config": "e2m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.48611111111111,
+          "selected_utility_rps": 26.48611111111111,
+          "oracle_utility_rps": 26.505555555555556,
+          "top1_correct": false,
+          "absolute_oracle_regret_rps": 0.019444444444445708,
+          "relative_oracle_regret": 0.0007335988262419257,
+          "baseline_ratio": 0.9992664011737581,
+          "baseline_absolute_difference_rps": -0.019444444444445708
+        },
+        "empirical_short_goodput": {
+          "recommended_config": "e1m1",
+          "recommendation_coverage": true,
+          "eligible_for_oracle_relative_metrics": true,
+          "observed_selected_utility_rps": 26.505555555555556,
+          "selected_utility_rps": 26.505555555555556,
+          "oracle_utility_rps": 26.505555555555556,
+          "top1_correct": true,
+          "absolute_oracle_regret_rps": 0,
+          "relative_oracle_regret": 0.0,
+          "baseline_ratio": 1.0,
+          "baseline_absolute_difference_rps": 0.0
+        }
+      }
+    }
+  ],
+  "method_summaries_independent_arithmetic": [
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "components_joint",
+      "n_oracle_blocks": 3,
+      "selected_utility_rps": {
+        "n": 3,
+        "mean": 11.038888888888886,
+        "min": 10.905555555555555,
+        "max": 11.17222222222222
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 3,
+        "mean": 6.405555555555555,
+        "min": 6.219444444444443,
+        "max": 6.577777777777777
+      },
+      "baseline_ratio": {
+        "n": 3,
+        "mean": 2.3843768132493834,
+        "min": 2.2904899135446684,
+        "max": 2.4316807738814994
+      },
+      "relative_oracle_regret": {
+        "n": 3,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "top1_correct": {
+        "n": 3,
+        "count": 3,
+        "fraction": 1.0
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "classic_same_information_joint",
+      "n_oracle_blocks": 3,
+      "selected_utility_rps": {
+        "n": 3,
+        "mean": 11.038888888888886,
+        "min": 10.905555555555555,
+        "max": 11.17222222222222
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 3,
+        "mean": 6.405555555555555,
+        "min": 6.219444444444443,
+        "max": 6.577777777777777
+      },
+      "baseline_ratio": {
+        "n": 3,
+        "mean": 2.3843768132493834,
+        "min": 2.2904899135446684,
+        "max": 2.4316807738814994
+      },
+      "relative_oracle_regret": {
+        "n": 3,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "top1_correct": {
+        "n": 3,
+        "count": 3,
+        "fraction": 1.0
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "X_only_joint",
+      "n_oracle_blocks": 3,
+      "selected_utility_rps": {
+        "n": 3,
+        "mean": 11.034259259259258,
+        "min": 10.905555555555555,
+        "max": 11.166666666666666
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 3,
+        "mean": 6.400925925925925,
+        "min": 6.21111111111111,
+        "max": 6.572222222222222
+      },
+      "baseline_ratio": {
+        "n": 3,
+        "mean": 2.3833973810923674,
+        "min": 2.2887608069164265,
+        "max": 2.4309597523219817
+      },
+      "relative_oracle_regret": {
+        "n": 3,
+        "mean": 0.00041739064569457015,
+        "min": 0.0,
+        "max": 0.0007549068948162631
+      },
+      "top1_correct": {
+        "n": 3,
+        "count": 1,
+        "fraction": 0.3333333333333333
+      }
+    },
+    {
+      "workload_id": "frontend_png_o8",
+      "method": "empirical_short_goodput",
+      "n_oracle_blocks": 3,
+      "selected_utility_rps": {
+        "n": 3,
+        "mean": 11.034259259259258,
+        "min": 10.905555555555555,
+        "max": 11.166666666666666
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 3,
+        "mean": 6.400925925925925,
+        "min": 6.21111111111111,
+        "max": 6.572222222222222
+      },
+      "baseline_ratio": {
+        "n": 3,
+        "mean": 2.3833973810923674,
+        "min": 2.2887608069164265,
+        "max": 2.4309597523219817
+      },
+      "relative_oracle_regret": {
+        "n": 3,
+        "mean": 0.00041739064569457015,
+        "min": 0.0,
+        "max": 0.0007549068948162631
+      },
+      "top1_correct": {
+        "n": 3,
+        "count": 1,
+        "fraction": 0.3333333333333333
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "components_joint",
+      "n_oracle_blocks": 2,
+      "selected_utility_rps": {
+        "n": 2,
+        "mean": 26.443055555555553,
+        "min": 26.4,
+        "max": 26.48611111111111
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 2,
+        "mean": -0.006944444444446418,
+        "min": -0.019444444444445708,
+        "max": 0.005555555555552871
+      },
+      "baseline_ratio": {
+        "n": 2,
+        "mean": 0.9997384415887733,
+        "min": 0.9992664011737581,
+        "max": 1.0002104820037885
+      },
+      "relative_oracle_regret": {
+        "n": 2,
+        "mean": 0.00036679941312096285,
+        "min": 0.0,
+        "max": 0.0007335988262419257
+      },
+      "top1_correct": {
+        "n": 2,
+        "count": 1,
+        "fraction": 0.5
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "classic_same_information_joint",
+      "n_oracle_blocks": 2,
+      "selected_utility_rps": {
+        "n": 2,
+        "mean": 26.443055555555553,
+        "min": 26.4,
+        "max": 26.48611111111111
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 2,
+        "mean": -0.006944444444446418,
+        "min": -0.019444444444445708,
+        "max": 0.005555555555552871
+      },
+      "baseline_ratio": {
+        "n": 2,
+        "mean": 0.9997384415887733,
+        "min": 0.9992664011737581,
+        "max": 1.0002104820037885
+      },
+      "relative_oracle_regret": {
+        "n": 2,
+        "mean": 0.00036679941312096285,
+        "min": 0.0,
+        "max": 0.0007335988262419257
+      },
+      "top1_correct": {
+        "n": 2,
+        "count": 1,
+        "fraction": 0.5
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "X_only_joint",
+      "n_oracle_blocks": 2,
+      "selected_utility_rps": {
+        "n": 2,
+        "mean": 26.443055555555553,
+        "min": 26.4,
+        "max": 26.48611111111111
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 2,
+        "mean": -0.006944444444446418,
+        "min": -0.019444444444445708,
+        "max": 0.005555555555552871
+      },
+      "baseline_ratio": {
+        "n": 2,
+        "mean": 0.9997384415887733,
+        "min": 0.9992664011737581,
+        "max": 1.0002104820037885
+      },
+      "relative_oracle_regret": {
+        "n": 2,
+        "mean": 0.00036679941312096285,
+        "min": 0.0,
+        "max": 0.0007335988262419257
+      },
+      "top1_correct": {
+        "n": 2,
+        "count": 1,
+        "fraction": 0.5
+      }
+    },
+    {
+      "workload_id": "decoder_jpeg_o64",
+      "method": "empirical_short_goodput",
+      "n_oracle_blocks": 2,
+      "selected_utility_rps": {
+        "n": 2,
+        "mean": 26.450000000000003,
+        "min": 26.394444444444446,
+        "max": 26.505555555555556
+      },
+      "baseline_absolute_difference_rps": {
+        "n": 2,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "baseline_ratio": {
+        "n": 2,
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "relative_oracle_regret": {
+        "n": 2,
+        "mean": 0.00010521885521880439,
+        "min": 0.0,
+        "max": 0.00021043771043760878
+      },
+      "top1_correct": {
+        "n": 2,
+        "count": 1,
+        "fraction": 0.5
+      }
+    }
+  ],
+  "demand_limited_diagnostics": {
+    "frontend_two_E_layouts_primary_arrival_cohorts_total": 23804,
+    "frontend_two_E_layouts_primary_arrival_cohorts_SLO_good_total": 23804,
+    "frontend_two_E_layouts_primary_arrival_cohort_statuses": {
+      "success": 23804
+    },
+    "frontend_component_minus_X_primary_good_completions_across_six_windows": 5,
+    "decoder_component_minus_empirical_primary_good_completions_across_four_qualified_windows": -5
+  },
+  "authorship": "Reviewer authored predictor/reducer and some orchestration/input code; did not author the legacy01e3 primary utility evaluator. This independent arithmetic implementation imports no client/auditor/scorer/predictor module.",
+  "scope": [
+    "Only explicitly closed original R3 main24 deployments/48 windows and already frozen forecast/source metadata were read. No active R4 or other deployment namespace read.",
+    "Independent SSE milestones, schedule/source hashes and completion-window arithmetic on the same observer; not a new network measurement.",
+    "Native trace/source qualification is retained from original cc8 audits and separate root68/68 exact replay; this review independently rehashes all code and each main run/events/audit, not all native/metrics raw byte inventories.",
+    "No original qualification or frozen utility score is changed; unknown/missing not imputed. Zero-denominator/tie edge smoke is distinct from observed data.",
+    "Finite offered-load SLO utility is not global saturation capacity. Same-information classic remains exactly equal, graph metadata supplied."
+  ],
+  "blocking_discrepancies": []
+}

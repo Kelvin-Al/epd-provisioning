@@ -1,0 +1,175 @@
+{
+  "audit_verdict": "PASS",
+  "scope": "Source capability qualification; per-request evidence is independently audited",
+  "source_sha256": {
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "lightweight_hook": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc"
+  },
+  "config_id": "e2m4",
+  "config_sha256": "917e381c291ba030267880a3af3117c4ebb002011ddc653eaf74550c069c4bae",
+  "mode": "off",
+  "roles": [
+    {
+      "role": "encoder",
+      "instance": 1,
+      "port": 24701,
+      "config_sha256": "d0fdd32b7e054accee8da39b4030f7a97e71a0d0d3d2e8da847270f51eaa34f2",
+      "mode": "off",
+      "config_file": "configs/encoder-1.json",
+      "server_command_sha256": "9a1006be8300910f5d62cfc97852ee071eda08d0813bf5cef24a90eb0ec95c75",
+      "observed_pids": [
+        4084430,
+        4085089
+      ],
+      "observed_api_pids": [
+        4084430
+      ],
+      "observed_worker_pids": [
+        4085089
+      ]
+    },
+    {
+      "role": "encoder",
+      "instance": 2,
+      "port": 24702,
+      "config_sha256": "1bb53bf7e02c0b847681a5835f42351ed5e01a3ae99dcfe53dac126e1e80713d",
+      "mode": "off",
+      "config_file": "configs/encoder-2.json",
+      "server_command_sha256": "2c2838121d3adc915a56588b1126891d42a9c382997163d45c69f5050e6d23f4",
+      "observed_pids": [
+        4084431,
+        4084998
+      ],
+      "observed_api_pids": [
+        4084431
+      ],
+      "observed_worker_pids": [
+        4084998
+      ]
+    },
+    {
+      "role": "pd",
+      "instance": 1,
+      "port": 24703,
+      "config_sha256": "70bc64635d72c7a0c282564566ea5ebcb7f234c84eed580e96abc12f18a3fdfe",
+      "mode": "off",
+      "config_file": "configs/pd-1.json",
+      "server_command_sha256": "15371499c9591f1ba31887dfb9ed65c8c3b9ce83ab9bb7ae0f2d4d4f161d56ef",
+      "observed_pids": [
+        4084432,
+        4085002
+      ],
+      "observed_api_pids": [
+        4084432
+      ],
+      "observed_worker_pids": [
+        4085002
+      ]
+    },
+    {
+      "role": "pd",
+      "instance": 2,
+      "port": 24704,
+      "config_sha256": "c9c64a21decbd6fb2c5f1fc3bdd35f3bbfe632a751f9d97839c046cdecb7353a",
+      "mode": "off",
+      "config_file": "configs/pd-2.json",
+      "server_command_sha256": "d9dd5e5df4c9cec190034ea2f9078608f4a95525cdfacc855ac3bf047719fe34",
+      "observed_pids": [
+        4084434,
+        4085073
+      ],
+      "observed_api_pids": [
+        4084434
+      ],
+      "observed_worker_pids": [
+        4085073
+      ]
+    }
+  ],
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ],
+    "client_logical_ids": [
+      186,
+      187
+    ],
+    "server_logical_ids": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "runtime_qualification_sha256": "2b743fb3b884b78ce33791864576dbb4285a85dfbc4ee182916eda78b24e160e",
+  "proxy_observer": {
+    "source_sha256": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+    "file": "proxy-observer.jsonl"
+  },
+  "capture_contract": {
+    "schema": "epd-selection-v1",
+    "actual_tokens": true,
+    "physical_forward": true,
+    "cache_decisions": true,
+    "one_image_per_request": true,
+    "canonical_request_ids": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "final_projection_extras_independent_static_source_review",
+  "source_review_verdict": "PASS",
+  "actual_publication_integrity_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/finalize_projection_extras.py": "6f30cc845ef3f90167286e751852ae4be47bdbadc65ada101140937f5405f80c",
+    "private/publish_projection_r4.py": "4f9c66cc77f30a8d2f4239bbd44d62d18aa014ea817476489a3cf87cf144c6ec"
+  },
+  "bounded_scope": [
+    "Only read source code and compile it without executing. No operator import/execution, actual projection/canary/auth/config/data read, remote/Git/GPU access.",
+    "New finalizer verifies every declared stored file SHA/size and privacy-checks labels, additional text/structured artifacts and PNG metadata using the pinned reviewed privacy helper.",
+    "Original data privacy and raw-byte preservation remain explicit upstream full-scan/repack prerequisites; this tool deliberately does not repeat their large parsing/decompression work."
+  ],
+  "checks": {
+    "AST_assert_count": 0,
+    "explicit_require_calls_optimize0": 13,
+    "explicit_require_calls_optimize1": 13,
+    "privacy_inspect_calls_optimize0": 2,
+    "privacy_inspect_calls_optimize1": 2,
+    "compile_only_no_execution": true,
+    "reviewed_privacy_source_pin_matches": true,
+    "fresh_additions_no_overwrite": true,
+    "copied_addition_SHA_equality_required": true,
+    "all_declared_stored_file_sizes_and_SHA_required": true,
+    "PNG_metadata_text_and_values_checked": true,
+    "final_record_own_privacy_and_freshness_required": true,
+    "scientific_INCONCLUSIVE_explicit": true
+  },
+  "resolved_findings": [
+    {
+      "id": "optimization_elides_integrity_privacy",
+      "severity": "blocking",
+      "observed_source_sha256": "f58bd6dab9348db4dd853122745991686a5cfbb8b26c95edd5b6b73ceb9d36ef",
+      "original_issue": "Critical source/hash/privacy and destination conditions were assert statements and disappear under python -O/PYTHONOPTIMIZE.",
+      "resolution": "Root replaced every assert with the pinned privacy.require explicit raise; optimize=1 compilation retains require and inspect calls. Source only, no real finalizer execution."
+    },
+    {
+      "id": "unverified_pixel_review_wording",
+      "severity": "scope",
+      "observed_source_sha256": "f58bd6dab9348db4dd853122745991686a5cfbb8b26c95edd5b6b73ceb9d36ef",
+      "original_issue": "Receipt unconditionally claimed PNG pixels had been separately visually reviewed without checking or binding that external step.",
+      "resolution": "Limits now explicitly exclude pixel checking and identify visual review as an external prerequisite. Root separately reports prior R3 figure view_image inspection; this source review does not independently certify that external prerequisite."
+    }
+  ],
+  "open_blockers": [],
+  "reviewer_relationship": "Reviewer did not author this finalizer. Reviewer authored upstream repack operator and R3 figures/harness portions, so this is an independent review of the new finalizer source, not independent certification of the whole upstream pipeline.",
+  "limits": [
+    "Source PASS only; actual stored hashes, actual real-canary privacy results, upstream completeness and pixel privacy remain untested by this review.",
+    "The full projection is assumed already reviewed/repacked, immutable and regular under upstream path/alias checks. Concurrent adversarial mutation or new directory/special-file injection is outside this bounded metadata operator review.",
+    "A failing check may leave newly copied additions in a staging projection without a finalization receipt; the owner must withhold publication until a complete finalization record is obtained.",
+    "No fresh scientific evaluation or numeric gain threshold is introduced."
+  ]
+}

@@ -1,6 +1,12 @@
-# Prospective selection: execution status
+# Prospective selection: results and execution history
 
-Scientific selection/service verdict: **INCONCLUSIVE**. All recommendations are frozen and independently replayed before heldout execution; no heldout comparison or service gain exists yet under this grant.
+Scientific selection/service verdict: **INCONCLUSIVE**. The original R3 main and diagnostic deployments, and the separate S2 comparison, are now closed. See the [final R3 results, figures, raw-count reviews and qualification limits](results/r3-final/RESULTS.md). Main outcomes are near parity; S2 shows a conditional lower-pressure benefit and higher-pressure SLO failure. Components and the same-information classical rule remain equivalent. Five original windows remain unqualified.
+
+The separately registered [R4 decoder supplement](results/decoder-r4/RESULTS.md) is also closed: all ten audits qualify and exactly replay, and the four frozen methods obtain the same utility. Its one extra postplanned block does not replace or pool with original decoder block 1. Independent raw-SSE arithmetic matches both the original and supplementary scores.
+
+All four allocations are terminal and GPUs are released. The final whole-grant ledger totals **35.0688888889 / 40 reserved GPU-hours**, including failures, review waits, idle allocation and cleanup, with at most four H800 simultaneously. The [final ledger](results/decoder-r4/global-resource-ledger.json) preserves every allocation; the R3 report's 30.9133333333 figure is its earlier three-allocation subtotal. Earlier grants remain separate and earlier PRs remain unchanged.
+
+The following sections preserve the earlier execution history; their phase-specific forecasts and costs are not current final status.
 
 ## R3 continuation: all-methods review gate
 

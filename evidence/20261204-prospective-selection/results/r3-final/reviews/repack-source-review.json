@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "independent_safe_projection_repack_source_synthetic_CPU_review",
+  "created_utc": "2026-12-05T00:38:38.656266+00:00",
+  "audit_verdict": "PASS",
+  "static_review_verdict": "PASS",
+  "actual_repack_verdict": "INCONCLUSIVE",
+  "actual_publication_safety_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "private/repack_safe_projection.py": "8a268d7a3e42f890bf551a2f4f542fdee17a2e05d4a51f7f2080bb5bec65f739",
+    "private/test_repack_safe_projection.py": "cfd1f092d8f6c7c71d3f198479cd523e5a31c13623e235b581374756e9be2b13",
+    "private/REPACK-SAFE-PROJECTION.md": "dac80590d5cff35a43981b1866c5ae2716ab4ee8ac9c96c1d3f2ef72c247ff50",
+    "private/repack-safe-projection-author-validation.json": "43b933afb4b86911c679873df6b7da4379f1cd67b8738d7c4cf8b0b4bd336faf"
+  },
+  "independent_CPU_run": {
+    "command_label": "python -B -X utf8 private/test_repack_safe_projection.py",
+    "declared": 16,
+    "passed": 15,
+    "failed": 0,
+    "skipped": 1,
+    "exit_code": 0,
+    "observed_seconds": 0.703,
+    "skip_scope": "Native Windows symlink creation permission absent. Native hardlink rejection and synthetic reparse checks ran.",
+    "fixtures": "Synthetic temporary directories only, including real1MiB threshold boundary; no real projection/R4 input read."
+  },
+  "checked_contracts": {
+    "input_trust": "Caller supplies original manifest SHA. Inert import/local CLI only, no network/Git/publication/auth/scheduler/GPU action. This tool requires an already reviewed closed projection and is not a fresh privacy/science evaluator.",
+    "raw_stored_identity": "Each stored source is stably snapshotted then checked against declared stored SHA/bytes before decode. Decoded raw SHA/bytes checked while streaming with declared-size guard. Original path/bytes/SHA and optional raw aliases preserved. Legacy exact rows may omit stored fields only when raw and stored identities are equal.",
+    "representation": "Raw>1MiB becomes canonical path+.gz with gzip6/mtime0/empty filename; raw<=1MiB exact bytes. Existing gzip is decoded then represented canonically. Every stored/extra file capped90MiB; no automatic chunking or partial-output publication.",
+    "namespace_aliases": "Fresh disjoint roots and regular nonaliased ancestors/leaves. Unsafe paths, reserved names, Unicode/case aliases, hardlinks/reparse/symlinks, duplicate/cross-row raw/storage mappings, canonical gzip destination or file/directory-prefix collisions rejected.",
+    "extras_reviews": "All nonmanifest/nonstored source extras copied byte-exact and independently hashed, including figures/reports/reviews; declared review hashes additionally verified. Empty directories preserved. This assumes those extras were included in the prior closed-tree privacy review.",
+    "no_scientific_mutation": "Deep-copied manifest changes only stored_path/stored_bytes/stored_sha256/representation inside public rows. All other metadata, original qualification/science/withheld/review fields compared unchanged; original manifest exact bytes retained in separate file.",
+    "mutation_failure": "Before/open/post file identity and final entire source-tree identity check. Source mutation, corruption, over-size or output conflict cannot yield repack_complete:true; failures after output creation retain partial artifacts and incomplete receipt, never overwrite/reuse source or output."
+  },
+  "scope_and_limits": [
+    "Source/CPU PASS only. No actual byte equivalence or public safety of a real projection was certified.",
+    "No real projection, active R4/main/S2 capture, private profile/state, Git, remote or GPU was accessed.",
+    "The real caller must provide the independently reviewed original manifest pin, validate returned raw/stored identities and only publish a complete fresh output.",
+    "The input must already be a closed reviewed tree; this is not an adversarial-filesystem sandbox or independent privacy scan.",
+    "Tests establish storage roundtrip, caps, aliases, mutation handling and opaque scientific metadata preservation; they introduce no performance or scientific gate."
+  ],
+  "blocking_findings_remaining": []
+}
