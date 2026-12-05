@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "review_type": "independent bounded source and CPU review",
+  "reviewed_utc": "2026-12-05T08:56:34.502925+00:00",
+  "static_review_verdict": "PASS",
+  "blocking_findings": [],
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "validator/batch_analysis.py": "5d310c88fb40c29665fc2bf76ee1574f038e58d3e69e91db4c33cd89427b1aaa",
+    "validator/test_batch_analysis.py": "b626c2b714e6110658092ab0be4274038b64a7ea3e4c98e1de541b1ca03dffe3",
+    "harness/runtime_hook.py": "17d89a5af3b5eea2fc3564b3cc507287ec5036bec9a57b785be4c3aeb1acddc6",
+    "harness/runtime_adapter.py": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+    "harness/BATCH_TRACE_SCHEMA.md": "2fce2d0c5c609b3690829f7cea3f492ca0ad9cae4ea22766bebf3d4a1eea3fae",
+    "plan/protocol.json": "c30560feb501c854e8e24d9c3d0d3d86b24116a52e101f7d2dfd75095ce00479",
+    "private/analyzer-author-validation.json": "15399919f45bdfaadc1117d94e92afce2f7a2962309511723ae4186067d71f64"
+  },
+  "reviewer_role": "Reviewer did not author this analyzer. This is source/known-answer arithmetic review, not a new runtime or network observer.",
+  "checks": [
+    {
+      "topic": "Physical membership and denominator",
+      "source_lines": [
+        147,
+        182,
+        183,
+        288,
+        290
+      ],
+      "finding": "Each actual offered one-image request must occur exactly once in successful physical forward membership. Reserved unoffered tail remains separate and cannot inflate N. Physical calls mixing phase cohorts, duplicate IDs or image membership fail qualification."
+    },
+    {
+      "topic": "Whole-batch X counted once",
+      "source_lines": [
+        156,
+        161,
+        173,
+        181,
+        205,
+        214
+      ],
+      "finding": "One worker span per batch is accumulated under its physical resource/thread; physical calls must be nested and whole-batch counters match calls/items. X occupancy is not copied to every request; normalization uses unique encoded images."
+    },
+    {
+      "topic": "Media pool slot occupancy",
+      "source_lines": [
+        140,
+        144,
+        205,
+        214
+      ],
+      "finding": "Intervals union separately within each resource/thread, thread work is summed, then divided by capacity 4 and N. Capacity-one worker/processor lanes and measured overlap are checked. G is not added to nested X."
+    },
+    {
+      "topic": "CUDA identity and no fabricated missing timing",
+      "source_lines": [
+        192,
+        203,
+        233,
+        234
+      ],
+      "finding": "One finite elapsed value per unique physical forward ID, with exact batch/member identity. Missing gpu_forwards (including null startup entries) provides no synthetic zero timing and cannot pass physical CUDA coverage."
+    },
+    {
+      "topic": "B4 must actually batch within primary",
+      "source_lines": [
+        152,
+        177,
+        191
+      ],
+      "finding": "At least one fully primary-contained successful call must contain multiple distinct canonical request IDs; a B4 flag, singleton calls, or out-of-primary multibatch is insufficient."
+    },
+    {
+      "topic": "Freeze uses resource demand",
+      "source_lines": [
+        316,
+        340
+      ],
+      "finding": "Forecast uses maximum audited normalized demand inverse; observed completion rate is retained as an explicitly separate reference. GPU inverse and isolated serial API inverse are diagnostics, not the resource estimator."
+    },
+    {
+      "topic": "Input and runtime qualification",
+      "source_lines": [
+        255,
+        269,
+        295,
+        312,
+        321,
+        326
+      ],
+      "finding": "Source/config/window/wire identities and used-image set are bound. Used images are distinct from all prepared input images. Unqualified calibration yields INCONCLUSIVE; no service gain PASS is emitted."
+    },
+    {
+      "topic": "Operational encoder-limited interpretation",
+      "source_lines": [
+        81,
+        108,
+        219,
+        221
+      ],
+      "finding": "Closed-loop requires complete window and root-frozen bracketed sampled E+3PD metrics with E waiting mean>0, each PD waiting max=0. It is labeled a sampled condition rather than proof of continuous stationarity."
+    }
+  ],
+  "independent_cpu_validation": {
+    "interpreter_label": "local validated Python environment",
+    "command_label": "python -B -X utf8 -m unittest -v validator.test_batch_analysis",
+    "tests_run": 13,
+    "passed": 13,
+    "skipped": 0,
+    "duration_seconds": 0.03
+  },
+  "limits": [
+    "No remote, authentication, GPU, Git or actual measurement access.",
+    "Known-answer tests exercise accounting/freeze; actual closure/source qualification, real physical batching, actual tokens and queue conditions remain runtime requirements.",
+    "This source/CPU PASS is not service performance, SLO, quality or campaign PASS."
+  ]
+}

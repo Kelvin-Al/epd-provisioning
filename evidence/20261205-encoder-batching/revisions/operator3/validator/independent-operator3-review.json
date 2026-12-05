@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-05T09:23:10.365762+00:00",
+  "review_type": "Independent bounded operator3 source/CPU review",
+  "static_review_verdict": "PASS",
+  "blocking_findings": [],
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "revisions/operator3/host.py": "d64bf34ac025064daf41defccdc2ae566c10ebf4bc5c6ec65fe74764b3147aa2",
+    "revisions/operator3/test_resource_boundary.py": "28de57342c71b186565e95c5f37ab05749bd00b254438face912d5a846fd2eb9",
+    "revisions/operator3/README.md": "7f7769ddb79e27daf86d9f35917b94f39c32f19bd6e4f4d5cc61da0b92a28e88",
+    "revisions/operator3/author-validation.json": "02985c0fa0f462a80643faf9a78b93072a4b32291ea6b66cc678caf88244e9d0"
+  },
+  "checks": [
+    {
+      "topic": "Authoritative resource reservation",
+      "source_lines": [
+        66,
+        77,
+        90,
+        95
+      ],
+      "finding": "Actual RUNNING job ID, one node, 32 CPUs and four allocated GPUs are required. Authoritative TimeLimit and frozen request must both be exactly 5400 seconds; current reservation is conservatively six GPU-hours."
+    },
+    {
+      "topic": "Clock tolerance does not extend execution",
+      "source_lines": [
+        78,
+        88,
+        118,
+        119,
+        160,
+        176
+      ],
+      "finding": "Scheduler interval difference and scheduler-start ahead of host may be at most 30 seconds. Effective end is min(scheduler end,start+5400,plan hard stop). Latest start remains strict; expired or substantially inconsistent clocks fail. Host begins shutdown 90 seconds before effective end."
+    },
+    {
+      "topic": "Timezone semantics",
+      "source_lines": [
+        19,
+        21
+      ],
+      "finding": "Timezone-aware strings normalize by offset; naive scheduler strings are deliberately interpreted as UTC. Reviewed under the existing scheduler-UTC caller convention; this is not independent proof of remote timezone configuration."
+    },
+    {
+      "topic": "Prior allocations retained",
+      "source_lines": [
+        33,
+        49,
+        89,
+        95
+      ],
+      "finding": "Each supplied prior row must have unique positive integer job ID, terminal state, nonnegative integer elapsed seconds and integer GPU count, finite charge matching elapsed*GPUs/3600. Their sum plus six must fit the finite positive cap, which cannot exceed eight GPU-hours. The frozen operator/plan must supply and independently bind the complete prior list; this host is a second check and does not itself query sacct."
+    },
+    {
+      "topic": "Selected diagnostic before admission",
+      "source_lines": [
+        52,
+        63,
+        111,
+        117
+      ],
+      "finding": "Exclusive fsynced probe is written before validation. Only selected scheduler resource/time fields and host epoch are retained; full query, account/user, node and working-directory fields are excluded. Failed admission starts no container."
+    }
+  ],
+  "independent_cpu_validation": {
+    "command_label": "python -B -X utf8 revisions/operator3/test_resource_boundary.py -v",
+    "tests_run": 15,
+    "passed": 15,
+    "skipped": 0,
+    "duration_seconds": 0.01,
+    "additional_check": "UTC Z, UTC-naive scheduler convention and +08:00 representations of the same instant compare equal."
+  },
+  "scope_limits": [
+    "No remote, scheduler, authentication, GPU, Git, or model operations executed.",
+    "This review binds host/tests/docs/author-note source only; root must separately bind the installed revised plan (20:00 HK stop,18:30 HK latest start,all prior charges) before submission. Original local plan/protocol.json remained unchanged.",
+    "Prior one-second allocation rejection branch remains unknown because its running-time admission query was not preserved. No claim that rounding or clock skew caused it.",
+    "Source/CPU PASS is not actual admission, runtime qualification, performance or scientific PASS."
+  ]
+}
