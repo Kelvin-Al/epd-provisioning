@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "operator3_admission_author_report",
+  "source_parent_label": "calendar2/patch/execution/host.py",
+  "source_parent_sha256": "11d96cb7095522155cb2b804ae2ea56a1b86455fdcc0de7830c09911dc426e81",
+  "source_sha256": {
+    "host.py": "d64bf34ac025064daf41defccdc2ae566c10ebf4bc5c6ec65fe74764b3147aa2",
+    "test_resource_boundary.py": "28de57342c71b186565e95c5f37ab05749bd00b254438face912d5a846fd2eb9",
+    "README.md": "7f7769ddb79e27daf86d9f35917b94f39c32f19bd6e4f4d5cc61da0b92a28e88"
+  },
+  "synthetic_tests": {
+    "run": 15,
+    "passed": 15,
+    "skipped": 0
+  },
+  "scope": "Operator admission only; scientific source, inputs and outcomes unchanged. No remote/GPU/network/auth/Git.",
+  "prior_failure_cause": "UNKNOWN; terminal EndTime cannot recover planned EndTime at prior validation.",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "required_operator_action": "Frozen prior allocations must include every actual attempt; compare against live authoritative sacct before submission."
+}

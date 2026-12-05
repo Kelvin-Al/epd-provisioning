@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "parent_source_commit": "e387e8ba1b81363f45a38a6857cfb3947d952305",
+  "reason": "Reviewed repair of an operator admission predicate before any model or timing measurement",
+  "prior_allocations": [
+    {
+      "job_id": 854219,
+      "state": "CANCELLED",
+      "elapsed_seconds": 0,
+      "gpu_count": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "b7b7d1977de716653f09ae089e6bb1ad2c7f831c",
+      "reason": "Calendar extended by owner before GPU measurement; retain original queued source/receipt"
+    },
+    {
+      "job_id": 854243,
+      "state": "FAILED",
+      "elapsed_seconds": 1,
+      "gpu_count": 4,
+      "reserved_gpu_hours": 0.0011111111111111111,
+      "start_utc": "2026-12-05T09:14:43",
+      "end_utc": "2026-12-05T09:14:44",
+      "source_commit": "e387e8ba1b81363f45a38a6857cfb3947d952305",
+      "authority": "sacct"
+    }
+  ],
+  "prior_reserved_gpu_hours": 0.0011111111111111111,
+  "next_request_reserved_gpu_hours": 6,
+  "cumulative_reserved_gpu_hours_upper_bound": 6.001111111111111,
+  "grant_cap_reserved_gpu_hours": 8,
+  "hard_stop_utc": "2026-12-05T12:00:00+00:00",
+  "latest_full_start_utc": "2026-12-05T10:30:00+00:00",
+  "clock_tolerance_seconds": 30,
+  "effective_end": "min(scheduler_end,start+authoritative_TimeLimit,hard_stop); tolerance never extends execution",
+  "changed_operator_Python": [
+    "patch/execution/host.py",
+    "patch/execution/test_resource_boundary.py"
+  ],
+  "scientific_python_changes": [],
+  "descriptive_postprocessing_added": "analysis/; no refit, no new gain gate, all4 slots retained",
+  "failed_attempt_diagnostic": {
+    "job_id": 854243,
+    "error": "Allocation walltime differs or has expired",
+    "failed_expression": "scheduler_end-start !=5400 or not start<=host_now<scheduler_end",
+    "exact_rejected_subcondition": "UNKNOWN; original RUNNING query was not retained",
+    "observed_TimeLimit_after_completion": "01:30:00",
+    "model_start_or_measurement": "NOT_RUN"
+  },
+  "scientific_GPU_measurements_at_freeze": 0,
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

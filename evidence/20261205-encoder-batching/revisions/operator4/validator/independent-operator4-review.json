@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-05T09:38:17.170449+00:00",
+  "review_type": "Independent bounded operator4 source/mock review",
+  "static_review_verdict": "PASS",
+  "blocking_findings": [],
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "revisions/operator4/controller.py": "6f9df06679a3dc2f1849458baa4a2ad9b2a08588c6d1dd63588310281637e6e9",
+    "revisions/operator4/test_ports.py": "de1e1dac2400daa446748328f0b27f80dc74f5fe7d39343fda8b3ba6119c14ac",
+    "revisions/operator4/README.md": "b2f988d51edcd50a7c4c2890f2a2f7ff28120841bfedbc6ad8154ae9f5332c15",
+    "revisions/operator4/author-validation.json": "d0a57bdc8095ce0f09b8eaf966d3975a420b6df1b2b390c2f1dd7ff287d57855",
+    "execution/controller.py": "dab94d2a167fa14ddc328412bce4f1635f7158123061099ed85a9e38f4aee10a"
+  },
+  "checks": [
+    {
+      "topic": "Bounded source change",
+      "finding": "Independent unified diff confirms only two new port helpers and replacement of the original main port block. Existing deployment order, phase execution, source qualification, freeze, analysis and deadlines remain unchanged. AST-equivalence test also passes."
+    },
+    {
+      "topic": "Deterministic disjoint blocks",
+      "source_lines": [
+        41,
+        46
+      ],
+      "finding": "The fixed formula gives six five-port blocks per job residue with stride eight. All 150 residue namespaces are mutually disjoint, with extrema 20000 and 28984, below 32768. Job/deployment type and bounds are checked; no collision-driven search or scientific retry is introduced."
+    },
+    {
+      "topic": "Loopback bind probe cleanup",
+      "source_lines": [
+        49,
+        62
+      ],
+      "finding": "Uses explicit IPv4 TCP loopback, SO_REUSEADDR before bind, and never SO_REUSEPORT. All created sockets are tracked before bind and closed in finally, including the failing socket. Failure propagates; no alternate port is chosen."
+    },
+    {
+      "topic": "Probe scope",
+      "finding": "Availability probe closes before server startup and is not a reservation. Same-residue concurrent jobs or a later competing bind can still fail. This documented limit is not a source blocker for the bounded fix."
+    }
+  ],
+  "independent_cpu_validation": {
+    "command_label": "python -B -X utf8 revisions/operator4/test_ports.py -v",
+    "tests_declared": 8,
+    "passed": 6,
+    "skipped": 2,
+    "duration_seconds": 0.011,
+    "skipped_scope": [
+      "Linux live-listener rejection syscall fixture",
+      "Linux TIME_WAIT rebind syscall fixture"
+    ]
+  },
+  "scope_limits": [
+    "Only local inert import, source reads, mocks and CPU tests were run. No remote, authentication, scheduler, model, GPU, Git or new outcome access.",
+    "Windows execution does not establish Linux syscall semantics; root must record its separate Linux loopback fixtures.",
+    "Prior address-in-use remains an observed failure. TIME_WAIT is plausible, not independently diagnosed.",
+    "Source/mock PASS does not establish native server availability, runtime qualification or scientific performance."
+  ]
+}

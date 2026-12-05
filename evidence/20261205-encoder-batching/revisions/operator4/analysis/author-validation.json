@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "batching_descriptive_postprocessor_author_validation",
+  "source_CPU_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "summarize.py": "19619453e1fc409c56aecaa9bde2bf7e440a5adeb2d49b77ed50b5c0b6d1df43",
+    "test_summarize.py": "f66245094cddaed5feecb1f3bf2937c18c4d332f9a42f586c74b9cba8b1626fd",
+    "README.md": "e84459bdf88cd3aff6cdc1f0c14b086f2a40158746372f3f6593cadd2472409b"
+  },
+  "tests": {
+    "count": 7,
+    "passed": 7,
+    "skipped": 0,
+    "reported_seconds": 0.117,
+    "command": "python -B -X utf8 analysis/test_summarize.py -v",
+    "synthetic_only": true
+  },
+  "bounded_scope": [
+    "Only new analysis directory written; frozen code/plan/validator and original results untouched.",
+    "No actual experiment reports were read or invented; all test data came from TemporaryDirectory synthetic fixtures.",
+    "Exactly4planned validation rows and2paired rows retained. Missing no-attempt data NOT_RUN; partial or malformed data INCONCLUSIVE; raw and qualified values separate.",
+    "Primary call histogram preserved; image histogram derived by size times call count and separate from API/SSE completion cohort.",
+    "Frozen ceiling/GPUelapsed/serial rates copied, no fitting. Forecast4calibration-profile hashes checked; stale binding disables prospective eligibility.",
+    "Pairs require both usable frozen-source profiles and equal image/client/hook/runtime identities; all original pair rows retained.",
+    "Signed differences and undefined ratios preserved; no threshold/CI/significance/selection.",
+    "Single-scale perB calibration and common Eon/PDoff limits explicit, no B1-to-B4 zero-calibration or production gain claim."
+  ],
+  "development_corrections": [
+    "Before source pause, synthetic negative test ensured stats uses signed-finite values rather than the nonnegative rate validator; adverse pair values are not dropped."
+  ],
+  "CLI": "python -B analysis/summarize.py --results RESULTS_ROOT --output FRESH_REPORT_DIR",
+  "output_files": [
+    "comparison.csv",
+    "pairs.csv",
+    "summary.json",
+    "SUMMARY.md",
+    "artifact-manifest.json"
+  ],
+  "no_remote_GPU_Git_auth": true,
+  "status": "FINAL_SOURCE_PAUSED_PENDING_INDEPENDENT_REVIEW"
+}

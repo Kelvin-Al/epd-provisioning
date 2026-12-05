@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "kind": "operator4_ports_author_report",
+  "source_parent_label": "execution/controller.py",
+  "source_parent_sha256": "dab94d2a167fa14ddc328412bce4f1635f7158123061099ed85a9e38f4aee10a",
+  "source_sha256": {
+    "controller.py": "6f9df06679a3dc2f1849458baa4a2ad9b2a08588c6d1dd63588310281637e6e9",
+    "test_ports.py": "de1e1dac2400daa446748328f0b27f80dc74f5fe7d39343fda8b3ba6119c14ac",
+    "README.md": "b2f988d51edcd50a7c4c2890f2a2f7ff28120841bfedbc6ad8154ae9f5332c15"
+  },
+  "scope": "Only deployment-specific base ports and SO_REUSEADDR bind probe; original scientific main AST equal after removing the old/new port blocks. No frozen source or outcome mutation.",
+  "tests": {
+    "run": 8,
+    "passed": 6,
+    "skipped": 2,
+    "platform": "Windows",
+    "skip_reason": "Linux listener/TIME_WAIT semantics require the two documented task-owned syscall fixtures."
+  },
+  "known_fixture_correction": "Initial expected port literal was corrected from26960 to20960 to match prescribed arithmetic; implementation formula unchanged.",
+  "prior_address_in_use_cause": "UNKNOWN; TIME_WAIT remains a hypothesis.",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "no_remote_GPU_auth_Git": true
+}

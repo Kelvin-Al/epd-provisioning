@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "parent_source_commit": "2aa0ea891bf2dacde6ec950d74fea5c468ca8a94",
+  "reason": "Port availability probe failed between completed B1 calibration and B4 startup; only operator port allocation/probing is repaired",
+  "actual_old_error": "OSError98 Address already in use",
+  "specific_old_socket_cause": "UNKNOWN; TIME_WAIT is a hypothesis, not independently recovered",
+  "new_port_rule": "20000+(job_id%150)*60+deployment_index*8,5ports/deployment;6nonoverlapping blocks below32768",
+  "probe": "SO_REUSEADDR beforebind,noSO_REUSEPORT; real Linux live-listener collision still rejected",
+  "scientific_controls_and_qualification_unchanged": true,
+  "frozen_PD_condition_unchanged": "sampled PD waiting max=0,E waiting mean>0",
+  "retained_prior_B1_calibration": {
+    "source_commit": "2aa0ea891bf2dacde6ec950d74fea5c468ca8a94",
+    "serial_successful_requests": 24,
+    "backlog_successful_requests": 670,
+    "serial_qualification": "PASS",
+    "backlog_qualification": "INCONCLUSIVE: sampled PD waiting reached1",
+    "remaining_deployments": "NOT_RUN; no favorable substitute"
+  },
+  "prior_allocations": [
+    {
+      "job_id": 854219,
+      "state": "CANCELLED",
+      "elapsed_seconds": 0,
+      "gpu_count": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "b7b7d1977de716653f09ae089e6bb1ad2c7f831c",
+      "reason": "Calendar extended by owner before GPU measurement; retain original queued source/receipt"
+    },
+    {
+      "job_id": 854243,
+      "state": "FAILED",
+      "elapsed_seconds": 1,
+      "gpu_count": 4,
+      "reserved_gpu_hours": 0.0011111111111111111,
+      "start_utc": "2026-12-05T09:14:43",
+      "end_utc": "2026-12-05T09:14:44",
+      "source_commit": "e387e8ba1b81363f45a38a6857cfb3947d952305",
+      "authority": "sacct"
+    },
+    {
+      "job_id": 854266,
+      "state": "FAILED",
+      "elapsed_seconds": 448,
+      "gpu_count": 4,
+      "reserved_gpu_hours": 0.49777777777777776,
+      "start_utc": "2026-12-05T09:25:17",
+      "end_utc": "2026-12-05T09:32:45",
+      "source_commit": "2aa0ea891bf2dacde6ec950d74fea5c468ca8a94",
+      "authority": "sacct"
+    }
+  ],
+  "prior_reserved_gpu_hours": 0.4988888888888889,
+  "next_job_maximum_reserved_gpu_hours": 6,
+  "cumulative_upper_bound": 6.498888888888889,
+  "grant_cap_reserved_gpu_hours": 8,
+  "hard_stop_utc": "2026-12-05T12:00:00+00:00",
+  "source_review": "Independent local AST/mock review; full Linux8-test fixture passed after supplying its original-source layout; earlier isolated-layout missing fixture retained",
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

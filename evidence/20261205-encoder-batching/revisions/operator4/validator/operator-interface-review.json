@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "batching_operator_source_interface_review",
+  "reviewer_role": "Observer author; independent of reviewed controller/host/pool sources. Own hook reviewed only as interface, not independently certified.",
+  "source_sha256": {
+    "execution/controller.py": "dab94d2a167fa14ddc328412bce4f1635f7158123061099ed85a9e38f4aee10a",
+    "execution/host.py": "11d96cb7095522155cb2b804ae2ea56a1b86455fdcc0de7830c09911dc426e81",
+    "execution/campaign.sbatch": "cd7c66daaad0a4f784240307a04bf768858c0171f918e4c638df02a93db71892",
+    "execution/test_resource_boundary.py": "a3999e93ff86abf170ca5adbc9a6cc818195b21cfd9ed7bd324b0f949e38addb",
+    "harness/pool.py": "7c43b72c7e32b62cc4342a9346a4f7c6b709107df087d1741cd8a558ae7404e3"
+  },
+  "source_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "blockers": [],
+  "cpu_tests": {
+    "program": "execution/test_resource_boundary.py",
+    "run": 4,
+    "passed": 4,
+    "network_or_GPU": false
+  },
+  "checked": [
+    "public plan/inputs maps to code/plan/inputs; patch/harness/execution/proxy mapping resolved by author confirmation",
+    "explicit native E max-num-seqs and per-role encoder_max_seqs; e1m4 settings/CPU30+2 partition",
+    "runtime source/model/SIF/hash verification and task-selection module-resolution probe",
+    "warm precedes source qualification and every-role hook/config/mode/CPU checks",
+    "analysis after Pool exit; frozen forecast hash and public commit acknowledgement precede validation",
+    "full window admission budgets; explicit client timeout/drain and backend quiescence",
+    "single 5400second four-GPU allocation charges at most6 reserved GPUhours; hardstop UTC11:00 with90second host cleanup reserve",
+    "birth-bound process groups; task-contained cache removal; GPUidle/children/collector cleanup failures retained"
+  ],
+  "limitations": [
+    "No remote process, actual GPU, model launch, authentication or publication operation performed.",
+    "Host mechanically bounds one allocation only. Any separate retry needs authoritative cumulative grant ledger; failed allocations remain charged.",
+    "Runtime capability certificate is not per-request capture or batch qualification.",
+    "Partial/failed timing or source/cleanup evidence cannot be called scientific PASS."
+  ],
+  "author_confirmation_resolved": [
+    "Input plan/inputs publication mapping confirmed exact."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "analysis_version": "batch-analysis-1.0.0",
+  "qualification": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "encoder_max_seqs": 1,
+  "arrival_policy": "serial",
+  "checks": {
+    "nonempty_offered_prefix": true,
+    "serial24_or_closedloop64": true,
+    "all_offered_dispatched_and_successful_fixed_output": true,
+    "new_batch_schema_on_all_encoder_events": true,
+    "no_guard_failure": true,
+    "each_offered_image_encoded_exactly_once": true,
+    "request_scoped_hashes_and_cache_saves_complete": true,
+    "cold_E_cache_miss_complete_no_hits": true,
+    "encoder_API_return_complete": true,
+    "strict_serial_observed": true,
+    "physical_batch_demonstrated": true,
+    "one_CUDA_elapsed_per_unique_physical_call": true,
+    "required_lane_coverage": true,
+    "native_media_all_offered_covered": true,
+    "native_processor_all_offered_covered": true,
+    "full_closedloop_window_observed": true,
+    "positive_CUDA_elapsed_work": true,
+    "positive_audited_resource_work": true
+  },
+  "failures_or_unknown": [],
+  "counts": {
+    "actual_offered": 24,
+    "dispatched": 24,
+    "selected_terminal_statuses": {
+      "success": 24
+    },
+    "successful_physical_calls": 24,
+    "encoded_images": 24,
+    "whole_worker_batches": 24
+  },
+  "completion_windows": {
+    "full": {
+      "seconds": 120.0,
+      "interval_s": [
+        0.0,
+        120.0
+      ],
+      "encoder_API_return_count": 24,
+      "encoder_API_return_rps": 0.2,
+      "SSE_success_DONE_count": 24,
+      "SSE_success_DONE_rps": 0.2
+    },
+    "primary": {
+      "seconds": 120.0,
+      "interval_s": [
+        0.0,
+        120.0
+      ],
+      "encoder_API_return_count": 24,
+      "encoder_API_return_rps": 0.2,
+      "SSE_success_DONE_count": 24,
+      "SSE_success_DONE_rps": 0.2
+    }
+  },
+  "physical_batch_call_histogram": {
+    "1": 24
+  },
+  "primary_contained_physical_batch_call_histogram": {
+    "1": 24
+  },
+  "physical_batch_image_histogram": {
+    "1": 24
+  },
+  "resource_demands": [
+    {
+      "resource_id": "media:1:900862",
+      "lane": "media_pool",
+      "capacity": 4,
+      "physical_threads_observed": 1,
+      "slot_occupancy_ms": 575.536848,
+      "demand_ms_per_encoded_image": 23.980701999999997,
+      "normalized_demand_ms_per_image": 5.995175499999999
+    },
+    {
+      "resource_id": "processor:1:900862",
+      "lane": "processor",
+      "capacity": 1,
+      "physical_threads_observed": 1,
+      "slot_occupancy_ms": 489.386748,
+      "demand_ms_per_encoded_image": 20.3911145,
+      "normalized_demand_ms_per_image": 20.3911145
+    },
+    {
+      "resource_id": "encoder-worker:1:901696",
+      "lane": "encoder_worker",
+      "capacity": 1,
+      "physical_threads_observed": 1,
+      "slot_occupancy_ms": 2234.492365,
+      "demand_ms_per_encoded_image": 93.10384854166666,
+      "normalized_demand_ms_per_image": 93.10384854166666
+    }
+  ],
+  "maximum_audited_normalized_demand_ms": 93.10384854166666,
+  "dominant_audited_lane": "encoder_worker",
+  "GPU_elapsed_ms_per_image": 74.26808071136475,
+  "serial_encoder_API_elapsed_ms_per_image": 153.30332283333334,
+  "PD_nonbinding": {
+    "qualification": "NOT_APPLICABLE_SERIAL",
+    "roles": {}
+  },
+  "scope": [
+    "Instrumented E on / PD off, single-scale one-image workload only; no production/off-mode or extrapolation gain.",
+    "Resource work is slot occupancy: union per physical resource+thread, sum threads, divide declared capacity and unique encoded images. X shared batch counted once; G never added to X.",
+    "GPU elapsed is unique CUDA-forward elapsed time, not absolute device busy union or GPU utilization.",
+    "Demand bounds cover audited media/processor/X lanes. Unmeasured proxy/control/shared-host demand can make their implied ceiling loose.",
+    "Closedloop C64 finite response and sampled PD nonbinding condition are not a proof of true maximum capacity."
+  ],
+  "deployment_id": "calibration/B1",
+  "run_name": "serial",
+  "manifest_sha256": "97cbc2f539080b581d3f5626116df5595dc8b36fcdb943d4e5e97e5f34cab55e",
+  "used_image_sha256": [
+    "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+  ],
+  "schedule_image_sha256": [
+    "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+  ],
+  "all_input_image_sha256": [
+    "97fa6044da5d30a6d417d225e72e21efcc40010a92c5430be1632c82922b4d1e",
+    "d7464bad8aca28872b6f3fb285feb3b307ec8c09f017a16ef6319fadc929ec84",
+    "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+  ],
+  "source_sha256": {
+    "deployment/serial/run.json": "77548e477da90c258cbae81ca347c5929d5c0b847507fbbd4de3e276c175490a",
+    "prepared/calibration/B1/serial/manifest.json": "97cbc2f539080b581d3f5626116df5595dc8b36fcdb943d4e5e97e5f34cab55e",
+    "deployment/status.json": "7b66fb6260342cc74fd9f9fdd059383052db66f3bfa4d7da7b4fa914734a0540",
+    "deployment/source-qualification.json": "1d5aedb46d981bf83474f635f06e46f82581d75a3bf959d55b92b93872947723",
+    "deployment/deployment-config.json": "1b3e9e8a60e895db82691949eff7e9a5b3dd8e05e51bf6386773c71b7ecf429f",
+    "prepared/entities.jsonl": "7abe6749bbd997d85622eb8231f420b6eff81e4ae8b44dab9ed4bac441f1161d",
+    "prepared/calibration/B1/serial/schedule.jsonl": "1c0cf0a0df4237a9a73813d845f1a4bb01ce31b6fbaf6195c91ef901a4da21d6",
+    "prepared/images/calibration.jpg": "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994",
+    "prepared/images/pair1.jpg": "97fa6044da5d30a6d417d225e72e21efcc40010a92c5430be1632c82922b4d1e",
+    "prepared/images/pair2.jpg": "d7464bad8aca28872b6f3fb285feb3b307ec8c09f017a16ef6319fadc929ec84",
+    "deployment/serial/events.jsonl": "00efcc1fb4e7248b6eded5d46c2f32ae175f1da0899a643eef66fcabd22bcd75",
+    "deployment/traces/encoder-1/selection-900862.jsonl": "fad3b71362fb178530cfea4134b3613cc9b23dbab78f2c2b9bf9ca4d2507d089",
+    "deployment/traces/encoder-1/selection-901696.jsonl": "727f167dde436395b70e0e53a2047b58a4f058b6a99764152fe0cb69ccfc523a",
+    "deployment/traces/pd-1/selection-900863.jsonl": "997f47f6309a32024708aeeee6b8f4f6c5cd41f9c9c47ffc8247fa7a9c9cefa0",
+    "deployment/traces/pd-1/selection-901688.jsonl": "920d9f754c0fd530d34f9e88dcb541e3b04ef325a92f7dc2f2dbc5e70ee28cc7",
+    "deployment/traces/pd-2/selection-900864.jsonl": "c696db4807726056563e635c67c4ea87c3c3e096993914302b539d2da86f13ec",
+    "deployment/traces/pd-2/selection-901712.jsonl": "13b6e9f888548bc2cfc750c9b8db5b24a7afcd18c1f8a1c4faa8057963de2b97",
+    "deployment/traces/pd-3/selection-900865.jsonl": "f1991a33fb976ce419404d6c3976fd5447261e1debbebbb21bb0322e34b4111f",
+    "deployment/traces/pd-3/selection-901704.jsonl": "9fa6c5ad98f0361d9c1596beec31e7051b8f30a544ecb7b002a85c463e91f90c",
+    "deployment/epd-profile/encoder-1/epd-900862.jsonl": "b85838f7fee03727a9071bef4c60e3545185965f0159d090078143aef19dbb65",
+    "deployment/epd-profile/encoder-1/epd-901696.jsonl": "82c18758702500b44edc3a594913692609876ca549e96ba4f5cc0bd700913b6e",
+    "deployment/configs/encoder-1.json": "2f6e412cc02b27636a093fad3550b84643d66550f11ffc3eb636e999fa95ef0b",
+    "deployment/configs/pd-1.json": "06e74a43dc5634f446e6d44b9ec2ff16c5369bdf89814025f51941abefa8cd97",
+    "deployment/configs/pd-2.json": "3ca7cec7d07e3357e8843f1c424a79283e6589894129b4dd63fc0d444748c61d",
+    "deployment/configs/pd-3.json": "e505bf4309038b69af14644543815e161634522fd07241131abaa0ba303e70c4",
+    "deployment/metrics.jsonl": "0a3463df8ca4f8ec49514ba27c7ebed9640079c26a95dd72060cdeb5803081bb"
+  },
+  "analysis_source_sha256": "5d310c88fb40c29665fc2bf76ee1574f038e58d3e69e91db4c33cd89427b1aaa",
+  "operational_cleanup_verified": true,
+  "client_source_sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+  "hook_source_sha256": "17d89a5af3b5eea2fc3564b3cc507287ec5036bec9a57b785be4c3aeb1acddc6",
+  "runtime_qualification_sha256": "917ce1241956bbb8e5ab5a65aadf0b84eec3b0ae6cd204ec7469998ff5af4799"
+}

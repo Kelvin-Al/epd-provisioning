@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "scope": "Linux stdlib socket source/operator tests only; no GPU/model/network service exposure",
+  "source_sha256": {
+    "controller.py": "6f9df06679a3dc2f1849458baa4a2ad9b2a08588c6d1dd63588310281637e6e9",
+    "test_ports.py": "de1e1dac2400daa446748328f0b27f80dc74f5fe7d39343fda8b3ba6119c14ac"
+  },
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "test_bind_failure_closes_previously_bound_and_failed_socket (__main__.PortTests) ... ok\ntest_invalid_inputs_rejected (__main__.PortTests) ... ok\ntest_known_job_namespace (__main__.PortTests) ... ok\ntest_linux_live_listener_is_rejected (__main__.PortTests) ... ok\ntest_linux_reuseaddr_allows_own_time_wait (__main__.PortTests) ... ok\ntest_only_port_block_of_original_main_changed (__main__.PortTests) ... ERROR\ntest_reuseaddr_before_bind_no_reuseport_and_all_closed (__main__.PortTests) ... ok\ntest_six_blocks_disjoint_below_ephemeral (__main__.PortTests) ... ok\n\n======================================================================\nERROR: test_only_port_block_of_original_main_changed (__main__.PortTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<TASK_ROOT>-operator4-cpu/test_ports.py\", line 81, in test_only_port_block_of_original_main_changed\n    original = ast.parse(parent.read_text())\n  File \"/usr/lib/python3.10/pathlib.py\", line 1134, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/usr/lib/python3.10/pathlib.py\", line 1119, in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nFileNotFoundError: [Errno 2] No such file or directory: '<REMOTE_HOME>/controller.py'\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nFAILED (errors=1)\n",
+  "GPU_count": 0,
+  "scientific_campaign_verdict": "INCONCLUSIVE"
+}

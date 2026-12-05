@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "independent_encoder_batch_runtime_source_CPU_review",
+  "created_utc": "2026-12-05T08:52:17.977272+00:00",
+  "audit_verdict": "PASS",
+  "static_review_verdict": "PASS",
+  "actual_runtime_batching_verdict": "INCONCLUSIVE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "harness/runtime_hook.py": "17d89a5af3b5eea2fc3564b3cc507287ec5036bec9a57b785be4c3aeb1acddc6",
+    "harness/runtime_adapter.py": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+    "harness/BATCH_TRACE_SCHEMA.md": "2fce2d0c5c609b3690829f7cea3f492ca0ad9cae4ea22766bebf3d4a1eea3fae",
+    "harness/test_batch_runtime.py": "d3e45ec7b48f9bbca3b1c029638c23c443c4cdecd86db29d4ae3c7889d6971c1",
+    "plan/protocol.json": "c30560feb501c854e8e24d9c3d0d3d86b24116a52e101f7d2dfd75095ce00479",
+    "private/batch-runtime-author-final.json": "b6bb54f01d325dedc3e3432e9872edc68500fc9b4a42ee80027c49c153378665"
+  },
+  "inspected_native_source_sha256": {
+    "runtime-overlay/v1/worker/gpu/mm/encoder_runner.py": "5a5fb81669ca05a599fd27b30ef3b99094854b1098621c3aa668e84b182ec0f8",
+    "runtime-overlay/v1/worker/mm_encoder_model_runner.py": "204b7dc20739e8cb6a050846c7a002fc74733198bfe2a3df71e38627ae0aebf8",
+    "runtime-overlay/epd_profiling.py": "c6958543b7012bf6fadba5358382f011144d173a8f436d1700f303ec42ccd6be",
+    "container-base/multimodal/utils.py": "24a7f1f52cd609ac55da83490dd90192b6ef0b4d58a0c51101d2c10b79eb882e"
+  },
+  "independent_CPU": {
+    "command_label": "python -B -X utf8 harness/test_batch_runtime.py --capture PRIOR_PINNED_SOURCE_CAPTURE",
+    "declared": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "observed_seconds": 0.201,
+    "patched_python_modules_compiled": 9,
+    "captured_source_records_hash_verified": 35,
+    "scope": "Fake models/CUDA events plus actual captured method text; no real CUDA/model/service execution."
+  },
+  "checked_contracts": {
+    "physical_membership": "Native preparation order and actual modality-stable sort are preserved. Inspected native group_and_batch_mm_items consumes consecutive compatible slices; each physical_forward gets precisely its consumed ordered slice, unique batch/forward/call IDs, native image index/mm_hash/actual visual tokens. Scheduler membership alone is not expanded onto each call.",
+    "decorator_context": "selection.worker_scope wraps native profile_encoder_batch, keeping batch context alive through native CUDA/profile emission. forward_members wraps gpu_forward so exact identity is available when CUDA events append. Exception/failure propagation and ordinary context resets covered by tests.",
+    "shared_time_accounting": "One GPU elapsed event per physical call, joined by forward_id; one worker interval per batch. Schema explicitly requires per-thread media union then sum/capacity/items, processor actual slot union, worker single-resource union, no nested G+X addition or batch-time multiplication per request.",
+    "cache_lineage": "Cache-save member/request association now requires exact mm_hash match in current batch features. Unknown singleton hash is not guessed; explicit original request_id from native allocation remains explicit, not invented. Independent final smoke checks unknown/known/explicit cases.",
+    "cold_single_image_closure": "Scientific worker scheduled keys constrained to one image each, canonical ID uniqueness and declared sequence cap. Exact successful physical-item partition is checked; skipped/resident/duplicate/missing/cross-hash cases cannot qualify silently.",
+    "B1_B4_guard": "Role config requires explicit integer encoder_max_seqs1 or4. B1 rejects4scheduled scientific requests. B4 proof requires actual successful physical call with>=2distinct scientific IDs; scheduler4 or four singleton calls is insufficient. Actual process argv/config and actual successful batching remain future source/runtime qualification.",
+    "scope": "FixedV4096/output8/1E3PD/pool4/EonPDoff experiment; same observer both arms, no implicit extrapolation or profiling-off production claim. Current protocol predeclares PDheadroom/Equeue interpretation conditions and retains ineligible measurements."
+  },
+  "resolved_finding": {
+    "initial_hook_sha256": "cd296623122abcbd870d6d70fa925596378364e19e801a937f3817a76de1893e",
+    "finding": "Unknown mm_hash in a singleton B1 worker was automatically assigned its sole scientific request_id without members.",
+    "independent_reproduction": "Reproduced on initial exact source with synthetic known-hash feature and cache_save unknown hash.",
+    "final_resolution": "Singleton fallback removed; new negative fixture and independent smoke pass. Normal known-hash exact members and explicitly supplied native request_id unchanged."
+  },
+  "limits": [
+    "Source/CPU approval only; actual vLLM/CUDA batching, source environment, native model flags, trace completeness, calibration demand predictions and heldout throughput remain unqualified until real captured evidence is audited.",
+    "No remote/SSH/SuperPOD/auth/Git/GPU action or candidate modification was performed by reviewer.",
+    "Protocol and source are reviewed at the recorded hashes; runtime/install/driver/resource admission and total grant ledger are separate owner reviews.",
+    "No positive gain, efficiency or estimator-accuracy threshold is introduced; observed B4 distribution must be reported even if only occasional multi-item batches occur."
+  ],
+  "blocking_findings_remaining": []
+}
