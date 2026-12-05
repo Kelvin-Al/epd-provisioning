@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "independent_CPU_Eq4_input_provenance_scope_review",
+  "created_utc": "2026-12-05T07:10:08.586043+00:00",
+  "input_provenance_review_verdict": "PASS",
+  "source_disposition": "PASS",
+  "new_service_performance_verdict": "INCONCLUSIVE",
+  "reviewed_input_sha256": {
+    "README.md": "e11030678fc59c208325afcae1886e659453010a82439c642506c95a57c62627",
+    "plan/README.md": "d96a796cf68bbde0b155cc9f6192aee59f4f157b9f7d65c12402e4b4e460ea58",
+    "plan/config.json": "0510dfcd4d9ea229ce90131b1be10be1c21c962db3b316589b5fd975603666f5",
+    "plan/source_verification.json": "84a32bfd17f476a19819205fa6a9421eb5be84ab7d5980af4aadbbda959d137b",
+    "plan/inputs/response_tables.json": "16a5a07d5c5a1cadd9f6e486c94311a689299ab8dfe5c80ebb68e2c9de18fae2",
+    "plan/inputs/source_scalar_extracts.json": "9cc3fae6b30cd87bd43d8c83c010ca75b4f434f647f429b5ba21c8e08c839ed6",
+    "plan/inputs/traces.json": "9e53338db29fe2b23f89e409a8ee60033a1ff6731764d797ff7e0e08c59af80f",
+    "patch/generate_traces.py": "21a48efcaddb2b0c03340c7bc0b46e9120bb80aeeb002d8e03566845c8c184f7"
+  },
+  "prior_addendum_sha256": "31d16a8d179765f770d53a2ec6253ee5972e099d24f7e35300ffb02820f03fee",
+  "checks": {
+    "cold3round_and_mixed2round_response_means_match": true,
+    "all5_source_hash_locator_records_match": true,
+    "model_forecast_references_distinguished_from_response_anchors": true,
+    "original_nominal34_27_15_034_retained": true,
+    "8GPU_reported_86_74_2_with_assumed_common103_load_explicit": true,
+    "lowarrival_upper_bound_fluid_assumption_explicit_not_measurement": true,
+    "common_support": {
+      "p4": [
+        "1:3",
+        "2:2"
+      ],
+      "p8": [
+        "2:6",
+        "3:5"
+      ]
+    },
+    "cases": 13,
+    "seeds": 32,
+    "traces": 416,
+    "windows": 9984,
+    "all_forecast_state_constructions_independently_replayed_exact": true,
+    "all_W_T_grid_zero_equalcost_and_mirrored_initialization_declared": true,
+    "scope_explicit_window_local_fluid_opportunity_not_service_SLO_or_dynamic_measurement": true
+  },
+  "scope": [
+    "Read-only staging inputs/provenance/docs and generator source; no engine/scorer or real-anchor policy replay executed.",
+    "No staging/source/LaTeX/PDF/Git/remote/SuperPOD/GPU modification or action. Only this private review file was created.",
+    "Input review before execution freeze; actual runner/checker/results are separate reviews.",
+    "Reviewer authored prior provenance/schema translation; root separately verified the5 original source byte hashes and9cold/4mixed scalars.",
+    "Finite short-window response anchors held constant over hours, synthetic forecast/state/noise trajectories,8GPU missing raw lineage and reported/assumed startup penalties remain limitations."
+  ],
+  "blocking_findings_remaining": []
+}

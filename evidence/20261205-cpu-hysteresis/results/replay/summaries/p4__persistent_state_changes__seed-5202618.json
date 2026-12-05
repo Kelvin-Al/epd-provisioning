@@ -1,0 +1,1987 @@
+{
+  "platform": "p4",
+  "family": "persistent_state_changes",
+  "seed": 5202618,
+  "scenarios": {
+    "primary__primary": {
+      "W": 7200.0,
+      "T": 450.0,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1350.0,
+          "window_local_downtime_s": 1350.0,
+          "net_modeled_volume": 3374831.139469313,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 341666.5387576022,
+            "ratio": 1.1126435863973332,
+            "relative_difference": 0.11264358639733318,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1350.0,
+          "window_local_downtime_s": 1350.0,
+          "net_modeled_volume": 3374831.139469313,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 341666.5387576022,
+            "ratio": 1.1126435863973332,
+            "relative_difference": 0.11264358639733318,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 3140413.1713156505,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 107248.5706039397,
+            "ratio": 1.035358638492212,
+            "relative_difference": 0.03535863849221192,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3140413.1713156505,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "primary__mirror": {
+      "W": 7200.0,
+      "T": 450.0,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 3362958.33744839,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 211960.6988006062,
+            "ratio": 1.0672678062975531,
+            "relative_difference": 0.06726780629755305,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 3362958.33744839,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 211960.6988006062,
+            "ratio": 1.0672678062975531,
+            "relative_difference": 0.06726780629755305,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 3021291.798690788,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -129705.83995699603,
+            "ratio": 0.958836579765684,
+            "relative_difference": -0.04116342023431597,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3150997.638647784,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W1800_T300__primary": {
+      "W": 1800,
+      "T": 300,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 900.0,
+          "window_local_downtime_s": 900.0,
+          "net_modeled_volume": 833904.9684398688,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 75613.81826194108,
+            "ratio": 1.099716076396512,
+            "relative_difference": 0.09971607639651185,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 814784.7897245482,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 56493.63954662054,
+            "ratio": 1.0745012513114056,
+            "relative_difference": 0.07450125131140553,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 780693.0981071902,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 22401.947929262533,
+            "ratio": 1.0295426735812572,
+            "relative_difference": 0.02954267358125711,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 780693.0981071902,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W1800_T300__mirror": {
+      "W": 1800,
+      "T": 300,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 2,
+          "charged_switch_seconds": 1200.0,
+          "window_local_downtime_s": 1200.0,
+          "net_modeled_volume": 825989.7670925871,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 38240.357430641074,
+            "ratio": 1.0485438096958417,
+            "relative_difference": 0.04854380969584161,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 750375.948830646,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -37373.460831300006,
+            "ratio": 0.952556662851276,
+            "relative_difference": -0.047443337148724,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 787749.409661946,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W1800_T450__primary": {
+      "W": 1800,
+      "T": 450,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 1350.0,
+          "window_local_downtime_s": 1350.0,
+          "net_modeled_volume": 826062.7152979012,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 67771.5651199735,
+            "ratio": 1.0893740683958548,
+            "relative_difference": 0.08937406839585478,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 812842.4634903849,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 54551.313312457176,
+            "ratio": 1.0719397995079556,
+            "relative_difference": 0.0719397995079556,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 777164.9423298122,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 18873.792151884525,
+            "ratio": 1.024889901652493,
+            "relative_difference": 0.02488990165249314,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 777164.9423298122,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W1800_T450__mirror": {
+      "W": 1800,
+      "T": 450,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 2,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 814189.9132769788,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 26440.503615032765,
+            "ratio": 1.0335646124144726,
+            "relative_difference": 0.03356461241447254,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 746418.3481570052,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -41331.06150494085,
+            "ratio": 0.9475327293197495,
+            "relative_difference": -0.05246727068025049,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 787749.409661946,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W1800_T600__primary": {
+      "W": 1800,
+      "T": 600,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 3,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 818220.4621559336,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 59929.31197800592,
+            "ratio": 1.0790320603951977,
+            "relative_difference": 0.07903206039519771,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 773636.7865524343,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 15345.636374506634,
+            "ratio": 1.0202371297237294,
+            "relative_difference": 0.02023712972372932,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 758291.1501779277,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 773636.7865524343,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W1800_T600__mirror": {
+      "W": 1800,
+      "T": 600,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 4,
+          "charged_switch_seconds": 2400.0,
+          "window_local_downtime_s": 2400.0,
+          "net_modeled_volume": 802390.0594613703,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 14640.64979942434,
+            "ratio": 1.0185854151331033,
+            "relative_difference": 0.01858541513310332,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 787749.409661946,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 742460.7474833643,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -45288.6621785817,
+            "ratio": 0.942508795788223,
+            "relative_difference": -0.057491204211776975,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 787749.409661946,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W3600_T300__primary": {
+      "W": 3600,
+      "T": 300,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 900.0,
+          "window_local_downtime_s": 900.0,
+          "net_modeled_volume": 1683494.4431636727,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 166912.14280781732,
+            "ratio": 1.110058084397169,
+            "relative_difference": 0.11005808439716892,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 900.0,
+          "window_local_downtime_s": 900.0,
+          "net_modeled_volume": 1673187.765653363,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 156605.4652975076,
+            "ratio": 1.1032620948172487,
+            "relative_difference": 0.10326209481724877,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1516582.3003558554,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 1568442.5077691362,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 51860.20741328085,
+            "ratio": 1.0341954455100208,
+            "relative_difference": 0.03419544551002093,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1516582.3003558554,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 1568442.5077691362,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W3600_T300__mirror": {
+      "W": 3600,
+      "T": 300,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1200.0,
+          "window_local_downtime_s": 1200.0,
+          "net_modeled_volume": 1675579.241816391,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 100080.422492499,
+            "ratio": 1.0635230069772108,
+            "relative_difference": 0.06352300697721082,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1200.0,
+          "window_local_downtime_s": 1200.0,
+          "net_modeled_volume": 1644659.209285462,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 69160.38996157004,
+            "ratio": 1.0438974559125658,
+            "relative_difference": 0.04389745591256581,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 1508667.0990085737,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -66831.72031531832,
+            "ratio": 0.9575805963828025,
+            "relative_difference": -0.04241940361719752,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 1575498.819323892,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W3600_T450__primary": {
+      "W": 3600,
+      "T": 450,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 1350.0,
+          "window_local_downtime_s": 1350.0,
+          "net_modeled_volume": 1675652.190021705,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 159069.88966584974,
+            "ratio": 1.1048870803968405,
+            "relative_difference": 0.10488708039684039,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 1631511.90568326,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 114929.60532740457,
+            "ratio": 1.0757819772131305,
+            "relative_difference": 0.07578197721313057,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1516582.3003558554,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 1564914.3519917582,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 48332.05163590284,
+            "ratio": 1.031869059545639,
+            "relative_difference": 0.03186905954563894,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1516582.3003558554,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 1564914.3519917582,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W3600_T450__mirror": {
+      "W": 3600,
+      "T": 450,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 2,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 1663779.3880007826,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 88280.56867689057,
+            "ratio": 1.0560334083365261,
+            "relative_difference": 0.05603340833652621,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 1504709.4983349328,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -70789.32098895917,
+            "ratio": 0.9550686296170392,
+            "relative_difference": -0.04493137038296076,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 1575498.819323892,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W3600_T600__primary": {
+      "W": 3600,
+      "T": 600,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 1667809.9368797375,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 151227.63652388216,
+            "ratio": 1.099716076396512,
+            "relative_difference": 0.09971607639651185,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 1629569.5794490965,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 112987.27909324109,
+            "ratio": 1.0745012513114056,
+            "relative_difference": 0.07450125131140553,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1516582.3003558554,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 1561386.1962143804,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 44803.895858525066,
+            "ratio": 1.0295426735812572,
+            "relative_difference": 0.02954267358125711,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1516582.3003558554,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 1561386.1962143804,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W3600_T600__mirror": {
+      "W": 3600,
+      "T": 600,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 2,
+          "charged_switch_seconds": 2400.0,
+          "window_local_downtime_s": 2400.0,
+          "net_modeled_volume": 1651979.5341851742,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 76480.71486128215,
+            "ratio": 1.0485438096958417,
+            "relative_difference": 0.04854380969584161,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 1575498.819323892,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 1500751.897661292,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -74746.92166260001,
+            "ratio": 0.952556662851276,
+            "relative_difference": -0.047443337148724,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 1575498.819323892,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W7200_T300__primary": {
+      "W": 7200,
+      "T": 300,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 900.0,
+          "window_local_downtime_s": 900.0,
+          "net_modeled_volume": 3382673.3926112805,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 349508.7918995698,
+            "ratio": 1.1152290883974973,
+            "relative_difference": 0.11522908839749746,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 900.0,
+          "window_local_downtime_s": 900.0,
+          "net_modeled_volume": 3382673.3926112805,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 349508.7918995698,
+            "ratio": 1.1152290883974973,
+            "relative_difference": 0.11522908839749746,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 3143941.3270930285,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 110776.72638131771,
+            "ratio": 1.036521831474403,
+            "relative_difference": 0.03652183147440292,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3143941.3270930285,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W7200_T300__mirror": {
+      "W": 7200,
+      "T": 300,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1200.0,
+          "window_local_downtime_s": 1200.0,
+          "net_modeled_volume": 3374758.191263999,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 223760.55261621485,
+            "ratio": 1.0710126056178955,
+            "relative_difference": 0.07101260561789542,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1200.0,
+          "window_local_downtime_s": 1200.0,
+          "net_modeled_volume": 3374758.191263999,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 223760.55261621485,
+            "ratio": 1.0710126056178955,
+            "relative_difference": 0.07101260561789542,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 300.0,
+          "window_local_downtime_s": 300.0,
+          "net_modeled_volume": 3025249.399364429,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -125748.23928335495,
+            "ratio": 0.9600925631485657,
+            "relative_difference": -0.039907436851434275,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3150997.638647784,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W7200_T600__primary": {
+      "W": 7200,
+      "T": 600,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 3366988.8863273454,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 333824.28561563464,
+            "ratio": 1.110058084397169,
+            "relative_difference": 0.11005808439716892,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 3346375.531306726,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 313210.9305950152,
+            "ratio": 1.1032620948172487,
+            "relative_difference": 0.10326209481724877,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 3136885.0155382724,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 103720.4148265617,
+            "ratio": 1.0341954455100208,
+            "relative_difference": 0.03419544551002093,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3136885.0155382724,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "W7200_T600__mirror": {
+      "W": 7200,
+      "T": 600,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 2400.0,
+          "window_local_downtime_s": 2400.0,
+          "net_modeled_volume": 3351158.483632782,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 200160.844984998,
+            "ratio": 1.0635230069772108,
+            "relative_difference": 0.06352300697721082,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 2400.0,
+          "window_local_downtime_s": 2400.0,
+          "net_modeled_volume": 3289318.418570924,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 138320.77992314007,
+            "ratio": 1.0438974559125658,
+            "relative_difference": 0.04389745591256581,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 600.0,
+          "window_local_downtime_s": 600.0,
+          "net_modeled_volume": 3017334.1980171474,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -133663.44063063664,
+            "ratio": 0.9575805963828025,
+            "relative_difference": -0.04241940361719752,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3150997.638647784,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "zero_cost__primary": {
+      "W": 7200,
+      "T": 0,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3398357.8988952157,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 365193.29818350496,
+            "ratio": 1.120400092397826,
+            "relative_difference": 0.120400092397826,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3398357.8988952157,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 365193.29818350496,
+            "ratio": 1.120400092397826,
+            "relative_difference": 0.120400092397826,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 117833.03793607326,
+            "ratio": 1.0388482174387847,
+            "relative_difference": 0.03884821743878475,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3150997.638647784,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "zero_cost__mirror": {
+      "W": 7200,
+      "T": 0,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3398357.8988952157,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 247360.2602474317,
+            "ratio": 1.0785022042585801,
+            "relative_difference": 0.07850220425858004,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3398357.8988952157,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 247360.2602474317,
+            "ratio": 1.0785022042585801,
+            "relative_difference": 0.07850220425858004,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3150997.638647784,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 3033164.6007117108,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -117833.03793607326,
+            "ratio": 0.962604529914329,
+            "relative_difference": -0.03739547008567103,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 3150997.638647784,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "window_equal_cost__primary": {
+      "W": 450,
+      "T": 450,
+      "initial_kind": "primary",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 3,
+          "ex_post_nonbeneficial_switch_count": 3,
+          "charged_switch_seconds": 1350.0,
+          "window_local_downtime_s": 1350.0,
+          "net_modeled_volume": 188870.6092550483,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -702.1782894336211,
+            "ratio": 0.9962959963899415,
+            "relative_difference": -0.003704003610058537,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 189572.78754448192,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 189572.78754448192,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 186352.88508335274,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -3219.9024611291825,
+            "ratio": 0.9830149542936185,
+            "relative_difference": -0.01698504570638154,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 189572.78754448192,
+          "window_count": 24,
+          "initialcfg": "2:2",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 189572.78754448192,
+        "ties_in_fixed_order": [
+          "2:2"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    },
+    "window_equal_cost__mirror": {
+      "W": 450,
+      "T": 450,
+      "initial_kind": "mirror",
+      "policies": {
+        "no_hysteresis": {
+          "switch_count": 4,
+          "ex_post_nonbeneficial_switch_count": 4,
+          "charged_switch_seconds": 1800.0,
+          "window_local_downtime_s": 1800.0,
+          "net_modeled_volume": 176997.80723412582,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -19939.545181360678,
+            "ratio": 0.8987518368821501,
+            "relative_difference": -0.10124816311784995,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "cost_amortized": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 196937.3524154865,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_initial": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 196937.3524154865,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_1:3": {
+          "switch_count": 0,
+          "ex_post_nonbeneficial_switch_count": 0,
+          "charged_switch_seconds": 0.0,
+          "window_local_downtime_s": 0.0,
+          "net_modeled_volume": 196937.3524154865,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": 0.0,
+            "ratio": 1.0,
+            "relative_difference": 0.0,
+            "baseline_zero_ratio_undefined": false
+          }
+        },
+        "fixed_2:2": {
+          "switch_count": 1,
+          "ex_post_nonbeneficial_switch_count": 1,
+          "charged_switch_seconds": 450.0,
+          "window_local_downtime_s": 450.0,
+          "net_modeled_volume": 177699.98552355942,
+          "window_count": 24,
+          "initialcfg": "1:3",
+          "relative_to_fixed_initial": {
+            "absolute_difference": -19237.366891927086,
+            "ratio": 0.9023173275360112,
+            "relative_difference": -0.09768267246398872,
+            "baseline_zero_ratio_undefined": false
+          }
+        }
+      },
+      "best_supported_fixed_ex_post_reference": {
+        "net_modeled_volume": 196937.3524154865,
+        "ties_in_fixed_order": [
+          "1:3"
+        ],
+        "all_pay_same_T_when_they_change_from_common_initial": true,
+        "scope": "Fixed supported references only; not a physical/full-dynamic oracle."
+      }
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "kind": "independent_CPU_replay_final_derived_results_review",
+  "summary_and_aggregate_consistency_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "reported_pre_replay_freeze_commit": "fc790025f0cc24b93adac66e5907aee50ce4ac2b",
+  "commit_verification": "Root-reported prior publication; this reviewer performed no Git/network operation.",
+  "source_sha256": {
+    "SUMMARY.md": "a4529a733e3329e26ad60ce19ce657e38edb1e33a2135a4c2ad4ff56b9df4de4",
+    "aggregate.csv": "1c2a552462fdd52ace75aec3d02dc434f9230606583799f9b0fcbcead45fdd9e",
+    "verification.json": "6281fb174f29f682721b2eca89d069ae0bb1fe4e2e513dad184c659df7f55fb5",
+    "replay/manifest.json": "6568b96d44421251bcb665861c405a79835d09e62661983737155cfac582cfcc"
+  },
+  "seed_summary_inventory_sha256": "db663c32c5c83480fd1bf626262830e9424d6e6e568d281d0b02e346836aca07",
+  "coverage": {
+    "seed_summaries": 416,
+    "all_seed_slots_preserved": true,
+    "scenarios_initializations": 9152,
+    "aggregate_rows": 1430,
+    "each_aggregate_seed_count": 32,
+    "SUMMARY_primary_rows": 13,
+    "SUMMARY_mirror_rows": 13,
+    "strict_input_output_checker_report_bound": true
+  },
+  "summary_facts": {
+    "p4_primary_boundary": {
+      "switch_count_mean": 0.0,
+      "ex_post_nonbeneficial_switch_count_mean": 0.0,
+      "downtime_minutes_mean": 0.0,
+      "net_modeled_volume_mean": 4559155.976034233,
+      "gain_vs_no_hysteresis_pct_mean": 12.785948786129968,
+      "gain_vs_fixed_initial_pct_mean": 0.0,
+      "gain_vs_best_supported_fixed_pct_mean": 0.0
+    },
+    "p4_primary_persistent": {
+      "switch_count_mean": 3.0,
+      "ex_post_nonbeneficial_switch_count_mean": 0.0,
+      "downtime_minutes_mean": 22.5,
+      "net_modeled_volume_mean": 3374831.139469313,
+      "gain_vs_no_hysteresis_pct_mean": 0.0,
+      "gain_vs_fixed_initial_pct_mean": 11.264358639733318,
+      "gain_vs_best_supported_fixed_pct_mean": 7.464558176447051
+    },
+    "p8_mirror_boundary": {
+      "switch_count_mean": 0.0,
+      "ex_post_nonbeneficial_switch_count_mean": 0.0,
+      "downtime_minutes_mean": 0.0,
+      "net_modeled_volume_mean": 12821760.0,
+      "gain_vs_no_hysteresis_pct_mean": -1.1901789429879317,
+      "gain_vs_fixed_initial_pct_mean": 0.0,
+      "gain_vs_best_supported_fixed_pct_mean": -13.495658509927743
+    }
+  },
+  "all_cost_policy_signed_grid_counts": {
+    "positive": 99,
+    "undefined": 6,
+    "zero": 151,
+    "negative": 30
+  },
+  "undefined_ratio_groups": [
+    {
+      "key": [
+        "p4",
+        "boundary_forecast_jitter",
+        "window_equal_cost__primary",
+        "cost_amortized"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_forecast_jitter",
+        "window_equal_cost__primary",
+        "fixed_1:3"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_forecast_jitter",
+        "window_equal_cost__primary",
+        "fixed_2:2"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_forecast_jitter",
+        "window_equal_cost__primary",
+        "fixed_initial"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_forecast_jitter",
+        "window_equal_cost__primary",
+        "no_hysteresis"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_002",
+        "window_equal_cost__primary",
+        "cost_amortized"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_002",
+        "window_equal_cost__primary",
+        "fixed_1:3"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_002",
+        "window_equal_cost__primary",
+        "fixed_2:2"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_002",
+        "window_equal_cost__primary",
+        "fixed_initial"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_002",
+        "window_equal_cost__primary",
+        "no_hysteresis"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_025",
+        "window_equal_cost__primary",
+        "cost_amortized"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_025",
+        "window_equal_cost__primary",
+        "fixed_1:3"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_025",
+        "window_equal_cost__primary",
+        "fixed_2:2"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_025",
+        "window_equal_cost__primary",
+        "fixed_initial"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p4",
+        "boundary_noise_025",
+        "window_equal_cost__primary",
+        "no_hysteresis"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_forecast_stress",
+        "window_equal_cost__mirror",
+        "cost_amortized"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_forecast_stress",
+        "window_equal_cost__mirror",
+        "fixed_2:6"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_forecast_stress",
+        "window_equal_cost__mirror",
+        "fixed_3:5"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_forecast_stress",
+        "window_equal_cost__mirror",
+        "fixed_initial"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_forecast_stress",
+        "window_equal_cost__mirror",
+        "no_hysteresis"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_002",
+        "window_equal_cost__mirror",
+        "cost_amortized"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_002",
+        "window_equal_cost__mirror",
+        "fixed_2:6"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_002",
+        "window_equal_cost__mirror",
+        "fixed_3:5"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_002",
+        "window_equal_cost__mirror",
+        "fixed_initial"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_002",
+        "window_equal_cost__mirror",
+        "no_hysteresis"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_025",
+        "window_equal_cost__mirror",
+        "cost_amortized"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_025",
+        "window_equal_cost__mirror",
+        "fixed_2:6"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_025",
+        "window_equal_cost__mirror",
+        "fixed_3:5"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_025",
+        "window_equal_cost__mirror",
+        "fixed_initial"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    },
+    {
+      "key": [
+        "p8",
+        "boundary_noise_025",
+        "window_equal_cost__mirror",
+        "no_hysteresis"
+      ],
+      "metric": "gain_vs_no_hysteresis_pct",
+      "defined_seed_count": 0
+    }
+  ],
+  "checks": [
+    "Independently recomputed means/minima/maxima and all percentage comparisons from per-seed net volumes; did not import/execute runner or frozen checker math.",
+    "All1430 CSV rows match every32-seed group, including signed grid results; no missing/extra aggregate group.",
+    "All26 SUMMARY rows match the aggregate rounding precision and primary/mirror initialization.",
+    "Undefined baseline ratios remain blank, never zero; each such group has0 defined seed ratios rather than a hidden partial denominator.",
+    "Model-only/assumed-downtime/finite-response/report-only8GPU and non-isolated downtime attribution limits retained."
+  ],
+  "reviewer_relationship": "Reviewer authored the independent checker and proposed protocol, not the replay engine, generator or summarizer. This new step is a bounded independent aggregation cross-check, not a fresh empirical validation.",
+  "limits": [
+    "No real-service, queueing, hardware confidence interval, downtime-saving or causal SLO claim follows from these modeled opportunities.",
+    "Persistent-trace adaptation gain over fixed configurations is not an Eq4 advantage over eta1 when both make3 switches and identical volumes.",
+    "Positive boundary effects also reflect retaining the response-favored initial configuration; mirrored8GPU negative results remain visible.",
+    "No runner execution, source/staging/evidence modification, remote/GPU/auth/Git operation occurred."
+  ]
+}

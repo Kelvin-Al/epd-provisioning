@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "execution_scope": "local CPU only; no network/remote/accelerator operation by replay or checker",
+  "gpu_count": 0,
+  "gpu_hours": 0,
+  "real_anchor_replay_runs": 1,
+  "freeze_commit": "fc790025f0cc24b93adac66e5907aee50ce4ac2b",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/5",
+  "synthetic_checks_before_freeze": {
+    "runner_tests_passed": 24,
+    "independent_checker_tests_passed": 10
+  },
+  "checks": {
+    "frozen_files": 16,
+    "seed_summaries": 416,
+    "scenario_initialization_summaries": 9152,
+    "primary_policy_window_rows": 49920,
+    "aggregate_rows": 1430
+  },
+  "output_semantics": "modeled completion opportunity, not HTTP completions or SLO measurements",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_worktree_and_old_PRs": "not modified; publication uses a separate index and only the new evidence branch"
+}

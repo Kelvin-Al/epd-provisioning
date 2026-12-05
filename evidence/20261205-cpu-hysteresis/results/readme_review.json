@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "additional_documentation_signed_counterexample_crosscheck",
+  "source_consistency_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "base_review_sha256": "bd817ca778cc2c35db2ea08323e4e41558c7ad4d06ee9f8cc59cbf4e703742a6",
+  "aggregate_sha256": "1c2a552462fdd52ace75aec3d02dc434f9230606583799f9b0fcbcead45fdd9e",
+  "README_sha256": {
+    "evidence\\20261205-cpu-hysteresis\\README.md": "4b33c6b1519feb0893ea6b07161d05b94f4e0b58418469a07280178cef9f0628"
+  },
+  "verified_facts": {
+    "p4_stable_W3600T450_mirror_gain_pct": -10.384394747638249,
+    "p8_stable_W1800T450_mirror_gain_pct": -12.81272949816401,
+    "p4_boundary_switches_no_hyst_to_Eq4": [
+      24,
+      0
+    ],
+    "p4_boundary_expost_nonbeneficial_switches_no_hyst_to_Eq4": [
+      12,
+      0
+    ],
+    "p4_boundary_modeled_48h_volume_difference": 516847.4924841062
+  },
+  "limits": [
+    "24 attempted no-hysteresis switches are not all ex-post nonbeneficial; the verified local flag count is12.",
+    "Volumes and percentage differences are synthetic window-local opportunities over assumed48hours, not observed completed requests or downtime savings.",
+    "No runner/checker rerun, fixture expansion, source/staging modification, remote/Git/GPU."
+  ]
+}

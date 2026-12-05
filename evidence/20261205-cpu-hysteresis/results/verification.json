@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "checker_version": "independent-eq4-check-1.0.0",
+  "arithmetic_and_source_consistency_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_inputs": {
+    "config_sha256": "0510dfcd4d9ea229ce90131b1be10be1c21c962db3b316589b5fd975603666f5",
+    "response_tables_sha256": "16a5a07d5c5a1cadd9f6e486c94311a689299ab8dfe5c80ebb68e2c9de18fae2",
+    "traces_sha256": "9e53338db29fe2b23f89e409a8ee60033a1ff6731764d797ff7e0e08c59af80f"
+  },
+  "runner_source_sha256": "e8d6dc1f63eb379808b2d4d9d3714f022c668af548fced031694f88cfcc0fb04",
+  "checker_source_sha256": "ccd1ec5b3ae5ebdd0fb47b34d9de4d2839bc3c59a5c0a53e5900b69dfee2c0a3",
+  "output_manifest_sha256": "6568b96d44421251bcb665861c405a79835d09e62661983737155cfac582cfcc",
+  "cases": 13,
+  "seeds_per_case": 32,
+  "seed_summaries_checked": 416,
+  "scenario_initialization_summaries_checked": 9152,
+  "primary_CSV_rows_checked": 49920,
+  "support_coverage": {
+    "p4": {
+      "gpu_count": 4,
+      "state_supported_configs": {
+        "cold": [
+          "1:3",
+          "2:2",
+          "3:1"
+        ],
+        "mixed": [
+          "2:2",
+          "1:3"
+        ],
+        "low_cold": [
+          "1:3",
+          "2:2",
+          "3:1"
+        ]
+      },
+      "declared_config_order": [
+        "1:3",
+        "2:2",
+        "3:1"
+      ],
+      "supported_intersection": [
+        "1:3",
+        "2:2"
+      ],
+      "excluded_from_decisions_and_fixed_references": [
+        "3:1"
+      ],
+      "physical_split_count": 3,
+      "supported_set_is_full_physical_space": false,
+      "reference_scope": "Measured across-state supported intersection only; not a full physical or dynamic oracle."
+    },
+    "p8": {
+      "gpu_count": 8,
+      "state_supported_configs": {
+        "reported_single": [
+          "2:6",
+          "3:5"
+        ],
+        "low_reported_single": [
+          "2:6",
+          "3:5"
+        ]
+      },
+      "declared_config_order": [
+        "2:6",
+        "3:5"
+      ],
+      "supported_intersection": [
+        "2:6",
+        "3:5"
+      ],
+      "excluded_from_decisions_and_fixed_references": [],
+      "physical_split_count": 7,
+      "supported_set_is_full_physical_space": false,
+      "reference_scope": "Measured across-state supported intersection only; not a full physical or dynamic oracle."
+    }
+  },
+  "independence": "No runner or generator math functions imported/executed. Config capacities, useful-rate actions, cost/stay volumes, fixed references, trace RNG/state schedule and all summaries/CSV rows reconstructed here.",
+  "numeric_comparison": "Exact actions/config strings/counts; output float serialization checked with rel_tol2e-12/abs_tol1e-8 for numerical rounding only, not a scientific win threshold.",
+  "limits": [
+    "Input finite responses and their provenance remain externally frozen evidence; this checker validates their use, not a new performance measurement.",
+    "Window-local opportunity excludes queues, startup carry-over, actual SLO latency and real switching downtime.",
+    "All mirror/zero-cost/short-window/grid and13 synthetic trace families are retained; no best seed or favorable initial state selection.",
+    "Same-model analytic agreement is not empirical evidence. Source/arithmetic PASS does not mean a gain or online-service PASS."
+  ]
+}

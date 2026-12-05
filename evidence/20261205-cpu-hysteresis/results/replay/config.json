@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "kind": "eq4_replay_config",
+  "response_tables": {
+    "path": "inputs/response_tables.json",
+    "sha256": "16a5a07d5c5a1cadd9f6e486c94311a689299ab8dfe5c80ebb68e2c9de18fae2"
+  },
+  "traces": {
+    "path": "inputs/traces.json",
+    "sha256": "9e53338db29fe2b23f89e409a8ee60033a1ff6731764d797ff7e0e08c59af80f"
+  },
+  "W": 7200,
+  "T": 450,
+  "windows_per_trace": 24,
+  "seeds": [
+    5202601,
+    5202602,
+    5202603,
+    5202604,
+    5202605,
+    5202606,
+    5202607,
+    5202608,
+    5202609,
+    5202610,
+    5202611,
+    5202612,
+    5202613,
+    5202614,
+    5202615,
+    5202616,
+    5202617,
+    5202618,
+    5202619,
+    5202620,
+    5202621,
+    5202622,
+    5202623,
+    5202624,
+    5202625,
+    5202626,
+    5202627,
+    5202628,
+    5202629,
+    5202630,
+    5202631,
+    5202632
+  ],
+  "platforms": [
+    {
+      "platform": "p4",
+      "initialcfg": "2:2",
+      "mirror_initialcfg": "1:3",
+      "config_order": [
+        "1:3",
+        "2:2",
+        "3:1"
+      ]
+    },
+    {
+      "platform": "p8",
+      "initialcfg": "2:6",
+      "mirror_initialcfg": "3:5",
+      "config_order": [
+        "2:6",
+        "3:5"
+      ]
+    }
+  ],
+  "expected_cases": [
+    {
+      "platform": "p4",
+      "family": "boundary_forecast_jitter"
+    },
+    {
+      "platform": "p4",
+      "family": "persistent_state_changes"
+    },
+    {
+      "platform": "p4",
+      "family": "stable_forecasts"
+    },
+    {
+      "platform": "p4",
+      "family": "low_arrival"
+    },
+    {
+      "platform": "p4",
+      "family": "misleading_forecasts"
+    },
+    {
+      "platform": "p4",
+      "family": "boundary_noise_002"
+    },
+    {
+      "platform": "p4",
+      "family": "boundary_noise_025"
+    },
+    {
+      "platform": "p8",
+      "family": "boundary_forecast_stress"
+    },
+    {
+      "platform": "p8",
+      "family": "stable_forecasts"
+    },
+    {
+      "platform": "p8",
+      "family": "low_arrival"
+    },
+    {
+      "platform": "p8",
+      "family": "misleading_forecasts"
+    },
+    {
+      "platform": "p8",
+      "family": "boundary_noise_002"
+    },
+    {
+      "platform": "p8",
+      "family": "boundary_noise_025"
+    }
+  ],
+  "sensitivities": [
+    {
+      "id": "W1800_T300",
+      "W": 1800,
+      "T": 300
+    },
+    {
+      "id": "W1800_T450",
+      "W": 1800,
+      "T": 450
+    },
+    {
+      "id": "W1800_T600",
+      "W": 1800,
+      "T": 600
+    },
+    {
+      "id": "W3600_T300",
+      "W": 3600,
+      "T": 300
+    },
+    {
+      "id": "W3600_T450",
+      "W": 3600,
+      "T": 450
+    },
+    {
+      "id": "W3600_T600",
+      "W": 3600,
+      "T": 600
+    },
+    {
+      "id": "W7200_T300",
+      "W": 7200,
+      "T": 300
+    },
+    {
+      "id": "W7200_T600",
+      "W": 7200,
+      "T": 600
+    },
+    {
+      "id": "zero_cost",
+      "W": 7200,
+      "T": 0
+    },
+    {
+      "id": "window_equal_cost",
+      "W": 450,
+      "T": 450
+    }
+  ],
+  "assumptions": [
+    "All policies start from the declared common incumbent; fixed-other pays for its first change.",
+    "Decision forecasts are explicit synthetic inputs; persistent traces assume condition knowledge.",
+    "No queue, catch-up, drain or cost carry-over. Output is modeled completion opportunity, not HTTP completions.",
+    "Mirrored initialization and all seed/case/window/cost combinations are retained.",
+    "No gain acceptance threshold; real service claims INCONCLUSIVE."
+  ]
+}
