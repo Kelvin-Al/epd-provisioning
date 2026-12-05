@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "independent_batching_protocol_and_validation_rules",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/6",
+  "protocol_status": "ROOT_ACCEPTED_DESIGN_PENDING_SOURCE_INPUT_FREEZE",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "operations": "Local protocol/analyzer only; no GPU/SSH/auth/Git or old evidence modification.",
+  "scope": "Narrow single-scale encoder batching mechanism ablation, not token extrapolation, content-distribution generalization, production observer-off speedup or8GPU comparison.",
+  "one_declared_plane": "Encoder max_num_seqs1 versus4 only between B arms. New shared observer applies symmetrically; all other model/input/CPU/PD/cache parameters fixed.",
+  "fixed": {
+    "GPU": "4H800",
+    "logical_CPU_allocated": 32,
+    "client_logical_CPUs": 2,
+    "server_controller_logical_CPUs": 30,
+    "layout": "e1m4:1E3PD/media4",
+    "output_tokens": 8,
+    "KV_per_PD_bytes": 8589934592,
+    "PD_chunk_tokens": 512,
+    "context": 8192,
+    "mm_min_pixels": 3211264,
+    "mm_max_pixels": 3211264,
+    "actual_visual_tokens_per_image": 4096,
+    "request_images": 1,
+    "modes": {
+      "encoder": "on",
+      "pd": "off"
+    },
+    "warmup_requests": 12,
+    "cache": "fresh EC deployment store and unique per-request EC UUID; no cross-run hash reuse; other cache policy fixed and explicitly recorded"
+  },
+  "data": "Three deterministic fresh JPEG contents per split, cal/heldout distinct image hashes and seeds; identical heldout inputs/seed within each B1/B4 pair. No image quality claim.",
+  "sequence": [
+    {
+      "deployment": "calibration/B1",
+      "encoder_max_seqs": 1,
+      "runs": [
+        "warm",
+        "serial",
+        "backlog"
+      ]
+    },
+    {
+      "deployment": "calibration/B4",
+      "encoder_max_seqs": 4,
+      "runs": [
+        "warm",
+        "serial",
+        "backlog"
+      ]
+    },
+    "freeze all predictors + root publication acknowledgement before any heldout",
+    {
+      "deployment": "validation/pair1-B1",
+      "seed": "pair1",
+      "encoder_max_seqs": 1
+    },
+    {
+      "deployment": "validation/pair1-B4",
+      "seed": "pair1",
+      "encoder_max_seqs": 4
+    },
+    {
+      "deployment": "validation/pair2-B4",
+      "seed": "pair2",
+      "encoder_max_seqs": 4
+    },
+    {
+      "deployment": "validation/pair2-B1",
+      "seed": "pair2",
+      "encoder_max_seqs": 1
+    }
+  ],
+  "sampling": {
+    "serial": {
+      "requests": 24,
+      "concurrency": 1,
+      "duration_upper_s": 120,
+      "may_finish_early": true
+    },
+    "calibration_backlog": {
+      "arrival_policy": "closed_loop",
+      "concurrency": 64,
+      "duration_s": 60,
+      "primary_s": [
+        10,
+        50
+      ]
+    },
+    "heldout": {
+      "arrival_policy": "closed_loop",
+      "concurrency": 64,
+      "duration_s": 240,
+      "primary_s": [
+        30,
+        210
+      ]
+    },
+    "all_phases": "Actual offered prefix is the denominator; reserved unoffered closedloop schedule tail is recorded but is not offered failure. Every offered ID has exactly one terminal; failure/unknown usage retained. Fresh phase IDs and verified backend drain separate phases."
+  },
+  "budget_recommendation": {
+    "grant_cap_reserved_GPUh": 8,
+    "no_new_grant_or_auto_retry": true,
+    "suggested_single_allocation_s": 5400,
+    "single_allocation_max_GPUh": 6,
+    "latest_full_start_HK": "2026-12-05T17:30:00+08:00",
+    "hard_release_HK": "2026-12-05T19:00:00+08:00",
+    "mandatory_seconds": {
+      "preflight": 480,
+      "two_calibration_deployments": 900,
+      "freeze_ack_max": 600,
+      "four_heldout_deployments": 1920,
+      "postflight": 300
+    },
+    "unallocated_single_job_slack_seconds": 1200,
+    "note": "All startup, payload preparation, warmup, per-phase drain and cleanup are inclusive. Suggested cal cap450s, heldout cap480s allows serial120s and separate warm/serial/backlog drains; never shrink60/240s sampling on delay. Every failed allocation remains charged against8GPUh and any fresh retry needs explicit new source/operation review."
+  },
+  "batch_proof": "For B4 calibration backlog and EACH B4 heldout primary interval, require at least one completed identified physical forward fully inside primary with>=2 actual image members from>=2 distinct HTTP IDs. A config flag, scheduler request count, or four separate one-item forwards is insufficient. Report complete call- and image-weighted batch histograms, including1/2/3/4, not a selected batch size.",
+  "batch_conservation": [
+    "Join physical and native CUDA records by globally unique forward_id, not event position. Startup/warmup without scientific member IDs is ignored rather than fabricated.",
+    "Each actual offered single-image key(request_id,image_index0) appears exactly once across successful physical calls; one request/one forward is removed. A worker can contain several physical calls.",
+    "Every physical member has actual native4096 tokens and unique request-scoped mm_hash, an E ec_miss with no hit/resident reuse, and an exactly attributable cache_save. Scheduler membership alone does not prove physical work.",
+    "Physical host brackets are nested within their owning whole worker batch X; whole-batch counters equal the sum of actual calls/items. Failed/unknown/mixed-phase events remain explicit and cannot qualify."
+  ],
+  "resource_accounting": {
+    "cohort": "All calibration actually offered image IDs through complete drain; no complete-case or central-success filtering to fit demand.",
+    "M": "Pool-level resource_id plus physical tid; union intervals per physical thread, sum their occupied intervals, divide native pool capacity4 and unique encoded image count. Do not union all concurrent threads once then divide4. Queue wait is excluded.",
+    "processor": "Exclusive renderer processor capacity1, same per-slot union rule.",
+    "X": "Union whole-batch worker intervals per exclusive resource capacity1 and divide actual encoded image count; never duplicate X once per member.",
+    "G": "Sum one CUDA elapsed gpu_ms per unique physical forward divided by encoded image count. This is a GPU-only elapsed inverse diagnostic, not absolute GPU busy union or utilization. Never add nested G to X.",
+    "ceiling": "Conditional audited-lane ceiling=1000/max(normalized demand ms/image). Missing H/proxy/control/shared-host resource coverage can make it loose; do not call it a full service-capacity point forecast.",
+    "serial": "Inverse of strict-serial encoder API wall time per image as diagnostic; includes overhead that may overlap under concurrency.",
+    "strong_reference": "Calibration finite backlog completion rate reported separately as empirical same-condition reference, never used to derive demand or fit the component/GPU/serial predictions."
+  },
+  "root_frozen_PD_condition": "For each backlog/heldout primary, parseable bracketed metrics cover E+3PD, PD waiting_max==0 and E waiting_mean>0. All actually offered SSEs succeed with known fixed output8 and actual image/physical membership closure. This is a condition qualification, not a gain/accuracy bar. On failure retain all observations/costs and mark comparison INCONCLUSIVE; no load/window reselection.",
+  "freeze": "Analyze cal serial/backlog only after Pool exit/cleanup closes native/light/metric files, then hash all source profiles and freeze independent demand-based forecasts before any heldout. Require root public-source acknowledgement before heldout. Missing qualification never becomes PASS on gaps.",
+  "reports": [
+    "All six deployments, all run outcomes including reserved-tail accounting, source/config/runtime/CPU identities, physical/native/cache lineage, full batch histograms and occupancy resource normalization.",
+    "Two paired deployment units with deterministic ABBA order, no randomization claim/request-level significance/CI. Report all adverse/no-batching/no-benefit cases.",
+    "One-plane config-diff proof, actual GPU/CPU/cleanup and complete reserved-resource ledger reviewed separately by root/independent reviewer."
+  ],
+  "reviewer_relationship": "Protocol/analyzer author did not author the new batch hook; author had prior harness/validator involvement. Root and hook author must independently review analyzer before execution."
+}

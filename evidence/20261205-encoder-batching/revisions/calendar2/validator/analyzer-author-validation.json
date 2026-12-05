@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "batching_analyzer_author_source_CPU_validation",
+  "source_CPU_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "validator/batch_analysis.py": "5d310c88fb40c29665fc2bf76ee1574f038e58d3e69e91db4c33cd89427b1aaa",
+    "validator/test_batch_analysis.py": "b626c2b714e6110658092ab0be4274038b64a7ea3e4c98e1de541b1ca03dffe3",
+    "validator/BATCH-ANALYSIS.md": "e260cff7b2d30b525e8623343624406192bf95e4a7a435d8fdd362d47609582c",
+    "private/batching-protocol-review.json": "b65e7e8e6051d99b853ad428af2ebc0d593549925ee751ed4f2b0595e6812cb3"
+  },
+  "tests": {
+    "count": 13,
+    "passed": 13,
+    "skipped": 0,
+    "reported_seconds": 0.058,
+    "command": "python -B -X utf8 validator/test_batch_analysis.py -v",
+    "scope": "Synthetic accounting/forecast known answers only; no actual model/runtime/GPU or complete live evidence tree."
+  },
+  "implemented": [
+    "Explicit actual forward_id and per-image membership/native CUDA bindings replace one-forward-per-request assumption.",
+    "Each offered image key exactly once, actual V4096, request-scoped hashes, cache save/miss/no hit, statuses and fixed output8 retained.",
+    "B4 requires actual multi-request forward fully within each backlog/service primary; max_seq flag/queue counts alone insufficient.",
+    "Per physical resource+tid busy union, sum threads, divide declared capacity and encoded items; whole-batch X once; G unique CUDA elapsed diagnostic, no GPU busy-union claim.",
+    "Root PD condition covers bracketed E+3PD primary metrics; PDwaiting_max0/Ewaiting_mean>0 and success/membership completeness. Not a gain threshold.",
+    "Strict serial24 has actual nonoverlap/dispatch-order check; closedloopC64 unused tail separate from actually offered requests.",
+    "Analyze only after Pool cleanup closes traces, source/context/MM/KV/role identity bound. Used image hashes distinct from all input entities.",
+    "Freeze4explicit profiles B1/B4serial/backlog, checks same used cal image/source/runtime, analyzer codeSHA; predictions from demand not completion rate.",
+    "Public output source labels are deployment/prepared/calibration-profile relative; no absolute filesystem paths or copied rawconfigs."
+  ],
+  "critical_negative_tests": [
+    "B4flag but all singleton calls remainsINCONCLUSIVE",
+    "Missing/wrong CUDA FID membership",
+    "Duplicate FID/member and actualV1600 rejected",
+    "Missingcache/timeout retains INCONCLUSIVE",
+    "Batch outsideprimary does not prove batching",
+    "PDwaiting/missingrole telemetry disqualifies condition",
+    "Wholebatch X is not multiplied by members; pool parallel slot work not unioned away",
+    "Altering observed calibration throughput leaves demand-based ceiling unchanged",
+    "Unidentified startup/native gpu_forwards null excluded from science"
+  ],
+  "author_relationship": "Author previously contributed harness/validator code, but did not author this new batching hook. Independent review of this analyzer by root/prior remains required; source/CPU PASS does not certify actual batching or full execution stack.",
+  "actual_gpu_or_remote_calls": false,
+  "actual_experiment_results_read": false,
+  "old_sources_modified": false,
+  "bounded_prefreeze_corrections": [
+    "Root identified used-image hash reporting should use actual offered prefix, not all3input entities; separate fields now distinguish used/scheduled/all.",
+    "Root identified gpu_forwards null on nonselected startup should not raise; missing scientific CUDA still remainsINCONCLUSIVE.",
+    "Root froze PD condition and full modes; implementation follows these accepted conditions."
+  ],
+  "status": "FINAL_SOURCE_PAUSED_FOR_INDEPENDENT_REVIEW_NO_FURTHER_EDITS"
+}

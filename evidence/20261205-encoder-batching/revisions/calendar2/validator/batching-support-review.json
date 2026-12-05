@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "kind": "encoder_batching_source_support_review",
+  "reviewer_role": "Campaign observer author; source audit and synthetic CPU checks, not external scientific certification.",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/6",
+  "scope": "Local read-only source inspection and new-directory observer implementation; no remote, GPU, authentication, Git, or outcome reads.",
+  "source_verdict": "PASS",
+  "actual_batch_qualification": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "sif_sha256": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0",
+  "source_sha256": {
+    "source/runtime-overlay/v1/core/sched/scheduler.py": "cc732d53ef3c2055d2a9fa8e6aa3c8a0d416f9fe353e493b931fef0d9319f17d",
+    "source/runtime-overlay/v1/worker/mm_encoder_model_runner.py": "204b7dc20739e8cb6a050846c7a002fc74733198bfe2a3df71e38627ae0aebf8",
+    "source/runtime-overlay/v1/worker/gpu/mm/encoder_runner.py": "5a5fb81669ca05a599fd27b30ef3b99094854b1098621c3aa668e84b182ec0f8",
+    "source/container-base/multimodal/utils.py": "24a7f1f52cd609ac55da83490dd90192b6ef0b4d58a0c51101d2c10b79eb882e",
+    "source/runtime-overlay/epd_profiling.py": "c6958543b7012bf6fadba5358382f011144d173a8f436d1700f303ec42ccd6be",
+    "source/serving-overlay-manifest.json": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "harness/runtime_hook.py": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+    "harness/runtime_adapter.py": "8bf7f37c7b5aa844201a6c69505af353be880c6d216a08ed45e150ca7b213127",
+    "harness/pool.py": "c9b11468e0144352e577a5c11d1459be63c5856035bc6c4f551b47dec8934c75",
+    "validator/selection_audit_v2.py": "cc8b24dce2ba469189165ddbf96f7394cb04756beac4144d9b228a43ab28e5cc",
+    "predictor/reduce_common.py": "d79e08bbc749a4fda0907a7e5ef9561d3fae446766ac20660b75f48ead1f6207"
+  },
+  "published_pins": {
+    "harness/runtime_hook.py": {
+      "sha256": "72ed62857cbab20a5033770956f57f928e10d052ae12cab52ac90a5db6a3c6cc",
+      "matches_frozen_r3": true
+    },
+    "harness/runtime_adapter.py": {
+      "sha256": "8bf7f37c7b5aa844201a6c69505af353be880c6d216a08ed45e150ca7b213127",
+      "matches_frozen_r3": true
+    },
+    "source/serving-overlay-manifest.json": {
+      "sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+      "matches_frozen_r3": true
+    }
+  },
+  "findings": [
+    {
+      "id": "native_batching_supported",
+      "source": "source/runtime-overlay/v1/worker/gpu/mm/encoder_runner.py",
+      "lines": [
+        87,
+        145
+      ],
+      "detail": "prepare_mm_inputs flattens multiple scheduled requests; stable modality sort plus group_and_batch_mm_kwargs produces physical groups, each embed_multimodal/cudagraph call receives num_items items."
+    },
+    {
+      "id": "native_grouping_is_consecutive",
+      "source": "source/container-base/multimodal/utils.py",
+      "lines": [
+        249,
+        291
+      ],
+      "detail": "Consecutive compatible items from different requests are batched; different fields/shared fields or modality split groups. Exact member slices follow yielded group sizes."
+    },
+    {
+      "id": "scheduler_flag_is_only_upper_bound",
+      "source": "source/runtime-overlay/v1/core/sched/scheduler.py",
+      "lines": [
+        133,
+        1076,
+        2206
+      ],
+      "detail": "Sequence, active-request, token/encoder-compute/cache budgets and arrival overlap affect actual groups. Flag alone proves no physical batch."
+    },
+    {
+      "id": "old_observer_is_incompatible",
+      "source": "harness/runtime_hook.py",
+      "lines": [
+        309,
+        280
+      ],
+      "detail": "Old worker guard requires one request and one forward/item; physical_forward attributes every call to all worker IDs. New observer must replace both assumptions together."
+    },
+    {
+      "id": "old_validator_and_reducer_batch1",
+      "source": "validator/selection_audit_v2.py",
+      "detail": "Old one-forward with items=1 requirement and per-request worker assumptions remain immutable; new analysis must conserve image keys and count batch resource work once."
+    },
+    {
+      "id": "old_native_time_allocation_is_not_isolated_latency",
+      "source": "source/runtime-overlay/v1/worker/gpu/mm/encoder_runner.py",
+      "lines": [
+        175
+      ],
+      "detail": "timed_encoder_operation divides whole elapsed time by request count. This is not independently observed per-request CUDA service under batching."
+    }
+  ],
+  "new_implementation": {
+    "source_sha256": {
+      "harness/runtime_hook.py": "cd296623122abcbd870d6d70fa925596378364e19e801a937f3817a76de1893e",
+      "harness/runtime_adapter.py": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+      "harness/test_batch_runtime.py": "bf27ac5fab50b038ef9e9751d035c38e9370d49b2a7558252eec95f095223b84",
+      "harness/BATCH_TRACE_SCHEMA.md": "18109b689b86b7403edbe49ff6d599499ee3ffe9586bbcbc247ff6c809a061f3"
+    },
+    "patched_files": 9,
+    "captured_sources_verified": 35,
+    "synthetic_tests": {
+      "run": 16,
+      "passed": 16,
+      "skipped": 0,
+      "seconds": 0.132
+    },
+    "native_grouping_or_model_call_changes": false,
+    "runtime_ready_requirement": "Actual identified successful physical call items>=2 and >=2 distinct HTTP IDs; required calibration/heldout windows checked separately."
+  },
+  "limitations": [
+    "No actual B4 runtime sample has been inspected or produced.",
+    "Synthetic fake-CUDA events test identity plumbing only.",
+    "Batch timing is shared resource accounting; no isolated-latency or service-gain claim.",
+    "Component coefficients require new calibration at each declared batch setting.",
+    "Input images remain one per HTTP request; batch membership is native grouping, not image count inferred from request count."
+  ]
+}
