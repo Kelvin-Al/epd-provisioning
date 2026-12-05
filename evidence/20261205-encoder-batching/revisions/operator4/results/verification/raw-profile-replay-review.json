@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-05T10:06:59.202435+00:00",
+  "review_type": "Independent same-observer frozen CLI replay plus independently implemented physical/native forward and X arithmetic",
+  "replay_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "analysis_source": {
+    "path": "validator/batch_analysis.py",
+    "sha256": "5d310c88fb40c29665fc2bf76ee1574f038e58d3e69e91db4c33cd89427b1aaa"
+  },
+  "parent_supplied_verified_archive_sha256": "fe12a34565e811e514f9d5ba5bb15666a08a4d8a868658ee6741a80c24181603",
+  "archive_scope": "Archive identity/110 regular files were supplied as already verified by parent; this review independently rehashed extracted report sources and consumed raw counter inputs.",
+  "profiles": {
+    "B1/serial": {
+      "original_profile": "revisions/operator4/results/calibration/B1/serial-profile.json",
+      "replayed_profile": "private/raw-B4-replay/B1-serial-profile.json",
+      "original_sha256": "e83e60bca6adf318f94ef491fb18a3b31e58e20c37f249e72500c458d09ef5dc",
+      "replayed_sha256": "13c3820c2a984e7e2f48a052682d62e0f953932a5fe5bdc78e3268db5fbb70fe",
+      "raw_bytes_equal": false,
+      "all_decoded_fields_equal": true,
+      "field_differences": [],
+      "canonical_json_sha256": "4b439c64d07691340cb2569c2ab2e44b53db8e9dab7fd48bf681e0f23e823b12",
+      "captured_original_profile_byte_equal": true,
+      "serialization_only_differences": {
+        "original_crlf_count": 0,
+        "replay_crlf_count": 163,
+        "key_order_paths": []
+      },
+      "independently_rehashed_report_sources": 26,
+      "source_hash_mismatches": [],
+      "qualification": "PASS",
+      "false_checks": [],
+      "independent_raw_counts": {
+        "offered": 24,
+        "successful_terminal": 24,
+        "uniquely_encoded_images": 24,
+        "physical_forward_calls": 24,
+        "call_histogram": {
+          "1": 24
+        },
+        "primary_fully_contained_call_histogram": {
+          "1": 24
+        },
+        "primary_forward_calls": 24,
+        "primary_encoded_images": 24,
+        "primary_images_in_multi_request_calls": 0,
+        "primary_multi_image_fraction": 0.0,
+        "maximum_observed_batch": 1
+      },
+      "independent_GPU_accounting": {
+        "unique_forward_elapsed_count": 24,
+        "sum_GPU_elapsed_ms_counted_once": 1782.5752258300781,
+        "elapsed_ms_per_encoded_image": 74.27396774291992,
+        "matches_frozen_report": true,
+        "not_absolute_device_busy_union": true
+      },
+      "independent_X_accounting": {
+        "whole_worker_batches_counted_once": 24,
+        "slot_occupancy_ms_sum": 2291.854591,
+        "mean_X_ms_per_encoded_image": 95.49394129166666,
+        "matches_frozen_report_each_resource": true,
+        "method": "Union worker intervals per physical resource/thread, sum threads once per batch, divide by unique encoded images; no batch-size multiplication."
+      },
+      "PD_waiting_max": {}
+    },
+    "B1/backlog": {
+      "original_profile": "revisions/operator4/results/calibration/B1/backlog-profile.json",
+      "replayed_profile": "private/raw-B4-replay/B1-backlog-profile.json",
+      "original_sha256": "e981733ddf8d58d7ffc52e73226a04737f14514ef031373a08cc2c8cbda08b91",
+      "replayed_sha256": "a8d1863a6c13099a8808b421964e3031c89c9dd60cd25a288d30d3bb90c63678",
+      "raw_bytes_equal": false,
+      "all_decoded_fields_equal": true,
+      "field_differences": [],
+      "canonical_json_sha256": "9b02aea6bb00ce42d9f8b7c8f12fcc21bb24d96cb824753ad5a359aa993257ba",
+      "captured_original_profile_byte_equal": true,
+      "serialization_only_differences": {
+        "original_crlf_count": 0,
+        "replay_crlf_count": 200,
+        "key_order_paths": [
+          "/PD_nonbinding/roles"
+        ]
+      },
+      "independently_rehashed_report_sources": 26,
+      "source_hash_mismatches": [],
+      "qualification": "INCONCLUSIVE",
+      "false_checks": [
+        "PD_nonbinding_operational_condition"
+      ],
+      "independent_raw_counts": {
+        "offered": 654,
+        "successful_terminal": 654,
+        "uniquely_encoded_images": 654,
+        "physical_forward_calls": 654,
+        "call_histogram": {
+          "1": 654
+        },
+        "primary_fully_contained_call_histogram": {
+          "1": 402
+        },
+        "primary_forward_calls": 402,
+        "primary_encoded_images": 402,
+        "primary_images_in_multi_request_calls": 0,
+        "primary_multi_image_fraction": 0.0,
+        "maximum_observed_batch": 1
+      },
+      "independent_GPU_accounting": {
+        "unique_forward_elapsed_count": 654,
+        "sum_GPU_elapsed_ms_counted_once": 49174.033599853516,
+        "elapsed_ms_per_encoded_image": 75.18965382240599,
+        "matches_frozen_report": true,
+        "not_absolute_device_busy_union": true
+      },
+      "independent_X_accounting": {
+        "whole_worker_batches_counted_once": 654,
+        "slot_occupancy_ms_sum": 62330.35561,
+        "mean_X_ms_per_encoded_image": 95.30635414373089,
+        "matches_frozen_report_each_resource": true,
+        "method": "Union worker intervals per physical resource/thread, sum threads once per batch, divide by unique encoded images; no batch-size multiplication."
+      },
+      "PD_waiting_max": {
+        "pd-1": 1.0,
+        "pd-2": 1.0,
+        "pd-3": 1.0
+      }
+    },
+    "B4/serial": {
+      "original_profile": "revisions/operator4/results/calibration/B4/serial-profile.json",
+      "replayed_profile": "private/raw-B4-replay/B4-serial-profile.json",
+      "original_sha256": "429ebba0452648ea57b309a4c6d6f15b4acd9488dd0ac3ffbaddc1eebc96ca06",
+      "replayed_sha256": "ea2c6dbf35ed799682ed2134612d9d450a1192b41792a3d8b84dbe435da5462b",
+      "raw_bytes_equal": false,
+      "all_decoded_fields_equal": true,
+      "field_differences": [],
+      "canonical_json_sha256": "8c7e72f516c6a18650cec84d15a8b8dc87f0e934010f074615e41498840f0cd4",
+      "captured_original_profile_byte_equal": true,
+      "serialization_only_differences": {
+        "original_crlf_count": 0,
+        "replay_crlf_count": 163,
+        "key_order_paths": []
+      },
+      "independently_rehashed_report_sources": 26,
+      "source_hash_mismatches": [],
+      "qualification": "PASS",
+      "false_checks": [],
+      "independent_raw_counts": {
+        "offered": 24,
+        "successful_terminal": 24,
+        "uniquely_encoded_images": 24,
+        "physical_forward_calls": 24,
+        "call_histogram": {
+          "1": 24
+        },
+        "primary_fully_contained_call_histogram": {
+          "1": 24
+        },
+        "primary_forward_calls": 24,
+        "primary_encoded_images": 24,
+        "primary_images_in_multi_request_calls": 0,
+        "primary_multi_image_fraction": 0.0,
+        "maximum_observed_batch": 1
+      },
+      "independent_GPU_accounting": {
+        "unique_forward_elapsed_count": 24,
+        "sum_GPU_elapsed_ms_counted_once": 1783.3086242675781,
+        "elapsed_ms_per_encoded_image": 74.3045260111491,
+        "matches_frozen_report": true,
+        "not_absolute_device_busy_union": true
+      },
+      "independent_X_accounting": {
+        "whole_worker_batches_counted_once": 24,
+        "slot_occupancy_ms_sum": 2265.228213,
+        "mean_X_ms_per_encoded_image": 94.384508875,
+        "matches_frozen_report_each_resource": true,
+        "method": "Union worker intervals per physical resource/thread, sum threads once per batch, divide by unique encoded images; no batch-size multiplication."
+      },
+      "PD_waiting_max": {}
+    },
+    "B4/backlog": {
+      "original_profile": "revisions/operator4/results/calibration/B4/backlog-profile.json",
+      "replayed_profile": "private/raw-B4-replay/B4-backlog-profile.json",
+      "original_sha256": "ec27c5ec6e586a0c51747fac6a2312d509d5865f716008da6830faecb21b27d7",
+      "replayed_sha256": "b11dc94232e9d0886c6cc0b62d34296ebd6aa618f9865001fa66429d56d915b2",
+      "raw_bytes_equal": false,
+      "all_decoded_fields_equal": true,
+      "field_differences": [],
+      "canonical_json_sha256": "04ecf4c9e41c9b9b08634eeb1bb0d0efc18dbe4effb92d4e63911660ca82fb2c",
+      "captured_original_profile_byte_equal": true,
+      "serialization_only_differences": {
+        "original_crlf_count": 0,
+        "replay_crlf_count": 203,
+        "key_order_paths": [
+          "/PD_nonbinding/roles"
+        ]
+      },
+      "independently_rehashed_report_sources": 26,
+      "source_hash_mismatches": [],
+      "qualification": "INCONCLUSIVE",
+      "false_checks": [
+        "PD_nonbinding_operational_condition"
+      ],
+      "independent_raw_counts": {
+        "offered": 687,
+        "successful_terminal": 687,
+        "uniquely_encoded_images": 687,
+        "physical_forward_calls": 345,
+        "call_histogram": {
+          "1": 174,
+          "3": 171
+        },
+        "primary_fully_contained_call_histogram": {
+          "1": 105,
+          "3": 106
+        },
+        "primary_forward_calls": 211,
+        "primary_encoded_images": 423,
+        "primary_images_in_multi_request_calls": 318,
+        "primary_multi_image_fraction": 0.75177304964539,
+        "maximum_observed_batch": 3
+      },
+      "independent_GPU_accounting": {
+        "unique_forward_elapsed_count": 345,
+        "sum_GPU_elapsed_ms_counted_once": 51230.474182128906,
+        "elapsed_ms_per_encoded_image": 74.57128701911049,
+        "matches_frozen_report": true,
+        "not_absolute_device_busy_union": true
+      },
+      "independent_X_accounting": {
+        "whole_worker_batches_counted_once": 345,
+        "slot_occupancy_ms_sum": 64632.063577,
+        "mean_X_ms_per_encoded_image": 94.07869516302766,
+        "matches_frozen_report_each_resource": true,
+        "method": "Union worker intervals per physical resource/thread, sum threads once per batch, divide by unique encoded images; no batch-size multiplication."
+      },
+      "PD_waiting_max": {
+        "pd-1": 1.0,
+        "pd-2": 1.0,
+        "pd-3": 1.0
+      }
+    }
+  },
+  "independent_counter_source_sha256": {
+    "revisions/operator4/private/capture/calibration/B1/traces/encoder-1/selection-3903932.jsonl": "3601d22d344368fcced20972a5448bb9a0c189159e8ba5de0774bd07e7234738",
+    "revisions/operator4/private/capture/calibration/B1/traces/encoder-1/selection-3904605.jsonl": "c24e8c69db0d14672dd291dc38ea5787541115209e75f38c0a11d554370512da",
+    "revisions/operator4/private/capture/calibration/B1/traces/pd-1/selection-3903934.jsonl": "28479613f6745b230afa228559be124a95f04f59b3d2ed828b207f2b6c2a34ee",
+    "revisions/operator4/private/capture/calibration/B1/traces/pd-1/selection-3904648.jsonl": "aaf26cd749074d3442001b9c1f4cdeb7692a61bdf558cc24a7e9f82b71bc9db0",
+    "revisions/operator4/private/capture/calibration/B1/traces/pd-2/selection-3903936.jsonl": "47d41d508ec8df32a82c7b56bf734382567e847e43baabe2bc7ac94ff8551d0e",
+    "revisions/operator4/private/capture/calibration/B1/traces/pd-2/selection-3904625.jsonl": "ec89e49f6b741764f8b9c1a3e073f61feefb941912550fe4fd51a2f3631e4e08",
+    "revisions/operator4/private/capture/calibration/B1/traces/pd-3/selection-3903937.jsonl": "ef80a2d9668abb2a04722331d1c87161193c85b6bbcf395e8d4bf079b6713bdd",
+    "revisions/operator4/private/capture/calibration/B1/traces/pd-3/selection-3904626.jsonl": "ce5b8519bfa3bd425edba8d7002388c99074a8c59703ab3632f812cd87335e06",
+    "revisions/operator4/private/capture/calibration/B1/epd-profile/encoder-1/epd-3903932.jsonl": "89a8d78695ce718e2853cff14f7ebbe5263fc51d68d924b93d10efc6dac59837",
+    "revisions/operator4/private/capture/calibration/B1/epd-profile/encoder-1/epd-3904605.jsonl": "71961485a7855fee6b568250fe8440a8358ec847dba7355d88a0fb7b73334438",
+    "revisions/operator4/private/capture/calibration/B1/serial/run.json": "57c426e930a551e34edee84cf1add1c6ea646a9946022c8da008bb6f15722a80",
+    "revisions/operator4/private/capture/calibration/B1/serial/events.jsonl": "71ef3f36fc570e40ffc220dc7ae144a3d356460a7c925b923bf77f50e8f486d5",
+    "revisions/operator4/private/capture/calibration/B1/backlog/run.json": "21b4d78b09e684a0fc939f40fefef01695cb314c16bd2859419c4a0cfd1f635c",
+    "revisions/operator4/private/capture/calibration/B1/backlog/events.jsonl": "238be39496e5cf2f144fbbf40ff859fb7c7bfcec2ce1555648a9c696a654aec1",
+    "revisions/operator4/private/capture/calibration/B4/traces/encoder-1/selection-3908263.jsonl": "ccff60f8fef94c4c20d8d4465a7d236c8a357069f598e5a892bba932edd3fa14",
+    "revisions/operator4/private/capture/calibration/B4/traces/encoder-1/selection-3908914.jsonl": "b4dbc85493a7bf53ac17d370ace2dc7048fb0bf09c6d1b34051d1d9ce5cfacdb",
+    "revisions/operator4/private/capture/calibration/B4/traces/pd-1/selection-3908266.jsonl": "af2634b1c5cfb13d6798922e934950c8ebb24657c5c9646e070a93db60433879",
+    "revisions/operator4/private/capture/calibration/B4/traces/pd-1/selection-3908905.jsonl": "eb57698f134d1eba2292373474bedb3d3e48e7e590d1f36e632a73b84ef7b919",
+    "revisions/operator4/private/capture/calibration/B4/traces/pd-2/selection-3908267.jsonl": "08c72894c4c2c3c4585560fe865a5a07c04a72f26a847a84f81f6a5bd83ef6c8",
+    "revisions/operator4/private/capture/calibration/B4/traces/pd-2/selection-3908932.jsonl": "20b136d6372537ca2c7a95e0a7f80f2ddc247dbedc3d39c0926696964e0cae14",
+    "revisions/operator4/private/capture/calibration/B4/traces/pd-3/selection-3908269.jsonl": "f052344d77da3f38d6f359ef337198b1f2ee493e3e00ba0400998dc008e0902f",
+    "revisions/operator4/private/capture/calibration/B4/traces/pd-3/selection-3908923.jsonl": "ddc8ba00d5379ff387bea1859e0ed378a7484cf0b6f3d59a5d2f412ad68c2246",
+    "revisions/operator4/private/capture/calibration/B4/epd-profile/encoder-1/epd-3908263.jsonl": "59fbbb1dce29d39d24dad18e076cc78bef688dfae9433b51f718524e503af95b",
+    "revisions/operator4/private/capture/calibration/B4/epd-profile/encoder-1/epd-3908914.jsonl": "32b3befb9445bddf24550992e4718feded57758c7c204c8227eb1069a155fb1a",
+    "revisions/operator4/private/capture/calibration/B4/serial/run.json": "ae9e556b5e80d05cd48d5e90cac3d4fc94321879a8717d5ddf11f023aa89415c",
+    "revisions/operator4/private/capture/calibration/B4/serial/events.jsonl": "89ed7e05fe45f22316602bc6e6926daa062185e51cca986019c248452ca0f29d",
+    "revisions/operator4/private/capture/calibration/B4/backlog/run.json": "66bc5610ae671b1a833a5535491dd5293fd49bef9c4201d6d79ce95609ebab73",
+    "revisions/operator4/private/capture/calibration/B4/backlog/events.jsonl": "2237913add0a4b5b32a4f1815ddec457b1ad1a92feb80dfd80fd5a70b2e56a7a",
+    "revisions/operator4/private/capture/forecast.json": "28007c0ee29b24aa9f7ea23dbd5ec96c825b642f9b65a0b4401a81e05cdae2c5"
+  },
+  "forecast_status": {
+    "source": "revisions/operator4/private/capture/forecast.json",
+    "qualification": "INCONCLUSIVE",
+    "missing_or_unknown": [
+      "B1_profile_unqualified",
+      "B4_profile_unqualified"
+    ]
+  },
+  "conclusion": "All four original profiles reproduce exactly field by field and in canonical JSON. Both serial24 cases remain PASS. Both backlog cases have exactly one failed structural/operational check: PD_nonbinding_operational_condition; each of three PD waiting maxima is 1, so both remain INCONCLUSIVE. True B4-setting multirequest execution occurred, with observed batch size 3 (not 4). GPU forward time and whole-worker X are each counted once, without multiplying a triple batch by three.",
+  "scope_limits": [
+    "No runtime/model import, remote, authentication, scheduler, GPU, Git, source or original-result modifications.",
+    "Independent arithmetic shares the existing observer and does not establish an independent network or device measurement.",
+    "No forecast qualification PASS or heldout/service gain is inferred. Heldout remains NOT_RUN after the frozen gate stop.",
+    "No gate is relaxed; workload scale, scientific source, inputs, B1/B4 settings and prediction rule remain unchanged.",
+    "Raw replay SHA differences are serialization only (Windows CRLF and JSON dictionary order), not concealed or described as original byte identity."
+  ]
+}

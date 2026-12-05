@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "pre_heldout_batching_forecasts",
+  "analysis_version": "batch-analysis-1.0.0",
+  "qualification": "INCONCLUSIVE",
+  "analysis_source_sha256": "5d310c88fb40c29665fc2bf76ee1574f038e58d3e69e91db4c33cd89427b1aaa",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "predictions": {
+    "B1": {
+      "resource_lane_conditional_ceiling_rps": 10.492479845487601,
+      "GPU_elapsed_inverse_diagnostic_rps": 13.299702142025383,
+      "serial_API_inverse_diagnostic_rps": 6.2108880404968225,
+      "dominant_audited_lane": "encoder_worker",
+      "observed_calibration_API_return_rps_separate_reference": 10.05,
+      "calibration_batch_call_histogram": {
+        "1": 654
+      }
+    },
+    "B4": {
+      "resource_lane_conditional_ceiling_rps": 10.629399124500122,
+      "GPU_elapsed_inverse_diagnostic_rps": 13.409987140811028,
+      "serial_API_inverse_diagnostic_rps": 6.303925585268402,
+      "dominant_audited_lane": "encoder_worker",
+      "observed_calibration_API_return_rps_separate_reference": 10.575,
+      "calibration_batch_call_histogram": {
+        "1": 174,
+        "3": 171
+      }
+    }
+  },
+  "missing_or_unknown": [
+    "B1_profile_unqualified",
+    "B4_profile_unqualified"
+  ],
+  "source_profiles_sha256": {
+    "calibration_profiles/B1/backlog-profile.json": "e981733ddf8d58d7ffc52e73226a04737f14514ef031373a08cc2c8cbda08b91",
+    "calibration_profiles/B4/backlog-profile.json": "ec27c5ec6e586a0c51747fac6a2312d509d5865f716008da6830faecb21b27d7",
+    "calibration_profiles/B1/serial-profile.json": "e83e60bca6adf318f94ef491fb18a3b31e58e20c37f249e72500c458d09ef5dc",
+    "calibration_profiles/B4/serial-profile.json": "429ebba0452648ea57b309a4c6d6f15b4acd9488dd0ac3ffbaddc1eebc96ca06"
+  },
+  "forecast_rule": "Demand estimated from native slot occupancy / actual uniquely encoded images; completion throughput is a separately labeled reference, never the demand estimator.",
+  "limits": [
+    "One-scale separately calibrated B1/B4, not zero-shot prediction of batching efficiency or token-size extrapolation.",
+    "Resource lane ceiling is a conditional necessary bound over audited lanes, not an exact SLO-capacity point prediction.",
+    "CUDA elapsed/serial API inverse rates are diagnostics; actual heldout completion rates are measured separately after this freeze."
+  ]
+}

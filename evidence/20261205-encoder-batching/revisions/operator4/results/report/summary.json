@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "summary_version": "batching-descriptive-summary-1.0.0",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "forecast_bindings_qualification": "INCONCLUSIVE",
+  "forecast_issues": [
+    "frozen_forecast_missing_or_unqualified"
+  ],
+  "forecast_reported_missing_or_unknown": [
+    "B1_profile_unqualified",
+    "B4_profile_unqualified"
+  ],
+  "calibration": {
+    "B1_serial": {
+      "reported_qualification": "PASS",
+      "reported_failures_or_unknown": [],
+      "counts": {
+        "actual_offered": 24,
+        "dispatched": 24,
+        "selected_terminal_statuses": {
+          "success": 24
+        },
+        "successful_physical_calls": 24,
+        "encoded_images": 24,
+        "whole_worker_batches": 24
+      },
+      "physical_batch_call_histogram": {
+        "1": 24
+      },
+      "used_image_sha256": [
+        "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+      ],
+      "source_sha256": "e83e60bca6adf318f94ef491fb18a3b31e58e20c37f249e72500c458d09ef5dc"
+    },
+    "B1_backlog": {
+      "reported_qualification": "INCONCLUSIVE",
+      "reported_failures_or_unknown": [
+        "PD_nonbinding_operational_condition"
+      ],
+      "counts": {
+        "actual_offered": 654,
+        "dispatched": 654,
+        "selected_terminal_statuses": {
+          "success": 654
+        },
+        "successful_physical_calls": 654,
+        "encoded_images": 654,
+        "whole_worker_batches": 654
+      },
+      "physical_batch_call_histogram": {
+        "1": 654
+      },
+      "used_image_sha256": [
+        "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+      ],
+      "source_sha256": "e981733ddf8d58d7ffc52e73226a04737f14514ef031373a08cc2c8cbda08b91"
+    },
+    "B4_serial": {
+      "reported_qualification": "PASS",
+      "reported_failures_or_unknown": [],
+      "counts": {
+        "actual_offered": 24,
+        "dispatched": 24,
+        "selected_terminal_statuses": {
+          "success": 24
+        },
+        "successful_physical_calls": 24,
+        "encoded_images": 24,
+        "whole_worker_batches": 24
+      },
+      "physical_batch_call_histogram": {
+        "1": 24
+      },
+      "used_image_sha256": [
+        "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+      ],
+      "source_sha256": "429ebba0452648ea57b309a4c6d6f15b4acd9488dd0ac3ffbaddc1eebc96ca06"
+    },
+    "B4_backlog": {
+      "reported_qualification": "INCONCLUSIVE",
+      "reported_failures_or_unknown": [
+        "PD_nonbinding_operational_condition"
+      ],
+      "counts": {
+        "actual_offered": 687,
+        "dispatched": 687,
+        "selected_terminal_statuses": {
+          "success": 687
+        },
+        "successful_physical_calls": 345,
+        "encoded_images": 687,
+        "whole_worker_batches": 345
+      },
+      "physical_batch_call_histogram": {
+        "1": 174,
+        "3": 171
+      },
+      "used_image_sha256": [
+        "de900373f21eec974a25aa51a96518b4681571eb61bcb1d752ab585a25e2c994"
+      ],
+      "source_sha256": "ec27c5ec6e586a0c51747fac6a2312d509d5865f716008da6830faecb21b27d7"
+    }
+  },
+  "comparison": [
+    {
+      "case": "pair1-B1",
+      "order": 1,
+      "paired_block": 1,
+      "arm": "B1",
+      "encoder_max_seqs": 1,
+      "measurement_state": "NOT_RUN",
+      "reported_profile_qualification": null,
+      "profile_source_and_observation_qualified": false,
+      "frozen_forecast_bindings_qualified": false,
+      "prospective_comparison_eligible": false,
+      "profile_source_sha256": null,
+      "forecast_sha256": "28007c0ee29b24aa9f7ea23dbd5ec96c825b642f9b65a0b4401a81e05cdae2c5",
+      "primary_interval_s": null,
+      "primary_denominator_s": null,
+      "reported_encoder_API_return_count": null,
+      "reported_encoder_API_return_rps": null,
+      "reported_SSE_success_DONE_count": null,
+      "reported_SSE_success_DONE_rps": null,
+      "qualified_encoder_API_return_rps": null,
+      "qualified_SSE_success_DONE_rps": null,
+      "primary_contained_physical_call_histogram": null,
+      "primary_contained_physical_image_histogram_derived": null,
+      "primary_multirequest_forward_demonstrated": null,
+      "all_phase_offered_images": null,
+      "all_phase_encoded_images": null,
+      "all_phase_successful_physical_calls": null,
+      "all_phase_terminal_outcomes": null,
+      "used_image_sha256": null,
+      "reported_failures_or_unknown": null,
+      "PD_condition_qualification": null,
+      "heldout_dominant_audited_lane": null,
+      "heldout_GPU_elapsed_ms_per_image_diagnostic": null,
+      "calibration_dominant_audited_lane": "encoder_worker",
+      "frozen_resource_lane_conditional_ceiling_rps": 10.492479845487601,
+      "qualified_frozen_resource_lane_conditional_ceiling_rps": null,
+      "frozen_GPU_elapsed_inverse_diagnostic_rps": 13.299702142025383,
+      "qualified_frozen_GPU_elapsed_inverse_diagnostic_rps": null,
+      "frozen_serial_API_inverse_diagnostic_rps": 6.2108880404968225,
+      "qualified_frozen_serial_API_inverse_diagnostic_rps": null,
+      "qualified_API_to_audited_ceiling_tightness": null
+    },
+    {
+      "case": "pair1-B4",
+      "order": 2,
+      "paired_block": 1,
+      "arm": "B4",
+      "encoder_max_seqs": 4,
+      "measurement_state": "NOT_RUN",
+      "reported_profile_qualification": null,
+      "profile_source_and_observation_qualified": false,
+      "frozen_forecast_bindings_qualified": false,
+      "prospective_comparison_eligible": false,
+      "profile_source_sha256": null,
+      "forecast_sha256": "28007c0ee29b24aa9f7ea23dbd5ec96c825b642f9b65a0b4401a81e05cdae2c5",
+      "primary_interval_s": null,
+      "primary_denominator_s": null,
+      "reported_encoder_API_return_count": null,
+      "reported_encoder_API_return_rps": null,
+      "reported_SSE_success_DONE_count": null,
+      "reported_SSE_success_DONE_rps": null,
+      "qualified_encoder_API_return_rps": null,
+      "qualified_SSE_success_DONE_rps": null,
+      "primary_contained_physical_call_histogram": null,
+      "primary_contained_physical_image_histogram_derived": null,
+      "primary_multirequest_forward_demonstrated": null,
+      "all_phase_offered_images": null,
+      "all_phase_encoded_images": null,
+      "all_phase_successful_physical_calls": null,
+      "all_phase_terminal_outcomes": null,
+      "used_image_sha256": null,
+      "reported_failures_or_unknown": null,
+      "PD_condition_qualification": null,
+      "heldout_dominant_audited_lane": null,
+      "heldout_GPU_elapsed_ms_per_image_diagnostic": null,
+      "calibration_dominant_audited_lane": "encoder_worker",
+      "frozen_resource_lane_conditional_ceiling_rps": 10.629399124500122,
+      "qualified_frozen_resource_lane_conditional_ceiling_rps": null,
+      "frozen_GPU_elapsed_inverse_diagnostic_rps": 13.409987140811028,
+      "qualified_frozen_GPU_elapsed_inverse_diagnostic_rps": null,
+      "frozen_serial_API_inverse_diagnostic_rps": 6.303925585268402,
+      "qualified_frozen_serial_API_inverse_diagnostic_rps": null,
+      "qualified_API_to_audited_ceiling_tightness": null
+    },
+    {
+      "case": "pair2-B4",
+      "order": 3,
+      "paired_block": 2,
+      "arm": "B4",
+      "encoder_max_seqs": 4,
+      "measurement_state": "NOT_RUN",
+      "reported_profile_qualification": null,
+      "profile_source_and_observation_qualified": false,
+      "frozen_forecast_bindings_qualified": false,
+      "prospective_comparison_eligible": false,
+      "profile_source_sha256": null,
+      "forecast_sha256": "28007c0ee29b24aa9f7ea23dbd5ec96c825b642f9b65a0b4401a81e05cdae2c5",
+      "primary_interval_s": null,
+      "primary_denominator_s": null,
+      "reported_encoder_API_return_count": null,
+      "reported_encoder_API_return_rps": null,
+      "reported_SSE_success_DONE_count": null,
+      "reported_SSE_success_DONE_rps": null,
+      "qualified_encoder_API_return_rps": null,
+      "qualified_SSE_success_DONE_rps": null,
+      "primary_contained_physical_call_histogram": null,
+      "primary_contained_physical_image_histogram_derived": null,
+      "primary_multirequest_forward_demonstrated": null,
+      "all_phase_offered_images": null,
+      "all_phase_encoded_images": null,
+      "all_phase_successful_physical_calls": null,
+      "all_phase_terminal_outcomes": null,
+      "used_image_sha256": null,
+      "reported_failures_or_unknown": null,
+      "PD_condition_qualification": null,
+      "heldout_dominant_audited_lane": null,
+      "heldout_GPU_elapsed_ms_per_image_diagnostic": null,
+      "calibration_dominant_audited_lane": "encoder_worker",
+      "frozen_resource_lane_conditional_ceiling_rps": 10.629399124500122,
+      "qualified_frozen_resource_lane_conditional_ceiling_rps": null,
+      "frozen_GPU_elapsed_inverse_diagnostic_rps": 13.409987140811028,
+      "qualified_frozen_GPU_elapsed_inverse_diagnostic_rps": null,
+      "frozen_serial_API_inverse_diagnostic_rps": 6.303925585268402,
+      "qualified_frozen_serial_API_inverse_diagnostic_rps": null,
+      "qualified_API_to_audited_ceiling_tightness": null
+    },
+    {
+      "case": "pair2-B1",
+      "order": 4,
+      "paired_block": 2,
+      "arm": "B1",
+      "encoder_max_seqs": 1,
+      "measurement_state": "NOT_RUN",
+      "reported_profile_qualification": null,
+      "profile_source_and_observation_qualified": false,
+      "frozen_forecast_bindings_qualified": false,
+      "prospective_comparison_eligible": false,
+      "profile_source_sha256": null,
+      "forecast_sha256": "28007c0ee29b24aa9f7ea23dbd5ec96c825b642f9b65a0b4401a81e05cdae2c5",
+      "primary_interval_s": null,
+      "primary_denominator_s": null,
+      "reported_encoder_API_return_count": null,
+      "reported_encoder_API_return_rps": null,
+      "reported_SSE_success_DONE_count": null,
+      "reported_SSE_success_DONE_rps": null,
+      "qualified_encoder_API_return_rps": null,
+      "qualified_SSE_success_DONE_rps": null,
+      "primary_contained_physical_call_histogram": null,
+      "primary_contained_physical_image_histogram_derived": null,
+      "primary_multirequest_forward_demonstrated": null,
+      "all_phase_offered_images": null,
+      "all_phase_encoded_images": null,
+      "all_phase_successful_physical_calls": null,
+      "all_phase_terminal_outcomes": null,
+      "used_image_sha256": null,
+      "reported_failures_or_unknown": null,
+      "PD_condition_qualification": null,
+      "heldout_dominant_audited_lane": null,
+      "heldout_GPU_elapsed_ms_per_image_diagnostic": null,
+      "calibration_dominant_audited_lane": "encoder_worker",
+      "frozen_resource_lane_conditional_ceiling_rps": 10.492479845487601,
+      "qualified_frozen_resource_lane_conditional_ceiling_rps": null,
+      "frozen_GPU_elapsed_inverse_diagnostic_rps": 13.299702142025383,
+      "qualified_frozen_GPU_elapsed_inverse_diagnostic_rps": null,
+      "frozen_serial_API_inverse_diagnostic_rps": 6.2108880404968225,
+      "qualified_frozen_serial_API_inverse_diagnostic_rps": null,
+      "qualified_API_to_audited_ceiling_tightness": null
+    }
+  ],
+  "pairs": [
+    {
+      "paired_block": 1,
+      "observation_pair_eligible": false,
+      "prospective_pair_eligible": false,
+      "issues": [
+        "one_or_both_profiles_unqualified_or_missing"
+      ],
+      "B1_encoder_API_return_rps": null,
+      "B4_encoder_API_return_rps": null,
+      "B4_minus_B1_encoder_API_return_rps": null,
+      "B4_over_B1_encoder_API_return_rps": null,
+      "B1_SSE_success_DONE_rps": null,
+      "B4_SSE_success_DONE_rps": null,
+      "B4_minus_B1_SSE_success_DONE_rps": null,
+      "B4_over_B1_SSE_success_DONE_rps": null
+    },
+    {
+      "paired_block": 2,
+      "observation_pair_eligible": false,
+      "prospective_pair_eligible": false,
+      "issues": [
+        "one_or_both_profiles_unqualified_or_missing"
+      ],
+      "B1_encoder_API_return_rps": null,
+      "B4_encoder_API_return_rps": null,
+      "B4_minus_B1_encoder_API_return_rps": null,
+      "B4_over_B1_encoder_API_return_rps": null,
+      "B1_SSE_success_DONE_rps": null,
+      "B4_SSE_success_DONE_rps": null,
+      "B4_minus_B1_SSE_success_DONE_rps": null,
+      "B4_over_B1_SSE_success_DONE_rps": null
+    }
+  ],
+  "descriptive_pair_statistics": {
+    "B4_minus_B1_encoder_API_return_rps": {
+      "n": 0,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "B4_over_B1_encoder_API_return_rps": {
+      "n": 0,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "B4_minus_B1_SSE_success_DONE_rps": {
+      "n": 0,
+      "mean": null,
+      "min": null,
+      "max": null
+    },
+    "B4_over_B1_SSE_success_DONE_rps": {
+      "n": 0,
+      "mean": null,
+      "min": null,
+      "max": null
+    }
+  },
+  "sources": {
+    "forecast.json": {
+      "bytes": 2332,
+      "sha256": "28007c0ee29b24aa9f7ea23dbd5ec96c825b642f9b65a0b4401a81e05cdae2c5"
+    },
+    "calibration/B1/serial-profile.json": {
+      "bytes": 7917,
+      "sha256": "e83e60bca6adf318f94ef491fb18a3b31e58e20c37f249e72500c458d09ef5dc"
+    },
+    "calibration/B1/backlog-profile.json": {
+      "bytes": 9231,
+      "sha256": "e981733ddf8d58d7ffc52e73226a04737f14514ef031373a08cc2c8cbda08b91"
+    },
+    "calibration/B4/serial-profile.json": {
+      "bytes": 7900,
+      "sha256": "429ebba0452648ea57b309a4c6d6f15b4acd9488dd0ac3ffbaddc1eebc96ca06"
+    },
+    "calibration/B4/backlog-profile.json": {
+      "bytes": 9275,
+      "sha256": "ec27c5ec6e586a0c51747fac6a2312d509d5865f716008da6830faecb21b27d7"
+    }
+  },
+  "missing_reports": [
+    "validation/pair1-B1/service-profile.json",
+    "validation/pair1-B4/service-profile.json",
+    "validation/pair2-B4/service-profile.json",
+    "validation/pair2-B1/service-profile.json"
+  ],
+  "invalid_reports": {},
+  "limits": [
+    "No new qualification, win threshold, confidence interval, significance test, selected best pair or extrapolation claim.",
+    "B1 and B4 are separately calibrated at the same4096-token scale; this is not B1-to-B4 zero-calibration prediction.",
+    "One JPEG per group/fresh seed, instrumented E on/PD off, E1m4/3PD; not image-distribution generalization or production/off-mode speedup.",
+    "Primary physical-call histograms use fully contained host forward brackets; API/SSE rates use their own completion clocks [30,210)/180s. These are distinct cohorts.",
+    "Image histogram is size times observed physical-call counts, not independently observed per-request isolated latency.",
+    "Audited-lane rate is a conditional ceiling, GPU elapsed/serial inverses are diagnostics; none is an exact SLO-capacity forecast.",
+    "All attempted/incomplete and missing observations remain listed. Null/unknown values remain empty in CSV; true measured zeros are retained.",
+    "This descriptive postprocessor trusts the frozen analyzer reports and their source identity; it does not rerun native/client/cache audits."
+  ]
+}
