@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "E1_operator2_independent_operator_repair_review",
+  "source_CPU_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Local byte-diff, LF and generic-host admission only; no remote/scheduler/auth/GPU/Git; previous scientific review and frozen source retained.",
+  "old_tree_files": 784,
+  "new_tree_files": 785,
+  "unchanged_common_files": 780,
+  "changed_files": {
+    "README.md": {
+      "old_sha256": "e945a50183cd0dd3afb8ddef091af30c31cefbdc5dc0836ab2ce487210e61921",
+      "new_sha256": "9f4cdc3be34e5ea99dd6a5807f3cbd983af1ef010e5413a7bfdc462e08838368"
+    },
+    "patch/execution/campaign.sbatch": {
+      "old_sha256": "637ae8d87cb706891412b0eedc6a17f61814af3a90cb04091801a860e11a7e8f",
+      "new_sha256": "f00359fd3b0492967ba7f7516f1bbd7d3742c7c1f9121c2f50ebb337398a302c"
+    },
+    "plan/protocol.json": {
+      "old_sha256": "79f8d2d67029cbeae9669293f0b80770aa2fc1a9b9b1c31fcc22ae1840fefe6e",
+      "new_sha256": "72ed59f80fa91beb68f5d0aefaa30cad29eba2245307d7be62373b99bdb0efce"
+    }
+  },
+  "added_files": {
+    "plan/operator-repair.json": "b7e8e4bd5056956a8febd91b40658122d9855fca1b760563ae0c19c75d21ebc0",
+    "plan/original-freeze.json": "18392d6d4e526bde55e47be3c1eb73bebba0d8d8cdd2764913df98412821c6f4"
+  },
+  "removed_files": {
+    "freeze.json": "18392d6d4e526bde55e47be3c1eb73bebba0d8d8cdd2764913df98412821c6f4"
+  },
+  "all_other_scientific_files_exactbytes_equal": true,
+  "script_only_CRLF_to_LF": true,
+  "script_no_CR_or_BOM": true,
+  "old_freeze_preserved_exactbytes": true,
+  "scientific_protocol_exact_except_resource_budget_fields": true,
+  "admission_CPU_known_answer_cases_passed": 8,
+  "maximum_current_reserved_GPU_hours": 4.533333333333333,
+  "budget_sum": 20.0,
+  "unchanged_host_sha256": "54d28f1745f391850a8c74a6ac4e87746d2c80a05ff6b201e9f414cf4259bbf4",
+  "unchanged_controller_sha256": "a5fcbbd2b238d676eea7ec7f76bad4309bb7e8aecf7b1cb42a87275e98538385",
+  "claimed_zero_allocation_status": "Preserved parent operator receipt; queue/sacct not independently queried by this reviewer.",
+  "limitations": [
+    "New freeze/publication must bind this repaired stage before use.",
+    "Minute rounding rationale cites parent-provided official sbatch documentation; this reviewer validated literal4080 host behavior, not a live Slurm submission.",
+    "Rounding representation of shared reserve differs at floating-point precision only; total remains20 and budget guard is not enlarged."
+  ]
+}

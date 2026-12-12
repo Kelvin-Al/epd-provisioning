@@ -11,3 +11,5 @@ before heldout scoring. Keep all negative/incomplete cases. No paper-score guara
 Earlier evidence/PRs/manuscript/LaTeX/PDF remain unchanged. Scientific outcome: INCONCLUSIVE.
 
 [E1 operator revision](stages/e1-operator2) preserves the initial pre-allocation DOS-line-ending rejection and uses reviewed LF/whole-minute reservation settings. Scientific treatment and windows remain unchanged.
+
+[Current E1 calendar revision](stages/e1-calendar3): owner extended the cutoff to2026-12-13 06:00HongKong with20GPUh/4H800 unchanged, after zero-cost cancellation of the still-pending old job. All scientific windows and source remain unchanged.

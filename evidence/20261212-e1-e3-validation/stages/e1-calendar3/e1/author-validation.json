@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "status": "PAUSED_FOR_INDEPENDENT_SOURCE_REVIEW",
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Local E1 input reconstruction and CPU endpoint/pair arithmetic only; no GPU, network, Git or remote action.",
+  "authorship": "Author contributed to older harness/controller/validators; original client/hook were other team members. Independent review of new preparation and analysis remains required.",
+  "tests": {
+    "synthetic_test_counts": {
+      "input_adapter": 3,
+      "arm_arithmetic": 5,
+      "ABBA_pairs": 5
+    },
+    "all13_passed": true,
+    "unchanged_client_prepare_inputs_compatibility_manifests": 8,
+    "complete_prepared_inventory_verified": 743,
+    "real_Issue7_GPU_outputs_read": false
+  },
+  "prepared": {
+    "manifest_sha256": "e7b90d608e0279be08ebb1908709bcef9d705e4c152481207aa8345fc808cdbc",
+    "physical_image_count": 724,
+    "all720_MMMU_wire_SHA_and_size_match": true,
+    "initial_source_vs_wire_mismatch_record": "preparation-attempt1-failure.json",
+    "initial_output_created": false,
+    "adapter_source_sha256_matches_provenance": true
+  },
+  "runtime_and_science": "Unknown/INCONCLUSIVE until fresh source/mode/CPU/model/wire/cache and full-clock backend evidence; two deployment pairs do not imply confidence intervals or equivalence.",
+  "source_files_sha256": {
+    "prepare_inputs.py": "18347252152fab9b9de96e9cbb3c9718dbd2607723a186662cadf647595fab1f",
+    "test_prepare_inputs.py": "42060ce09c1b50a6cf3bb1d233fd8fe34c5f4cbc74f9c8cb7ced1f4ed457984a",
+    "analyze_run.py": "2cc2f5339603eac15b80cc6335c45248a58675f23622467fb2ed691d5fbcfed7",
+    "test_analyze_run.py": "47e0ba6d49b1af7aafb6e64823575c800c29c57bb6d8530b690391e6103dc12e",
+    "analyze.py": "44f76241c08d858ad2c2635d3cac879e4dd829f7612965aa51ba0791ab81893c",
+    "test_analyze.py": "38176de143b5930029ef116fd9264ab12fcba86c517a3779bd1432cc429c4607",
+    "protocol.json": "4a47d13eff841c62af22f6bc716c2eefdd479b3b898ad321162be7ce144915a3",
+    "readiness.md": "678b09e40e660c35efc738d3180921741c262dc3f015c5764cfabe71b94271cc",
+    "input-compatibility.json": "7471373e9a23c86bb8f16719dbefc09f13859b1e86548538e2ba7410e7badc96",
+    "preparation-attempt1-failure.json": "c23ce7a1bcc059fbfa7195ef5fd4fa9216b6e822a3d6a8f9dda02a6b5ee49e9f"
+  }
+}

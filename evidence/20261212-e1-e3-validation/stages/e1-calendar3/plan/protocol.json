@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "module": "E1",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "requested_job_seconds": 4080,
+  "max_cumulative_reserved_gpu_hours": 20,
+  "hard_stop_utc": "2026-12-12T22:00:00+00:00",
+  "latest_full_job_start_utc": "2026-12-12T17:00:00+00:00",
+  "prior_allocations": [
+    {
+      "job_id": 876992,
+      "state": "CANCELLED",
+      "gpu_count": 0,
+      "elapsed_seconds": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "bb7118637a787a02d8e186139bd65fc520a5cdd8",
+      "reason": "Owner authorized calendar extension while still queued; preserve earlier source"
+    }
+  ],
+  "settings": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "kv_bytes": 8589934592,
+    "chunk_tokens": 512,
+    "max_model_len": 8192,
+    "mm_processor_kwargs": {
+      "min_pixels": 784,
+      "max_pixels": 4064256
+    },
+    "pd_gpu_memory_utilization": 0.8
+  },
+  "deployment_order": [
+    {
+      "id": "E1/arm1",
+      "ordinal": 1,
+      "pair": 1,
+      "native_mode": "on"
+    },
+    {
+      "id": "E1/arm2",
+      "ordinal": 2,
+      "pair": 1,
+      "native_mode": "off"
+    },
+    {
+      "id": "E1/arm3",
+      "ordinal": 3,
+      "pair": 2,
+      "native_mode": "off"
+    },
+    {
+      "id": "E1/arm4",
+      "ordinal": 4,
+      "pair": 2,
+      "native_mode": "on"
+    }
+  ],
+  "scope": "Native E profiler-only incremental overhead; E selection on and all PD timing off in both arms; finite C32 descriptive responses, not total observer-off or a performance victory gate",
+  "timing": {
+    "service_seconds": 240,
+    "primary_seconds": [
+      30,
+      210
+    ],
+    "per_window_combined_client_backend_drain_seconds": 30,
+    "deployment_inclusive_seconds": 900,
+    "per_deployment_nonmeasurement_seconds": 300,
+    "startup_subcap_seconds": 240,
+    "each_warm_timeout_seconds": 30,
+    "warm_requests": 12,
+    "reserved_final_warm_seconds": 30,
+    "global_qualification_plus_final_seconds_cap": 450
+  },
+  "budgets": {
+    "planned_E1_reserved_gpu_hours": 4.533333333333333,
+    "planned_E2_reserved_gpu_hours": 6,
+    "planned_E3_reserved_gpu_hours": 8.8,
+    "shared_failure_preflight_reserve_gpu_hours": 0.6666666666666643
+  },
+  "scientific_verdict": "INCONCLUSIVE"
+}

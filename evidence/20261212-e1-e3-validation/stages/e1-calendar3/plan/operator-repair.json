@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "scope": "Operator-only repair before any GPU allocation",
+  "original_source_commit": "72a6deca8bd7fedd7e924604c7102c6e8975fa78",
+  "original_freeze_sha256": "18392d6d4e526bde55e47be3c1eb73bebba0d8d8cdd2764913df98412821c6f4",
+  "original_scheduler_result": {
+    "accepted": false,
+    "returncode": 1,
+    "reason": "DOS line breaks in batch script",
+    "matching_queue_jobs": 0,
+    "matching_sacct_jobs": 0,
+    "GPU_hours": 0
+  },
+  "changes": [
+    "Normalize only the batch script CRLF to LF before dispatch",
+    "Request exactly68 minutes/4080 seconds to match Slurm minute granularity instead of implicit rounding from4050 seconds",
+    "Charge maximum4.533333333333333 GPUh to the same20 GPUh grant; shared reserve becomes0.6666666666666661 GPUh"
+  ],
+  "source": "https://slurm.schedmd.com/sbatch.html#OPT_time",
+  "resource_fields_supersede_historical_e1_protocol_budget_proposal": true,
+  "unchanged": [
+    "All scientific workloads/input bytes",
+    "Four fresh ABBA deployments and native-only treatment",
+    "All240/180-second clocks and30-second combined drains",
+    "Model/CPU/PD/KV/MM settings",
+    "Host/controller/source/validator code",
+    "All original source/CPU review records",
+    "Cumulative20 GPUh cap and absolute03:00 HongKong stop",
+    "Latest E1 full start22:00HongKong"
+  ],
+  "scientific_verdict": "INCONCLUSIVE"
+}
