@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "Issue7_E1_execution_independent_source_CPU_review",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "source_sha256": {
+    "patch/execution/host.py": "54d28f1745f391850a8c74a6ac4e87746d2c80a05ff6b201e9f414cf4259bbf4",
+    "patch/execution/controller.py": "a5fcbbd2b238d676eea7ec7f76bad4309bb7e8aecf7b1cb42a87275e98538385",
+    "patch/execution/campaign.sbatch": "637ae8d87cb706891412b0eedc6a17f61814af3a90cb04091801a860e11a7e8f",
+    "plan/e1-run.json": "79f8d2d67029cbeae9669293f0b80770aa2fc1a9b9b1c31fcc22ae1840fefe6e",
+    "validator/test_e1_execution_review.py": "13583b11d13e20aff5a552a3f9a40289526f861aa9df404286320d6e561d96e6"
+  },
+  "source_CPU_review_verdict": "PASS",
+  "actual_runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_role": "Independent reader of root-authored host/controller/launch script and E1 run plan. Author of shared pool/hook/environment code; that slice is covered by the separate peer review, not independently recertified here.",
+  "shared_pool_peer_review_sha256": "e4dccf021fd52ad981eeed6cccdc84b6cc8a0ca1fcbb53350c3f657a1ab83749",
+  "tests": {
+    "program": "validator/test_e1_execution_review.py",
+    "run": 10,
+    "passed": 10,
+    "skipped": 0,
+    "seconds": 0.13,
+    "scope": "Pure CPU/synthetic clock/process/source/command fixtures; fake pool and no actual network/process/model/GPU launch."
+  },
+  "findings": [
+    {
+      "id": "E1_EXEC_001",
+      "severity": "P0",
+      "status": "RESOLVED",
+      "trigger": "run_client passed the complete CPU policy dictionary to affinity_command; exec_affinity would parse nonnumeric dict keys and fail at first warm.",
+      "resolution": "Root changed wrapper argument to cpus[client_logical_ids]. Independent actual-command fixture parses both outer/inner CPU arguments and obtains exactly30,31."
+    }
+  ],
+  "remaining_P0_P1_blockers": [],
+  "checks": [
+    "Frozen4050second authoritative Slurm TimeLimit and4GPU/32CPU/one node; conservative4.5reservedGPUh",
+    "Finite terminal prior allocations recomputed, no missing charge reset in supplied list, cumulative20GPUh cap",
+    "Effective end no later than scheduler end/start+TimeLimit/hard19UTC; frozenlatest14UTC and30second nonextending clock tolerance",
+    "Prevalidation selected-field admission probe survives failure before any container",
+    "Four fresh ABBAon/off/off/on deployments, each N4 thenColdMMMU, two240s scientific clocks and180s primary windows",
+    "Remaining full900second deployment caps must all fit; no shortened waves or retry-by-outcome",
+    "Selection encoderon/PDoff stays fixed; only encoder native profile flag varies",
+    "Client metadata field compatibility and two-logical-CPU wrapper afterP0 correction",
+    "Client+backend drain uses a single start+270 deadline; deadline exhaustion fails rather than resetting another30seconds",
+    "Task-contained pool cleanup and birth-matched process-group ownership; stale/reusedPID fixture signals no foreign group",
+    "Source/model/SIF qualification, fresh module resolution and runtime nativeflag checks precede service; postflight arithmetic is not predeclaredsciencePASS"
+  ],
+  "scope_limits": [
+    "No private transport, real scheduler, remote authentication, filesystem deployment, actual model or GPU operation was run in this review.",
+    "Packaging must map e1-run.json exactly to code/plan/protocol.json and bind the full external freeze inventory; real staged bytes are a subsequent operator check.",
+    "Host checks the frozen prior list; actual sacct completeness and future E2/E3 charges remain central operator duties.",
+    "Mock pool confirms controller clock/interface behavior only, not actual child cleanup, GPU idle, capture completeness or native profiler cost.",
+    "Warm requests require full offered/dispatch prefix here; independent final source/usage/request audits still determine measurement eligibility."
+  ]
+}
