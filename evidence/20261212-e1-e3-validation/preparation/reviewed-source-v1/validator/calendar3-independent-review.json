@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "scope": "Independent local calendar/zero-ledger-only source delta review before new freeze; not runtime qualification or accounting recapture",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "source_review_verdict": "PASS",
+  "runtime_readiness": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "authorship": "Reviewer authored E1 input/CPU arithmetic artifacts but did not author this calendar candidate. This review certifies only the bounded calendar delta, not that whole harness.",
+  "checks": {
+    "only_existing_files_changed_are_README_and_protocol": true,
+    "only_deleted_path_is_old_freeze": true,
+    "only_added_paths_are_extension_and_archived_old_freeze": true,
+    "previous_freeze_preserved_byte_exact": true,
+    "science_and_execution_fields_byte_equal_after_exact_three_key_removal": true,
+    "hard_stop_19_to_22UTC_only": true,
+    "latest_start_14_to_17UTC_only": true,
+    "prior_ledger_extends_empty_old_with_only_cancelled876992_zero": true,
+    "prior_charge_GPUh_zero": true,
+    "cap20_unchanged": true,
+    "request4080_unchanged": true,
+    "all_scientific_verdicts_INCONCLUSIVE": true,
+    "extension_record_matches_plan": true,
+    "estimated0034HK_start_before_0100HK_latest": true,
+    "full20GPUh_single4GPU_window_fits_from_estimated_start": true,
+    "all_sbatch_bytes_unchanged_and_LF": true,
+    "no_symlinks_in_candidate": true
+  },
+  "exact_ignored_protocol_keys": [
+    "hard_stop_utc",
+    "latest_full_job_start_utc",
+    "prior_allocations"
+  ],
+  "protocol_remainder_sha256": "dab8f6914b64a217541ee103cd3a7770fcb58ffa3d92e8483f49b60d7552e88d",
+  "source_tree_counts": {
+    "old_files": 787,
+    "candidate_files": 788,
+    "common_byte_identical_files": 784
+  },
+  "source_files_sha256": {
+    "operator2/plan/protocol.json": "72ed59f80fa91beb68f5d0aefaa30cad29eba2245307d7be62373b99bdb0efce",
+    "calendar3/plan/protocol.json": "1d2565e52c936835e9d44292f806ce42e65fbbc0b35fe7cfde9069695c5b66e1",
+    "operator2/freeze.json": "a0f4b28b9ad8f6c405225b8e82bb05d3a7f0554fd98ebc9aace70d41b4676899",
+    "calendar3/plan/operator2-freeze.json": "a0f4b28b9ad8f6c405225b8e82bb05d3a7f0554fd98ebc9aace70d41b4676899",
+    "calendar3/plan/calendar-extension.json": "30df095e31074f6c458b1a88e2e3c93017adb4af603848cea0f525bd5404e11a",
+    "operator2/README.md": "9f4cdc3be34e5ea99dd6a5807f3cbd983af1ef010e5413a7bfdc462e08838368",
+    "calendar3/README.md": "c3531ab09a55bcce07372aec6666fe00f928c5dc439a6ad73151d0b6c7fb1f43",
+    "calendar3/patch/execution/campaign.sbatch": "f00359fd3b0492967ba7f7516f1bbd7d3742c7c1f9121c2f50ebb337398a302c"
+  },
+  "tree_inventory_sha256": {
+    "operator2": "adaf8f414ca057a22d5a6e2866160e02b6c17fb139237c671850794ad5489a1b",
+    "calendar3": "d2fddbc58e4f8014ed94dee4995aefa992d77d0e121b34c64a9246cc9075bcea"
+  },
+  "clock_example": {
+    "estimated_actual_start_HKT": "2026-12-13T00:34:00+08:00",
+    "estimated_actual_start_UTC": "2026-12-12T16:34:00+00:00",
+    "latest_full_campaign_start_HKT": "2026-12-13T01:00:00+08:00",
+    "slack_to_latest_start_seconds": 1560.0,
+    "hard_stop_HKT": "2026-12-13T06:00:00+08:00"
+  },
+  "prior_charge_from_staged_ledger_GPUh": 0.0,
+  "limits": [
+    "Prior CANCELLED/zero row is checked as the staged owner-provided record, not independently fetched from live sacct.",
+    "No GPU/SSH/network/auth/Git operation or candidate modification.",
+    "Candidate has not yet been newly frozen; any later non-calendar/source change requires re-review.",
+    "Budget extension is calendar-only:20 reservedGPUh and4H800 simultaneous remain unchanged."
+  ]
+}

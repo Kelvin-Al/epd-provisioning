@@ -1,0 +1,74 @@
+{
+  "actual_POSIX_remote_runtime_verdict": "INCONCLUSIVE",
+  "fixture_limitations": [
+    "Windows CPU execution supplies unavailable POSIX flag constants and normalizes Windows ctime meaning to emulate target timestamp comparisons.",
+    "Symlink components use synthetic lstat flags; actual Linux O_NOFOLLOW/dirfd behavior and remote capture were not executed or qualified."
+  ],
+  "kind": "independent_artifact_IO_runtime_source_capture_delta_review",
+  "prior_review": {
+    "file": "validator/artifact-io-independent-review.json",
+    "original_review_unchanged": true,
+    "prior_capture_source_sha256": "a9c19903ac407795c5d34eb5190c518bd1364ab3d2f6e1a946ebe77b562fbd7c",
+    "sha256": "1e6b12acb55755e0212ce173a3d4cf69c4e9cadd8beb03b816b20877b9583376"
+  },
+  "prohibitions_observed": [
+    "no SSH/auth/remote/GPU",
+    "no real scheduler or Git command",
+    "no transport configuration read",
+    "no actual E1/E2/E3 outcome access",
+    "no author source modification"
+  ],
+  "resolved_delta_findings": [
+    {
+      "id": "parent_component_alias",
+      "resolution": "owned_regular checks every manifest/source component for symlink and requires final regular owned path; selected source additionally stays inside manifest.parent."
+    },
+    {
+      "id": "manifest_to_actual_archived_bytes",
+      "resolution": "runtime_expected binds manifest raw bytes and each selected patched leaf; actual Reader hash/size after tar addfile must equal the declared identities, not only a pre-archive hash."
+    }
+  ],
+  "reviewed_source_sha256": {
+    "private/capture_closed.py": "831c3f0ac24b50b2f4c5e1f54dfaff9117e721165fa015ae771c8f1d41544c39",
+    "private/test_artifact_io.py": "7f0fe0a7a7f5b3b9f5060f4ff085ec24674b3d01ad3eb12bc6dd5756ea338ff2",
+    "validator/runtime_capture_delta_checks.py": "be22da8080b5301ea595ef80306438bb9f55f0ec81ca96525ab24ee890492cde"
+  },
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope_notes": [
+    "Full runtime overlay and its base-package symlink tree remain excluded. Only the fixed manifest and canonical unique vllm-prefixed regular leaves declared in it are added.",
+    "Missing pre-start runtime manifest does not become qualification PASS: later source qualifier still determines availability; raw capture success only proves the selected byte inventory.",
+    "No forecast math, validator threshold, previous review, source artifact or real capture was modified."
+  ],
+  "source_hashes_stable_during_tests": true,
+  "static_review_verdict": "PASS",
+  "synthetic_CAPTURE_fixture": {
+    "exact_tar_generation_and_local_extract_checked": true,
+    "negative_variants": [
+      "manifest ancestor/component alias flags at runtime, selection and nested source parent",
+      "duplicate manifest path",
+      "manifest SHA mismatch before archive",
+      "same-size patched-byte change after manifest precheck and before tar open, no success metadata"
+    ],
+    "one_common_fixture": true,
+    "remote_session_import_fully_stubbed": true,
+    "sacct_fully_stubbed": true,
+    "selected_manifest_and_patched_source_exact": true,
+    "unselected_base_package_alias_marker_not_traversed": true
+  },
+  "test_methods_total": 11,
+  "test_runs": [
+    {
+      "all_passed": true,
+      "entry": "private/test_artifact_io.py",
+      "methods": 6,
+      "scope": "synthetic CPU only"
+    },
+    {
+      "all_passed": true,
+      "entry": "validator/runtime_capture_delta_checks.py",
+      "methods": 5,
+      "scope": "synthetic CPU only"
+    }
+  ]
+}

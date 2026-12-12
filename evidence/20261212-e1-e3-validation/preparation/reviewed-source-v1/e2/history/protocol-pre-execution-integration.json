@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "protocol_id": "E2-dynamic-batching-multiresolution-v1",
+  "status": "DRAFT_PROTOCOL_SOURCE_READY_RUN_NOT_READY",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "scope_owner": "E2 protocol and CPU estimator design only; central owner implements pool/runner and operates resources",
+  "created_utc": "2026-12-12T13:14:46.679900+00:00",
+  "authorization": {
+    "maximum_simultaneous_H800": 4,
+    "global_cumulative_reserved_GPU_hours": 20,
+    "shared_with": [
+      "E1",
+      "E3"
+    ],
+    "hard_GPU_release_utc": "2026-12-12T22:00:00Z",
+    "hard_GPU_release_HKT": "2026-12-13T06:00:00+08:00",
+    "E2_reserved_GPU_hour_envelope": 6,
+    "E2_allocation_seconds": 5400,
+    "E2_latest_full_allocation_start_utc": "2026-12-12T20:30:00Z",
+    "global_ledger_required": true,
+    "no_remote_or_GPU_action_by_protocol_author": true,
+    "deadline_amendment": "Central owner reports explicit extension to06:00HKT; four-H800/twenty-total-GPU-hour limit unchanged. No new resource action is authorized by this file alone."
+  },
+  "research_questions": [
+    "Does separately calibrated demand at B1/B4 transfer to unseen in-range resolutions and a cold real-image workload at that same declared B policy?",
+    "Do frozen E-plus-PD conditional forecasts recommend the strongest of the measured 1:3,2:2,3:1 layouts on four GPUs?",
+    "What physical batch membership and heterogeneous-batch fragmentation actually occur, without assuming GPU amortization, CPU-share growth or batch size equal to the configured maximum?"
+  ],
+  "manuscript_semantics": {
+    "Algorithm2": "Three numbered steps: one instrumented E with ample PD; 5-8 serial/backlog V anchors; form max lane normalized demand and extract dominant-lane quadratic coefficients while retaining other lanes. The symbols (a,b,c) are polynomial coefficients, not batch fractions or three named algorithm variants.",
+    "Eq3": "For a calibrated dominant quadratic per-image demand, muE^-1=a+b*E[V]+c*E[V^2] for single-image requests. It is not a license to divide by configured B.",
+    "lane_switch": "For mixed workloads use max_lane E[d_lane(V)/capacity_lane]; do not replace it by E[max_lane d_lane(V)/capacity_lane] unless a common lane dominates.",
+    "PD_model": "Appendix C.2 Eq16/17 uses actual KV token capacity, configured chunk size and native engine-step duration. HTTP latency and the old finite-C64 cached reference are different estimands.",
+    "dynamic_batch_boundary": "Per-B homogeneous-anchor fits are conditioned on observed calibration batching/pressure. Transfer to mixed sizes, real images or changed encoder count remains a hypothesis tested without refitting."
+  },
+  "runtime_proposal_requires_central_freeze": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "H800_count": 4,
+    "logical_CPUs": 32,
+    "client_CPU_count": 2,
+    "media_pool_per_E": 4,
+    "E_timing_mode": "on",
+    "PD_timing_mode": "off_except_explicit_PD_calibration_source",
+    "PD_KV_bytes_each": 8589934592,
+    "PD_chunk_tokens": 512,
+    "max_model_len": 16384,
+    "mm_processor_kwargs": {
+      "min_pixels": 784,
+      "max_pixels": 6071296
+    },
+    "source_and_container_SHA256": null,
+    "notes": [
+      "All three layouts within E2 use one frozen runtime tuple. This context differs from old 8192-context batching; old coefficients are not reused.",
+      "Current stock runtime has not yet been qualified at the new image cap, multiple-E layouts, or required PD native-step boundary."
+    ]
+  },
+  "input_policy": {
+    "one_image_per_request": true,
+    "calibration_synthetic_actual_V_targets": [
+      1,
+      100,
+      1600,
+      4096,
+      7744
+    ],
+    "calibration_images_per_anchor": 1,
+    "strict_serial_requests_per_anchor": 24,
+    "calibration_JPEG_policy": {
+      "quality": 85,
+      "subsampling": 2,
+      "progressive": false,
+      "mode": "RGB",
+      "generator": "Exactly e2/prepare_inputs.py and its frozen generated728-JPEG manifest; one new image per5 training and3 heldout targets. No later codec/entropy/content selection."
+    },
+    "synthetic_calibration_seed_base": 612120100,
+    "synthetic_heldout_seed_base": 612120200,
+    "mixed_resolution_o8": {
+      "actual_V_targets": [
+        196,
+        2304,
+        6084
+      ],
+      "images_per_V": 1,
+      "mixture_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "output_tokens": 8,
+      "scope": "Three new fixed JPEGs at unseen V targets, one per target; no content-distribution generalization."
+    },
+    "cold_mmmu_o64": {
+      "source": "Reuse the previously publicly reconstructed 720-single-image MMMU cohort and exact question/image bytes; no new download or silent re-encoding",
+      "heldout_entities": 704,
+      "output_tokens": 64,
+      "scope": "New execution/schedule and synthetic-to-real transfer; these images are historically development-exposed, not a new blind dataset.",
+      "PD_calibration_source": "The fixed first16 source IDs of the exact E1 720-wire-image bank; heldout uses the remaining704. All source/wire hashes and prompt identities retained. This is not a newly blind dataset."
+    },
+    "token_identity": "Forecast V/text lengths come from pinned CPU-processor dry-run/grid metadata, with actual native V null until runtime validation; retain all mismatches. Do not infer actual V merely from JPEG source size.",
+    "generation": {
+      "temperature": 0,
+      "ignore_eos": true,
+      "stream": true,
+      "stream_options": {
+        "include_usage": true
+      },
+      "fixed_output_tokens_by_workload": {
+        "mixed_resolution_o8": 8,
+        "cold_mmmu_o64": 64
+      }
+    },
+    "disjointness": "New calibration/heldout synthetic byte and RGB hashes disjoint; real PD-calibration and real heldout source rowIDs/SHA disjoint. Reusing historical real source is disclosed.",
+    "anchor_range_readiness": "Targets1..7744 cover the positive merged-token domain under the declared cap, but target geometry is not actual native V. Every calibration request must match the frozen target; real expected V still requires CPU/native qualification before any in-domain claim.",
+    "forecast_weighting": "Equal heldout catalogue weights:1/3 per fixed synthetic JPEG and1/704 per real entity. Frozen order is shared across B/layout; realized finite-prefix mixture remains an observation, not a refit.",
+    "prepared_manifest_sha256": "fdc40ee115ee0bc48db05e01ff8e6798e06396366de96f7435d1d9a1b7947775",
+    "CPU_feature_log_source": {
+      "logical_path": "plan/e2-traffic-features.json",
+      "sha256": "e303a4325db8125d4be52d2db1514bf9265b4257f573e319bf15ec46631839e5",
+      "entities": 733,
+      "expected_V_range": [
+        1,
+        7744
+      ],
+      "actual_native_V": false,
+      "bound_in_raw_reducer_by": "--token-log plus per-image/body/static-manifest SHA; actual native values still checked"
+    }
+  },
+  "calibration": {
+    "order": [
+      "B1",
+      "B4"
+    ],
+    "layout": {
+      "encoders": 1,
+      "pd": 3
+    },
+    "per_B_separate_fits": true,
+    "anchor_order": {
+      "B1": [
+        1,
+        100,
+        1600,
+        4096,
+        7744
+      ],
+      "B4": [
+        1,
+        100,
+        1600,
+        4096,
+        7744
+      ]
+    },
+    "each_anchor": {
+      "serial": {
+        "request_limit": 24,
+        "max_inflight": 1,
+        "configured_upper_clock_s": 120,
+        "finite_request_sequence_can_finish_early": true,
+        "deadline_rule": "The outer fixed calibration-group cap remains authoritative; a120s configured serial upper clock does not promise120s extra allocation or count24/120 as measured throughput."
+      },
+      "backlog": {
+        "arrival_policy": "closed_loop",
+        "max_inflight": 64,
+        "duration_s": 40,
+        "primary_interval_s": [
+          5,
+          35
+        ],
+        "drain_cap_s": 20,
+        "reserved_schedule_slots": 8192,
+        "unoffered_reserved_tail": "not an admitted request or failure"
+      }
+    },
+    "demand_estimator": "Sum active slot union per physical instance/thread across all actually encoded attempts, divide capacity and unique encoded images. Whole worker batch is counted once; CUDA is unique FID elapsed diagnostic and is never added to nested X. Record exact full-prefix and primary-contained batch histograms separately.",
+    "PD_capture_once_under_B1": {
+      "seed_embeddings": "Calibration entities only, actual source/grid/hash and cache metadata retained; no heldout execution",
+      "workload_classes": [
+        "mixed_resolution_o8",
+        "cold_mmmu_o64"
+      ],
+      "duration_s_each": 20,
+      "primary_per_PD_concurrency": 64,
+      "encoder_vision_calls_during_PD_measurement": 0,
+      "native_PD_vision_calls": 0,
+      "required": "Preselected single PD1, fixed-C64 protocol, actual source/grid/cache/hash/role/usage/window/drain binding, zero E and PD vision during cached stage isolation, parseable metrics. No zero-wait or zero-preemption exclusion. Optional paper model additionally requires actual KV token capacity and native engine-step spans.",
+      "C32": "Not part of the six-GPU-hour core; no silent fallback or outcome-selected level.",
+      "waiting_or_preemption": "Observations, not automatic validity exclusions for the finite response reference.",
+      "active_PD_role": 1,
+      "other_PD_roles": "loaded but no scientific requests; report metrics and actual routes",
+      "primary_native_timing_mode": "off, matching heldout; any native-on step capture is separately labeled with its own overhead/transfer assumption"
+    }
+  },
+  "CPU_fitting": {
+    "basis": "[1,V/4096,(V/4096)^2]",
+    "weighting": "Each of the five per-anchor means has equal weight; each anchor reuses one image with fresh per-request cache UUID. Requests are not content/deployment statistical replicates.",
+    "per_B_independent": true,
+    "fit_lanes": [
+      "media_pool_slot_work_per_image",
+      "processor_slot_work_per_image",
+      "worker_X_slot_work_per_image"
+    ],
+    "G": "Separate degree2 diagnostic fit to unique-CUDA-forward elapsed per image.",
+    "X_minus_G": "Descriptive non-CUDA residual only; do not call it measured CPU execution time, assume affinity, or constrain it to decrease/increase with B. Preserve negative residuals with timing-boundary flags.",
+    "prediction_domain": "In-range only for the core. Any forecast V outside calibration support is explicitly out-of-domain and the corresponding core point forecast abstains.",
+    "nonphysical_prediction": "Any missing/nonfinite/nonpositive required lane demand or PD field causes method-specific ABSTAIN, not clipping/refit.",
+    "bootstrap_or_pvalues": false,
+    "methods": [
+      "audited_lane_polynomial",
+      "same_information_operational_bound",
+      "X_only_polynomial",
+      "GPU_only_partial_proxy",
+      "direct_calibration_response_polynomial"
+    ],
+    "direct_response_baseline_scope": "Degree2 fit of 1000 / observed primary calibration SSE rate, same five B-specific captures. It is an end-to-end calibration-response baseline, not independently identified E capacity. Report same-layout prediction; any nE scaling is a separately labeled empirical heuristic, never a stage bound. Zero calibration completion remains zero and makes this baseline abstain rather than dropping the anchor.",
+    "lane_forms": {
+      "media_pool": "affine",
+      "processor": "affine",
+      "worker_X": "quadratic",
+      "GPU_elapsed": "quadratic diagnostic",
+      "serial_API": "quadratic diagnostic"
+    },
+    "form_policy": "Frozen before E2/E3 measurement; no negative/zero prediction clipping, degree replacement or validation-based selection. X-G remains a residual, not an affine CPU constraint."
+  },
+  "forecast_semantics": {
+    "encoder_primary": "E_audited_upper_reference=1000/max_lane E_F[d_lane^B(V)/capacity_lane]. This is a necessary resource-load ceiling only for the supplied complete-enough graph and transferable measured demands; unmeasured H/C/R/shared host effects can loosen it.",
+    "encoder_zero_PD_wait_interpretation": "Keep the old sampled condition as a separate field: E waiting mean>0 and each PD waiting maximum=0 with bracketed coverage. PD waiting1 makes encoder-only capacity-attainment interpretation INCONCLUSIVE. It does not erase resource measurements or cancel the new end-to-end test.",
+    "paper_PD_packing": {
+      "W_KV": "Bc*q*(q+1)/2 + Lin*(1+Lout) + Lout*(Lout+1)/2; q=ceil(Lin/Bc)-1",
+      "mu_PD_lower": "(M_KV-Lmax)/(tau_step_seconds*E[W_KV])",
+      "mu_PD_upper": "M_KV/(tau_step_seconds*E[W_KV])",
+      "role_aggregation": "Use the same preselected PD1 when its own actual native KV and step sources are complete; retain any other role diagnostic values separately. No result-selected role.",
+      "unknown": "No direct HTTP-latency substitution. Missing actual M_KV/tau or invalid M_KV<=Lmax yields paper-PD ABSTAIN.",
+      "status": "Optional separate output, never substituted for primary after observing validation."
+    },
+    "same_information_classic": "Use identical graph/lane/single-PD finite-reference inputs and independent max-utilization reduction; numerical equivalence is expected. No algorithmic superiority over this same-information baseline is implied.",
+    "selection": "Enumerate all three measured splits for each B/workload and maximize the fixed primary hybrid score; ties within1e-12 use1:3,2:2,3:1. Optional paper-model recommendation is separate. Do not choose the PD source, method or tie rule using the oracle.",
+    "PD_unknown": "That method ABSTAINS on ranking/point forecast; it does not fabricate an E-only split recommendation.",
+    "finite_PD_primary": "Preselected PD1 fixed-C64 successful SSE DONE completions in[0,20)/20s, output8/output64 calibration banks separately. This is a separately measured single-PD finite empirical reference, not maximum physical capacity, Eq17 or a necessary bound.",
+    "joint_primary_hybrid": "q(cfg)=min(nE*E_audited_upper_reference,nPD*mu_PD_single_C64_reference). A conditional finite-response prediction/configuration heuristic under declared demand-transfer and replica-scaling assumptions, not a proved joint bound or SLO point guarantee.",
+    "joint_paper_optional": "q(cfg)=min(nE*E_audited_upper_reference,nPD*mu_PD_lower). Labeled conditional model prediction with explicit scaling/packing assumptions, not a proven joint capacity bound or SLO forecast."
+  },
+  "freeze_firewall": {
+    "before_any_new_GPU_sampling": [
+      "Source/protocol/validator/generator identities, raw capture schema, B orders, inputs and generation, all budgets and qualification definitions frozen under Issue7"
+    ],
+    "after_all_calibration_before_heldout": [
+      "Normalize and independently replay actual raw profiles",
+      "Fit every predeclared method once, freeze coefficients, source inventories, per-workload moments and primary single-PD finite references; optional Eq17 values are separately labeled if actually source-qualified.",
+      "Generate all B/split/workload predictions and common offered-rate schedules",
+      "Publish immutable forecast/input hashes; a bounded owner approval binds exact hashes before first heldout dispatch"
+    ],
+    "no_retrofit": [
+      "No heldout trace-demand refit, batch-histogram-conditioned forecast correction, post-hoc degree selection or selected rate retry.",
+      "If a method abstains its coverage remains abstention; health-eligible heldout still runs as prespecified."
+    ]
+  },
+  "heldout": {
+    "design": "Six fresh B-by-split deployments; each contains one wave of each of two workloads. No second block, no confidence interval, no request-as-replica inference.",
+    "deployment_order": [
+      {
+        "order": 1,
+        "deployment_id": "e2-B1-1e3pd",
+        "B": "B1",
+        "encoder_max_seqs": 1,
+        "encoders": 1,
+        "pd": 3,
+        "fresh_processes": true,
+        "workload_order": [
+          "mixed_resolution_o8",
+          "cold_mmmu_o64"
+        ],
+        "window_ids": [
+          "mixed_resolution_o8-block1",
+          "cold_mmmu_o64-block1"
+        ],
+        "cap_s": 420
+      },
+      {
+        "order": 2,
+        "deployment_id": "e2-B4-1e3pd",
+        "B": "B4",
+        "encoder_max_seqs": 4,
+        "encoders": 1,
+        "pd": 3,
+        "fresh_processes": true,
+        "workload_order": [
+          "cold_mmmu_o64",
+          "mixed_resolution_o8"
+        ],
+        "window_ids": [
+          "cold_mmmu_o64-block1",
+          "mixed_resolution_o8-block1"
+        ],
+        "cap_s": 420
+      },
+      {
+        "order": 3,
+        "deployment_id": "e2-B4-2e2pd",
+        "B": "B4",
+        "encoder_max_seqs": 4,
+        "encoders": 2,
+        "pd": 2,
+        "fresh_processes": true,
+        "workload_order": [
+          "mixed_resolution_o8",
+          "cold_mmmu_o64"
+        ],
+        "window_ids": [
+          "mixed_resolution_o8-block1",
+          "cold_mmmu_o64-block1"
+        ],
+        "cap_s": 420
+      },
+      {
+        "order": 4,
+        "deployment_id": "e2-B1-2e2pd",
+        "B": "B1",
+        "encoder_max_seqs": 1,
+        "encoders": 2,
+        "pd": 2,
+        "fresh_processes": true,
+        "workload_order": [
+          "cold_mmmu_o64",
+          "mixed_resolution_o8"
+        ],
+        "window_ids": [
+          "cold_mmmu_o64-block1",
+          "mixed_resolution_o8-block1"
+        ],
+        "cap_s": 420
+      },
+      {
+        "order": 5,
+        "deployment_id": "e2-B1-3e1pd",
+        "B": "B1",
+        "encoder_max_seqs": 1,
+        "encoders": 3,
+        "pd": 1,
+        "fresh_processes": true,
+        "workload_order": [
+          "mixed_resolution_o8",
+          "cold_mmmu_o64"
+        ],
+        "window_ids": [
+          "mixed_resolution_o8-block1",
+          "cold_mmmu_o64-block1"
+        ],
+        "cap_s": 420
+      },
+      {
+        "order": 6,
+        "deployment_id": "e2-B4-3e1pd",
+        "B": "B4",
+        "encoder_max_seqs": 4,
+        "encoders": 3,
+        "pd": 1,
+        "fresh_processes": true,
+        "workload_order": [
+          "cold_mmmu_o64",
+          "mixed_resolution_o8"
+        ],
+        "window_ids": [
+          "cold_mmmu_o64-block1",
+          "mixed_resolution_o8-block1"
+        ],
+        "cap_s": 420
+      }
+    ],
+    "arrival_policy": "Finite closed-loop global C64, not an externally offered-rate Poisson experiment. The frozen finite reserve/order/body is identical across all B/layouts for each workload.",
+    "duration_s": 90,
+    "primary_interval_s": [
+      15,
+      75
+    ],
+    "primary_denominator_s": 60,
+    "client_drain_cap_s": 15,
+    "max_inflight": 64,
+    "cold_cache": "Fresh per-deployment EC root and unique per-request/image UUID; actual E/PD cache lineage and physical forwards, not HTTP-ID assumptions alone.",
+    "B4_actual_batching": "Record exact FID/member histograms per full admitted prefix and primary-contained host-forward cohort, plus image-weighted multi-request fraction. Absence of actual multi-request execution is a negative interpretation outcome, not permission to retry or silently delete a cell.",
+    "entity_order_source": "Exact prepared input-plan/calibration/shared and validation/shared manifests; source-pinned fixed sequence, no completion-count growth after observation."
+  },
+  "analysis": {
+    "primary_observation": "Strict fixed-output SSE DONE count whose completion time is in[15,75), divided by60s. Also expose raw protocol-DONE count separately; failed/unfinished/unknown attempts remain in explicit denominators. This is finite C64 response, not offered-load-independent physical capacity.",
+    "E_observation": "If an actual durable-output-ready boundary is source-qualified, report its fixed completion-window rate; API-return surrogate remains separately named and is never silently called E-ready.",
+    "encoder_only_metric": "Signed and absolute bound tightness gaps, conditional interpretation qualification, full batch mix. Do not call necessary-bound tightness a point-MAPE failure.",
+    "E2E_metric": "Signed/absolute relative response error of each declared conditional hybrid prediction against fixed SSE completion-window response, preserving its empirical/scaling assumptions. This is not proof of Eq17, a strict joint bound or a guaranteed attainable rate. Optional paper-PD model gets its own columns. Observed zero has undefined relative denominator; retain absolute errors and all failures.",
+    "configuration_selection": "For each B/workload all three source/clock/capture-qualified scores are required for the observed finite-response oracle. Report recommended response, regret when oracle>0, top1 ties within1e-12 and baseline ratios only when baseline>0. Unknown/ABSTAIN is not zero; no missing oracle imputation.",
+    "reference_SLO": {
+      "offer_TTFT_ms": 2000,
+      "TPOT_ms": 50,
+      "role": "Descriptive client offer/dispatch reference under closed-loop C64, not production open-loop or quality/SLO guarantee.",
+      "missing_usage_or_failed": "Count as violation/unknown, never compliant."
+    },
+    "inference_unit": "Deployment/B-by-split cell; the two workloads share one deployment. One window per cell; no p-value/CI or extrapolation to long-run production stability.",
+    "batch_diagnostics": "Mean/quantiles of physical-call G, shared X, X-G residual, actualk and memberV composition. Keep heterogeneous batch fragmentation; never multiply batch-shared spans byk.",
+    "all_signs_retained": true
+  },
+  "qualification_and_stop_policy": {
+    "safety_stop": [
+      "Absolute calendar/grant bound",
+      "Owned-child/process cleanup failure",
+      "Source/model/container identity mismatch or unsafe cache/resource ownership",
+      "Unrecoverable service failure preventing safe future deployments"
+    ],
+    "not_a_global_stop": [
+      "PDwaiting>0",
+      "PD preemption>0 with otherwise complete source",
+      "A forecast method ABSTAINS",
+      "Prediction error, low throughput, SLO failure, absence of actual B4 batching or a component baseline losing"
+    ],
+    "layered_verdicts": [
+      "capture/source/protocol consistency",
+      "encoder-only nonbinding interpretation",
+      "PD-model input availability",
+      "method-specific prediction coverage",
+      "scientific result; no automatic gain PASS"
+    ],
+    "old_evidence": "Old 5d31 PD=0 gate and old INCONCLUSIVE outcomes remain unchanged; new rules apply only to new frozen Issue7 experiment."
+  },
+  "cost_schedule_seconds": {
+    "E2_source_task_preflight": 120,
+    "B1_calibration_cap": 1200,
+    "B4_calibration_cap": 900,
+    "CPU_freeze_and_owner_review_idle_cap": 180,
+    "heldout_six_deployments": {
+      "count": 6,
+      "each": 420,
+      "setup_including_warm": 180,
+      "two_waves_total": 180,
+      "two_client_drains_total": 30,
+      "backend_cleanup_total": 30
+    },
+    "final_capture_and_release": 180,
+    "unallocated_failure_margin": 300,
+    "total": 5400,
+    "GPU_hours_at_four_reserved": 6,
+    "shared_preflight": "Central0.7GPUh is separate global envelope; do not duplicate physical charges. This E2 cap does not imply all subphases always fit.",
+    "admission": "Root must require complete global ledger plus enough remaining grant/calendar for this entire fixed envelope; never reset20h or shorten selected negative cells.",
+    "overrun": "Stage caps are absolute within the allocation. If any stage fails/times out, retain completed/partial/NOT_RUN cells; no result-conditioned retry."
+  },
+  "readiness_blockers": [
+    "Central immutable source/container/model and same client/runtime tuple not yet pinned",
+    "New schemas/adapters need general V, multiple E roles, variable prompt/output and qualified PD KV/engine-step source",
+    "Exact prepared input identities now exist; CPU-processor expected-token/native actual-V coverage still needs qualification",
+    "New raw reducer and arithmetic modules exist with CPU tests; independent review plus full freeze/scoring wrappers still required",
+    "A publication/owner-approval gate that fits the180s idle cap must be implemented; expiry preserves NOT_RUN rather than unapproved validation"
+  ],
+  "source_references": {
+    "current_manuscript": {
+      "sha256": "85e92b3c07443c21e1e2869d9980d0c60bd186db66683c3fc8acb8b0caaf4c90",
+      "pages": 22,
+      "anchors": {
+        "Eq3": "p4, Section 3, lines189-200",
+        "Eq6_and_dominant_lane_guard": "p5, Section4, lines236-261",
+        "Algorithm2": "p6, lines275-284",
+        "PD_Eq16_17": "p14, Appendix C.2, lines749-769"
+      }
+    },
+    "old_batch_analyzer": {
+      "sha256": "5d310c88fb40c29665fc2bf76ee1574f038e58d3e69e91db4c33cd89427b1aaa",
+      "logical_source": "encoder-batching-20261205/validator/batch_analysis.py"
+    },
+    "old_batch_trace_schema": {
+      "sha256": "2fce2d0c5c609b3690829f7cea3f492ca0ad9cae4ea22766bebf3d4a1eea3fae",
+      "logical_source": "encoder-batching-20261205/harness/BATCH_TRACE_SCHEMA.md"
+    },
+    "old_batch_hook": {
+      "sha256": "17d89a5af3b5eea2fc3564b3cc507287ec5036bec9a57b785be4c3aeb1acddc6",
+      "logical_source": "encoder-batching-20261205/harness/runtime_hook.py"
+    },
+    "old_batch_original_replay_review": {
+      "sha256": "6d884d0c9a0c71250c186e4dfa472e1f2445b703722c5e8c368f21c340f3b2cf",
+      "logical_source": "encoder-batching-20261205/private/raw-B4-replay-review.json"
+    },
+    "old_joint_predictor": {
+      "sha256": "487a74729e4511d6e8bd33425fd40b70ac20a10303207b2da89adb1a6c679599",
+      "logical_source": "prospective-selection-20261204/frozen-code-r3/predictor/predict.py"
+    },
+    "old_joint_rules": {
+      "sha256": "050ca6418374484afbae367a00ad1cd6458904a8f1ef16777ce78ea85d3397fa",
+      "logical_source": "prospective-selection-20261204/frozen-code-r3/predictor/rules-v1.json"
+    }
+  },
+  "revision_note": "Before any E2 GPU sampling: central narrow C64 closed-loop plan, actual prepared bytes and generalized reducer replace earlier draft Poisson/content-bank proposals."
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "kind": "stage_bundle_plan_revision_scoped_independent_source_CPU_review",
+  "source_CPU_review_verdict": "PASS",
+  "dispatch_readiness": "INCONCLUSIVE",
+  "actual_runtime": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Reviewer did not author build_stage_bundle.py/build_stage_plans.py or their current plan/protocol integrations. Reviewer authored some dependency pool/hook/measurement and reviewer artifacts. This is a bounded source/CPU review, not external scientific certification.",
+  "reviewed_source_sha256": {
+    "private/build_stage_bundle.py": "d464e3949e8422881242b2899ac4716b17a1e8b41aa033a9a0b407053bc9d4c9",
+    "private/build_stage_plans.py": "e369de8ee798bc43ab26aa74c664f03bb2032744b7a48d932156e9d8a33dba08",
+    "e2/protocol.json": "264d2327c69ee2cd78ce103c3badecbb58bdd4733ae9085943fdc79ce1caa95e",
+    "e3/protocol.json": "4bfc39aedb335fba3e8dbc39b975395511cf21697cb6ad86dd76739c0e34b840",
+    "plan/e2-run.json": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "plan/e3-run.json": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347",
+    "plan/e2-expected-environment.json": "67e61ebd27484fc4c0602a2f99a6213328c269de3c8efc440af8418983a5261d",
+    "plan/e3-expected-environment.json": "e3ef5b42e3e1a18b5d3b7835fac5ea4f20f2b30ef272edc1ca12d0efef23bed7",
+    "validator/test_stage_bundle_review.py": "f8c455d325b210e7b3989b6c57b959290bc2c04a2dc0d772f160b48f43aac982",
+    "validator/stage-execution-independent-review.json": "cbb4ea15399b6df2c096f72c4c16602e892c9b780eef427fad5bae4caa2d36ee",
+    "validator/calibration-predictor-independent-review.json": "1f1f4e78b6c2c615d0ec88d232801b04edc949c85f8b8e007eb85448ec1afbc2",
+    "validator/single-pd-clock-v102-independent-review.json": "39ba38ecf2a8444edf1e2944a8377dbcafcb8eb3d79a6f6787f05e035ab4aa1b",
+    "validator/traffic-inputs-independent-review.json": "d2e3b4271caec797c497775d232c38746e40578747f965a075d080332c4bd04b",
+    "validator/pool-processor-defaults-independent-review.json": "1678ee26041ae18c9970043525ce7a00306cd77288a179bbcb1518e397262ab3"
+  },
+  "unresolved_blockers": [],
+  "CPU_tests": {
+    "command": "python -B -X utf8 validator/test_stage_bundle_review.py",
+    "passed": 10,
+    "failed": 0,
+    "actual_network_or_GPU_calls": 0,
+    "real_stage_builds": 0,
+    "scope": "Pure functions, read-only current source/review metadata, and complete miniature builds under temporary synthetic ROOT. Synthetic build clocks pinned to a declared fixture date; no real ledger/private transport configuration read."
+  },
+  "resolved_findings": [
+    {
+      "id": "historical_review_label_was_treated_as_current_ROOT_path",
+      "resolution": "Explicit frozen_E1_calendar3 prefix resolves to the immutable stages/e1-calendar3 snapshot and SHA is verified. It is never replaced by the current9B-capable Pool. Fixture source tamper correctly rejects."
+    },
+    {
+      "id": "forecast_math_source_folder_mismatch",
+      "resolution": "Math helper and tests copy from the actual e2 owner path; no nonexistent predictor/forecast_math.py. Missing optional E2 file names replaced by required existing prepare/protocol/cpu-consistency sources."
+    },
+    {
+      "id": "review_gate_ignored_remaining_blockers_or_malformed_SHA",
+      "resolution": "Either remaining_blockers or unresolved_blockers rejects; explicit source/CPU PASS required; every source identity must be64hex and match actual bytes, otherwise rejects. The five actual dependency reviews reverified successfully."
+    }
+  ],
+  "confirmed_contracts": [
+    "Plan builder reconstructs both current executable plans exactly in a temporary metadata-only input root. E2 order is B1/e1,B4/e1,B4/e2,B1/e2,B1/e3,B4/e3 with declared alternating workload order; all12 waves remain90s primary[15,75),C64.",
+    "E3 has3fresh B1 deployments, output sequence64/192,192/64,64/192, each output low then high. Four dynamic templates remain non-runnable before forecast-based materialization,120s primary[20,100),cap128. Static source catalogue and pixel/model settings unchanged.",
+    "E2 uses3B revision662855,context16384,8GiB KV,chunk512 with explicit pixel bounds. E3 uses immutable9B c202,empty processor override,context32768,chunk4096,automatic KV and utilization0.85; no hidden3B defaults or7B fallback.",
+    "PD policy is total30s,10s fill/warm,primary[10,30)/20s,one combined30s drain; code-plan-protocol fields agree.",
+    "The ledger must be nonempty, terminal, uniquely keyed and cover every accepted submission-receipt job exactly; elapsed integer/GPU/charge identities checked, all prior failures/cancellations retained, full new reservation and calendar must fit. Actual authoritative terminal ledger remains an operator prerequisite.",
+    "No real output stage is overwritten. LF batch scripts required; byte manifest records exact selected stored paths/hashes. E3 prepared-v2 is copied to canonical e3/prepared without reencoding; historical review origins are explicitly distinguished from current Pool. Pre-admission plan raw bytes retained alongside the ledger-augmented executable plan.",
+    "Old E2/E3 drafts are preserved and their exact hashes match the current protocol references. Current plan prior_allocations remain empty and explicitly DRAFT until a reconciled terminal ledger is inserted at freeze.",
+    "All five current source/CPU review records pass the revised gate with every referenced current/historical source byte matching. Existing source and input roots checked in the prospective selected set had no leaf/source symlink aliases."
+  ],
+  "resource_arithmetic": {
+    "maximum_simultaneous_GPUs": 4,
+    "cumulative_grant_reserved_GPU_hours": 20,
+    "hard_release_UTC": "2026-12-12T22:00:00+00:00",
+    "hard_release_HKT": "2026-12-13T06:00:00+08:00",
+    "E2_requested_seconds": 6000,
+    "E2_max_reserved_GPU_hours": 6.666666666666667,
+    "E3_requested_seconds": 7440,
+    "E3_max_reserved_GPU_hours": 8.266666666666667,
+    "combined_E2_E3_requested_GPU_hours": 14.933333333333334,
+    "E2_calibration_plus_heldout_caps_seconds": 5190,
+    "E3_calibration_plus_heldout_caps_seconds": 5040,
+    "E2_non_deployment_reserve_seconds": 810,
+    "E3_non_deployment_reserve_seconds": 2400,
+    "latest_start_meaning": "Per-stage latest+full requested reservation equals hard release; this is not a guarantee that both stages or intervening unallocated publication waits can fit. Each new stage needs a fresh residual-budget/calendar decision; otherwise NOT_RUN."
+  },
+  "generic_privacy_scan": {
+    "selected_nonimage_text_files": 176,
+    "bytes_read": 46487426,
+    "actual_identity_canaries_used": false,
+    "auth_or_profile_read": false,
+    "actual_publication_created": false,
+    "scope": "Read-only prospective source+metadata selection. Ignored patch __pycache__/pyc exactly as builder; no image bytes interpreted as text. Generic drive-personal/path/key/token patterns only.",
+    "pattern_hit_files": [
+      {
+        "path": "predictor/test_freeze_forecast.py",
+        "classification": "Synthetic unsafe-path negative-test literal; no actual identity/path"
+      },
+      {
+        "path": "validator/artifact_io_independent_checks.py",
+        "classification": "Synthetic unsafe-path negative-test literal; no actual identity/path"
+      }
+    ],
+    "actual_sensitive_literal_discovered": false,
+    "limit": "This is not an actual private-canary scan of a completed staged freeze. Root must review final selected freeze bytes, public origins and privacy before publication."
+  },
+  "limits": [
+    "No scheduler, login, auth state, remote transport config, pending/active outcome or actual accepted-job ledger was read. No real stage package, Git artifact or GPU job was created by this review.",
+    "The accepted-job universe is supplied by durable submission receipts; the builder does not independently query Slurm. The operator must reconcile all accepted jobs and exact terminal accounting before calling it.",
+    "Dependency reviews retain original campaign-root labels. The canonical freeze file manifest and explicit source-label mappings govern bundled paths; historical/nonselected review origins are provenance rather than assertions that every original path exists inside each stage bundle.",
+    "Byte capture/freeze completeness is not scientific PASS. Actual runtime/model/processor/cache/batching/cleanup and final privacy verification remain necessary."
+  ]
+}
