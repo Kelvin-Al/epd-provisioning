@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "analysis_version": "e1-arithmetic-0.1.0",
+  "client_input_sha256": {
+    "manifest": "3bb532b5a7897c728410d9a1df51949608acc3416b9de223d76b7ed479cf2c89",
+    "entities": "053a1673db8f12429f4423692f6e8aed2f9cb71bc9efb6354ac020f3747d2428",
+    "schedule": "b87e55210097bdce1f002b486500dfa2cd474dfbf8ede558d8b97ae95d925e3e",
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "wire": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02"
+  },
+  "run_identity": {
+    "workload_id": "N4",
+    "block": "pair2",
+    "phase": "service",
+    "load_id": "closed32"
+  },
+  "arithmetic_integrity": "PASS",
+  "findings": [],
+  "scientific_verdict": "INCONCLUSIVE",
+  "native_mode_declared": "on",
+  "clock": {
+    "duration_s": 240,
+    "primary_interval_s": [
+      30,
+      210
+    ],
+    "primary_denominator_s": 180
+  },
+  "counts": {
+    "offered": 4074,
+    "dispatched": 4074,
+    "all_offered_status": {
+      "success": 4074
+    },
+    "reserved_unoffered_tail": 12310,
+    "primary_offered_cohort": 3038,
+    "primary_cohort_status": {
+      "success": 3038
+    },
+    "primary_cohort_unknown_usage": 0,
+    "primary_cohort_output_deviation": 0
+  },
+  "SSE": {
+    "primary_success_DONE_count": 3038,
+    "primary_success_DONE_rps": 16.877777777777776,
+    "all_offered_protocol_valid_success": 4074
+  },
+  "TTFT": {
+    "dispatch_to_first": {
+      "observed_n": 3038,
+      "p50_ms": 1775.1917015,
+      "p90_ms": 1821.3039301000001,
+      "primary_offered_cohort_n": 3038,
+      "unobserved_or_ineligible_n": 0
+    },
+    "offer_to_first": {
+      "observed_n": 3038,
+      "p50_ms": 1836.17248,
+      "p90_ms": 1881.5308702,
+      "primary_offered_cohort_n": 3038,
+      "unobserved_or_ineligible_n": 0
+    }
+  },
+  "E_API": {
+    "primary_returned_count": 3038,
+    "primary_returned_rps": 16.877777777777776,
+    "primary_started_cohort_n": 3038,
+    "return_latency": {
+      "observed_n": 3038,
+      "p50_ms": 1655.7775485,
+      "p90_ms": 1682.2956836
+    },
+    "offered_ids_without_api_start": 0,
+    "api_started_without_finish": 0,
+    "endpoint": "Common light API lifecycle; not native output_ready."
+  },
+  "native_E_ready": {
+    "primary_aggregate_count": 3038,
+    "primary_aggregate_rps": 16.877777777777776,
+    "observed_capture_events": 9594,
+    "per_request_binding": false,
+    "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+  },
+  "limits": [
+    "This program independently recomputes arithmetic only. It does not validate wire/source/model/actualV/cache/mode qualification.",
+    "No CI, significance, expected overhead, gain threshold, quality or SLO PASS.",
+    "Native mode is a declared CLI field; external runtime qualification must prove the environment.",
+    "Successful quantile population is explicit; failed/unknown requests are retained in separate cohort counts."
+  ],
+  "source_sha256": {
+    "N4/service/run.json": "73deed2f95b2c679364b9421b1bdc782eeb16ffda94eec0e58c8ffa7f3af6017",
+    "N4/service/events.jsonl": "0b34acb349b3e8c2c17367e6fc76c25a0dd354a9d0990e95753d8c24cda6da7c",
+    "traces/encoder-1/selection-3400599.jsonl": "b0ee1e9ed2edc1fa9eff9cb35aec960942ff8b13bfdc191d335283204436e933",
+    "traces/encoder-1/selection-3401248.jsonl": "cab1aa3e41e0a4ec30d160580b1499b5d35b3de0c79f895f8c0c889e609ff12a",
+    "traces/pd-1/selection-3400602.jsonl": "e7d047d0ca376ec19daacdf88f59f455db6aa06cf8a56d9440456bec4c4e5d66",
+    "traces/pd-1/selection-3401258.jsonl": "4e7cf68ceb0aa462c728a8793bf36aa142752ea3719f68b3b171389acc938e63",
+    "traces/pd-2/selection-3400605.jsonl": "e83d9e53e1d377d67e9e68b8319953169a77baecab60dec2571f7a5e21fcf871",
+    "traces/pd-2/selection-3401274.jsonl": "9efc0b835437c84383d0c25cadcf0ed6c69e12cd14408b8612ed65479afc3382",
+    "traces/pd-3/selection-3400607.jsonl": "f92978fd83fa4c5356fa529cd1f72bca506355ccd9f159cbbde092dbfbb752a5",
+    "traces/pd-3/selection-3401266.jsonl": "d5519b10b8150e248d954b669ab80f14326bc913bf8dde7b7a86aea91b935574",
+    "epd-profile/encoder-1/epd-3400599.jsonl": "8bd340233d72aaadf8c9f21eee5305fa2bb745f3b8a614fb7abacd5e4acdcf79",
+    "epd-profile/encoder-1/epd-3401248.jsonl": "2fcfe6967037d10d49666baafa74c21ef87a7f6a82444d8d698a939002ef351f"
+  },
+  "analysis_source_sha256": "2cc2f5339603eac15b80cc6335c45248a58675f23622467fb2ed691d5fbcfed7",
+  "run_relative_path": "N4/service"
+}

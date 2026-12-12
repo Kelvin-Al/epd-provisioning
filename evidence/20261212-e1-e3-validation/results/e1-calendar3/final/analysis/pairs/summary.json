@@ -1,0 +1,849 @@
+{
+  "schema_version": 1,
+  "analysis_version": "e1-pairs-0.1.0",
+  "scientific_verdict": "INCONCLUSIVE",
+  "arms": [
+    {
+      "ordinal": 1,
+      "pair": 1,
+      "workload_id": "N4",
+      "native_mode": "on",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "f0bf16d1f63c111068222013d8be3e969760fce8ea0a3a7cf819f8ff44a5bdd2",
+      "metrics": {
+        "SSE_rps": 16.866666666666667,
+        "E_API_rps": 16.866666666666667,
+        "offer_TTFT_p50_ms": 1836.728846,
+        "offer_TTFT_p90_ms": 1886.2907475000002,
+        "dispatch_TTFT_p50_ms": 1776.1391425000002,
+        "dispatch_TTFT_p90_ms": 1825.9377734999998,
+        "E_API_latency_p50_ms": 1654.743796,
+        "E_API_latency_p90_ms": 1684.279154
+      },
+      "counts": {
+        "offered": 4069,
+        "dispatched": 4069,
+        "all_offered_status": {
+          "success": 4069
+        },
+        "reserved_unoffered_tail": 12315,
+        "primary_offered_cohort": 3036,
+        "primary_cohort_status": {
+          "success": 3036
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 3036,
+          "p50_ms": 1776.1391425000002,
+          "p90_ms": 1825.9377734999998,
+          "primary_offered_cohort_n": 3036,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 3036,
+          "p50_ms": 1836.728846,
+          "p90_ms": 1886.2907475000002,
+          "primary_offered_cohort_n": 3036,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": 3036,
+        "primary_aggregate_rps": 16.866666666666667,
+        "observed_capture_events": 9564,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "9948017daf2eb081cad8db332eb2103d07a23592e9622f507fae28c48721308a"
+    },
+    {
+      "ordinal": 1,
+      "pair": 1,
+      "workload_id": "cold_mmmu",
+      "native_mode": "on",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "9f716372ae1e4ceab11fa74fdea2ba48b7ea0d7cbb856e3cbd96d00f818655ea",
+      "metrics": {
+        "SSE_rps": 22.83888888888889,
+        "E_API_rps": 22.833333333333332,
+        "offer_TTFT_p50_ms": 343.186278,
+        "offer_TTFT_p90_ms": 418.991085,
+        "dispatch_TTFT_p50_ms": 299.072328,
+        "dispatch_TTFT_p90_ms": 376.035784,
+        "E_API_latency_p50_ms": 195.076408,
+        "E_API_latency_p90_ms": 268.767194
+      },
+      "counts": {
+        "offered": 5471,
+        "dispatched": 5471,
+        "all_offered_status": {
+          "success": 5471
+        },
+        "reserved_unoffered_tail": 10913,
+        "primary_offered_cohort": 4111,
+        "primary_cohort_status": {
+          "success": 4111
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 4111,
+          "p50_ms": 299.072328,
+          "p90_ms": 376.035784,
+          "primary_offered_cohort_n": 4111,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 4111,
+          "p50_ms": 343.186278,
+          "p90_ms": 418.991085,
+          "primary_offered_cohort_n": 4111,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": 4110,
+        "primary_aggregate_rps": 22.833333333333332,
+        "observed_capture_events": 9564,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "9948017daf2eb081cad8db332eb2103d07a23592e9622f507fae28c48721308a"
+    },
+    {
+      "ordinal": 2,
+      "pair": 1,
+      "workload_id": "N4",
+      "native_mode": "off",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "f7d019fc2f008419dc37bee0da9ba154c3f908c9ef8f5a1acbacdc26728dd12c",
+      "metrics": {
+        "SSE_rps": 17.155555555555555,
+        "E_API_rps": 17.16111111111111,
+        "offer_TTFT_p50_ms": 1806.0547984999998,
+        "offer_TTFT_p90_ms": 1849.5139704,
+        "dispatch_TTFT_p50_ms": 1746.8704109999999,
+        "dispatch_TTFT_p90_ms": 1790.1213673,
+        "E_API_latency_p50_ms": 1627.6498354999999,
+        "E_API_latency_p90_ms": 1654.570611
+      },
+      "counts": {
+        "offered": 4146,
+        "dispatched": 4146,
+        "all_offered_status": {
+          "success": 4146
+        },
+        "reserved_unoffered_tail": 12238,
+        "primary_offered_cohort": 3088,
+        "primary_cohort_status": {
+          "success": 3088
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 3088,
+          "p50_ms": 1746.8704109999999,
+          "p90_ms": 1790.1213673,
+          "primary_offered_cohort_n": 3088,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 3088,
+          "p50_ms": 1806.0547984999998,
+          "p90_ms": 1849.5139704,
+          "primary_offered_cohort_n": 3088,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": null,
+        "primary_aggregate_rps": null,
+        "observed_capture_events": 0,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "a2e68b918636e2b03715fc2d86f8db5bf0723639e39f8ecaf0f53d2ae7cf5332"
+    },
+    {
+      "ordinal": 2,
+      "pair": 1,
+      "workload_id": "cold_mmmu",
+      "native_mode": "off",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "56c8d6c9c45792b5303f9ed29a299fc64eebb3f53a2f60e093d892812ff89ecb",
+      "metrics": {
+        "SSE_rps": 23.261111111111113,
+        "E_API_rps": 23.25,
+        "offer_TTFT_p50_ms": 341.384319,
+        "offer_TTFT_p90_ms": 403.2860542,
+        "dispatch_TTFT_p50_ms": 298.667487,
+        "dispatch_TTFT_p90_ms": 359.108713,
+        "E_API_latency_p50_ms": 200.111551,
+        "E_API_latency_p90_ms": 258.1503806
+      },
+      "counts": {
+        "offered": 5586,
+        "dispatched": 5586,
+        "all_offered_status": {
+          "success": 5586
+        },
+        "reserved_unoffered_tail": 10798,
+        "primary_offered_cohort": 4187,
+        "primary_cohort_status": {
+          "success": 4187
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 4187,
+          "p50_ms": 298.667487,
+          "p90_ms": 359.108713,
+          "primary_offered_cohort_n": 4187,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 4187,
+          "p50_ms": 341.384319,
+          "p90_ms": 403.2860542,
+          "primary_offered_cohort_n": 4187,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": null,
+        "primary_aggregate_rps": null,
+        "observed_capture_events": 0,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "a2e68b918636e2b03715fc2d86f8db5bf0723639e39f8ecaf0f53d2ae7cf5332"
+    },
+    {
+      "ordinal": 3,
+      "pair": 2,
+      "workload_id": "N4",
+      "native_mode": "off",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "2765dd017b60e12d564f7a64b579ea29e7321b9ac8bc883b6d61028687dbdff4",
+      "metrics": {
+        "SSE_rps": 16.91111111111111,
+        "E_API_rps": 16.91111111111111,
+        "offer_TTFT_p50_ms": 1829.0152155,
+        "offer_TTFT_p90_ms": 1878.7627375,
+        "dispatch_TTFT_p50_ms": 1768.559503,
+        "dispatch_TTFT_p90_ms": 1817.9782817,
+        "E_API_latency_p50_ms": 1647.106024,
+        "E_API_latency_p90_ms": 1677.3847518
+      },
+      "counts": {
+        "offered": 4082,
+        "dispatched": 4082,
+        "all_offered_status": {
+          "success": 4082
+        },
+        "reserved_unoffered_tail": 12302,
+        "primary_offered_cohort": 3044,
+        "primary_cohort_status": {
+          "success": 3044
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 3044,
+          "p50_ms": 1768.559503,
+          "p90_ms": 1817.9782817,
+          "primary_offered_cohort_n": 3044,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 3044,
+          "p50_ms": 1829.0152155,
+          "p90_ms": 1878.7627375,
+          "primary_offered_cohort_n": 3044,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": null,
+        "primary_aggregate_rps": null,
+        "observed_capture_events": 0,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "b028393c6b7ba48302838cc29a0eb920bd7ee936c0d11aca2d197b11e87de32a"
+    },
+    {
+      "ordinal": 3,
+      "pair": 2,
+      "workload_id": "cold_mmmu",
+      "native_mode": "off",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "3ce77b2a06702a2e84ba2ab54289063f95db1dc18be50f15cdb720e4c18eb6a8",
+      "metrics": {
+        "SSE_rps": 22.88888888888889,
+        "E_API_rps": 22.877777777777776,
+        "offer_TTFT_p50_ms": 356.40783550000003,
+        "offer_TTFT_p90_ms": 430.8618498,
+        "dispatch_TTFT_p50_ms": 313.6827965,
+        "dispatch_TTFT_p90_ms": 388.15725349999997,
+        "E_API_latency_p50_ms": 208.027479,
+        "E_API_latency_p90_ms": 284.8424749
+      },
+      "counts": {
+        "offered": 5495,
+        "dispatched": 5495,
+        "all_offered_status": {
+          "success": 5495
+        },
+        "reserved_unoffered_tail": 10889,
+        "primary_offered_cohort": 4120,
+        "primary_cohort_status": {
+          "success": 4120
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 4120,
+          "p50_ms": 313.6827965,
+          "p90_ms": 388.15725349999997,
+          "primary_offered_cohort_n": 4120,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 4120,
+          "p50_ms": 356.40783550000003,
+          "p90_ms": 430.8618498,
+          "primary_offered_cohort_n": 4120,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": null,
+        "primary_aggregate_rps": null,
+        "observed_capture_events": 0,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "b028393c6b7ba48302838cc29a0eb920bd7ee936c0d11aca2d197b11e87de32a"
+    },
+    {
+      "ordinal": 4,
+      "pair": 2,
+      "workload_id": "N4",
+      "native_mode": "on",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "d1175b22e5b159b3c923dafcd5f54361ea0283699dbe0d188ad11f0c763e7514",
+      "metrics": {
+        "SSE_rps": 16.877777777777776,
+        "E_API_rps": 16.877777777777776,
+        "offer_TTFT_p50_ms": 1836.17248,
+        "offer_TTFT_p90_ms": 1881.5308702,
+        "dispatch_TTFT_p50_ms": 1775.1917015,
+        "dispatch_TTFT_p90_ms": 1821.3039301000001,
+        "E_API_latency_p50_ms": 1655.7775485,
+        "E_API_latency_p90_ms": 1682.2956836
+      },
+      "counts": {
+        "offered": 4074,
+        "dispatched": 4074,
+        "all_offered_status": {
+          "success": 4074
+        },
+        "reserved_unoffered_tail": 12310,
+        "primary_offered_cohort": 3038,
+        "primary_cohort_status": {
+          "success": 3038
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 3038,
+          "p50_ms": 1775.1917015,
+          "p90_ms": 1821.3039301000001,
+          "primary_offered_cohort_n": 3038,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 3038,
+          "p50_ms": 1836.17248,
+          "p90_ms": 1881.5308702,
+          "primary_offered_cohort_n": 3038,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": 3038,
+        "primary_aggregate_rps": 16.877777777777776,
+        "observed_capture_events": 9594,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "c7588cf1de3f78c8ab246523e2437cb3bacf99c5b54110c2f9bc5deca6525fa0"
+    },
+    {
+      "ordinal": 4,
+      "pair": 2,
+      "workload_id": "cold_mmmu",
+      "native_mode": "on",
+      "status": "OBSERVED_DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "report_sha256": "5877a51bed1f22179e22a24246cbbe1b8da81ed1efc667bb2b6093764a64b7ca",
+      "metrics": {
+        "SSE_rps": 22.88888888888889,
+        "E_API_rps": 22.905555555555555,
+        "offer_TTFT_p50_ms": 373.518268,
+        "offer_TTFT_p90_ms": 430.165704,
+        "dispatch_TTFT_p50_ms": 329.520696,
+        "dispatch_TTFT_p90_ms": 385.48025,
+        "E_API_latency_p50_ms": 233.300008,
+        "E_API_latency_p90_ms": 282.780447
+      },
+      "counts": {
+        "offered": 5496,
+        "dispatched": 5496,
+        "all_offered_status": {
+          "success": 5496
+        },
+        "reserved_unoffered_tail": 10888,
+        "primary_offered_cohort": 4121,
+        "primary_cohort_status": {
+          "success": 4121
+        },
+        "primary_cohort_unknown_usage": 0,
+        "primary_cohort_output_deviation": 0
+      },
+      "TTFT_populations": {
+        "dispatch_to_first": {
+          "observed_n": 4121,
+          "p50_ms": 329.520696,
+          "p90_ms": 385.48025,
+          "primary_offered_cohort_n": 4121,
+          "unobserved_or_ineligible_n": 0
+        },
+        "offer_to_first": {
+          "observed_n": 4121,
+          "p50_ms": 373.518268,
+          "p90_ms": 430.165704,
+          "primary_offered_cohort_n": 4121,
+          "unobserved_or_ineligible_n": 0
+        }
+      },
+      "native_E_ready": {
+        "primary_aggregate_count": 4123,
+        "primary_aggregate_rps": 22.905555555555555,
+        "observed_capture_events": 9594,
+        "per_request_binding": false,
+        "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+      },
+      "native_identity_provenance_sha256": "c7588cf1de3f78c8ab246523e2437cb3bacf99c5b54110c2f9bc5deca6525fa0"
+    }
+  ],
+  "pairs": [
+    {
+      "workload_id": "N4",
+      "pair": 1,
+      "status": "DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "contrasts": {
+        "SSE_rps": {
+          "on_minus_off": -0.28888888888888786,
+          "on_over_off": 0.9831606217616581,
+          "ratio_denominator_zero": false
+        },
+        "E_API_rps": {
+          "on_minus_off": -0.2944444444444443,
+          "on_over_off": 0.9828423438005828,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p50_ms": {
+          "on_minus_off": 30.674047500000142,
+          "on_over_off": 1.0169840070885314,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p90_ms": {
+          "on_minus_off": 36.77677710000012,
+          "on_over_off": 1.0198845630195734,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p50_ms": {
+          "on_minus_off": 29.268731500000285,
+          "on_over_off": 1.0167549529236375,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p90_ms": {
+          "on_minus_off": 35.81640619999985,
+          "on_over_off": 1.0200078088861768,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p50_ms": {
+          "on_minus_off": 27.093960500000094,
+          "on_over_off": 1.0166460622604843,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p90_ms": {
+          "on_minus_off": 29.708542999999963,
+          "on_over_off": 1.0179554397996013,
+          "ratio_denominator_zero": false
+        }
+      },
+      "unqualified_raw_contrasts": null,
+      "native_ready_contrast": null,
+      "unit": "One adjacent fresh-deployment pair; both workloads share deployment."
+    },
+    {
+      "workload_id": "N4",
+      "pair": 2,
+      "status": "DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "contrasts": {
+        "SSE_rps": {
+          "on_minus_off": -0.03333333333333499,
+          "on_over_off": 0.9980289093298291,
+          "ratio_denominator_zero": false
+        },
+        "E_API_rps": {
+          "on_minus_off": -0.03333333333333499,
+          "on_over_off": 0.9980289093298291,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p50_ms": {
+          "on_minus_off": 7.157264499999883,
+          "on_over_off": 1.0039131793105631,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p90_ms": {
+          "on_minus_off": 2.7681327000000238,
+          "on_over_off": 1.001473380669495,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p50_ms": {
+          "on_minus_off": 6.632198499999959,
+          "on_over_off": 1.0037500567488682,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p90_ms": {
+          "on_minus_off": 3.325648400000091,
+          "on_over_off": 1.001829311402384,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p50_ms": {
+          "on_minus_off": 8.671524500000032,
+          "on_over_off": 1.0052647032878559,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p90_ms": {
+          "on_minus_off": 4.910931800000071,
+          "on_over_off": 1.0029277312761609,
+          "ratio_denominator_zero": false
+        }
+      },
+      "unqualified_raw_contrasts": null,
+      "native_ready_contrast": null,
+      "unit": "One adjacent fresh-deployment pair; both workloads share deployment."
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "pair": 1,
+      "status": "DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "contrasts": {
+        "SSE_rps": {
+          "on_minus_off": -0.4222222222222243,
+          "on_over_off": 0.981848578934798,
+          "ratio_denominator_zero": false
+        },
+        "E_API_rps": {
+          "on_minus_off": -0.41666666666666785,
+          "on_over_off": 0.9820788530465949,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p50_ms": {
+          "on_minus_off": 1.8019590000000107,
+          "on_over_off": 1.0052783883140222,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p90_ms": {
+          "on_minus_off": 15.705030799999975,
+          "on_over_off": 1.0389426577895289,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p50_ms": {
+          "on_minus_off": 0.4048410000000331,
+          "on_over_off": 1.001355490696582,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p90_ms": {
+          "on_minus_off": 16.927070999999955,
+          "on_over_off": 1.0471363416904895,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p50_ms": {
+          "on_minus_off": -5.035143000000005,
+          "on_over_off": 0.9748383190533564,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p90_ms": {
+          "on_minus_off": 10.616813400000012,
+          "on_over_off": 1.0411264681280892,
+          "ratio_denominator_zero": false
+        }
+      },
+      "unqualified_raw_contrasts": null,
+      "native_ready_contrast": null,
+      "unit": "One adjacent fresh-deployment pair; both workloads share deployment."
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "pair": 2,
+      "status": "DESCRIPTIVE_COMPLETE",
+      "findings": [],
+      "contrasts": {
+        "SSE_rps": {
+          "on_minus_off": 0.0,
+          "on_over_off": 1.0,
+          "ratio_denominator_zero": false
+        },
+        "E_API_rps": {
+          "on_minus_off": 0.027777777777778567,
+          "on_over_off": 1.0012141816415736,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p50_ms": {
+          "on_minus_off": 17.110432499999945,
+          "on_over_off": 1.0480080144029267,
+          "ratio_denominator_zero": false
+        },
+        "offer_TTFT_p90_ms": {
+          "on_minus_off": -0.6961458000000107,
+          "on_over_off": 0.9983842946403281,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p50_ms": {
+          "on_minus_off": 15.837899499999992,
+          "on_over_off": 1.0504901756701852,
+          "ratio_denominator_zero": false
+        },
+        "dispatch_TTFT_p90_ms": {
+          "on_minus_off": -2.6770034999999552,
+          "on_over_off": 0.9931033016236035,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p50_ms": {
+          "on_minus_off": 25.27252899999999,
+          "on_over_off": 1.1214864936184705,
+          "ratio_denominator_zero": false
+        },
+        "E_API_latency_p90_ms": {
+          "on_minus_off": -2.0620279000000323,
+          "on_over_off": 0.9927608131451464,
+          "ratio_denominator_zero": false
+        }
+      },
+      "unqualified_raw_contrasts": null,
+      "native_ready_contrast": null,
+      "unit": "One adjacent fresh-deployment pair; both workloads share deployment."
+    }
+  ],
+  "summaries": [
+    {
+      "workload_id": "N4",
+      "metric": "SSE_rps",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": -0.16111111111111143,
+      "min_on_minus_off": -0.28888888888888786,
+      "max_on_minus_off": -0.03333333333333499,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "E_API_rps",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": -0.16388888888888964,
+      "min_on_minus_off": -0.2944444444444443,
+      "max_on_minus_off": -0.03333333333333499,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "offer_TTFT_p50_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 18.915656000000013,
+      "min_on_minus_off": 7.157264499999883,
+      "max_on_minus_off": 30.674047500000142,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "offer_TTFT_p90_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 19.77245490000007,
+      "min_on_minus_off": 2.7681327000000238,
+      "max_on_minus_off": 36.77677710000012,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "dispatch_TTFT_p50_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 17.950465000000122,
+      "min_on_minus_off": 6.632198499999959,
+      "max_on_minus_off": 29.268731500000285,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "dispatch_TTFT_p90_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 19.57102729999997,
+      "min_on_minus_off": 3.325648400000091,
+      "max_on_minus_off": 35.81640619999985,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "E_API_latency_p50_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 17.882742500000063,
+      "min_on_minus_off": 8.671524500000032,
+      "max_on_minus_off": 27.093960500000094,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "N4",
+      "metric": "E_API_latency_p90_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 17.309737400000017,
+      "min_on_minus_off": 4.910931800000071,
+      "max_on_minus_off": 29.708542999999963,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "SSE_rps",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": -0.21111111111111214,
+      "min_on_minus_off": -0.4222222222222243,
+      "max_on_minus_off": 0.0,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "E_API_rps",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": -0.19444444444444464,
+      "min_on_minus_off": -0.41666666666666785,
+      "max_on_minus_off": 0.027777777777778567,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "offer_TTFT_p50_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 9.456195749999978,
+      "min_on_minus_off": 1.8019590000000107,
+      "max_on_minus_off": 17.110432499999945,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "offer_TTFT_p90_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 7.504442499999982,
+      "min_on_minus_off": -0.6961458000000107,
+      "max_on_minus_off": 15.705030799999975,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "dispatch_TTFT_p50_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 8.121370250000012,
+      "min_on_minus_off": 0.4048410000000331,
+      "max_on_minus_off": 15.837899499999992,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "dispatch_TTFT_p90_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 7.12503375,
+      "min_on_minus_off": -2.6770034999999552,
+      "max_on_minus_off": 16.927070999999955,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "E_API_latency_p50_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 10.118692999999993,
+      "min_on_minus_off": -5.035143000000005,
+      "max_on_minus_off": 25.27252899999999,
+      "interval_type": "Observed pair range, not confidence interval"
+    },
+    {
+      "workload_id": "cold_mmmu",
+      "metric": "E_API_latency_p90_ms",
+      "qualified_pairs": 2,
+      "planned_pairs": 2,
+      "mean_on_minus_off": 4.27739274999999,
+      "min_on_minus_off": -2.0620279000000323,
+      "max_on_minus_off": 10.616813400000012,
+      "interval_type": "Observed pair range, not confidence interval"
+    }
+  ],
+  "limits": [
+    "Arithmetic reports plus separately supplied, pinned source-qualification declaration are trusted; this utility does not reproduce native/wire/model qualification.",
+    "No randomized assignment, CI, significance, expected effect, equivalence threshold or zero imputation.",
+    "On/off includes common selection wall/light observers. Native-off is not all-observer-off.",
+    "Off native output_ready is unavailable; API return is a separate endpoint. All native-ready pair contrasts remain null."
+  ],
+  "source_sha256": {
+    "index": "37e5936489a84a0b0b442ee0abb50329b0a664db0f86e2e918dc76d0825a9710",
+    "arithmetic/arm1-N4.json": "f0bf16d1f63c111068222013d8be3e969760fce8ea0a3a7cf819f8ff44a5bdd2",
+    "arithmetic/arm1-cold_mmmu.json": "9f716372ae1e4ceab11fa74fdea2ba48b7ea0d7cbb856e3cbd96d00f818655ea",
+    "arithmetic/arm2-N4.json": "f7d019fc2f008419dc37bee0da9ba154c3f908c9ef8f5a1acbacdc26728dd12c",
+    "arithmetic/arm2-cold_mmmu.json": "56c8d6c9c45792b5303f9ed29a299fc64eebb3f53a2f60e093d892812ff89ecb",
+    "arithmetic/arm3-N4.json": "2765dd017b60e12d564f7a64b579ea29e7321b9ac8bc883b6d61028687dbdff4",
+    "arithmetic/arm3-cold_mmmu.json": "3ce77b2a06702a2e84ba2ab54289063f95db1dc18be50f15cdb720e4c18eb6a8",
+    "arithmetic/arm4-N4.json": "d1175b22e5b159b3c923dafcd5f54361ea0283699dbe0d188ad11f0c763e7514",
+    "arithmetic/arm4-cold_mmmu.json": "5877a51bed1f22179e22a24246cbbe1b8da81ed1efc667bb2b6093764a64b7ca"
+  },
+  "analysis_source_sha256": "44f76241c08d858ad2c2635d3cac879e4dd829f7612965aa51ba0791ab81893c"
+}

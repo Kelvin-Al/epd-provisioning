@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "analysis_version": "e1-arithmetic-0.1.0",
+  "client_input_sha256": {
+    "manifest": "21e79055ac92bf2f4824f9de982222720e64a186b1346eb737baca448fc81d97",
+    "entities": "053a1673db8f12429f4423692f6e8aed2f9cb71bc9efb6354ac020f3747d2428",
+    "schedule": "04cd95db20ada951a3e2c611eb5811b9c484d4b04708c8f81d0ebdc9d9c1bd55",
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "wire": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02"
+  },
+  "run_identity": {
+    "workload_id": "cold_mmmu",
+    "block": "pair1",
+    "phase": "service",
+    "load_id": "closed32"
+  },
+  "arithmetic_integrity": "PASS",
+  "findings": [],
+  "scientific_verdict": "INCONCLUSIVE",
+  "native_mode_declared": "off",
+  "clock": {
+    "duration_s": 240,
+    "primary_interval_s": [
+      30,
+      210
+    ],
+    "primary_denominator_s": 180
+  },
+  "counts": {
+    "offered": 5586,
+    "dispatched": 5586,
+    "all_offered_status": {
+      "success": 5586
+    },
+    "reserved_unoffered_tail": 10798,
+    "primary_offered_cohort": 4187,
+    "primary_cohort_status": {
+      "success": 4187
+    },
+    "primary_cohort_unknown_usage": 0,
+    "primary_cohort_output_deviation": 0
+  },
+  "SSE": {
+    "primary_success_DONE_count": 4187,
+    "primary_success_DONE_rps": 23.261111111111113,
+    "all_offered_protocol_valid_success": 5586
+  },
+  "TTFT": {
+    "dispatch_to_first": {
+      "observed_n": 4187,
+      "p50_ms": 298.667487,
+      "p90_ms": 359.108713,
+      "primary_offered_cohort_n": 4187,
+      "unobserved_or_ineligible_n": 0
+    },
+    "offer_to_first": {
+      "observed_n": 4187,
+      "p50_ms": 341.384319,
+      "p90_ms": 403.2860542,
+      "primary_offered_cohort_n": 4187,
+      "unobserved_or_ineligible_n": 0
+    }
+  },
+  "E_API": {
+    "primary_returned_count": 4185,
+    "primary_returned_rps": 23.25,
+    "primary_started_cohort_n": 4187,
+    "return_latency": {
+      "observed_n": 4187,
+      "p50_ms": 200.111551,
+      "p90_ms": 258.1503806
+    },
+    "offered_ids_without_api_start": 0,
+    "api_started_without_finish": 0,
+    "endpoint": "Common light API lifecycle; not native output_ready."
+  },
+  "native_E_ready": {
+    "primary_aggregate_count": null,
+    "primary_aggregate_rps": null,
+    "observed_capture_events": 0,
+    "per_request_binding": false,
+    "scope": "On-only aggregate native endpoint. Off is unobserved; no paired readiness claim."
+  },
+  "limits": [
+    "This program independently recomputes arithmetic only. It does not validate wire/source/model/actualV/cache/mode qualification.",
+    "No CI, significance, expected overhead, gain threshold, quality or SLO PASS.",
+    "Native mode is a declared CLI field; external runtime qualification must prove the environment.",
+    "Successful quantile population is explicit; failed/unknown requests are retained in separate cohort counts."
+  ],
+  "source_sha256": {
+    "cold_mmmu/service/run.json": "20910d59744b5c98b428c33fa5cd75f1ce0a43ce49a263b3d4b1a73a96e9fc24",
+    "cold_mmmu/service/events.jsonl": "35827b1e5669ccb65f4cc1358e8c344af7f0002c912dfee0c70550439066026d",
+    "traces/encoder-1/selection-3373319.jsonl": "ae25ab41e2c6ef5bcbfd49f3692370d3ce5fe86abb630a67cbc4d229ec5e66bf",
+    "traces/encoder-1/selection-3373825.jsonl": "70919f6a9d10d3460ea2649df8990fd1706d331991258f0da0d417b132d6c54f",
+    "traces/pd-1/selection-3373320.jsonl": "c4006158ff89850526bdce8309f345d426f85b8e541d1038dfd55a6b9735aae0",
+    "traces/pd-1/selection-3373815.jsonl": "01bc6db9fde397975f75fa37c207ac2336d6aa31fd258b58ed947d840072013e",
+    "traces/pd-2/selection-3373321.jsonl": "2c44900adaf470c5d780fd5b865c131f6ad70a90d883fc6e5551d8d03c31ddad",
+    "traces/pd-2/selection-3373806.jsonl": "b985cdef177bb81c0f01457b7ef36c35d65f74eacaacdda802b55daca99c21a0",
+    "traces/pd-3/selection-3373322.jsonl": "f711bb4e40356b4ce450d5f3e47ddb709b09660c9335cf9f09fe5c267ba901b9",
+    "traces/pd-3/selection-3373834.jsonl": "4bebe51b1e506b09006a2405318212cfb8584d6ab7ee70419e3192c327eb832a"
+  },
+  "analysis_source_sha256": "2cc2f5339603eac15b80cc6335c45248a58675f23622467fb2ed691d5fbcfed7",
+  "run_relative_path": "cold_mmmu/service"
+}

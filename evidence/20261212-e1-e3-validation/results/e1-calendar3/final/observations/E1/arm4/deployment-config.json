@@ -1,0 +1,151 @@
+{
+  "execution": "starting",
+  "config_id": "e1m4",
+  "workload_id": "E1-N4-and-Cold-MMMU",
+  "deployment_id": "E1/arm4",
+  "encoders": 1,
+  "pd": 3,
+  "media_pool_per_encoder": 4,
+  "encoder_max_seqs": 1,
+  "mode": "on",
+  "role_modes": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "native_profile_roles": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "pd_gpu_memory_utilization": 0.8,
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "client_logical_ids": [
+      182,
+      183
+    ],
+    "server_logical_ids": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "started_mono_ns": 1590941083161265,
+  "calibration_only": false,
+  "roles": [
+    {
+      "role": "encoder",
+      "instance": 1,
+      "port": 26041,
+      "config_sha256": "38c0b0359fb9c2420387a0d531ead89501747a6dd3daac4a4a39e8babfa0e05d",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-1.json",
+      "server_command_sha256": "98773c94a525652d9bd6bff1138bec3237341799bf2f3c99220067c150ff2cb1"
+    },
+    {
+      "role": "pd",
+      "instance": 1,
+      "port": 26042,
+      "config_sha256": "8c10c2160599459d7b4b5d2ebb5768b3c82ff58e32648dbbd2296ae73c6bbe67",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-1.json",
+      "server_command_sha256": "1568e144ce0eaf990fbac50ca500e220b431a895086a3927a9c45cd71b33869c"
+    },
+    {
+      "role": "pd",
+      "instance": 2,
+      "port": 26043,
+      "config_sha256": "8c0b2fb771081ebae48ed0279f85aac840ff5c230c71d75a7ccb0a8f548e139c",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-2.json",
+      "server_command_sha256": "fd5bd7fc7d22e629a1a9e444363cdaf5980d325e40f48044d8112f38059665f1"
+    },
+    {
+      "role": "pd",
+      "instance": 3,
+      "port": 26044,
+      "config_sha256": "bf7ebcc33b6332647e6bb88c01132553147ef426613fd5bcbdb96e3d1e133cb5",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-3.json",
+      "server_command_sha256": "d7c5285defdd864bd14c0d05cf97070daf8a7ff8740cd9d5311d7fd73eb838fd"
+    }
+  ],
+  "settings": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "kv_bytes": 8589934592,
+    "chunk_tokens": 512,
+    "max_model_len": 8192,
+    "mm_processor_kwargs": {
+      "min_pixels": 784,
+      "max_pixels": 4064256
+    },
+    "pd_gpu_memory_utilization": 0.8
+  },
+  "proxy_source_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2",
+  "adapted_proxy_sha256": "eae2248d6e8b8260b83f4fff347e16f50c97290697a5c9fea79581fba9ebe22d"
+}
