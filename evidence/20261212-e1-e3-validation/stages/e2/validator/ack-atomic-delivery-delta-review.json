@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "atomic_ACK_delivery_revision_scoped_independent_source_CPU_review",
+  "source_CPU_review_verdict": "PASS",
+  "actual_remote_filesystem_delivery": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Reviewer did not author freeze_exchange.py or its atomic-ACK revision; authored this direct embedded-program fixture and related audit/helper code. This is a narrow operator reliability review, not external scientific certification.",
+  "reviewed_source_sha256": {
+    "private/freeze_exchange.py": "8f6d42e0f67d4252d78e3fe83c9e11025142d4693c550fa8af42f219d565ff4c",
+    "private/history/freeze_exchange-v1-before-atomic-ack.py": "6d8db7a50f4afabb9d66fe402f13dd652a0ea59a1305244130bf393dbcd941a2",
+    "validator/test_ack_atomic_delivery_review.py": "aebe8286a533a4237de1264fbe1f31652c3f99ac3fabae04d1e1f35978c26537",
+    "validator/artifact-io-independent-review.json": "1e6b12acb55755e0212ce173a3d4cf69c4e9cadd8beb03b816b20877b9583376"
+  },
+  "unresolved_blockers": [],
+  "delta": {
+    "old_source_sha256": "6d8db7a50f4afabb9d66fe402f13dd652a0ea59a1305244130bf393dbcd941a2",
+    "new_source_sha256": "8f6d42e0f67d4252d78e3fe83c9e11025142d4693c550fa8af42f219d565ff4c",
+    "embedded_ACK_BODY_sha256": "fc33c7db25d4dbdacc3cfb960040c8c6c690cb7d35710eaec5b575c18d0bcd9a",
+    "original_source_and_review_preserved": true,
+    "module_AST_equal_after_normalizing_only_ACK_body_assignment_and_new_constant": true,
+    "source_change": "ACK validates its fixed name and current marker, writes an exclusive sibling prepared file completely, flushes and fsyncs it, closes it, links it atomically to a new non-overwritten final name, then removes its own prepared name.",
+    "reliability_issue_resolved": "The controller cannot observe a newly appearing final ACK while JSON is still being written."
+  },
+  "unchanged_checks": [
+    "Exact40hex Git commit input",
+    "Every selected public Git blob bytes/SHA comparison",
+    "Exact advertised public branch head comparison",
+    "Captured source/forecast/input marker and critical graph verification",
+    "Privacy checks and private/public source artifact selection",
+    "Controller deadline and hash gates; no scientific algorithm, measurement window, threshold or resource change"
+  ],
+  "CPU_validation": {
+    "command": "python -B -X utf8 validator/test_ack_atomic_delivery_review.py",
+    "passed": 3,
+    "failed": 0,
+    "direct_embedded_ACK_BODY_execution": true,
+    "module_import": "AST-only extraction; remote_session and its real config were never imported",
+    "fixtures": [
+      {
+        "id": "complete_before_visible",
+        "result": "Before real local os.link, final absent and prepared parses to the complete expected ACK; newline present; fsync observed before link. Final exact prepared bytes, prepared removed after success."
+      },
+      {
+        "id": "existing_final",
+        "result": "Existing final bytes unchanged; real local link raises FileExistsError. No overwrite or success response. Exclusive prepared bytes may remain as failure evidence."
+      },
+      {
+        "id": "marker_mismatch",
+        "result": "ValueError before fsync/link; neither prepared nor final created."
+      }
+    ],
+    "network_SSH_Git_GPU_calls": 0,
+    "real_task_or_capture_read": false
+  },
+  "limits": [
+    "Tests use local temporary files and the host filesystem hardlink operation; no actual remote shared filesystem, SSH, Git publication or controller delivery was run.",
+    "The atomic final-name visibility claim is source/local-CPU scoped; power-loss durability of directory metadata and remote filesystem behavior are not independently qualified here.",
+    "A failed link intentionally leaves only this call-owned exclusive prepared file, never overwrites the final and never authorizes automatic cleanup/retry or a deadline extension.",
+    "An ACK is an operator source-publication handshake, not a performance, quality, SLO, runtime measurement or scientific PASS."
+  ]
+}

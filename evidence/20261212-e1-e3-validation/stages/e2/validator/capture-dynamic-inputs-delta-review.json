@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "private_closed_capture_dynamic_input_selection_delta_review",
+  "source_CPU_review_verdict": "PASS",
+  "actual_remote_POSIX_capture": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Reviewer did not author capture_closed.py. Authored related source/measurement helpers and this new independent fixture; review is restricted to this selection delta.",
+  "reviewed_source_sha256": {
+    "private/capture_closed.py": "e1d9f9785989c692dd2ef230691efd8957444e9d811acd04e7974c325018c225",
+    "validator/test_capture_dynamic_inputs_review.py": "c6639e738984035e8fc4df2994368bb4c572d9494083ef1db5e422e0a6b72aba",
+    "validator/runtime_capture_delta_checks.py": "be22da8080b5301ea595ef80306438bb9f55f0ec81ca96525ab24ee890492cde",
+    "validator/artifact-io-runtime-source-delta-review.json": "97c6ff6e30a3f4d0cc13d426d7a44231531017f169ea9106ee5e26e310c1a508"
+  },
+  "unresolved_blockers": [],
+  "prior_review": {
+    "path": "validator/artifact-io-runtime-source-delta-review.json",
+    "sha256": "97c6ff6e30a3f4d0cc13d426d7a44231531017f169ea9106ee5e26e310c1a508",
+    "prior_capture_source_sha256": "831c3f0ac24b50b2f4c5e1f54dfaff9117e721165fa015ae771c8f1d41544c39",
+    "original_review_unchanged": true
+  },
+  "exact_source_delta_proof": {
+    "old_capture_source_sha256": "831c3f0ac24b50b2f4c5e1f54dfaff9117e721165fa015ae771c8f1d41544c39",
+    "new_capture_source_sha256": "e1d9f9785989c692dd2ef230691efd8957444e9d811acd04e7974c325018c225",
+    "inverse_one_line_replacement_recovers_prior_entire_file_SHA": true,
+    "change": "Remove runtime_inputs from excluded top-level set. No other file byte changed relative to the previously reviewed831c source.",
+    "remaining_excluded_top_levels": [
+      "cache",
+      "captures",
+      "code",
+      "incoming",
+      "runtime",
+      "tmp"
+    ],
+    "unchanged_private_raw_cap_bytes": 8589934592
+  },
+  "synthetic_fixture": {
+    "command": "python -B -X utf8 validator/test_capture_dynamic_inputs_review.py",
+    "test_methods": 1,
+    "passed": 1,
+    "failed": 0,
+    "real_capture_or_publication_created": false,
+    "transport_import": "remote_session replaced with an inert module, no real config read",
+    "scheduler": "sacct subprocess fully mocked; no external command run",
+    "selected_dynamic_files": 5,
+    "exact_tar_AND_extracted_bytes_verified": [
+      "runtime_inputs/runtime-inputs-manifest.json",
+      "runtime_inputs/heldout/o64/low/schedule.jsonl",
+      "runtime_inputs/images/one.jpg",
+      "runtime_inputs/materialization.json",
+      "runtime_inputs/entities.jsonl"
+    ],
+    "per_leaf_inventory_SHA_and_size_verified": true,
+    "archive_transport_SHA_and_count_and_raw_size_verified": true,
+    "unselected_runtime_base_package_alias_marker_still_not_traversed": true,
+    "scope": "All fixture data are synthetic and temporary; arbitrary image-format marker bytes test raw-byte identity only, not JPEG decoding or model behavior."
+  },
+  "unchanged_source_contracts": [
+    "Terminal scheduler/admission/host closure requirement",
+    "Fresh archive and metadata, no overwrite",
+    "Regular-file and component-alias rejection, stable directory/file metadata checks",
+    "Reader SHA tied to exact archived bytes and selected runtime manifest identity",
+    "Safe tar member extraction, complete inventory set/hash/size/count/source-commit binding",
+    "Eight-GiB raw private capture cap; scientific verdict remains INCONCLUSIVE"
+  ],
+  "limits": [
+    "Windows fixture supplies unavailable POSIX flag constants and normalizes ctime as the previously reviewed CPU harness did. Real Linux O_NOFOLLOW/OS syscall behavior was not executed or newly qualified.",
+    "Successful exact capture proves only selected byte inventory, not runtime/source eligibility, performance, quality or campaign PASS.",
+    "No actual task, SSH/auth/profile, remote transport configuration, scheduler/GPU/Git operation or active outcome was read.",
+    "Whole runtime_inputs is now private raw evidence, including images and prompts; downstream public image withholding/privacy projection remains a separate unchanged policy and was not executed or recertified here."
+  ]
+}
