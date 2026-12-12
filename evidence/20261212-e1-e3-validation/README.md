@@ -9,3 +9,5 @@ startup/failures, hard stop2026-12-13 03:00 HongKong. E4/E5 have no allocation i
 own source/input/validator snapshots before measurement and immutable forecast publication
 before heldout scoring. Keep all negative/incomplete cases. No paper-score guarantee.
 Earlier evidence/PRs/manuscript/LaTeX/PDF remain unchanged. Scientific outcome: INCONCLUSIVE.
+
+[E1 operator revision](stages/e1-operator2) preserves the initial pre-allocation DOS-line-ending rejection and uses reviewed LF/whole-minute reservation settings. Scientific treatment and windows remain unchanged.

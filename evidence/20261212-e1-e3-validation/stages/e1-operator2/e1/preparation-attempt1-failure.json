@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "FAIL_BEFORE_OUTPUT_CREATED",
+  "scope": "Local input reconstruction, not GPU/scientific measurement",
+  "adapter_sha256": "41f1a4961ac0feaf31f95903edd6265a5f2fefac7438e42431e93ee4a394870d",
+  "reason": "The provided rebuilt-cohort images are persisted source JPEGs, not the second JPEG encoding used by old prospective_serving.make_payload.",
+  "direct_wire_matches": 0,
+  "source_image_count": 720,
+  "first_expected_wire_sha256": "a36ba04454e787dee28d9cd57cc100368ef6b3e8b5aa79c052f3ee5d3cd13e0b",
+  "first_actual_source_sha256": "28ba8e4092424f349a98d91605d11248d6a3e49fbb605a0ef6ebe501c56127f5",
+  "old_source_sha_matches": true,
+  "output_prepared_created": false,
+  "correction": "Reconstruct exact existing wire image using SHA-pinned original image_bytes recipe and require all720 expected wire SHA/bytes; no gate/hash relaxation."
+}

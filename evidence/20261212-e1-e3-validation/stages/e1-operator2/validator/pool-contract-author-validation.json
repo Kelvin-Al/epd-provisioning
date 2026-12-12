@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "issue7_shared_pool_author_validation",
+  "source_sha256": {
+    "patch/harness/pool.py": "f3bd9d5bd911c75038dc2ae1d320fc5e529e7870e08603d64443bde3912b60ae",
+    "patch/harness/runtime_hook.py": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece",
+    "patch/harness/collect_environment.py": "1943bb6fbd0177a351178549a4d8808e6c337cebfdb748e255e1be00d0ac0aba",
+    "validator/test_pool_contract.py": "604400e91768db5c6fd20cd3a7b43b77a068f194265e62bbd119b776babbbdd9"
+  },
+  "source_CPU_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "author_role": "Author of these pool/hook/environment changes and synthetic tests; not their independent reviewer.",
+  "scope": "E1 native-profile-only switch with unchanged encoder-on/PD-off selection roles; explicit three media4 splits/B1B4 and model/KV settings; explicit environment model revision.",
+  "synthetic_tests": {
+    "run": 12,
+    "passed": 12,
+    "skipped": 0,
+    "seconds": 0.272,
+    "actual_models_or_GPU_used": false
+  },
+  "source_checks": {
+    "owned_Python_sources_compile": 4,
+    "immutable_actual_captured_sources_SHA_verified": 35,
+    "guarded_runtime_patch_sources_compile": 9,
+    "scope": "Patching compatibility only, not actual9B model/runtime qualification."
+  },
+  "interfaces": {
+    "native_profile_roles": {
+      "encoder": "on|off",
+      "pd": "off"
+    },
+    "fixed_selection_role_modes": {
+      "encoder": "on",
+      "pd": "off"
+    },
+    "E1_MM_kwargs": {
+      "min_pixels": 784,
+      "max_pixels": 4064256
+    },
+    "kv_bytes_null": "Omit --kv-cache-memory-bytes; preserve explicit PD utilization/chunk/sequence policy",
+    "collect_environment_optional_flags": [
+      "--model-repository",
+      "--model-revision"
+    ]
+  },
+  "forbidden_operations_performed": {
+    "remote": 0,
+    "GPU": 0,
+    "Git": 0,
+    "authentication": 0
+  },
+  "old_source_files_modified": 0,
+  "note": "9B checkpoint CPU identity exists separately under plan/9b-model-identity.json; no new9B runtime qualification is claimed here."
+}

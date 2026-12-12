@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-12T13:27:14.777396+00:00",
+  "review_type": "Independent bounded E1 pool/native-toggle source and CPU/input-byte review",
+  "static_review_verdict": "PASS",
+  "source_CPU_review_verdict": "PASS",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "blocking_findings": [],
+  "reviewer_independence": "Reviewer did not author the pool/hook/environment collector, E1 input preparer or these tests. The reviewer authors a separate E2 arithmetic/protocol slice. No E1 author assessment was used as a validation substitute.",
+  "reviewed_source_sha256": {
+    "patch/harness/pool.py": "f3bd9d5bd911c75038dc2ae1d320fc5e529e7870e08603d64443bde3912b60ae",
+    "patch/harness/runtime_hook.py": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece",
+    "patch/harness/collect_environment.py": "1943bb6fbd0177a351178549a4d8808e6c337cebfdb748e255e1be00d0ac0aba",
+    "validator/test_pool_contract.py": "604400e91768db5c6fd20cd3a7b43b77a068f194265e62bbd119b776babbbdd9",
+    "patch/harness/runtime_adapter.py": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+    "patch/harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "patch/harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "e1/prepare_inputs.py": "18347252152fab9b9de96e9cbb3c9718dbd2607723a186662cadf647595fab1f",
+    "e1/prepared/entities.jsonl": "053a1673db8f12429f4423692f6e8aed2f9cb71bc9efb6354ac020f3747d2428",
+    "e1/prepared/prepared-manifest.json": "e7b90d608e0279be08ebb1908709bcef9d705e4c152481207aa8345fc808cdbc",
+    "e1/prepared/provenance.json": "131aba0d9088cc684891f680365645839cfcb110a47562b592479faabc135395",
+    "e1/prepared/input-plan.json": "1f7cf200e11b5b2b588b68bf1d52d1af642d02eb8b44422e95e06adb2bdbbbf8",
+    "e3/pool-contract-author-validation.json": "ea400b4a513e1fb1dc38e83b88390ffafe95e4a1a1762ef8f0cb0569ea1e6469"
+  },
+  "old_source_comparison_sha256": {
+    "harness/pool.py": "7c43b72c7e32b62cc4342a9346a4f7c6b709107df087d1741cd8a558ae7404e3",
+    "harness/runtime_hook.py": "17d89a5af3b5eea2fc3564b3cc507287ec5036bec9a57b785be4c3aeb1acddc6",
+    "harness/collect_environment.py": "5f2d46e0e6ecb08c23c20eea84e619ee001b737af80dd2b3887181ee257b6006",
+    "harness/runtime_adapter.py": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+    "harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02"
+  },
+  "checks": [
+    {
+      "topic": "E1 native-only toggle",
+      "source": "patch/harness/pool.py",
+      "lines": [
+        146,
+        155,
+        251,
+        271
+      ],
+      "finding": "Both arms keep selection observer encoder on and PD off. The native profile role map allows encoder on/off and requires PD off. Inherited EPD mechanism/selection variables, VLLM_EPD_PROFILE_DIR and PD diagnostics are removed before explicit per-role injection. E native-on sets its own directory; E native-off and every PD omit it."
+    },
+    {
+      "topic": "Source qualification reflects child environment",
+      "sources": [
+        "patch/harness/runtime_hook.py",
+        "patch/harness/pool.py"
+      ],
+      "lines": [
+        61,
+        65,
+        426,
+        431
+      ],
+      "finding": "runtime_ready records bool(actual child VLLM_EPD_PROFILE_DIR), not merely the declared config value. Source qualification requires typed bool exact equality, role/config/hook identity and CPU-affinity scope. Synthetic mutations False/1/null in an on arm are rejected. Actual launched runtime/source qualification remains future evidence."
+    },
+    {
+      "topic": "No grouping or auxiliary-work change",
+      "finding": "Hook unified diff adds only the runtime_ready native flag. runtime_adapter.py, client_v2.py and wire_v2.py are byte-identical to the old operator4 files. Existing physical-member grouping, batch ownership and cache lineage are unchanged; auxiliary_work_calls remains0. This comparison does not certify a future runtime execution."
+    },
+    {
+      "topic": "Explicit model/cache and memory policy",
+      "finding": "Repository syntax and immutable40-hex revision are required. Collector selects exactly that snapshot under the selected cache, hashes actual relative model/source leaves and retains actual GPU fields. E1 retains explicit8GiB/chunk512; optional9B autoKV omits the byte override and requires0.85. This is configuration capability, not9B feasibility, model validity or compute-boundedness."
+    },
+    {
+      "topic": "Private path outputs",
+      "finding": "No new hardcoded account/host/personal path was introduced in the reviewed source diffs. Runtime config cache_dir/deployment_root and command environment contain private absolute paths by design and must stay private or undergo a separate projection. Source-qualification/config_file and model manifests use relative paths/hash bindings; this review does not automatically approve raw configs, dataset images/questions or deployment logs for public release."
+    }
+  ],
+  "independent_CPU_validation": {
+    "command_label": "python -B -X utf8 validator/test_pool_contract.py -v",
+    "tests_run": 12,
+    "passed": 12,
+    "skipped": 0,
+    "duration_seconds": 0.258,
+    "safety": "Pool launch/process/GPU probes and environment.main torch/GPU are fully mocked in these fixtures; no real collect_environment.main or CUDA operation was invoked."
+  },
+  "E1_prepared_input_byte_review": {
+    "entities": 724,
+    "N4_entities": 4,
+    "ColdMMMU_entities": 720,
+    "actual_image_SHA_and_byte_count_verified": 724,
+    "actual_canonical_wire_payload_SHA_and_byte_count_verified": 724,
+    "wire_builder_source_sha256": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "ColdMMMU_historical_wire_SHA_byte_prompt_and_persisted_source_identity_matches": 720,
+    "complete_prepared_inventory_leaves_verified": 743,
+    "inventory_exact_file_set": true,
+    "mismatches": [],
+    "source_vs_wire_boundary": {
+      "N4_direct_copy_source_equals_wire": 4,
+      "MMMU_reconstructed_source_differs_from_wire": 720,
+      "interpretation": "The720 source_image_sha256 values describe original persisted images, not the old transmitted JPEG bytes. The preparer invokes the original SHA-pinned legacy JPEG adapter only when needed, then requires the actual result to equal the old frozen wire SHA and byte count. All720 prepared files and payloads independently match. Do not publish a source==wire claim for these720 rows."
+    },
+    "historical_MMMU_entities_sha256": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+    "original_wire_adapter_sha256": "3b00e0b9e5da339a918c5ab941f6903d5e314267a4bc772ba10c44f2cda75291"
+  },
+  "limits": [
+    "Only local source reads, synthetic CPU tests, image/payload hashing and this fresh review write were performed. No remote, authentication, scheduler, GPU, Git or real performance outcome access.",
+    "Host/controller, actual container child-environment observations, runtime compile/capability proof, timing toggles and performance scoring remain outside this bounded source/CPU review.",
+    "Current pool requires PD native timing off; optional PD native-on/engine-step calibration is not supplied by this revision and needs an explicit separately reviewed extension.",
+    "E1 estimates the incremental E-native profiler cost while selection wall/physical observers remain on; it does not estimate overhead of all tracing or prove PD-profiler overhead negligible.",
+    "Source/CPU/input integrity PASS is distinct from actual runtime qualification and performance/quality/scientific PASS."
+  ]
+}

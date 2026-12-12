@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "protocol_version": "e1-prepared-0.3.0",
+  "status": "PREPARED_AND_CPU_CHECKED_PENDING_INDEPENDENT_RUNNER_SOURCE_FREEZE",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "scope": "Fresh-deployment timing-profiler overhead at one fixed 1E3PD setting; no forecast of the size or sign of overhead, no production all-observer-off or quality claim.",
+  "authorship": {
+    "author": "experiment_protocol",
+    "prior_participation": "Author of parts of earlier runtime/controller and validators; source audit does not independently certify that complete stack. Original client and batching hook authored by other team members.",
+    "independent_review_required_before_execution": true
+  },
+  "resource_authority": {
+    "max_simultaneous_H800": 4,
+    "campaign_shared_reserved_GPUh_cap": 20,
+    "gpu_hard_stop_hkt": "2026-12-13T03:00:00+08:00",
+    "gpu_hard_stop_utc": "2026-12-12T19:00:00+00:00",
+    "scope": "E1/E2/E3 share one cumulative ledger including qualification, idle reservation, failed allocations and cleanup; E1 is not an extra grant."
+  },
+  "system_proposal": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "layout": "1E3PD",
+    "encoder_max_seqs": 1,
+    "E_media_workers": 4,
+    "PD_media_workers": 1,
+    "auxiliary_work_calls": 0,
+    "max_model_len": 8192,
+    "PD_max_num_seqs": 128,
+    "PD_kv_cache_bytes": 8589934592,
+    "PD_chunk_tokens": 512,
+    "PD_no_async_scheduling": true,
+    "eager": true,
+    "prefix_caching": false,
+    "MM_processor_kwargs_proposed": {
+      "min_pixels": 784,
+      "max_pixels": 4064256
+    },
+    "configuration_scope": "A newly frozen shared setup, not an assertion of bit-for-bit reproduction of prior N4 (1GiB PD KV) or historical MMMU (default processor policy). All settings identical across on/off within each workload."
+  },
+  "treatment": {
+    "recommended_default": "native_profiler_only",
+    "root_confirmation_required": false,
+    "native_profiler_only": {
+      "E_selection_mode_constant": "on",
+      "E_VLLM_EPD_PROFILE_DIR": {
+        "on": "deployment-relative native trace directory",
+        "off": "unset before process import"
+      },
+      "PD_selection_mode_constant": "off",
+      "PD_VLLM_EPD_PROFILE_DIR": "unset in both arms",
+      "contrast": "Increment of native epd_profiling wall/CUDA events and native JSONL on top of the same light and selection-wall observer. Requires a bounded new Pool option; existing Pool ties these two toggles."
+    },
+    "legacy_joint_toggle_alternative": {
+      "E_mode": "on versus off",
+      "E_VLLM_EPD_PROFILE_DIR": "set versus unset",
+      "PD_mode": "off in both",
+      "contrast": "Combined selection wall-span plus native wall/CUDA timing overhead. Must be labelled bundled timing observer, not isolated native profiler.",
+      "execution_status": "NOT_SELECTED; documented for source semantics only"
+    },
+    "import_time_semantics": "epd_profiling._DIRECTORY and profile decorators bind at module import; no environment-only in-process toggle. Every arm is a fresh deployment.",
+    "always_present": "Selection wrappers/lifecycle, actual-V, physical forward/member counters, EC/cache lineage, proxy observer, metrics scraping, and the common client remain enabled. No arm is all-observer-off.",
+    "selected": "native_profiler_only"
+  },
+  "workloads": [
+    {
+      "id": "N4",
+      "definition": "Natural N=no auxiliary work with four media threads, same-scale synthetic JPEG workload. Use the original mechanism heldout V2304 entries indices4..7 with frozen order, output8.",
+      "source_manifest_alias": "mechanism/private/captures/primary-final/root/inputs/manifest.json",
+      "source_manifest_sha256": "bf1ab0707d71241c52eac91d15c9c0af916f3b2a60a9fc193aa53a5c8a346988",
+      "indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "generation_max_tokens": 8,
+      "expected_actual_visual_tokens": 2304,
+      "arrival_proposal": "closed_loop concurrency32; diagnostic finite load, not open-arrival traffic or physical capacity"
+    },
+    {
+      "id": "cold_mmmu",
+      "definition": "Original 720 deterministic MMMU JPEG entities and exact prompts, output64; request-scoped EC UUID and a fresh store for each deployment.",
+      "source_entities_alias": "icml/publication/evidence/20261204-icml/prepared/serving/entities.jsonl",
+      "source_entities_sha256": "3412534a66e342570271895fb6a65f9406489d990b7826e1d9a17b36a409c0ae",
+      "image_source_alias": "icml/cohort_rebuild_check/root-independent-rowid-replay/rebuilt-cohort/images",
+      "image_count": 720,
+      "generation_max_tokens": 64,
+      "actual_visual_tokens": "Measure per entity; do not substitute target/default geometry.",
+      "arrival_proposal": "closed_loop concurrency32 for this overhead test; explicitly differs from historical 24.95-rps open-arrival service."
+    }
+  ],
+  "matrix": {
+    "workload_order": [
+      "N4",
+      "cold_mmmu"
+    ],
+    "fresh_deployments": 4,
+    "deterministic_order": "ABBA, not randomized assignment; two adjacent deployment pairs per workload, not four or request-level independent replications.",
+    "proposed_pair_seeds": [
+      1212201,
+      1212202
+    ],
+    "pair_inputs": "Same entity permutation/IDs/generation/payloads within each pair. Unique scientific IDs across pairs/workloads; distinct fresh caches across arms. Closed-loop completion-dependent offered counts may differ; never truncate the faster arm to match the slower one.",
+    "workloads_per_deployment": [
+      "N4",
+      "cold_mmmu"
+    ],
+    "arm_scope": "Each ABBA deployment contains both workloads sequentially, each with its own warm phase and fresh240s client clock. These two workloads share one deployment and are not independent replications.",
+    "deployment_order": [
+      {
+        "ordinal": 1,
+        "pair": 1,
+        "mode": "on"
+      },
+      {
+        "ordinal": 2,
+        "pair": 1,
+        "mode": "off"
+      },
+      {
+        "ordinal": 3,
+        "pair": 2,
+        "mode": "off"
+      },
+      {
+        "ordinal": 4,
+        "pair": 2,
+        "mode": "on"
+      }
+    ],
+    "workload_order_within_each_deployment": [
+      "N4",
+      "cold_mmmu"
+    ],
+    "warm_and_scientific_keys": "Separate workload/phase request namespaces, fresh per-request UUIDs. Same pair workload manifests/IDs are replayed in the paired deployment; no cached UUID reuse across workloads or warm/science within a deployment."
+  },
+  "clock_proposal": {
+    "client_duration_s": 240,
+    "primary_interval_s": [
+      30,
+      210
+    ],
+    "primary_denominator_s": 180,
+    "client_drain_s": 30,
+    "shared_setup_warm_prepare_s_cap": 300,
+    "warmup_requests": 12,
+    "cleanup_s_cap": 60,
+    "inclusive_deployment_cap_s": 900,
+    "meaning": "180 is the primary interval, not total process duration. If root instead wants total180, the primary window and denominator must be explicitly re-frozen before any run.",
+    "workloads_per_deployment": 2,
+    "setup_budget_scope": "One shared300s allowance for model/proxy startup, source checks, BOTH workloads warmups, payload preparation and workload transition control. It is not300s before each workload. The two drain30s and cleanup60s are separate.",
+    "initial_setup_note": "Runner must reserve second-workload warm/preparation from shared300s before starting first measurement. Explicit split must be frozen in executable controller; startup/first warm may not consume every remaining second."
+  },
+  "measurement": {
+    "SSE_completion_rps": "Count protocol-valid success DONE clocks in [start+30,start+210), divided by180; separate whole-run completion count and drain outcomes.",
+    "primary_arrival_cohort": "All actually offered IDs whose planned/admission clock is in primary. Preserve failures/timeouts/unfinished/usage-unknown as counts; reserved unoffered closed-loop tail is not an offered failure.",
+    "TTFT_ms": "Report first-content minus actual dispatch and first-content minus planned offer separately; quantiles p50/p90 on successful known observations from the primary-offered cohort, with total cohort, missing, failure and observed quantile population denominators. No zero imputation.",
+    "quantile_rule": "Sorted linear interpolation at (n-1)*p; null if n=0.",
+    "E_API_completion_rps": "E-role canonical scientific api_finished status=returned emission time within primary /180. This endpoint follows response-object construction; it is not native output_ready or end-user SSE DONE.",
+    "E_API_latency_ms": "Join one E api_started and one E api_finished by canonical request ID. Use primary-started cohort; preserve failed and unmatched counts. Shared lifecycle works in both legacy modes.",
+    "native_E_ready": "Native stage output_ready is only emitted when VLLM_EPD_PROFILE_DIR is set; current event lacks request ID. Report on-arm aggregate counts with capture-wide conservation caveats. Off-arm native E-ready is null/unobserved; never infer it from APIend or label it a paired native-ready comparison.",
+    "service_conditions": "Report queues, PD waiting, host/shared CPU, forward membership, actual V and cache state. PD saturation does not invalidate overhead measurement by itself and cannot be filtered out to obtain a desired effect; it limits encoder-only interpretation."
+  },
+  "comparison": {
+    "unit": "One on/off deployment pair within a workload; two pairs total per workload.",
+    "report": [
+      "Each arm raw counts, elapsed windows and all failures",
+      "Each paired on-minus-off absolute rate difference and on/off rate ratio when denominator>0",
+      "Latency on-minus-off p50 and p90 milliseconds with population counts",
+      "Both pair differences, arithmetic mean and observed min/max range"
+    ],
+    "no_CI_or_significance": true,
+    "no_equivalence_or_gain_threshold": true,
+    "negative_zero_unknown_results_retained": true,
+    "baseline_zero_ratio": "Undefined/null with explicit zero denominator; do not call an infinite speedup."
+  },
+  "qualification": {
+    "source_and_input_freeze": "Bind runtime package, SIF, model, client/wire, hook/adapter, mode/env, manifest and all used image/payload hashes before measurements. New input schemas must be generated; old manifest files cannot be passed directly to client_v2.",
+    "runtime_and_mode": "All4 role identities, actual imported origins and per-role env/mode agree; no inherited profiler env leakage; process fresh for each arm.",
+    "CPU": "Snapshot allocated32 logical IDs; fixed2 for client and disjoint30 for all servers/proxy/controller. Record exact effective sets; do not claim exclusive physical cores.",
+    "clock_and_conservation": "Complete fixed240s clock, primary180 and bounded drain/cleanup; exactly one terminal per actually offered ID; duplicate/missing journals, unverified early tail exhaustion or missing timing coverage => INCONCLUSIVE.",
+    "cold_cache": "Fresh EC store per deployment, sel4-scientific request-scoped unique imageUUID, first E EC decisions miss/no hit and physicalforward/actualV verified. Repeated content may still use native processor cache; keep its runtime setting fixed and disclose rather than call all caches disabled.",
+    "failure_policy": "Retain every attempted arm and cost. Incomplete pair remains visible but no paired inference; no effect-based retries, exclusions or order change.",
+    "scientific_default": "INCONCLUSIVE; source/operational completeness is not scientific gain, long-run SLO or observer-equivalence PASS."
+  },
+  "budget": {
+    "service_primary_time_s": 1440,
+    "all_service_total_s": 1920,
+    "fresh_deployments": 4,
+    "inclusive_per_deployment_cap_s": 900,
+    "deployment_cap_total_s": 3600,
+    "deployment_cap_reserved_GPUh": 4.0,
+    "root_E1_reserved_GPUh_cap": 4.5,
+    "root_E1_reserved_s_cap": 4050,
+    "remaining_for_all_global_overhead_s": 450,
+    "old_conservative_global_preflight_allowance_s": 600,
+    "old_conservative_global_postflight_allowance_s": 600,
+    "old_conservative_all_in_total_s": 4800,
+    "old_conservative_all_in_GPUh": 5.333333333333333,
+    "gap_vs_4_5_GPUh_if_old_global_caps_retained": 0.833333333333333,
+    "admission": "E1 hard cap4.5GPUh; global runtime qualification plus final postflight share<=450s. Overrun is retained INCONCLUSIVE and may prevent new full stages; never compress240s total/180s primary. Four remaining900s deployment envelopes plus declared release must fit before admission.",
+    "global_cost_options": "Root must explicitly bound combined global qualification/postflight/controller work within450s for a self-contained4.5GPUh cap, or account a single campaign-shared qualification/postflight once in the central E1/E2/E3 ledger. No implicit free global work. Startup300s is an upperbound, not an expectation; faster startup does not authorize added trials.",
+    "feasibility_verdict": "ROOT_ACCEPTED_BOUNDED_CAP: 4x900s+450s=4050s=4.5GPUh. Conditional completion: slow qualification/startup causes INCONCLUSIVE/NOT_RUN, never a shorter measurement.",
+    "global_preflight_plus_postflight_cap_s": 450,
+    "old_600_plus_600_accounting_is_not_selected": true
+  },
+  "unresolved_before_execution": [
+    "Independent review/freeze of bounded native-only Pool option and E1 runner, including shared300s startup+both warm/prepare allowance",
+    "Central accounting and calendar guard must debit E1/E2/E3 from the same20GPUh authority",
+    "Root bind new prepared-manifest and active source/qualification identities before first arm"
+  ],
+  "audited_source_files": {
+    "batching/harness/runtime_hook.py": {
+      "sha256": "17d89a5af3b5eea2fc3564b3cc507287ec5036bec9a57b785be4c3aeb1acddc6",
+      "bytes": 27079
+    },
+    "batching/harness/runtime_adapter.py": {
+      "sha256": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+      "bytes": 14991
+    },
+    "batching/harness/client_v2.py": {
+      "sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+      "bytes": 20475
+    },
+    "batching/harness/pool.py": {
+      "sha256": "7c43b72c7e32b62cc4342a9346a4f7c6b709107df087d1741cd8a558ae7404e3",
+      "bytes": 30058
+    },
+    "batching/harness/wire_v2.py": {
+      "sha256": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+      "bytes": 1270
+    },
+    "selection/harness/driver.py": {
+      "sha256": "03f4b379f5ac5bf91141bfd48db24f871207ac6110112b71ef8cdf41d9b53da4",
+      "bytes": 33003
+    },
+    "selection/harness/client_v2.py": {
+      "sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+      "bytes": 20475
+    },
+    "selection/harness/pool.py": {
+      "sha256": "c9b11468e0144352e577a5c11d1459be63c5856035bc6c4f551b47dec8934c75",
+      "bytes": 29669
+    },
+    "mechanism/source/runtime-overlay/epd_profiling.py": {
+      "sha256": "c6958543b7012bf6fadba5358382f011144d173a8f436d1700f303ec42ccd6be",
+      "bytes": 3905
+    },
+    "mechanism/source/runtime-overlay/entrypoints/openai/chat_completion/serving.py": {
+      "sha256": "91959477c04e2d6eaf215187797fd11e4fb12d3df34cffbe165f1c7eabbaba85",
+      "bytes": 56285
+    }
+  },
+  "limits": [
+    "Instrumented finite single-node system; native timing-only off retains other observers.",
+    "ABBA reduces simple order imbalance, does not establish randomization or hardware independent repeats.",
+    "On-only native readiness does not supply an off native-ready counterfactual.",
+    "No expected overhead range, quality result, production observer-free gain, or long-horizon SLO claim."
+  ],
+  "prepared_inputs": {
+    "manifest": "prepared/prepared-manifest.json",
+    "sha256": "e7b90d608e0279be08ebb1908709bcef9d705e4c152481207aa8345fc808cdbc",
+    "image_files": 724,
+    "inventory_leaves_excluding_manifest": 743,
+    "service_reserved_requests_per_pair_workload": 16384,
+    "warm_requests": 12,
+    "pair_seeds": [
+      1212201,
+      1212202
+    ],
+    "native_mode_excluded_from_request_ids": true,
+    "pair_manifests_shared_only_across_fresh_deployments": true,
+    "exact_wire_image_provenance": "Original MMMU persisted JPEGs are source images. The old SHA-pinned image_bytes default-JPEG re-encoding is reproduced to obtain exact existing wire image SHA/bytes; all720 match before staging. The first direct-copy mismatch is retained separately.",
+    "compatibility_report": "input-compatibility.json"
+  },
+  "analysis_interfaces": {
+    "arm": "analyze_run.py --deployment SEALED --run-dir SEALED/WORKLOAD/service --native-mode on|off --output FRESH.json",
+    "pairs": "analyze.py --index PINNED_8ARM_INDEX.json --output FRESH_DIR",
+    "qualification_scope": "CPU arithmetic only; native-only/source/model/wire/cache qualification remains external. Scientific verdict always INCONCLUSIVE."
+  }
+}
