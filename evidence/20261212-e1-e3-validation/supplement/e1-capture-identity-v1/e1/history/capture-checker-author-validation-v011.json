@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "e1_capture_identity_checker_author_validation",
+  "version": "0.1.1",
+  "source_cpu_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "e1/qualify_capture.py": "a596493a370eaa99f0ba5ce16c75370838558ead7fb3e207348d3a276c0cdf45",
+    "e1/test_qualify_capture.py": "d0be04f129855d0930f2a013a6fd2497d625a675d7e0327ef9150e585d6d29b0",
+    "e1/CAPTURE-IDENTITY.md": "a7fd2033009728575b3cfdaa13da89fd56d55026010d474f32abcb7e817a252e"
+  },
+  "synthetic_tests": {
+    "count": 20,
+    "passed": 20,
+    "failed": 0,
+    "elapsed_seconds": 9.0,
+    "execution": "Python -B -X utf8; local stdlib fixtures only",
+    "actual_capture_read": false
+  },
+  "supersedes": {
+    "checker_sha256": "11344ec5a55031e8a820c55d98fe7deeb2abfdb84ae6cb9ac957a64bc19d4c0d",
+    "author_record_sha256": "c6456ba18db54a952d053f31a51879de287836fc2399abf25bfafc8ac9110baa",
+    "preserved_checker": "e1/history/qualify_capture-v010-before-identity-fixes.py",
+    "preserved_author_record": "e1/history/capture-checker-author-validation-v010.json"
+  },
+  "resolved_review_findings": [
+    {
+      "id": "deployment_lifetime_containment",
+      "counterexample": "Move arm1 status interval after its actual windows while preserving cap and ABBA nonoverlap",
+      "fix": "Owned status/warm/warmdrain/service/cutoff/end/servicedrain/finish monotonic chain; N4 backend drain before Cold warm; unknown INCONCLUSIVE"
+    },
+    {
+      "id": "native_worker_PID_and_epoch",
+      "counterexample": "Keep paired request IDs but use unknown PID and negative native worker clocks",
+      "fix": "At least one scientifically identified native worker has PID in actual encoder runtime_ready and integer clocks within service start through original drain deadline; not per-request native completeness or success gate"
+    }
+  ],
+  "external_E1_identity": {
+    "public_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2",
+    "freeze_sha256": "62c256f0f69af101cf6c48052372ed6bb8fe1334ca4f40ed3a3e60628523a4c7"
+  },
+  "scope": "Closed E1 source/native-only consistency only; no performance/gain/quality certification. Raw arithmetic separate.",
+  "author_relationship": "Checker author participated in earlier harness/controller implementation; not independent certification of entire execution stack.",
+  "frozen_sources_modified": false,
+  "remote_or_GPU_or_Git_actions": false,
+  "state": "PAUSED_FOR_INDEPENDENT_REVIEW"
+}
