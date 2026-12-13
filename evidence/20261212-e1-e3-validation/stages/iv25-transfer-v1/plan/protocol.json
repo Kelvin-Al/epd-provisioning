@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "module": "IV25",
+  "gpu_count": 4,
+  "requested_job_seconds": 14400,
+  "max_cumulative_reserved_gpu_hours": 44,
+  "hard_stop_utc": "2026-12-16T10:00:00+00:00",
+  "latest_full_job_start_utc": "2026-12-16T06:00:00+00:00",
+  "prior_allocations": [
+    {
+      "job_id": 876992,
+      "state": "CANCELLED",
+      "gpu_count": 0,
+      "elapsed_seconds": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "bb7118637a787a02d8e186139bd65fc520a5cdd8",
+      "reason": "Owner authorized calendar extension while still queued; preserve earlier source"
+    },
+    {
+      "job_id": 877007,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 2657,
+      "reserved_gpu_hours": 2.9522222222222223,
+      "start_utc": "2026-12-12T16:18:21",
+      "end_utc": "2026-12-12T17:02:38",
+      "source_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2"
+    },
+    {
+      "job_id": 878749,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3330,
+      "reserved_gpu_hours": 3.7,
+      "start_utc": "2026-12-13T01:34:34",
+      "end_utc": "2026-12-13T02:30:04",
+      "source_commit": "050c6a81f8c4bf1053d9ec1aec11756c92df982b"
+    },
+    {
+      "job_id": 878880,
+      "state": "FAILED",
+      "gpu_count": 4,
+      "elapsed_seconds": 1350,
+      "reserved_gpu_hours": 1.5,
+      "start_utc": "2026-12-13T03:13:27",
+      "end_utc": "2026-12-13T03:35:57",
+      "source_commit": "4c23900c9bb8f5c859418c2a91dcb3064c6aa5c8"
+    },
+    {
+      "job_id": 879307,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3591,
+      "reserved_gpu_hours": 3.99,
+      "start_utc": "2026-12-13T04:29:28",
+      "end_utc": "2026-12-13T05:29:19",
+      "source_commit": "98322414d20d0c886c0d67158fba77d0bfa1058f"
+    },
+    {
+      "job_id": 879758,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3328,
+      "reserved_gpu_hours": 3.6977777777777776,
+      "start_utc": "2026-12-13T05:46:35",
+      "end_utc": "2026-12-13T06:42:03",
+      "source_commit": "094eaffb5cfd08de981cea8f5a189b5367a63d0a"
+    },
+    {
+      "job_id": 880696,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 7577,
+      "reserved_gpu_hours": 8.418888888888889,
+      "start_utc": "2026-12-13T09:31:37",
+      "end_utc": "2026-12-13T11:37:54",
+      "source_commit": "e326b41c29c8ce05e17a12e289f231491db09069"
+    },
+    {
+      "job_id": 880705,
+      "state": "FAILED",
+      "gpu_count": 2,
+      "elapsed_seconds": 321,
+      "reserved_gpu_hours": 0.17833333333333334,
+      "start_utc": "2026-12-13T11:46:55",
+      "end_utc": "2026-12-13T11:52:16",
+      "source_commit": "a80db6a854d86616194ae0a391e60d29409bd916"
+    },
+    {
+      "job_id": 881261,
+      "state": "COMPLETED",
+      "gpu_count": 2,
+      "elapsed_seconds": 355,
+      "reserved_gpu_hours": 0.19722222222222222,
+      "start_utc": "2026-12-13T12:01:31",
+      "end_utc": "2026-12-13T12:07:26",
+      "source_commit": "9f4dce718b9c19361be434debd897da3bc31173a"
+    }
+  ],
+  "prior_ledger_state": "RECONCILED_TERMINAL",
+  "probe_audit_sha256": "3dad2c662d01a145c4c5641b9b2e4c6c6acf1aa47eec8fa0f1eb6ab2893a6f22",
+  "runtime": {
+    "package_manifest_sha256": "b5dfdf4bf39ff8f6b4ff6a862c7468913b31ee89f1b01ea240798f430928f2b7",
+    "model_manifest_sha256": "7e8ebd61db44b793344f9eefe79a83e6ddf72b5a0429a249358f13df5452d5bb",
+    "model_review_sha256": "2825c2a60693ba0a16f719d56ff01fbee1d3a76246f9b71b2e386087a1fc9a74",
+    "probe_attestation_file": "plan/iv25-probe-pass.json",
+    "probe_attestation_sha256": "91ecc26b4ab0e4de4da19e02d6ba0bc0f3457d5dc59c0db4fbeb19108a595926"
+  },
+  "settings": {
+    "model": "OpenGVLab/InternVL2_5-8B",
+    "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+    "kv_bytes": null,
+    "chunk_tokens": 4096,
+    "max_model_len": 8192,
+    "mm_processor_kwargs": {},
+    "pd_gpu_memory_utilization": 0.85
+  },
+  "inputs": "inputs/prepared",
+  "calibration_deployments": [
+    {
+      "id": "IV25/calibration/B1",
+      "B": 1,
+      "cap_seconds": 3000,
+      "anchors": [
+        {
+          "V": 256,
+          "T": 1,
+          "directory": "calibration/T1"
+        },
+        {
+          "V": 768,
+          "T": 3,
+          "directory": "calibration/T3"
+        },
+        {
+          "V": 1280,
+          "T": 5,
+          "directory": "calibration/T5"
+        },
+        {
+          "V": 1792,
+          "T": 7,
+          "directory": "calibration/T7"
+        },
+        {
+          "V": 2560,
+          "T": 10,
+          "directory": "calibration/T10"
+        }
+      ],
+      "PD_seeds": [
+        {
+          "manifest": "pd_calibration/o64/seeds/manifest.json",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64
+        }
+      ]
+    }
+  ],
+  "synthetic_validation": {
+    "id": "IV25/heldout/synthetic",
+    "B": 1,
+    "cap_seconds": 960,
+    "anchors": [
+      {
+        "V": 1536,
+        "T": 6,
+        "directory": "heldout/T6"
+      },
+      {
+        "V": 3328,
+        "T": 13,
+        "directory": "heldout/T13"
+      }
+    ],
+    "PD_seeds": []
+  },
+  "heldout_deployments": [
+    {
+      "id": "IV25/heldout/R1/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R1/1e3pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R1/1e3pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R1/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R1/2e2pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R1/2e2pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R1/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R1/3e1pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R1/3e1pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R2/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R2/3e1pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R2/3e1pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R2/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R2/2e2pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R2/2e2pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R2/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R2/1e3pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R2/1e3pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    }
+  ],
+  "scientific_verdict": "INCONCLUSIVE",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "score": "All 12 observed arrival-capped responses and all-planned SLO cohorts. No peak capacity or unique-optimum claim.",
+  "scope": "IV25 after successful handoff. Two fit-excluded geometries were used for Stage0. No Stage0 timings used for fitting.",
+  "timings": "Phase caps do not extend the common Slurm walltime. Retain NOT_RUN cells if no full observation and drain can be admitted."
+}
