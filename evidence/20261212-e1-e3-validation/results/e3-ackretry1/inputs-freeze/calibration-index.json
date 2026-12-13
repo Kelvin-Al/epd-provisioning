@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "kind": "explicit_calibration_only_index",
+  "profiles": [
+    {
+      "B": "B1",
+      "anchor_V": 64,
+      "deployment_dir": "E3/calibration/B1",
+      "serial_file": "profiles/E3/calibration/B1/V64/serial.json",
+      "serial_sha256": "46a76a8dbc338230e6e96d651f49b933327be05582b5b4c05a77cae5c41bc345",
+      "backlog_file": "profiles/E3/calibration/B1/V64/backlog.json",
+      "backlog_sha256": "0d914c82d38baa5c375b768573a68cce4b1de75c57e41250989b324210dda099"
+    },
+    {
+      "B": "B1",
+      "anchor_V": 256,
+      "deployment_dir": "E3/calibration/B1",
+      "serial_file": "profiles/E3/calibration/B1/V256/serial.json",
+      "serial_sha256": "7ae6108f9cab691c7806c49abae65c2af401e380da74bf83cc29ab24774a8dbc",
+      "backlog_file": "profiles/E3/calibration/B1/V256/backlog.json",
+      "backlog_sha256": "4343846a6b13feafe1818d62e55805dec7bc72a0d43f6bebe726fdf48eab9177"
+    },
+    {
+      "B": "B1",
+      "anchor_V": 1024,
+      "deployment_dir": "E3/calibration/B1",
+      "serial_file": "profiles/E3/calibration/B1/V1024/serial.json",
+      "serial_sha256": "64156cc771a1007ab1ee9582e9ee4cd88fe46cc9b062f72e4baebacd0ee2402a",
+      "backlog_file": "profiles/E3/calibration/B1/V1024/backlog.json",
+      "backlog_sha256": "65e29cb46cc975e16de1274980fb2d34a653bc7fe166e1c894ae09cc5d9bd627"
+    },
+    {
+      "B": "B1",
+      "anchor_V": 4096,
+      "deployment_dir": "E3/calibration/B1",
+      "serial_file": "profiles/E3/calibration/B1/V4096/serial.json",
+      "serial_sha256": "614de8967d943a3fab69c6de7a5ea7ea415c5ab3c8702224c281a24945a5f6e0",
+      "backlog_file": "profiles/E3/calibration/B1/V4096/backlog.json",
+      "backlog_sha256": "1b031bdaa3c749dff329482405f0eb35c7d62010b9ed42c334e0a05528a15814"
+    },
+    {
+      "B": "B1",
+      "anchor_V": 16384,
+      "deployment_dir": "E3/calibration/B1",
+      "serial_file": "profiles/E3/calibration/B1/V16384/serial.json",
+      "serial_sha256": "b1a79ea6ab56e70bc12de19ba6d6339530c815471272ce65f4bc8290d90ea654",
+      "backlog_file": "profiles/E3/calibration/B1/V16384/backlog.json",
+      "backlog_sha256": "2e635b4e9fafa709db46dc49bbfc74dc6e82f87a58d6245ff56e4087b9a3c218"
+    }
+  ],
+  "PD_profiles": [
+    {
+      "manifest": "pd_calibration/o64/seeds/manifest.json",
+      "workload_id": "ColdMMMU_o64",
+      "output_tokens": 64,
+      "file": "E3/calibration/B1/pd_isolation/ColdMMMU_o64/o64/pd-reference.json",
+      "sha256": "31152070a484a4763d1d6337ecb9c4139f512feba6360dfc68b5df9d5d4eb93e",
+      "deployment_dir": "E3/calibration/B1",
+      "B": "shared"
+    },
+    {
+      "manifest": "pd_calibration/o192/seeds/manifest.json",
+      "workload_id": "ColdMMMU_o192",
+      "output_tokens": 192,
+      "file": "E3/calibration/B1/pd_isolation/ColdMMMU_o192/o192/pd-reference.json",
+      "sha256": "80f0c25cac85252b5b945673a23b3e0c28784fcbf58798ec2c39f5a8376e06b0",
+      "deployment_dir": "E3/calibration/B1",
+      "B": "shared"
+    }
+  ],
+  "runtime_descriptor": {
+    "file": "qualification/runtime.json",
+    "sha256": "c03dc257ad0355a6c50c9d3c92b46fec2f77428fbc9fd3f333d9b2dd4d08c6bd"
+  },
+  "source_roots": {
+    "code": "code",
+    "runtime_identity": "qualification"
+  },
+  "stage": "e3"
+}
