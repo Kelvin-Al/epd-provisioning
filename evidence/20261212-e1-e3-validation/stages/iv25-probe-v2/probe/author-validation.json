@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "kind": "InternVL2_5_stage0_author_source_CPU_validation",
+  "generated_utc": "2026-12-13T09:20:08.234301+00:00",
+  "state": "PAUSED_FOR_INDEPENDENT_REVIEW",
+  "source_CPU_author_verdict": "PASS",
+  "runtime_probe_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "tests": {
+    "command": "python -B -X utf8 test_stage0.py",
+    "CPU_tests_passed": 14,
+    "last_author_runtime_seconds": 1.112,
+    "actual_GPU_or_model_or_custom_code_execution": false,
+    "fixtures": "Synthetic source/role/cache/token/SSE/model-manifest fixtures only, plus guarded exact source derivation and frozen JPEG checks; fake tensor/weight fixture is not actual InternVL qualification",
+    "covered": [
+      "all6fixed requests and wire/image identity",
+      "incremental UTF8 SSE,usage,DONE",
+      "T13 means1logical image/13vision tiles",
+      "wrong hidden dimension/tile rows/missing PD metadata rejected",
+      "startup dummy members:null is permitted before actualready;serving-time PDvision rejected",
+      "foreign PID/source,cache shape/file SHA,cleanup failures rejected",
+      "2GPU/16CPU partition constructor withoutlaunch",
+      "fresh module origin and source mismatch failclosed",
+      "model review/revision/hash coverage failure",
+      "strict mixed-line-ending patch replay"
+    ]
+  },
+  "other_checks": {
+    "all_Python_sources_compile": true,
+    "bash_n_run_inside": true,
+    "iv_probe_help": true,
+    "run_inside_LF_only": true
+  },
+  "interfaces": {
+    "entry": "iv_probe.py or run_inside.sh",
+    "runtime_base": "Prior full merged native EPD vllm,5802leaves,17regular overrides; no construction or stock/selected runtime fallback",
+    "SIF": "Central fresh container.sha256 record; no SIF-file bind required",
+    "model": "Externally pinned21-file model manifest and exact reviewedcustom/config source record, actualread-only snapshot, offlineownedmodulecache",
+    "output": "Fresh ROOT/probe,disjointfromCODE",
+    "deadline": "Timezone-aware ISO8601UTC,at/beforeactualallocationend;2H800/16CPU/900s centralrecord",
+    "no_Slurm_SSH_Git_publication": true
+  },
+  "source_derivation_note": "A local preparation attempt initially normalized CRLF while replaying reviewed mixed-line-ending proxy diff; targetSHA rejected it before anyruntime launch. Reader was corrected to preserve rawbytes, revieweddef709target reproducedexactly. Originalsources were not changed.",
+  "author_relationship": "Author also wrote earlier reusable harness/input pieces; oldPool/hook/adapters are copiedread-only and declared newstage0derivations,not independent fullstack review. CentralreviewrequiredbeforeGPU.",
+  "remaining_runtime_unknowns": [
+    "Actual8Bweights/tokenizer/custommodule load and runtimecompatibility",
+    "Actualmetadata-to-tensor packing/producer-to-PD handoff/cache/load/noPDvision",
+    "NativeT/V andBF16embedding shape for all6probes",
+    "ActualKVstartup andbirth-ownedcleanup/GPUidle",
+    "Allconditional failures retained asINCONCLUSIVE,no retry/fallback andno performanceclaim"
+  ],
+  "source_sha256": {
+    "iv_probe.py": {
+      "sha256": "3f481634bc50d6660a064a7a2fd2bcc7bb4e8bc4d28433d89a42d43d96bac036",
+      "bytes": 12267
+    },
+    "client.py": {
+      "sha256": "0d9a3f74d631a1392c2c7303f6fd0c60a174e8b75ddc2575332f2bf1207f196b",
+      "bytes": 4629
+    },
+    "audit.py": {
+      "sha256": "5d4596076b1006c614f68442e549f7fed765a64c2ba6d002939fa053ea78f895",
+      "bytes": 14410
+    },
+    "contracts.py": {
+      "sha256": "31a1ad1fdebecb9e25f1957284b0ee25ab058413cc6e7099bad02c497119ff80",
+      "bytes": 2165
+    },
+    "check_modules.py": {
+      "sha256": "de8d4a8cef0cb37b3c5891283197269f73f10942a38a52cbb41337afb3551d0a",
+      "bytes": 1775
+    },
+    "prepare_package.py": {
+      "sha256": "f617c9f63a4f0c269cbd4ba56ff86fbd02715651aa808b3a38dcb1797feb4c1b",
+      "bytes": 10337
+    },
+    "hook_extension.py": {
+      "sha256": "37ca649130ca058cc41684a1dc3000a45245f4ae58780e2f3c968cbbd67f0269",
+      "bytes": 5151
+    },
+    "freeze_package.py": {
+      "sha256": "166b9d2726bdfeeaa789404d2ce30b4c71daf2ae0d7bd022364f65022b4afea7",
+      "bytes": 889
+    },
+    "run_inside.sh": {
+      "sha256": "75692edd936d6137c6880a7ad9e9cb20129944194b81fc7011f3a8232fb249be",
+      "bytes": 1766
+    },
+    "test_stage0.py": {
+      "sha256": "99e563707694a2e0c9767c0cf0e41f7a0e8f58d7f3265fef6602b6a246f6890e",
+      "bytes": 16074
+    },
+    "README.md": {
+      "sha256": "cc6f522cf26d57f6c416dab7b8e210fde32b687e3b89db943eeff1cd0f3a375b",
+      "bytes": 7443
+    },
+    "plan.json": {
+      "sha256": "3abba143379fefd256a45dc75ce75d23646101a598d9f7ceb01ec7951e3ccbdd",
+      "bytes": 1922
+    },
+    "derivation.json": {
+      "sha256": "5fab96c7ac1c9cb752fece8b526de9e5c90fdf8f51754f0c7d5d40ee05f460b9",
+      "bytes": 910
+    },
+    "inputs/manifest.json": {
+      "sha256": "fa910f9212bec4af8bd202bed483fd1fa4c39d71bbb3206e5becfd0fb8f57c78",
+      "bytes": 1096
+    },
+    "harness/pool.py": {
+      "sha256": "bd567117d03e9487cd2b533d1e3b11ba4f5a7b136aaf83ab4099c59443aeaec7",
+      "bytes": 32922
+    },
+    "harness/runtime_hook.py": {
+      "sha256": "950fc778f8b6a279b34bfa8e74fcc85cf156b2f1c6ea1d1939db986c92d13faa",
+      "bytes": 32416
+    },
+    "harness/native_internvl_stage0.py": {
+      "sha256": "a0593a5ac704d6cdbbfbd7ca4ba954581f8aa3f058e3d3296abcac599a91d219",
+      "bytes": 42486
+    },
+    "source/proxy/disagg_epd_proxy.py": {
+      "sha256": "def70970d6842c77eaaa31022482fb0cbd066696d3a44b280eaa4b59c72f3e76",
+      "bytes": 65703
+    }
+  },
+  "no_original_tree_edits": true
+}

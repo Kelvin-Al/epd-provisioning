@@ -1,0 +1,47 @@
+{
+  "artifact_sha256": {
+    "internvl_epd_contract.py": "9e1e08ef2e3e02a5c7e1e26a7d245decdafe831c915386242453e3c1e2a11e46",
+    "native_internvl.patch": "7c038803d8d32b59d15ff380f04ad542e5debd9a52b6fc45a47022dd5b6a6b5b",
+    "proxy.patch": "4e0caf52011ef6d0d8a1ccdd7f1b5c08cb1c60e2997dea0e21f35858ff13200d",
+    "single_pd_helper.patch": "b80a28a8781843603c10251f532d534417b9ff05b67fc9a1329930684da0eeb7"
+  },
+  "installed": false,
+  "kind": "InternVL_CPU_integration_patch_preflight",
+  "launch_argv": null,
+  "not_claimed": [
+    "GPU readiness",
+    "real embedding/cache correctness",
+    "measured actual V from metadata alone"
+  ],
+  "patched_target_sha256": {
+    "e3/single_pd_profile.py": "d42d8f2abf157452536a95339f8a8b667ec1e2098c696ed513e2231eb8bd4410",
+    "source/proxy/disagg_epd_proxy.py": "def70970d6842c77eaaa31022482fb0cbd066696d3a44b280eaa4b59c72f3e76",
+    "vllm/model_executor/models/internvl.py": "e3c11f561c8d5287efb19d613fc3d6bc4c5b8ec736cd48a18f83641d0f7520f2"
+  },
+  "policy": {
+    "hidden_size": 4096,
+    "metadata_tokens_per_tile": 256,
+    "model_id": "OpenGVLab/InternVL2_5-8B",
+    "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+    "state": "STATIC_ADAPTER_PROPOSAL_NOT_GPU_QUALIFIED"
+  },
+  "runtime_requirements": [
+    "Exact complete weights and tokenizer/custom-code qualification",
+    "New source-reviewed Pool native-default policy and owned writable module cache",
+    "Install/review dependency and three guarded diffs into a NEW overlay only",
+    "Actual image tensor conversion, producer/PD selected-placeholder count equality",
+    "Actual forward tile/member observer and no-PD-vision/cache/source audit",
+    "Separate user authorization and premeasurement source/input/validator freeze"
+  ],
+  "runtime_scientific_verdict": "INCONCLUSIVE",
+  "schema_version": 1,
+  "source_CPU_preflight": "PASS",
+  "source_sha256": {
+    "HF_config": "923cb73535303a6c439c3c139dc12f1b7bddd6643dee8ddf63d0d56368d5e8d5",
+    "isolated_generator": "14f4ffffdc196e1ae0d248ae62d49704c7dd58141b6404c19eadd4e0ab767ad3",
+    "native_internvl": "32aca0116ece9f898fbaec139872b5ea469e8099f7d6d215f6ac7d269ad63631",
+    "proxy": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2",
+    "single_pd_helper": "c15155b2b73159642c1d353c99934826ada4fc87eb284ceda707abc7a6c18e0b"
+  },
+  "state": "STATIC_ADAPTER_PROPOSAL_NOT_GPU_QUALIFIED"
+}

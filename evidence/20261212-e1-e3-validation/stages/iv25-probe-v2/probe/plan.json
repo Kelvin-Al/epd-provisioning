@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "InternVL2_5_dual_GPU_stage0_mechanical_probe",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+  "layout": {"encoders": 1, "PD": 1, "GPU_count": 2, "GPU_class": "H800", "logical_CPUs": 16, "client_CPUs": 2, "server_CPUs": 14},
+  "runtime": {"image_size": 448, "patch_size": 14, "downsample_ratio": 0.5, "min_dynamic_patch": 1, "max_dynamic_patch": 12, "use_thumbnail": true, "mm_processor_kwargs": {}, "encoder_max_seqs": 1, "media_workers": 4, "max_model_len": 8192, "chunk_tokens": 4096, "PD_maxseq": 128, "PD_gpu_memory_utilization": 0.85, "kv_bytes": null, "dtype": "bfloat16", "eager": true, "PD_async": false},
+  "probe_order": [{"T": 1, "output_tokens": 8}, {"T": 1, "output_tokens": 64}, {"T": 6, "output_tokens": 8}, {"T": 6, "output_tokens": 64}, {"T": 13, "output_tokens": 8}, {"T": 13, "output_tokens": 64}],
+  "expected_only_V_formula": "256*T; actual producer/PD placeholders, tensor and cache shapes must be independently observed",
+  "observer_roles": {"encoder_selection": "on", "encoder_native": "on", "PD_selection": "off_with_light_audit", "PD_native": "off"},
+  "caps_seconds": {"actual_allocation_max": 900, "preflight": 150, "parallel_startup": 480, "serial_client": 120, "backend_drain": 30, "owned_cleanup": 60, "external_kill_reserve": 30},
+  "reserved_GPU_hours_upper_bound": 0.5,
+  "submission_authority": "Central operator only; this package contains no Slurm/SSH/Git/publication operation",
+  "missing_or_failed_evidence": "INCONCLUSIVE; retain all attempts, no fallback/retry or rate/shape substitution",
+  "probe_gate_scope": "Only the six fixed runtime/metadata/tile/cache/output/cleanup witnesses; not service gain, SLO, quality, peak capacity or full non-Qwen campaign acceptance",
+  "scientific_verdict": "INCONCLUSIVE"
+}
