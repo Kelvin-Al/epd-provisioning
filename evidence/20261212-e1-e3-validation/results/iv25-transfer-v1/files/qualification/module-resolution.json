@@ -1,0 +1,70 @@
+{
+  "all_verified": true,
+  "modules": [
+    {
+      "module": "vllm.entrypoints.openai.chat_completion.serving",
+      "sha256": "0b286bab2defa79fc23ee9bb1877e04f277705f1a219d13099afb3e9b4ee2333",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.v1.worker.mm_encoder_model_runner",
+      "sha256": "cfa128daa7fb902fada455c4e9e9f2de50fb6b5c8a2b13741c5f03f3ccd288a0",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.epd_profiling",
+      "sha256": "22a260a0fe728866030e48cd121870960ec91a2d5b3cf8b149cd4a78802f86fb",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.v1.worker.gpu.mm.encoder_runner",
+      "sha256": "dae395f859a47cb1c476c5fd853f17c88053fc779349a5f7fc2c56acf88b43bb",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.multimodal.media.connector",
+      "sha256": "60ee439bc30e5a5c21141b1f914dae61b001cfe3bf62a15226229f08f6fa238c",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.renderers.base",
+      "sha256": "8faad06427e5fa85a14c1788bdab8971496ed40c88aed0c62505d51c92168a5b",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.v1.worker.gpu_worker",
+      "sha256": "72e3e253e4e7623cce92f9af9e629c5de4c1c0f3a1508b4c9717134832957d5a",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.distributed.ec_transfer.ec_connector.example_connector",
+      "sha256": "8e1e847ecd66da364acc929159b2400b2f2d8979c5e8991100619d2236bc5edf",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.epd_selection",
+      "sha256": "e42e3c1d2722f09bc3a6e46fbb0d7ec9777c6b8818cb60b92445d0d8e969753a",
+      "resolved_in_new_task_package": true
+    },
+    {
+      "module": "vllm.model_executor.models.internvl",
+      "sha256": "a0593a5ac704d6cdbbfbd7ca4ba954581f8aa3f058e3d3296abcac599a91d219",
+      "resolved_in_new_task_package": true
+    }
+  ],
+  "scope": "Import resolution only, no model load/tokenizer/physical-forward qualification",
+  "scientific_verdict": "INCONCLUSIVE",
+  "sentencepiece": {
+    "version": "0.2.3",
+    "source_wheel_sha256": "cc3189b79c1ffda767f71b04238c27ac746f3b7abc263eab9a41c4cf46aee49e",
+    "native_module_sha256": "7de17e6d4869cb5d22c0a3758d3b3efb083dd27af0e45a8432ec64a83f457976",
+    "scope": "Job-local tokenizer dependency, native model and vocabulary unmodified"
+  },
+  "runtime_versions": {
+    "torch": "2.14.0+cu130",
+    "vllm": "0.33.0",
+    "torch_CUDA_runtime": "13.0",
+    "transformers": "5.20.2",
+    "scope": "Actual imported container packages before server load; no CUDA work performed by this check"
+  }
+}

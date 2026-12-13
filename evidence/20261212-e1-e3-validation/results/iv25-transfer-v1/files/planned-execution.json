@@ -1,0 +1,233 @@
+{
+  "calibration_deployments": [
+    {
+      "id": "IV25/calibration/B1",
+      "B": 1,
+      "cap_seconds": 3000,
+      "anchors": [
+        {
+          "V": 256,
+          "T": 1,
+          "directory": "calibration/T1"
+        },
+        {
+          "V": 768,
+          "T": 3,
+          "directory": "calibration/T3"
+        },
+        {
+          "V": 1280,
+          "T": 5,
+          "directory": "calibration/T5"
+        },
+        {
+          "V": 1792,
+          "T": 7,
+          "directory": "calibration/T7"
+        },
+        {
+          "V": 2560,
+          "T": 10,
+          "directory": "calibration/T10"
+        }
+      ],
+      "PD_seeds": [
+        {
+          "manifest": "pd_calibration/o64/seeds/manifest.json",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64
+        }
+      ]
+    }
+  ],
+  "synthetic_validation": {
+    "id": "IV25/heldout/synthetic",
+    "B": 1,
+    "cap_seconds": 960,
+    "anchors": [
+      {
+        "V": 1536,
+        "T": 6,
+        "directory": "heldout/T6"
+      },
+      {
+        "V": 3328,
+        "T": 13,
+        "directory": "heldout/T13"
+      }
+    ],
+    "PD_seeds": []
+  },
+  "heldout_deployments": [
+    {
+      "id": "IV25/heldout/R1/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R1/1e3pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R1/1e3pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R1/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R1/2e2pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R1/2e2pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R1/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R1/3e1pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R1/3e1pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R2/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R2/3e1pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R2/3e1pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R2/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R2/2e2pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R2/2e2pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    },
+    {
+      "id": "IV25/heldout/R2/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 1560,
+      "waves": [
+        {
+          "id": "o64-high",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "high",
+          "service_manifest": "v1/R2/1e3pd/o64-high/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json"
+        },
+        {
+          "id": "o64-low",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "low",
+          "service_manifest": "v1/R2/1e3pd/o64-low/manifest.json",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null
+        }
+      ]
+    }
+  ],
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Planned enumeration. Absence of an attempt/completion file means NOT_RUN, never a success."
+}
