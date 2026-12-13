@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-12T13:23:06.503207+00:00",
+  "author_validation_only": true,
+  "CPU_consistency": "PASS",
+  "runtime_readiness": "NOT_READY",
+  "scientific_campaign_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "protocol.json": "e7fbbdf6f1b64f5ef7bedc9a634da7d4a5fe625a7c65b02cfb2416c5190df213",
+    "readiness.md": "128ae5b92e4bd3a1a24605e32b4c01e9cc9c1785c8dec7a38bb839b9c63d1c41",
+    "profile-contract.json": "a444ae0b21c16f5fc5233ab6ad3f2ebafe14aed419a231986a9f33978ae075f5",
+    "source-notes.json": "23b2c2c081bca302b1c43c8f7f05b29ef464a35b84e34338756e50d135cae5d5",
+    "analysis-design.md": "4b23e5d0a9e116ae81ba2a74f1395987fc6e403a56c4d4499ef4dea8bb779106",
+    "forecast_math.py": "86c591222ff1587f80754db7a85d5491006d79985b369cb4b276aa279e2d91ca",
+    "test_forecast_math.py": "78642dedbb68f243359869b5d74d7684cff8c679aefc2eff8d0d7b4c5296e3b2",
+    "publication-scope.json": "04ec00f9ba2d6423c1d0677b536e7442a012a43f9d9b1e0615370a2c7cc65d9d"
+  },
+  "checks": {
+    "budget_seconds_sum": 5400,
+    "GPU_hours_at4": 6.0,
+    "fresh_deployments": 6,
+    "workload_cells": 12,
+    "independent_replication_claimed": false,
+    "calibration_anchors_each_B": 5,
+    "heldout_synthetic_anchors_disjoint": true,
+    "private_absolute_paths_absent_in_source_candidates": true
+  },
+  "arithmetic_unittests": {
+    "run": 13,
+    "passed": 13,
+    "skipped": 0,
+    "seconds": 0.02,
+    "command_label": "python -B -X utf8 -m unittest discover -s e2 -p test_forecast_math.py -v"
+  },
+  "still_required": [
+    "CPU ColdMMMU token range and immutable prepared input hashes",
+    "Central source/model/pool/client timing protocol freeze",
+    "New raw reducer/source validator/freeze-scoring wrappers and independent review",
+    "Owner publication/approval before heldout",
+    "Global admission/resource ledger; no resource operation performed here"
+  ]
+}

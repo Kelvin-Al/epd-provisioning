@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "prospective_single_PD_warmup_policy_author_revision",
+  "version": "single-pd-reference-1.0.2",
+  "source_state": "PAUSED",
+  "author_role": "implementation_author_not_independent_reviewer",
+  "source_sha256": {
+    "e3/single_pd_profile.py": "c15155b2b73159642c1d353c99934826ada4fc87eb284ceda707abc7a6c18e0b",
+    "e3/test_single_pd_profile.py": "eed9c69b602d96b018536da85a79841e87dd934b5848bf4a62bbada5397044c3",
+    "e3/single-pd-reference-v102.md": "22841ae669e4b6af2874bdc1c5bd271384ac52761fd9b9141f35637286d6388a"
+  },
+  "historical_sources_preserved": {
+    "e3/history/single_pd_profile-v101.py": "6a4add0e552782fb262698e86e82317324509dbc9d0245987fc2618a2dd9884a",
+    "e3/history/test_single_pd_profile-v101.py": "8bb0f267ec3afa4a7fe7a67f3e921a0745d06a5f358af7a36e734ab4f480b261"
+  },
+  "historical_independent_review_sha256": "033c44e56eeabf1c15a908adcd7cb191e3bb4ff4dda3cae4ceb788f60f63e163",
+  "change_scope": "Prospective warmup/clock policy only, before E2/E3 GPU measurement. No source-lineage, routing, batch, fixed generation, primary concurrency, C32 fallback, KV or metric qualification change. Frozen E1 unchanged.",
+  "clock_contract": {
+    "duration_seconds": 30,
+    "primary_interval_seconds": [
+      10,
+      30
+    ],
+    "primary_duration_seconds": 20,
+    "combined_drain_seconds": 30,
+    "cutoff_minus_start_seconds": 30,
+    "drain_deadline_minus_start_seconds": 60,
+    "run_cutoff_key": "cutoff_mono_ns",
+    "run_legacy_field_aliases": {
+      "duration_s": 30,
+      "primary_interval_s": [
+        10,
+        30
+      ]
+    },
+    "primary_level": 64,
+    "C32_replaces_primary": false
+  },
+  "retention": "All warmup/science offers and terminal errors retained. Full30s-plus-drain source and producer verification preserved; only successful DONE timestamps10<=relative<30 enter primary count/20.",
+  "CPU_checks": {
+    "command": "python -B -X utf8 e3/test_single_pd_profile.py",
+    "passed": 25,
+    "failed": 0,
+    "new_cases": [
+      "10s inclusive/30s exclusive completion boundaries and warm/drain decomposition",
+      "Old20s/0..20 capture rejected by current window check",
+      "Warmup failure remains offered/dispatch/terminal/status counts",
+      "C32/C64 share exact30/[10,30) declarations"
+    ],
+    "network_calls": 0,
+    "GPU_calls": 0
+  },
+  "verdict_scope": {
+    "source_CPU_author_checks": "PASS",
+    "actual_runtime": "INCONCLUSIVE",
+    "scientific_claim": "INCONCLUSIVE"
+  },
+  "still_required": "Independent review of changed clock/fields; prospective source and Issue freeze before E2/E3 GPU measurement."
+}

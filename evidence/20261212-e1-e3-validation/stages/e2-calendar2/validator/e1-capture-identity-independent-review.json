@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "kind": "E1_closed_capture_identity_checker_revision_scoped_independent_review",
+  "source_CPU_review_verdict": "PASS",
+  "actual_capture_identity": "INCONCLUSIVE",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Reviewer did not author this E1 capture checker. Reviewer authored related pool/hook/client and single-PD components and other source audits; this is not external independent scientific certification.",
+  "reviewed_source_sha256": {
+    "e1/qualify_capture.py": "8c48f7db4728c62e4637d3a2bb549029c55db358a123e5c6a85787f64edfbcb2",
+    "e1/test_qualify_capture.py": "89f682dbad6bc5b6a73467f7e4c866851b333c290e886b18747da4ec98fe5562",
+    "e1/CAPTURE-IDENTITY.md": "178197185b0f3e1ba6680f6a8156a11eb533df4d7f03b9944832a2c2eca26009",
+    "e1/capture-checker-author-validation.json": "e14005da49f8bcb927d65298ab40e7f775ff498193f0ecae71b9b76d0250b1b8",
+    "validator/test_e1_capture_identity_review.py": "7aa7c0762cdd149faae63b30c71cc2ef17c6558be87bcd14eb5d9a47eb3deef9",
+    "e1/analyze.py": "44f76241c08d858ad2c2635d3cac879e4dd829f7612965aa51ba0791ab81893c",
+    "e1/analyze_run.py": "2cc2f5339603eac15b80cc6335c45248a58675f23622467fb2ed691d5fbcfed7",
+    "e1/prepare_inputs.py": "18347252152fab9b9de96e9cbb3c9718dbd2607723a186662cadf647595fab1f"
+  },
+  "unresolved_blockers": [],
+  "CPU_validation": {
+    "author_suite": {
+      "command": "python -B -X utf8 e1/test_qualify_capture.py",
+      "passed": 21,
+      "failed": 0
+    },
+    "independent_suite": {
+      "command": "python -B -X utf8 validator/test_e1_capture_identity_review.py",
+      "passed": 9,
+      "failed": 0
+    },
+    "actual_capture_read": false,
+    "actual_network_GPU_or_Git": false
+  },
+  "resolved_findings": [
+    {
+      "id": "owned_deployment_lifetime_and_workload_sequence",
+      "initial_checker_sha256": "11344ec5a55031e8a820c55d98fe7deeb2abfdb84ae6cb9ac957a64bc19d4c0d",
+      "reproduction": "Synthetic arm1 status interval moved after all actual warm/service/drain windows while staying within900s and before next ABBA arm; original checker still PASS.",
+      "resolution": "Integer monotonic status-start/warm-start/warm-end/warm-drain/service-start/cutoff/end/service-drain/status-finish chain plus N4-to-Cold nonoverlap. Original counterexample now INCONCLUSIVE."
+    },
+    {
+      "id": "native_worker_PID_and_epoch",
+      "initial_checker_sha256": "11344ec5a55031e8a820c55d98fe7deeb2abfdb84ae6cb9ac957a64bc19d4c0d",
+      "reproduction": "Keep matching reused pair request IDs but assign foreign PID and pre-epoch native worker spans; original checker still PASS.",
+      "resolution": "At least one corroborating scientific worker must have actual encoder runtime_ready PID and integer clocks inside service start through original drain deadline. Unknown/foreign source cannot supply this corroboration."
+    },
+    {
+      "id": "native_worker_after_actual_Pool_close",
+      "initial_checker_sha256": "a596493a370eaa99f0ba5ce16c75370838558ead7fb3e207348d3a276c0cdf45",
+      "reproduction": "Synthetic deployment closes after real backend drains but before original drain deadline; move Cold native worker between close and that deadline; intermediate checker still PASS.",
+      "resolution": "Corroborating native worker must additionally end by actual status.finished_mono_ns. The same counterexample now leaves Cold identity INCONCLUSIVE."
+    }
+  ],
+  "confirmed_source_contracts": [
+    "External40hex commit and64hex freeze pins are explicit inputs; full frozen file inventory/bytes/SHA and source receipts must agree. Actual public Git content is an operator-supplied external trust anchor, not independently fetched by this checker.",
+    "Runtime environment/model/SIF/hook/module-resolution/regular patched-file bytes and reported task-package origins agree with frozen expectations and captured qualification records. This is record consistency, not hardware attestation.",
+    "Four E1 ABBA fresh deployments,1E3PD/media4/B1, same settings and fixed encoder-selection-on/PD-selection-off. Native E profile flags are on/off/off/on, PD native remains off; actual runtime_ready CPU/flags/config identity corroborates declarations.32 logical CPUs partition into2 client plus30 server.",
+    "Every warm/service run binds exact frozen manifest/entities/schedule/client/wire and compact event SHA. Request IDs/dispatch payload identity and terminal/reserved-tail counts conserve the source schedule. Source-side completeness is distinct from application success.",
+    "Owned deployment clocks and N4-to-Cold order/drains now close; service uses240s plus original30s combined drain. Backend empty-role metrics, light/proxy completion and cleanup remain source requirements. A requested maximum is not claimed as a measured stable capacity.",
+    "Native-on requires at least one source/epoch-identified scientific worker per workload; native-off and all PD roles have no native-profile records. This does not assert complete per-request actualV/cache/forward/native timing coverage.",
+    "Output always retains eight planned identity rows. Missing, contradictory or malformed source records yield INCONCLUSIVE. Application failures can retain valid identity; no SLO/gain/throughput success gate is introduced.",
+    "The native_only_identity object is accepted by the unchanged analyze.py index seam only when identity is qualified; wrong external freeze yields rejected identity. The frozen arithmetic stays a separate report and must retain all observed failures/raw metrics."
+  ],
+  "frozen_E1_program_bytes_unchanged": {
+    "e1/analyze.py": true,
+    "e1/analyze_run.py": true,
+    "e1/prepare_inputs.py": true,
+    "e1/test_analyze.py": true,
+    "e1/test_analyze_run.py": true,
+    "e1/test_prepare_inputs.py": true
+  },
+  "external_E1_pin_context": {
+    "provided_public_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2",
+    "local_calendar3_freeze_sha256": "62c256f0f69af101cf6c48052372ed6bb8fe1334ca4f40ed3a3e60628523a4c7",
+    "Git_network_verification_by_this_reviewer": false
+  },
+  "limits": [
+    "No actual capture, pending job, remote, auth/profile, Git operation, model invocation or GPU resource was used. Final actual source/native identity remains unknown until a sealed capture is audited with externally verified pins.",
+    "The checker does not regenerate runtime patches, attest hardware execution, replace per-request actualV/cache/physical-forward validation, or recalculate SSE performance. It validates captured bindings, reported origins, epochs and the declared native-only contrast.",
+    "Per-process role/client CPU consistency is checked; watchdog/proxy thread affinity is not independently attested. Presence of one source-bound native worker is corroboration, not per-request profiler coverage.",
+    "A source identity PASS is never a performance/overhead/quality/SLO/gain PASS. Identity INCONCLUSIVE suppresses qualified contrasts without converting raw observations to zero or deleting them."
+  ]
+}

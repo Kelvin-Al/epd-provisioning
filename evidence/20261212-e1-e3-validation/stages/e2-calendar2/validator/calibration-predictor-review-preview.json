@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "superseded_preview_source_review",
+  "source_scope": {
+    "e2/reduce_profile.py": "f3a0ecb9e2da4f296d5b9a867ef76558064e063a73b32fa7efb6bc12c4b2eaa3",
+    "predictor/freeze_forecast.py": "1150932abe63572f95a09abf5983cd445fd5c33f9665245e7b7524b278545ed2"
+  },
+  "reviewer_authorship": "Reviewer did not author these reducer/predictor sources; authored related pool/hook/client and single-PD helper. Source/CPU review is not external scientific certification.",
+  "source_CPU_verdict": "INCONCLUSIVE",
+  "actual_runtime_scientific_verdict": "INCONCLUSIVE",
+  "tests_independently_rerun": {
+    "author_reducer": 30,
+    "author_forecaster": 27,
+    "failures": 0
+  },
+  "blocking_source_finding": {
+    "id": "nested_outcome_inventory_path_firewall",
+    "synthetic_reproduction": "Append deployment/heldout/forbidden-result.json with a correct SHA to first backlog report.source_sha256; refresh report/index SHA. Outer report remains calibration-scoped.",
+    "observed": {
+      "status": "frozen_conditional_forecasts",
+      "B1_fit_available": true,
+      "forbidden_result_bytes_read": true
+    },
+    "scope": "No actual heldout outcomes read. This is a fictitious fixture. Prepared heldout input metadata must stay permitted.",
+    "disposition": "Author notified; bounded source correction in progress, not a performance threshold change."
+  },
+  "protocol_scope_question": "Declared direct_calibration_response_polynomial is absent from this predictor preview; root must resolve before scientific source freeze."
+}

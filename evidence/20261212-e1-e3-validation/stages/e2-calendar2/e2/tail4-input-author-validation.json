@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "kind": "pre_GPU_calibration_reserve_tail4_author_delta",
+  "stage": "E2",
+  "source_state": "PAUSED_FOR_INDEPENDENT_REVIEW",
+  "authorship": "Bounded implementation author; did not author the original input recipe. Separate peer review required. No new performance or native observation was read.",
+  "source_sha256": {
+    "e2/prepare_inputs_tail4.py": "c1180ab1502776c136c68c3a0cbac59856b9a5dc8b865f52e8ef37664ea97d64",
+    "validator/test_calibration_tail4_inputs.py": "6e8bfac7d3597c0ffa1056a555f9d3cf8e45d24f0d1f1b039ada56409b9026d0"
+  },
+  "original_sources_preserved": {
+    "e2/prepare_inputs.py": "e24b4b6934f8da2f15cb0fe14496df45dc707110f702026b2b342733e5619d72",
+    "e2/history/prepare_inputs-before-cal-tail4.py": "e24b4b6934f8da2f15cb0fe14496df45dc707110f702026b2b342733e5619d72"
+  },
+  "old_prepared_directory": "e2/prepared",
+  "new_prepared_directory": "e2/prepared-tail4",
+  "delta": {
+    "old_manifest_sha256": "fdc40ee115ee0bc48db05e01ff8e6798e06396366de96f7435d1d9a1b7947775",
+    "new_manifest_sha256": "db9dffead6e18f14b1af3fd121f82ad4ad1fdd19d4cde3f641283608307723b2",
+    "common_leaves": 775,
+    "unchanged_common_leaves": 763,
+    "changed_common_leaves": [
+      "calibration/shared/V1/backlog/manifest.json",
+      "calibration/shared/V1/backlog/schedule.jsonl",
+      "calibration/shared/V100/backlog/manifest.json",
+      "calibration/shared/V100/backlog/schedule.jsonl",
+      "calibration/shared/V1600/backlog/manifest.json",
+      "calibration/shared/V1600/backlog/schedule.jsonl",
+      "calibration/shared/V4096/backlog/manifest.json",
+      "calibration/shared/V4096/backlog/schedule.jsonl",
+      "calibration/shared/V7744/backlog/manifest.json",
+      "calibration/shared/V7744/backlog/schedule.jsonl",
+      "client-compatibility.json",
+      "provenance.json"
+    ],
+    "image_files": 728,
+    "image_and_entity_bytes_unchanged": true,
+    "prefix_checks": [
+      {
+        "manifest": "calibration/shared/V1/backlog/manifest.json",
+        "old_schedule_sha256": "87fc96440a80c67ab6d33013386cd88f4ddefaba80f982fa8474b95fc4b315a2",
+        "new_schedule_sha256": "1d1c65478e8115cda1b1219260d98cd6c7dd9c54e56ea65402330aca82171ebc",
+        "old_prefix_bytes": 3445914,
+        "old_prefix_sha256": "87fc96440a80c67ab6d33013386cd88f4ddefaba80f982fa8474b95fc4b315a2",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      },
+      {
+        "manifest": "calibration/shared/V100/backlog/manifest.json",
+        "old_schedule_sha256": "f12198e7c3fbb8e4ea748d61e4f44dd28c03ac8e29b23ffafd96d490420558f7",
+        "new_schedule_sha256": "01d018b3a063dd2908eb93b50954fd62d193490212105ad32ea1471e5909d45a",
+        "old_prefix_bytes": 3511450,
+        "old_prefix_sha256": "f12198e7c3fbb8e4ea748d61e4f44dd28c03ac8e29b23ffafd96d490420558f7",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      },
+      {
+        "manifest": "calibration/shared/V1600/backlog/manifest.json",
+        "old_schedule_sha256": "2c5e79b51aeac6aabf1393990021823f287c1c1fd09f77af12a78d15c3807082",
+        "new_schedule_sha256": "dac1d0362098ca34a7c3a0d5ba5b2ce8c01b0744dc7e06c8499cc65b1a31d3f4",
+        "old_prefix_bytes": 3544218,
+        "old_prefix_sha256": "2c5e79b51aeac6aabf1393990021823f287c1c1fd09f77af12a78d15c3807082",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      },
+      {
+        "manifest": "calibration/shared/V4096/backlog/manifest.json",
+        "old_schedule_sha256": "f27b13d923a35e304b45bea21c5d558cbec5475a77ae5e35387ec9d3319f645f",
+        "new_schedule_sha256": "155e07a328ddbc7a3cc523185a4cb296b163f1b5b51bf9280400b05f5497bfe7",
+        "old_prefix_bytes": 3544218,
+        "old_prefix_sha256": "f27b13d923a35e304b45bea21c5d558cbec5475a77ae5e35387ec9d3319f645f",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      },
+      {
+        "manifest": "calibration/shared/V7744/backlog/manifest.json",
+        "old_schedule_sha256": "61679a7e45140e3b59a844b0fcacfe85cba99bdcdfa2f86c796af25028214108",
+        "new_schedule_sha256": "42615e41ae001f4c781c69bf12b4408fd0d206007d7f8cf7bb0d5fdf13f34111",
+        "old_prefix_bytes": 3544218,
+        "old_prefix_sha256": "61679a7e45140e3b59a844b0fcacfe85cba99bdcdfa2f86c796af25028214108",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      }
+    ]
+  },
+  "all_common_leaf_comparison": {
+    "path": "e2/tail4-common-leaf-comparison.json",
+    "sha256": "d4ffe273cc69fffefee9918f920aec534ba79200ec123d639ac17800e9bb78b8"
+  },
+  "source_function_AST_checks": {
+    "changed_functions_only": [
+      "build"
+    ],
+    "all_other_functions_identical": true,
+    "E3_runtime_materializer_original_source_unchanged": true
+  },
+  "reserve_policy": {
+    "old_actual_calibration_backlog_slots": 16384,
+    "new_calibration_backlog_slots": 65536,
+    "E2_service_slots_unchanged": 16384,
+    "calibration_duration_seconds": 40,
+    "calibration_primary_interval_seconds": [
+      5,
+      35
+    ],
+    "C_unchanged": "E2C64; E3C64 at V64/256/1024 and C4 at V4096/16384",
+    "warm_serial_images_entities_body_seed_and_generation_policy": "All unchanged, proved by complete common-leaf bytes and exact prefix comparison.",
+    "exhaustion": "A finite reserve is not an offered rate or capacity claim. Exhaustion/short clock remains INCONCLUSIVE; no further result-based extension or resampling is authorized.",
+    "stale_protocol_prose": "An earlier draft mentions8192 slots; the actual unchanged old input artifacts contain16384. Root-owned prospective plan/input-reserve-amendment will supersede the reserve before GPU; old protocol/review hashes are not edited here."
+  },
+  "CPU_validation": {
+    "test_command": "python -B -X utf8 validator/test_calibration_tail4_inputs.py",
+    "test_methods": 4,
+    "passed": 4,
+    "failed": 0,
+    "actual_frozen_client_prepare_manifests_during_build": 21,
+    "fresh_client_prepare_65536_backlogs": 5,
+    "new_native_visual_tokens": "All null; image/header targets are not native measurement.",
+    "runtime_client_run_calls": 0,
+    "network_remote_Git_GPU_calls": 0,
+    "generator_versions": {
+      "JPEG": {
+        "optimize": false,
+        "progressive": false,
+        "quality": 85,
+        "subsampling": 2
+      },
+      "PNG_generated": false,
+      "algorithm": "NumPy Generator(PCG64(seed)).integers(0,256,(side,side,3),dtype=uint8)",
+      "calibration_seed_base": 612120100,
+      "heldout_seed_base": 612120200,
+      "numpy": "2.4.6",
+      "pillow": "12.3.0",
+      "seed_formula": "base+anchor_ordinal*1000+image_index",
+      "source_RGB_and_decoded_JPEG_RGB_SHA_recorded": true
+    }
+  },
+  "rebuild_API": {
+    "recipe": "e2/prepare_inputs_tail4.py",
+    "function": "build",
+    "output_must_be_fresh": true,
+    "E3_source_cohort": "Original e2/prepared fdc40ee..., original e2/prepare_inputs.py e24b4...; not the new E2 tail tree.",
+    "runtime_E3_materializer": "Keep original e3/prepare_inputs.py materialize with explicit new static-manifest SHA; dynamic templates/cap128/factors.7,1.1 are unchanged."
+  },
+  "runtime_and_publication_wiring": "Root owns new CPU traffic logs, executable plans/protocol amendment, bundle canonical mappings and freezes. This author did not change those files.",
+  "scientific_verdict": "INCONCLUSIVE",
+  "actual_runtime_qualification": "INCONCLUSIVE",
+  "source_CPU_author_verdict": "PASS"
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "kind": "pre_E2_E3_calibration_tail4_independent_delta_review",
+  "source_CPU_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "e2/prepare_inputs.py": "e24b4b6934f8da2f15cb0fe14496df45dc707110f702026b2b342733e5619d72",
+    "e2/prepare_inputs_tail4.py": "c1180ab1502776c136c68c3a0cbac59856b9a5dc8b865f52e8ef37664ea97d64",
+    "e3/prepare_inputs.py": "e30a10cf452cd6f442c487be60540506fab4fbd81e2538260b2760584537f3b1",
+    "e3/prepare_inputs_tail4.py": "987cbf8c8ac9ed965ad5751b3424d9ad5e8ecb8bc6c4a75ae0ad35038d939f71",
+    "validator/test_calibration_tail4_inputs.py": "6e8bfac7d3597c0ffa1056a555f9d3cf8e45d24f0d1f1b039ada56409b9026d0",
+    "e2/tail4-input-author-validation.json": "663cd0a086918a254e5c79991606a4b0efc43db43f96bb6c92ba9c25765ebfe1",
+    "e3/tail4-input-author-validation.json": "160b352420564036646d0a33ecb5fd769bba7035e89f2d54db9dcd41b5884860",
+    "e2/tail4-common-leaf-comparison.json": "d4ffe273cc69fffefee9918f920aec534ba79200ec123d639ac17800e9bb78b8",
+    "e3/tail4-common-leaf-comparison.json": "abe7d8132e38d625202c7a6b9049ede9bcbb7bfd080448496e33394ef8b7c839",
+    "predictor/traffic_features.py": "ccf886a248e516223c2517973dbe206cde91ba6090dcb0e95a31f70f43821db1"
+  },
+  "checks": [
+    {
+      "stage": "e2",
+      "old_manifest_sha256": "fdc40ee115ee0bc48db05e01ff8e6798e06396366de96f7435d1d9a1b7947775",
+      "new_manifest_sha256": "db9dffead6e18f14b1af3fd121f82ad4ad1fdd19d4cde3f641283608307723b2",
+      "common_leaves": 775,
+      "unchanged_common_leaves": 763,
+      "changed_common_leaves": [
+        "calibration/shared/V1/backlog/manifest.json",
+        "calibration/shared/V1/backlog/schedule.jsonl",
+        "calibration/shared/V100/backlog/manifest.json",
+        "calibration/shared/V100/backlog/schedule.jsonl",
+        "calibration/shared/V1600/backlog/manifest.json",
+        "calibration/shared/V1600/backlog/schedule.jsonl",
+        "calibration/shared/V4096/backlog/manifest.json",
+        "calibration/shared/V4096/backlog/schedule.jsonl",
+        "calibration/shared/V7744/backlog/manifest.json",
+        "calibration/shared/V7744/backlog/schedule.jsonl",
+        "client-compatibility.json",
+        "provenance.json"
+      ],
+      "physical_tree_regular_no_aliases": true,
+      "schedule_prefix_bytes_unchanged": true,
+      "all_new_schedule_indices_and_single_anchor_bodies_checked": true,
+      "entity_and_image_bytes_unchanged": true,
+      "new_traffic_log_sha256": "14ef3948d2c822074743cfd790fc89a84e7f74667ad7dc810c7171f586478bce",
+      "old_traffic_log_sha256": "e303a4325db8125d4be52d2db1514bf9265b4257f573e319bf15ec46631839e5",
+      "traffic_log_changed_keys": [
+        "prepared_manifest_sha256"
+      ],
+      "traffic_entity_count": 733,
+      "traffic_entity_maps_equal": true,
+      "processor_policy_sha256": "cce4a5f4cce0442504728695641c7569a1507ac47380ce85b0aa755c1a1c60d3",
+      "annotator_sha256": "ccf886a248e516223c2517973dbe206cde91ba6090dcb0e95a31f70f43821db1",
+      "five_schedule_manifest_pairs_ten_leaves_sha_verified": true
+    },
+    {
+      "stage": "e3",
+      "old_manifest_sha256": "b71dcf3c91aed303a27322ffb975a8244ab9ee913b0d64f0ba683baabc26e551",
+      "new_manifest_sha256": "6af6241d76cbb4b503600bb4383b682392c0c6659be845f9155690a39276ea4f",
+      "common_leaves": 772,
+      "unchanged_common_leaves": 760,
+      "changed_common_leaves": [
+        "calibration/shared/V1024/backlog/manifest.json",
+        "calibration/shared/V1024/backlog/schedule.jsonl",
+        "calibration/shared/V16384/backlog/manifest.json",
+        "calibration/shared/V16384/backlog/schedule.jsonl",
+        "calibration/shared/V256/backlog/manifest.json",
+        "calibration/shared/V256/backlog/schedule.jsonl",
+        "calibration/shared/V4096/backlog/manifest.json",
+        "calibration/shared/V4096/backlog/schedule.jsonl",
+        "calibration/shared/V64/backlog/manifest.json",
+        "calibration/shared/V64/backlog/schedule.jsonl",
+        "client-compatibility.json",
+        "provenance.json"
+      ],
+      "physical_tree_regular_no_aliases": true,
+      "schedule_prefix_bytes_unchanged": true,
+      "all_new_schedule_indices_and_single_anchor_bodies_checked": true,
+      "entity_and_image_bytes_unchanged": true,
+      "new_traffic_log_sha256": "85bf91cc737c5108a95c2cabf94e8b7982bb115d54d852360bc583b922448c75",
+      "old_traffic_log_sha256": "062be1c1dda3a202ff2ec8f489277ce61e3ce39fe98d4deb292ee8191dc98fe9",
+      "traffic_log_changed_keys": [
+        "prepared_manifest_sha256"
+      ],
+      "traffic_entity_count": 1445,
+      "traffic_entity_maps_equal": true,
+      "processor_policy_sha256": "94db57e53c0dbae324c824bd24a6b43a072a4f7ed48c8f9bee384fece11368c5",
+      "annotator_sha256": "ccf886a248e516223c2517973dbe206cde91ba6090dcb0e95a31f70f43821db1",
+      "five_schedule_manifest_pairs_ten_leaves_sha_verified": true
+    }
+  ],
+  "CPU_validation": {
+    "author_suite_independently_rerun": {
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "elapsed_seconds": 7.497
+    },
+    "actual_client_prepare_only": {
+      "new_calibration_backlog_manifests": 10,
+      "reserved_records_each": 65536,
+      "run_calls": 0
+    }
+  },
+  "temporal_scope": "Pre-E2/E3 prospective input reserve revision. E1 had started at 16:18UTC per parent declaration; no E1 performance values or other new measured outcomes were read or used for this delta. Not pre-all-GPU. E2/E3 execution remains NOT_RUN in this review.",
+  "preserved_contract": [
+    "Calibration40s primary[5,35); same predeclared concurrency E2C64 and E3C64 low/C4 high",
+    "Original first16384 records retained byte-for-byte; same unique request namespace/index sequence, body and one-anchor entity",
+    "All warm/serial/PD seed/heldout manifests, schedules, entity prompts/generation/JPEGs and train-heldout split unchanged",
+    "E2 service reserve16384 unchanged; E3 cap128 and rate factors.7/1.1/templates unchanged",
+    "E3 original materializer/Poisson/forecast contract function AST unchanged; new static inventory SHA must be wired explicitly by root"
+  ],
+  "independence_disclosure": "Reviewer authored original E2/E3 input adapters but did not author these tail4 revisions. This is a revision-scoped independent delta review, not independent certification of the base generator. CPU feature map identity is checked, not actual native V or model runtime.",
+  "limits": [
+    "Larger finite reserve gives no offered-throughput or exhaustion guarantee; truncation/exhaustion remains INCONCLUSIVE; no result-dependent extension or reselection.",
+    "Root-owned executable plan, code freeze, new CPU traffic log wiring, stage admission and publication remain external prerequisites; this review does not dispatch or qualify GPU work.",
+    "No performance/forecast accuracy, batching, SLO, model quality or gain claim follows from source/CPU PASS."
+  ],
+  "prohibitions_observed": [
+    "No remote/GPU/SSH/Git/auth",
+    "No actual result/capture/outcome reads",
+    "No frozen/original/other-author source or prepared input edits"
+  ]
+}

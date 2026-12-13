@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "heldout_evaluation_independent_initial_review",
+  "source_cpu_verdict": "FAIL",
+  "scientific_verdict": "INCONCLUSIVE",
+  "runtime_verdict": "INCONCLUSIVE",
+  "reviewed_source_sha256": {
+    "analysis/evaluate_heldout.py": "36aefe2a4645d72e63f09d660483a4316bcdcd116ec7e6c524997573bfedcc3c",
+    "analysis/test_evaluate_heldout.py": "5e65b68b6246af3a53bffd44d9cb853c046d984218e4f15a0c89a4458d5e93b1"
+  },
+  "validation": {
+    "author_suite_independent_replay": {
+      "passed": 14,
+      "failed": 0,
+      "elapsed_seconds": 2.588
+    },
+    "independent_suite": {
+      "passed": 2,
+      "failed": 1,
+      "elapsed_seconds": 0.583,
+      "source_sha256": "d47da332b6963e84e417e235574327487294641b5b9d2edd803513da359990bb"
+    }
+  },
+  "open_findings": [
+    {
+      "id": "capture_inventory_all_runtime_leaves",
+      "scope": "Explicit parent requirement: verify all runtime leaves in sealed capture-inventory, not just report-consumed ones",
+      "counterexample": "Add unused-runtime.json; seal complete inventory; mutate this unreferenced leaf; evaluate still returns twelve qualified cells and never records the leaf SHA",
+      "expected": "Reject or mark source integrity INCONCLUSIVE on the stale sealed runtime leaf",
+      "disposition": "Sent to author and parent; author-only bounded repair pending"
+    }
+  ],
+  "positive_checks": [
+    "Actual reducer synthetic file_fixture plus token_log -> analyze -> evaluate_cell preserved real completion_windows, latency, SLO, native_E_ready schema and zero denominator semantics",
+    "E3 min(reference,frozen_lambda) does not reselect from capped ties",
+    "Incomplete split retains raw metrics and leaves entire oracle/regret unknown"
+  ],
+  "independence": "Reviewer did not author this evaluator, forecaster or reducer; participated in upstream harness and E1/E2/E3 input work. This review is source/CPU consistency, not independent certification of the whole execution stack.",
+  "prohibitions_observed": [
+    "no actual heldout/capture reads",
+    "no network/SSH/auth/GPU/Git",
+    "no other-author source edits"
+  ]
+}
