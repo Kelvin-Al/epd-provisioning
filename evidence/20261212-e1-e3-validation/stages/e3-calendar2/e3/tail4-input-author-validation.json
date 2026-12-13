@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "kind": "pre_GPU_calibration_reserve_tail4_author_delta",
+  "stage": "E3",
+  "source_state": "PAUSED_FOR_INDEPENDENT_REVIEW",
+  "authorship": "Bounded implementation author; did not author the original input recipe. Separate peer review required. No new performance or native observation was read.",
+  "source_sha256": {
+    "e3/prepare_inputs_tail4.py": "987cbf8c8ac9ed965ad5751b3424d9ad5e8ecb8bc6c4a75ae0ad35038d939f71",
+    "validator/test_calibration_tail4_inputs.py": "6e8bfac7d3597c0ffa1056a555f9d3cf8e45d24f0d1f1b039ada56409b9026d0"
+  },
+  "original_sources_preserved": {
+    "e3/prepare_inputs.py": "e30a10cf452cd6f442c487be60540506fab4fbd81e2538260b2760584537f3b1",
+    "e3/history/prepare_inputs-before-cal-tail4.py": "e30a10cf452cd6f442c487be60540506fab4fbd81e2538260b2760584537f3b1"
+  },
+  "old_prepared_directory": "e3/prepared-v2",
+  "new_prepared_directory": "e3/prepared-v3-tail4",
+  "delta": {
+    "old_manifest_sha256": "b71dcf3c91aed303a27322ffb975a8244ab9ee913b0d64f0ba683baabc26e551",
+    "new_manifest_sha256": "6af6241d76cbb4b503600bb4383b682392c0c6659be845f9155690a39276ea4f",
+    "common_leaves": 772,
+    "unchanged_common_leaves": 760,
+    "changed_common_leaves": [
+      "calibration/shared/V1024/backlog/manifest.json",
+      "calibration/shared/V1024/backlog/schedule.jsonl",
+      "calibration/shared/V16384/backlog/manifest.json",
+      "calibration/shared/V16384/backlog/schedule.jsonl",
+      "calibration/shared/V256/backlog/manifest.json",
+      "calibration/shared/V256/backlog/schedule.jsonl",
+      "calibration/shared/V4096/backlog/manifest.json",
+      "calibration/shared/V4096/backlog/schedule.jsonl",
+      "calibration/shared/V64/backlog/manifest.json",
+      "calibration/shared/V64/backlog/schedule.jsonl",
+      "client-compatibility.json",
+      "provenance.json"
+    ],
+    "image_files": 725,
+    "image_and_entity_bytes_unchanged": true,
+    "prefix_checks": [
+      {
+        "manifest": "calibration/shared/V1024/backlog/manifest.json",
+        "old_schedule_sha256": "0c38b4af9d071397da7c35658455dfe510c68bf2cd47fa7bba5325f9f42b1c0c",
+        "new_schedule_sha256": "27b38edc48d0a32fe21d55be090d5faa79a350b490ced48e0e0b4895a60f8b6b",
+        "old_prefix_bytes": 3331226,
+        "old_prefix_sha256": "0c38b4af9d071397da7c35658455dfe510c68bf2cd47fa7bba5325f9f42b1c0c",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      },
+      {
+        "manifest": "calibration/shared/V16384/backlog/manifest.json",
+        "old_schedule_sha256": "0fac66f7553eaf38119866f2484fecd8c4c7eb32b8eda519d624e11d73a12429",
+        "new_schedule_sha256": "696b0777806e1ad5ecd22d45ea29a0c55ded8f4cc9fd10f4b44040ba0726cbbc",
+        "old_prefix_bytes": 3363994,
+        "old_prefix_sha256": "0fac66f7553eaf38119866f2484fecd8c4c7eb32b8eda519d624e11d73a12429",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 4
+      },
+      {
+        "manifest": "calibration/shared/V256/backlog/manifest.json",
+        "old_schedule_sha256": "7383c768483bf23e9a11e29bbbab97d2d4fcc524e1cd9cfb9f1e0ddeb0f8f055",
+        "new_schedule_sha256": "884979516f34e9ec57213781b741c19cba2d13ec3e02ddfa415f1e040f79429c",
+        "old_prefix_bytes": 3298458,
+        "old_prefix_sha256": "7383c768483bf23e9a11e29bbbab97d2d4fcc524e1cd9cfb9f1e0ddeb0f8f055",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      },
+      {
+        "manifest": "calibration/shared/V4096/backlog/manifest.json",
+        "old_schedule_sha256": "321ed112d3e34fcca6c95859014d8ae009ebb9f2be4fc38f04e9fb7a906a5f15",
+        "new_schedule_sha256": "24667eb9f514c128b760f1304d0c9602f98b83542d8a6ac85e93de40884e488f",
+        "old_prefix_bytes": 3331226,
+        "old_prefix_sha256": "321ed112d3e34fcca6c95859014d8ae009ebb9f2be4fc38f04e9fb7a906a5f15",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 4
+      },
+      {
+        "manifest": "calibration/shared/V64/backlog/manifest.json",
+        "old_schedule_sha256": "c383aa44df1ceabd2cd415a48dd7b937b115e54f948de37d370f8704ab50844f",
+        "new_schedule_sha256": "a9d281b83017ea4061b2f020b94d815cefcfc914d50dcbd249126ec89a2c1c61",
+        "old_prefix_bytes": 3265690,
+        "old_prefix_sha256": "c383aa44df1ceabd2cd415a48dd7b937b115e54f948de37d370f8704ab50844f",
+        "old_records": 16384,
+        "new_records": 65536,
+        "old_prefix_byte_equal": true,
+        "clock_s": [
+          40,
+          5,
+          35
+        ],
+        "max_inflight": 64
+      }
+    ]
+  },
+  "all_common_leaf_comparison": {
+    "path": "e3/tail4-common-leaf-comparison.json",
+    "sha256": "abe7d8132e38d625202c7a6b9049ede9bcbb7bfd080448496e33394ef8b7c839"
+  },
+  "source_function_AST_checks": {
+    "changed_functions_only": [
+      "prepare"
+    ],
+    "all_other_functions_identical": true,
+    "E3_runtime_materializer_original_source_unchanged": true
+  },
+  "reserve_policy": {
+    "old_actual_calibration_backlog_slots": 16384,
+    "new_calibration_backlog_slots": 65536,
+    "E2_service_slots_unchanged": 16384,
+    "calibration_duration_seconds": 40,
+    "calibration_primary_interval_seconds": [
+      5,
+      35
+    ],
+    "C_unchanged": "E2C64; E3C64 at V64/256/1024 and C4 at V4096/16384",
+    "warm_serial_images_entities_body_seed_and_generation_policy": "All unchanged, proved by complete common-leaf bytes and exact prefix comparison.",
+    "exhaustion": "A finite reserve is not an offered rate or capacity claim. Exhaustion/short clock remains INCONCLUSIVE; no further result-based extension or resampling is authorized.",
+    "stale_protocol_prose": "An earlier draft mentions8192 slots; the actual unchanged old input artifacts contain16384. Root-owned prospective plan/input-reserve-amendment will supersede the reserve before GPU; old protocol/review hashes are not edited here."
+  },
+  "CPU_validation": {
+    "test_command": "python -B -X utf8 validator/test_calibration_tail4_inputs.py",
+    "test_methods": 4,
+    "passed": 4,
+    "failed": 0,
+    "actual_frozen_client_prepare_manifests_during_build": 17,
+    "fresh_client_prepare_65536_backlogs": 5,
+    "new_native_visual_tokens": "All null; image/header targets are not native measurement.",
+    "runtime_client_run_calls": 0,
+    "network_remote_Git_GPU_calls": 0,
+    "generator_versions": {
+      "JPEG": {
+        "optimize": false,
+        "progressive": false,
+        "quality": 85,
+        "subsampling": 2
+      },
+      "algorithm": "NumPy Generator(PCG64(seed)).integers(0,256,(side,side,3),dtype=uint8)",
+      "numpy": "2.4.6",
+      "pillow": "12.3.0",
+      "seed_formula": "612130100+anchor_ordinal*1000",
+      "source_RGB_and_decoded_JPEG_RGB_SHA_recorded": true
+    }
+  },
+  "rebuild_API": {
+    "recipe": "e3/prepare_inputs_tail4.py",
+    "function": "prepare",
+    "output_must_be_fresh": true,
+    "E3_source_cohort": "Original e2/prepared fdc40ee..., original e2/prepare_inputs.py e24b4...; not the new E2 tail tree.",
+    "runtime_E3_materializer": "Keep original e3/prepare_inputs.py materialize with explicit new static-manifest SHA; dynamic templates/cap128/factors.7,1.1 are unchanged."
+  },
+  "runtime_and_publication_wiring": "Root owns new CPU traffic logs, executable plans/protocol amendment, bundle canonical mappings and freezes. This author did not change those files.",
+  "scientific_verdict": "INCONCLUSIVE",
+  "actual_runtime_qualification": "INCONCLUSIVE",
+  "source_CPU_author_verdict": "PASS"
+}

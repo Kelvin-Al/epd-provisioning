@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "scope": "Independent bounded source/API and mocked CPU review of root-authored E2/E3 stage integration, before stage source freeze",
+  "source_CPU_review_verdict": "PASS",
+  "dispatch_readiness": "INCONCLUSIVE",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Not author of these new host/controller/stage_runner integration files. Author of E1/E2/E3 inputs and earlier harness/controller dependencies; review is not independent whole-stack or actual runtime certification.",
+  "reviewed_source_sha256": {
+    "patch/execution/host.py": "297ffa7b7a8d8f6e8b812b389d83db1fd33f0d0e00c5377b13cf29ca3c04f121",
+    "patch/execution/controller.py": "b55c091cb23c6a32397eb3eba384b917914be12db0ffb7ca559b2eba45621711",
+    "patch/execution/stage_runner.py": "fcb069a82631ab49fcb528444c601f5dafce186a5d5d675e04067ea6f6077a1b",
+    "validator/test_stage_execution_independent.py": "4d975bc1f6f85daf2117fbd2a42e1fe2f8036ba31666eba871fda0d8083dbd49",
+    "e3/single_pd_profile.py": "c15155b2b73159642c1d353c99934826ada4fc87eb284ceda707abc7a6c18e0b",
+    "plan/e2-run.json": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "plan/e3-run.json": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347"
+  },
+  "independent_CPU_tests": {
+    "file": "validator/test_stage_execution_independent.py",
+    "tests": 14,
+    "passed": 14,
+    "skipped": 0,
+    "reported_seconds": 0.119,
+    "actual_subprocess_network_GPU": false
+  },
+  "plan_snapshot_checks": {
+    "PD_clock30_10_30_denominator20_and_original_drain30": true,
+    "E2_six_counterbalanced_fresh_layouts": true,
+    "E3_second_split192_before64": true,
+    "E3_fixed16_warm_only_low_each_output": true,
+    "E2_settings_and_clocks": true,
+    "E3_settings_and_defaults": true,
+    "shared_cap20_and_calendar22UTC": true,
+    "requests6000_7440": true,
+    "current_draft_ledger_is_explicitly_not_dispatchable": true
+  },
+  "resource_arithmetic": {
+    "E1_request_seconds": 4080,
+    "E2_request_seconds": 6000,
+    "E3_request_seconds": 7440,
+    "all3_requested_reserved_GPUh": 19.466666666666665,
+    "cap_reserved_GPUh": 20,
+    "remaining_nominal_GPUh_before_actual_prior_reconciliation": 0.533333333333335,
+    "meaning": "Worst requested three module reservations, not actual spent. Every accepted earlier reservation, cancellation and failed GPU job still belongs to the reconciled ledger."
+  },
+  "resolved_findings": [
+    {
+      "problem": "E2/E3 draft/missing prior ledger could be interpreted as zero.",
+      "fix": "host.prior_charge now requires RECONCILED_TERMINAL and an explicit list for later stages; terminal, cost and duplicate-ID checks remain. Draft current plans are therefore not dispatch approval.",
+      "independent_negative_mocks_passed": true
+    },
+    {
+      "problem": "Existing/stale or malformed ACK and mutable marker payload could bypass the prospective boundary.",
+      "fix": "Both gates reject pre-existing ACK, require40hex public_commit and every marker field, enforce deadline after wait, rehash current forecast. Dynamic gate also rehashes inventory and verifies all leaves before heldout.",
+      "independent_negative_mocks_passed": true
+    },
+    {
+      "problem": "Partial stage lacked explicit planned/attempted/closed enumeration.",
+      "fix": "planned-execution enumerates all deployments/waves before run; profile writes manifest/SHA/clock/action attempt marker before client. Closed-index is written only after deployment closure/reduction; missing attempt or closed evidence is not a success.",
+      "independent_negative_mocks_passed": true
+    }
+  ],
+  "verified_API_contracts": {
+    "measured_clocks": "run_client compares manifest protocol fields; profile rejects end before start+duration. Full nonserial window+original30s combined drain must fit admission. Drain uses original client start+duration+30 rather than adding30 to return time.",
+    "request_limited_serial": "Serial counts are checked against fixed schedule length. The nominal120/240 safety ceiling is not asserted as an observed full measurement clock; short warm/serial completion is explicit.",
+    "PD_reference": "SinglePD v10230s admission, primary[10,30)20s and start+60s deadline. Runner65s process timeout includes5s process tolerance and cannot extend backend drain. C32 precedes C64 and never substitutes a missing primary.",
+    "metadata": "Calibration Pool explicitly calibration_only=True, encoder selection/nativeon and PDoff; real encoder_metadata source/first-occurrence and retained source evidence remains the reviewed singlePD helper responsibility.",
+    "freeze_sequence": "All calibration Pools close before reduction and forecast; first public ACK precedes any heldout. E3 materialization uses pinned forecast/static identity and requires separate immutable dynamic input ACK before any fresh heldout Pool.",
+    "E3_warm16": "Plan low wave per output uses the fixed16 PD seed entities and120s caller limit; high wave has no new warm. Mock verifies16 accepted and an incorrect12 expectation rejected.",
+    "KV_observation": "record_pd_kv runs only after Pool closes, reads pd-*.log with reviewed literal kv_metadata and writes derived records. Empty/absent native values are unknown, not0 or invented byte capacity; no fit depends on this record.",
+    "closure": "Source row reductions happen after Pool reaping/cache removal/idle checks. Actual fresh environment and birth-bound ownership remain upstream runtime evidence. Host effective end clamps scheduler end, TimeLimit and hard stop, without using30s scheduler tolerance as extra runtime."
+  },
+  "remaining_pre_dispatch_prerequisites": [
+    "Populate and freeze complete actual earlier-job ledger after all relevant jobs are terminal; private operator must match every accepted campaign receipt, not just rows convenient to the budget.",
+    "Freeze each stage source/plan/model/input identity and verify actual Slurm allocation and fresh source/runtime/CPU4H80032logical2+30 before running.",
+    "Root must independently publish and approve exact forecast and dynamic input markers. This local review does not contact Git or certify an actual public commit.",
+    "Raw attempt, failure, partial phase, cost and missing-cell records must remain available in final capture;14mocks do not establish actual GPU completion."
+  ],
+  "dependency_reviews": {
+    "single_PD_v102_review_sha256": "39ba38ecf2a8444edf1e2944a8377dbcafcb8eb3d79a6f6787f05e035ab4aa1b",
+    "Pool_default_processor_review_sha256": "1678ee26041ae18c9970043525ce7a00306cd77288a179bbcb1518e397262ab3"
+  },
+  "operations": {
+    "remote": 0,
+    "GPU": 0,
+    "Git": 0,
+    "author_source_modifications": 0,
+    "owned_outputs": [
+      "validator/test_stage_execution_independent.py",
+      "validator/stage-execution-independent-review.json"
+    ]
+  }
+}
