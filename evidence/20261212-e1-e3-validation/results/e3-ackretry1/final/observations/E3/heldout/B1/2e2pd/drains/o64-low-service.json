@@ -1,0 +1,229 @@
+{
+  "complete": true,
+  "observations": [
+    {
+      "time_ns": 1741784626101112,
+      "queues_zero": true,
+      "light": {
+        "complete": true,
+        "pending_work": 0,
+        "active_API_calls": 0,
+        "issues": [],
+        "scope": "Observed API/media/processor/Python worker quiescence; no native-ready or CUDA timestamp fabricated"
+      },
+      "proxy": {
+        "complete": true,
+        "active_proxy_calls": 0,
+        "issues": []
+      },
+      "metrics": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "port": 23473,
+          "start_ns": 1741783545011940,
+          "end_ns": 1741783549942710,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.7971381780033338e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        },
+        {
+          "role": "encoder",
+          "instance": 2,
+          "port": 23474,
+          "start_ns": 1741783549944210,
+          "end_ns": 1741783555338244,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.7971381778528807e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 1,
+          "port": 23475,
+          "start_ns": 1741783555339337,
+          "end_ns": 1741783560242345,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.7971381975062163e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "port": 23476,
+          "start_ns": 1741783560243329,
+          "end_ns": 1741783564997570,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.797138194944695e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        }
+      ],
+      "consecutive_empty_observations": 1,
+      "observed_before_deadline": true
+    },
+    {
+      "time_ns": 1741785960287511,
+      "queues_zero": true,
+      "light": {
+        "complete": true,
+        "pending_work": 0,
+        "active_API_calls": 0,
+        "issues": [],
+        "scope": "Observed API/media/processor/Python worker quiescence; no native-ready or CUDA timestamp fabricated"
+      },
+      "proxy": {
+        "complete": true,
+        "active_proxy_calls": 0,
+        "issues": []
+      },
+      "metrics": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "port": 23473,
+          "start_ns": 1741784882659512,
+          "end_ns": 1741784887474808,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.7971381780033338e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        },
+        {
+          "role": "encoder",
+          "instance": 2,
+          "port": 23474,
+          "start_ns": 1741784887475923,
+          "end_ns": 1741784892747721,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.7971381778528807e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 1,
+          "port": 23475,
+          "start_ns": 1741784892748417,
+          "end_ns": 1741784897465537,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.7971381975062163e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "port": 23476,
+          "start_ns": 1741784897466352,
+          "end_ns": 1741784902191184,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 1.797138194944695e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 3153.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<REMOTE_HOME>/<REMOTE_USER>-epd-plan-PSmjqp/hf-cache/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a\"} 0.0"
+          ]
+        }
+      ],
+      "consecutive_empty_observations": 2,
+      "observed_before_deadline": true
+    }
+  ]
+}
