@@ -1,0 +1,172 @@
+{
+  "CPU_tests": {
+    "Python": "3.14.6",
+    "checks": [
+      {
+        "command": "python -B -X utf8 -m unittest test_pd_v2 -v",
+        "elapsed_seconds": 2.404,
+        "exit_code": 0,
+        "output": "test_changed_helper_cannot_keep_old_external_binding (test_pd_v2.AdapterTests.test_changed_helper_cannot_keep_old_external_binding) ... ok\ntest_full_bound_no_plateau_uses_only_highest_finite_fallback_INCONCLUSIVE (test_pd_v2.AdapterTests.test_full_bound_no_plateau_uses_only_highest_finite_fallback_INCONCLUSIVE) ... ok\ntest_full_bound_synthetic_graph_positive (test_pd_v2.AdapterTests.test_full_bound_synthetic_graph_positive) ... ok\ntest_missing_level_unqualified_status_and_changed_bound_helper_reject (test_pd_v2.AdapterTests.test_missing_level_unqualified_status_and_changed_bound_helper_reject) ... ok\ntest_rehash_raw_journal_cannot_rescue_short_generation (test_pd_v2.AdapterTests.test_rehash_raw_journal_cannot_rescue_short_generation) ... ok\ntest_rehash_raw_run_cannot_rescue_short_clock_or_failed_status (test_pd_v2.AdapterTests.test_rehash_raw_run_cannot_rescue_short_clock_or_failed_status) ... ok\ntest_rehash_summary_cannot_rescue_wrong_count_or_thirds_or_selection (test_pd_v2.AdapterTests.test_rehash_summary_cannot_rescue_wrong_count_or_thirds_or_selection) ... ok\ntest_SSE_requires_http_full_length_TYPED_usage_and_completion_order (test_pd_v2.ClockAndSSETests.test_SSE_requires_http_full_length_TYPED_usage_and_completion_order) ... ok\ntest_primary_and_run_thirds_half_open_boundaries (test_pd_v2.ClockAndSSETests.test_primary_and_run_thirds_half_open_boundaries) ... ok\ntest_strict_full_clock_status_no_old_bypass (test_pd_v2.ClockAndSSETests.test_strict_full_clock_status_no_old_bypass) ... ok\ntest_terminal_failures_retained_but_malformed_status_rejected (test_pd_v2.ClockAndSSETests.test_terminal_failures_retained_but_malformed_status_rejected) ... ok\ntest_measure_CLI_cannot_exit_success_for_failed_full_length_status (test_pd_v2.ExecutionClockTests.test_measure_CLI_cannot_exit_success_for_failed_full_length_status) ... ok\ntest_measure_exercises_full120_second_fake_clock_not_old60_timeout (test_pd_v2.ExecutionClockTests.test_measure_exercises_full120_second_fake_clock_not_old60_timeout) ... ok\ntest_runner_all12_levels_and_strict_short_clock_fail_before_drain (test_pd_v2.ExecutionClockTests.test_runner_all12_levels_and_strict_short_clock_fail_before_drain) ... ok\ntest_runner_does_not_shorten_level_when_only210_seconds_remain (test_pd_v2.ExecutionClockTests.test_runner_does_not_shorten_level_when_only210_seconds_remain) ... ok\ntest_early_flat_then_late_growth_does_not_qualify (test_pd_v2.SelectorTests.test_early_flat_then_late_growth_does_not_qualify) ... ok\ntest_exact_five_percent_boundary_and_monotonic_drops (test_pd_v2.SelectorTests.test_exact_five_percent_boundary_and_monotonic_drops) ... ok\ntest_missing_duplicate_bad_qualification_or_arithmetic_abstains (test_pd_v2.SelectorTests.test_missing_duplicate_bad_qualification_or_arithmetic_abstains) ... ok\ntest_terminal_plateau_min_not_best_earlier_level (test_pd_v2.SelectorTests.test_terminal_plateau_min_not_best_earlier_level) ... ok\ntest_zero_is_finite_fallback_never_imputed_plateau (test_pd_v2.SelectorTests.test_zero_is_finite_fallback_never_imputed_plateau) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 2.107s\n\nOK\n"
+      },
+      {
+        "command": "python -B -m ruff check single_pd_profile_v2.py pd_sweep_runner.py read_PD_v2_snippet.py test_pd_v2.py validate_preparation.py",
+        "elapsed_seconds": 0.081,
+        "exit_code": 0,
+        "output": "All checks passed!\n"
+      }
+    ],
+    "errors": 0,
+    "failures": 0,
+    "tests": 20
+  },
+  "author_relationship": "Author implementation and synthetic CPU tests; no independent review is claimed. Reviewer previously authored a separate NNLS model/interface; this PD correction is a distinct slice.",
+  "checks_exercised": [
+    "Terminal plateau versus early false plateau;5percent exact boundary and monotonic drops;zero finite fallback;missing/duplicate/unqualified/type/arithmetic abstention.",
+    "Actual120-second fake monotonic execution and exact210-second combined clock; direct measure CLI rejects failed status; runner twelve levels and no-short-clock/budget bypass.",
+    "Typed full-length HTTP200/DONE/usage/event order; failures retained and unknown statuses rejected; half-open third boundaries.",
+    "Synthetic source-bound predictor positive plateau and finite fallback; changed helper, rehashed wrong primary count/third/selector, rehashed short raw clock, failed raw status, and rehashed short generation reject."
+  ],
+  "fixed_policy": {
+    "PD_server_max_num_seqs_unchanged": 128,
+    "admission_seconds": 120,
+    "deployment_cleanup_reserve_seconds": 45,
+    "diagnostics": "All adjacent deltas/candidate triples/monotonic drops; primary30s thirds and whole-run40s thirds with exact SSE completion counts/rates.",
+    "invocation_limit_seconds": 215,
+    "levels": [
+      32,
+      64,
+      96,
+      128,
+      192,
+      256
+    ],
+    "missing_or_unqualified_level": "ABSTAIN; no finite fallback or partial-level rescue.",
+    "no_plateau": "Only finite measuredC256 fallback, primary and plateau qualification INCONCLUSIVE.",
+    "outputs": [
+      64,
+      192
+    ],
+    "plateau_steps": "Only128to192 and192to256; each absolute change / preceding positive rate <=5percent.",
+    "primary_interval_seconds": [
+      30,
+      120
+    ],
+    "primary_mu": "Minimum finite measured rate across128/192/256 if both terminal steps qualify; exact ties lowestC.",
+    "primary_seconds": 90,
+    "shared_client_backend_drain_seconds": 90,
+    "total_level_clock_seconds": 210
+  },
+  "function_AST_delta": {
+    "AST_changed_functions": [
+      "owned_file",
+      "sse_success",
+      "export_seeds",
+      "prepare_level",
+      "summarize_level",
+      "summarize",
+      "main"
+    ],
+    "AST_identical_functions": [
+      "sha",
+      "read",
+      "records",
+      "write_new",
+      "traces",
+      "select_pd",
+      "rewrite_function",
+      "embedding_header",
+      "source_context",
+      "request_body",
+      "deactivate",
+      "counter",
+      "metric_sample",
+      "api_overlap",
+      "producer_identity",
+      "kv_metadata"
+    ],
+    "added_functions": [
+      "select_reference",
+      "validate_run_clock",
+      "completion_intervals",
+      "journal_status_checks"
+    ]
+  },
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "immutable_freeze_sha256": "adc276c6ddc27f2afb0001b8ce3884c4b31008e193ec0844285f68f136ac2fb7",
+  "immutable_reference_sha256": {
+    "e3/single_pd_profile.py": "c15155b2b73159642c1d353c99934826ada4fc87eb284ceda707abc7a6c18e0b",
+    "patch/execution/stage_runner.py": "fcb069a82631ab49fcb528444c601f5dafce186a5d5d675e04067ea6f6077a1b",
+    "patch/harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "patch/harness/pool.py": "a10a6b751181e1b858156d7823b02de8c43874437e6e69dc50c3f1d75bb37f20",
+    "patch/harness/runtime_hook.py": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece",
+    "patch/harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "predictor/freeze_forecast.py": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b"
+  },
+  "integration": {
+    "index_external_source_paths": {
+      "helper": "code/e3/single_pd_profile_v2.py"
+    },
+    "output_kind": "single_PD_sweep_reference_v2",
+    "output_schema_version": 2,
+    "predictor": "Replace original read_PD with read_PD_v2_snippet.py definition and import ast; original predictor namespace supplies existing helpers.",
+    "runner": "pd_sweep_runner.pd_measurements(common,root,code,inputs,pool,cpus,specs,stop,arm_end,profile_fn=profile)",
+    "runner_post_close_import": "import single_pd_profile_v2 as pd",
+    "runtime_files": [
+      "code/e3/single_pd_profile_v2.py",
+      "code/e3/pd_sweep_runner.py"
+    ],
+    "summary_filename": "pd-reference.json"
+  },
+  "kind": "prospective_E3_PD_sweep_author_CPU_preparation",
+  "limits": [
+    "CPU/source preparation is not runtime or scientific acceptance. No physical peak, compute-bound, Eq17, SLO-safe or zero-failure claim.",
+    "PD C192/256 are configured client lanes under unchanged server128 and may queue; active sequence count is not inferred.",
+    "The predictor adapter rehashes original source bindings and replays client SSE/clock arithmetic, while native/cache physical ownership remains covered by the helper source checks and full capture; it is not independent weight/runtime qualification.",
+    "All source changes require a new candidate/source freeze and governing plan before any future measurement. Parent owns integration, independent review, ledger/access and actual admission."
+  ],
+  "not_performed": [
+    "No GPU, job or resource request",
+    "No network, SSH, Git or publication",
+    "No installation or model download",
+    "No actual calibration, heldout measurement, parent evaluation, live status or outcome read",
+    "No shared/campaign/frozen source, coefficient, gate or prior report edit"
+  ],
+  "resource_math": {
+    "excluded_costs_still_required": "Both seed production caps, full deployment startup/cleanup, collection/idle/ACK and every allocated second. Expected runtime and actual ledger fit are unknown.",
+    "four_GPU_hours_for_subprocess_ceilings_only": 2.8666666666666667,
+    "total_observation_plus_max_drain_seconds": 2520,
+    "twelve_max_shared_drain_seconds": 1080,
+    "twelve_observation_seconds": 1440,
+    "twelve_subprocess_ceiling_seconds": 2580
+  },
+  "runtime_scientific_verdict": "INCONCLUSIVE",
+  "schema_version": 1,
+  "source_CPU_verdict": "PASS",
+  "source_sha256": {
+    "INTEGRATION.md": {
+      "bytes": 7255,
+      "sha256": "0a536b5063d9f7f9327e2392f845f2d81f763e80a9296655567aabe476e955f3"
+    },
+    "pd_sweep_runner.py": {
+      "bytes": 3783,
+      "sha256": "bd327814ddc2d50434770fb9fc6efbbb35bafd40765362febbb16bcd9e2605ee"
+    },
+    "read_PD_v2_snippet.py": {
+      "bytes": 14451,
+      "sha256": "9629e0cdade1fd1529591383d87671579508820ba0d0af6e11a5d47288ea055f"
+    },
+    "single_pd_profile_v2.py": {
+      "bytes": 67311,
+      "sha256": "d7853e87bfc7ee271a7c835ccf9ba9a8d65b753fe408865777cc1c99b7310141"
+    },
+    "test_pd_v2.py": {
+      "bytes": 34503,
+      "sha256": "12a19209b63f4296c63adb6faab3848e9cfbe31a8f992582c18707b9105460f3"
+    },
+    "validate_preparation.py": {
+      "bytes": 10192,
+      "sha256": "1d584007844f5e62ef9ccb19dba68a36b1b5c141129b066910294d40101138db"
+    }
+  },
+  "status": "PAUSED_FINAL"
+}

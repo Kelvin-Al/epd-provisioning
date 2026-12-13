@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "kind": "traffic_and_static_inputs_independent_source_CPU_review",
+  "reviewer_scope": "Reviewer did not author traffic_features.py or E2/E3 input adapters; reviewer authored earlier pool/hooks/client-related measurement code and the single-PD helper. This is not external independent scientific certification.",
+  "source_sha256": {
+    "predictor/traffic_features.py": "ccf886a248e516223c2517973dbe206cde91ba6090dcb0e95a31f70f43821db1",
+    "plan/smart-resize-source.json": "7cd35e1637fcaa547a32f932a8ee5eba8f0c66ed693cd853ede50a7b2f1219e5",
+    "plan/resize-source-lineage.json": "4c29132119b03a9b8adb3845a04ca5459061c390b3c5b6724b06cc458fd2ab47",
+    "plan/e2-processor-policy.json": "cce4a5f4cce0442504728695641c7569a1507ac47380ce85b0aa755c1a1c60d3",
+    "plan/e3-processor-policy.json": "94db57e53c0dbae324c824bd24a6b43a072a4f7ed48c8f9bee384fece11368c5",
+    "plan/e2-traffic-features.json": "e303a4325db8125d4be52d2db1514bf9265b4257f573e319bf15ec46631839e5",
+    "plan/e3-traffic-features.json": "062be1c1dda3a202ff2ec8f489277ce61e3ce39fe98d4deb292ee8191dc98fe9",
+    "plan/9b-processor-metadata.json": "f0d9ec792ac0b8613791a0012d4f8ee040102ff23b94809cc60f7b963a692e71",
+    "plan/9b-model-identity.json": "d7d5799949cbdec5a75c7bbbed275a8be7e722949bdd7efb4b84a0563609aded",
+    "e2/prepare_inputs.py": "e24b4b6934f8da2f15cb0fe14496df45dc707110f702026b2b342733e5619d72",
+    "e2/cpu-consistency.json": "59cf29b8f174257e738b89aeae19169d9519d666c087a27a40b47bfbd61f189e",
+    "e2/prepared/prepared-manifest.json": "fdc40ee115ee0bc48db05e01ff8e6798e06396366de96f7435d1d9a1b7947775",
+    "e2/prepared/entities.jsonl": "360e805c684f40d076b02d39a7a1becf2be36422446a6d2d02c37d9ce2450e42",
+    "e3/prepare_inputs.py": "e30a10cf452cd6f442c487be60540506fab4fbd81e2538260b2760584537f3b1",
+    "e3/test_prepare_inputs.py": "ad6465e3856d0fa0b6c2c007c99e7a95bf28082d43830c7f2fa032dc0248e100",
+    "e3/input-author-validation.json": "1cdb22b6bc8a6be27dd57b8ef5e17d20104b1cecc7db305a2e8b5c19502c00de",
+    "e3/prepared-v2/prepared-manifest.json": "b71dcf3c91aed303a27322ffb975a8244ab9ee913b0d64f0ba683baabc26e551",
+    "e3/prepared-v2/entities.jsonl": "15cd703ba6a3c7c54a4284b8a93e30f75321145bcd3ff93ad21b25f8193afe6e",
+    "e1/prepared/prepared-manifest.json": "e7b90d608e0279be08ebb1908709bcef9d705e4c152481207aa8345fc808cdbc",
+    "e1/prepared/entities.jsonl": "053a1673db8f12429f4423692f6e8aed2f9cb71bc9efb6354ac020f3747d2428",
+    "patch/harness/client_v2.py": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "patch/harness/wire_v2.py": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "validator/test_traffic_features_review.py": "d6f731d29f6cfecd9555ad744695185ff442f06a93238b8b008ebb4c487f8456",
+    "validator/audit_traffic_inputs.py": "69153c4e0af98ad62e059ff6430c53e87bc0458c265b21133b3ea5ffec0fdfcb"
+  },
+  "catalog_checks": {
+    "e2": {
+      "inventory_leaves": 775,
+      "physical_images": 728,
+      "entities": 733,
+      "CPU_expected_V_range": [
+        1,
+        7744
+      ],
+      "unknown_CPU_geometry": 0,
+      "all_native_V_null": true,
+      "independent_wire_reconstructions": 733
+    },
+    "e3": {
+      "inventory_leaves": 772,
+      "physical_images": 725,
+      "entities": 1445,
+      "CPU_expected_V_range": [
+        64,
+        16384
+      ],
+      "unknown_CPU_geometry": 0,
+      "all_native_V_null": true,
+      "independent_wire_reconstructions": 1445
+    }
+  },
+  "actual_client_compatibility": {
+    "e2": {
+      "manifests": 21,
+      "reserved_schedule_rows_parsed": 114924,
+      "scope": "prepare_inputs only; reserved rows are not HTTP offers or successes"
+    },
+    "e3": {
+      "manifests": 17,
+      "reserved_schedule_rows_parsed": 82132,
+      "scope": "prepare_inputs only; reserved rows are not HTTP offers or successes"
+    }
+  },
+  "split_checks": {
+    "real_PD_calibration_rows": 16,
+    "real_heldout_rows": 704,
+    "unique_PD_wire_images": 16,
+    "unique_heldout_wire_images": 691,
+    "original_source_SHA_overlap": 0,
+    "wire_image_SHA_overlap": 0,
+    "prompt_SHA_overlap": 0,
+    "historical_duplicate_rows_retained": true,
+    "blind_new_dataset": false,
+    "E2_synthetic_calibration_physical_images": 5,
+    "E2_synthetic_heldout_physical_images": 3,
+    "E2_synthetic_seed_RGB_JPEG_overlap": 0,
+    "E3_output_variants_same720_source_rows": true
+  },
+  "E3_static_dynamic_boundary": {
+    "static_templates": 4,
+    "template_cap": 128,
+    "actual_client_rejected_all_templates": true,
+    "source_review": "Fresh output; every static leaf and frozen forecast/source leaf rehashed before and after; physical xb copies, no hardlinks; complete dynamic inventory distinct from copied static inventory; output-specific positive rates and .7/1.1 multipliers; whole schedule-size overflow rejected, no truncation/resampling.",
+    "synthetic_materializer_suite": {
+      "tests_passed": 8,
+      "tests_failed": 0,
+      "scope": "Fictitious source-bound forecasts only; no actual forecast or heldout outcomes read."
+    }
+  },
+  "boundary_tests": {
+    "tests_passed": 6,
+    "tests_failed": 0,
+    "random_geometry_cases_requested": 200,
+    "scope": "Copied source fingerprint, positive-policy validation, aspect rejection, missing header, factor28/32 and low/high geometry; no native model invocation."
+  },
+  "findings": [
+    {
+      "severity": "limitation",
+      "id": "CPU_GEOMETRY_NOT_NATIVE_PROCESSOR",
+      "detail": "Header geometry/source replay does not qualify actual9B AutoProcessor dispatch, RGB transforms, rendering, native visual tokens, forward/cache coverage, throughput or quality. All actual_visual_tokens remain null."
+    },
+    {
+      "severity": "nonblocking_robustness",
+      "id": "ANNOTATOR_REVERSED_POSITIVE_BOUNDS",
+      "detail": "annotate validates each positive integer but does not explicitly reject min_pixels>max_pixels. Both reviewed actual policies are ordered and independently checked; no current input affected."
+    },
+    {
+      "severity": "integration_resolved_pending_independent_review",
+      "id": "E3_POOL_EMPTY_DEFAULT_OVERRIDE",
+      "detail": "Old local pool rejected required9B empty mm override. Separate bounded author revision now accepts this only for the9B repository, leaving frozen E1 bytes unchanged; this review does not independently certify that author change."
+    }
+  ],
+  "verdict": {
+    "source_and_CPU_input_consistency": "PASS",
+    "actual_processor_and_runtime": "INCONCLUSIVE",
+    "scientific_or_service_claim": "INCONCLUSIVE"
+  },
+  "no_remote_network_GPU_calls": true,
+  "author_sources_or_frozen_inputs_modified": false
+}

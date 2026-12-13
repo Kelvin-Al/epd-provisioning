@@ -1,0 +1,11 @@
+{
+  "kind": "Pre-allocation CPU validation, not GPU measurements",
+  "pd_unit_cases": 20,
+  "service_unit_cases": 24,
+  "synthetic_schedule_clients": 24,
+  "orders": 2,
+  "wire_and_schedule_check": "All 24 materialized by client.prepare_inputs; repeated layouts share the exact ordered schedule. Four independent scorer wire reconstructions in the controller test.",
+  "controller": "In a mock execution, a modified forecast after deployment five blocked the sixth deployment. Bad allocation identity, requested GPU count and mismatched time limit rejected.",
+  "journal_regression": "Original C128 journal replay distinguishes pre-ready dummy forward events with no members from actual service requests and preserves the earlier DONE counts. No v1 outcomes enter the v2 calibration.",
+  "scientific_verdict": "INCONCLUSIVE"
+}

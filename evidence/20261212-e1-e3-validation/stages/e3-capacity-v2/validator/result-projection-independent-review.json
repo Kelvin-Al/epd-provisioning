@@ -1,0 +1,63 @@
+{
+  "actual_capture_and_publication_verdict": "INCONCLUSIVE",
+  "author_files_modified_by_reviewer": false,
+  "confirmed_byte_and_evidence_semantics": {
+    "CPU_analysis_origin_separate_from_capture": true,
+    "binary_malformed_credentials_withheld_with_raw_identity": true,
+    "captured_FAIL_state_preserved_in_normalized_example": true,
+    "deterministic_gzip_and_roundtrip_projected_stored_hashes": true,
+    "modified_raw_with_relabelled_inventory_rejected": true,
+    "normalized_raw_and_projected_SHA_and_bytes_separate": true,
+    "original_hash_values_not_recomputed_or_retargeted": true,
+    "private_path_labels_may_explicitly_normalize": true,
+    "removed_failure_inventory_row_rejected": true,
+    "safe_text_CRLF_exact": true,
+    "scientific_verdict_not_promoted": true
+  },
+  "kind": "independent_result_projection_source_and_synthetic_review",
+  "limits": [
+    "Only source and synthetic CPU behavior were reviewed; no actual closed capture, publication, resource ledger, transport secret, Git state or GPU execution was accessed.",
+    "The projection is explicitly incomplete at byte level when a file is normalized or withheld; normalized artifacts do not satisfy validators expecting original raw bytes.",
+    "A successful final projection manifest is required; a partial output directory after a raised exception is not completed evidence.",
+    "Actual runtime/source/environment qualification and scientific judgments remain owned by the separately frozen validators and root review."
+  ],
+  "privacy": "Review contains only campaign-root-relative locators, source hashes and synthetic fixture descriptions.",
+  "resolved_findings": [
+    {
+      "id": "current_inventory_to_verified_archive",
+      "resolution": "Rehash exact archived bytes/size against metadata and verification, require one regular original inventory member, compare its exact bytes to current inventory, and verify count/total/unique source rows before publishing."
+    },
+    {
+      "id": "normalization_key_collision",
+      "resolution": "Colliding projected keys explicitly withhold the file rather than discarding a source-hash entry."
+    },
+    {
+      "id": "decoded_credentials_and_private_paths",
+      "resolution": "Recursive decoded credential scan precedes identity masking; Windows/UNC and private POSIX paths are explicitly handled, not dependent solely on configured identity canaries."
+    },
+    {
+      "id": "ambiguous_structured_text",
+      "resolution": "Duplicate keys/nonstandard constants/nonfinite float overflow and unexpected structured/numeric identity fields are explicitly withheld, preserving the raw source identity in the manifest."
+    }
+  ],
+  "reviewed_source_sha256": {
+    "private/capture_closed.py": "831c3f0ac24b50b2f4c5e1f54dfaff9117e721165fa015ae771c8f1d41544c39",
+    "private/project_results.py": "6d74cff1041ca35b704ad14b3730aa06f6625d14bc1ddcf458ff8e2984302d62",
+    "validator/result_projection_independent_checks.py": "98410d02f2e0e834b11739b2894f38b556ebbf7af8c78db23826d1cc11284560"
+  },
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_stable_during_tests": true,
+  "static_review_verdict": "PASS",
+  "tests": {
+    "archive": "new synthetic tar and local extraction; no real result capture read",
+    "entry": "validator/result_projection_independent_checks.py",
+    "failed": 0,
+    "filesystem": "synthetic temporary fixture only",
+    "methods": 10,
+    "network_Git_GPU_calls": 0,
+    "passed": 10,
+    "remote_session_import": "stubbed; no private configuration imported",
+    "skipped": 0
+  }
+}

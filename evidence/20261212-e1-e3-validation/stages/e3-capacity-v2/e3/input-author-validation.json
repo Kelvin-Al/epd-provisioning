@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "status": "PAUSED_FOR_INDEPENDENT_INPUT_SOURCE_REVIEW",
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "E3 CPU static inputs/materializer with explicit pre-freeze cap128 amendment. No network/GPU/remote/Git, actual9B forecast or heldout execution.",
+  "authorship": "Author also wrote E1/E2 input adapters and parts of older controller/validator stack. Another reviewer is required for independent source review. Other owned E3 PD/protocol artifacts not edited.",
+  "active_static_directory_alias": "e3/prepared-v2; root will package this at canonical CODE/e3/prepared",
+  "source_sha256": {
+    "prepare_inputs.py": "e30a10cf452cd6f442c487be60540506fab4fbd81e2538260b2760584537f3b1",
+    "test_prepare_inputs.py": "ad6465e3856d0fa0b6c2c007c99e7a95bf28082d43830c7f2fa032dc0248e100",
+    "prepared-v2/provenance.json": "056dfade49e476e8a14396c067b928ed8c9a0973b349f297de954c7ed6c4ba76",
+    "prepared-v2/input-plan.json": "633ea65c0062829c2d8cdae286491ca2a73626749db0aa095876038a6def8584",
+    "prepared-v2/materialization-contract.json": "cbd1e1722f237da241a544944f542ac03c3207631b79d4b049da28e6ad70ea43",
+    "prepared-v2/pre-freeze-cap-amendment.json": "2cd5d8f591ed1ebad32d832af27f73aea480aa1eabc500b59b72e5e0bb3b6fda"
+  },
+  "active_static_prepared_manifest_sha256": "b71dcf3c91aed303a27322ffb975a8244ab9ee913b0d64f0ba683baabc26e551",
+  "unexecuted_previous_static_manifest_sha256": "f793e4ace6174f035153bf532628ef5a867f7a5c11265dee86398454272b2758",
+  "previous_source_records": {
+    "prepare_inputs-v1-max256.py": "49c5d3f9df864b823d00f66157f07f0fe4953963d04a468ca299f4c679bc57c5",
+    "test_prepare_inputs-v1-max256.py": "f0e77f2104d485d4a0727eb5a04f27f4482b67747f3233b556ce3be9e0513948",
+    "input-author-validation-v1-max256.json": "fe760be22d68d4dc0b28722bbfa1fa9f2cddb34229d2fd311402a9b46a8df6ac"
+  },
+  "CPU_tests": {
+    "synthetic8_passed": true,
+    "includes": "Deterministic fourwave fixture/copy-isolation/source and rate negatives/old256 rejected/fresh-output safeguards/9B factor/C64,C4 preset",
+    "static_unchanged_client_manifest_compatibility": 17,
+    "actual_open_templates_not_claimed_executable": 4
+  },
+  "pre_freeze_revision_checks": {
+    "v1_f793_preserved_exact": true,
+    "only_expected_six_carriers_changed": true,
+    "only_added_amendment_record": true,
+    "no_old_input_files_removed": true,
+    "all725_images_byte_identical": true,
+    "global_entities_prompts_generations_bytes_identical": true,
+    "all_cal_PDseed_schedules_and_manifests_identical": true,
+    "input_plan_only_cap256_to128_changed": true,
+    "provenance_only_source_identity_changed": true,
+    "source_identity_current_v2": true,
+    "all4_templates_max128": true,
+    "static17_compatibility_exactly_preserved": true,
+    "no_absolute_task_paths_in_v2_metadata": true
+  },
+  "changed_input_carriers": [
+    "heldout/templates/o192/high/manifest.template.json",
+    "heldout/templates/o192/low/manifest.template.json",
+    "heldout/templates/o64/high/manifest.template.json",
+    "heldout/templates/o64/low/manifest.template.json",
+    "input-plan.json",
+    "provenance.json"
+  ],
+  "added_input_carriers": [
+    "pre-freeze-cap-amendment.json"
+  ],
+  "old_inventory_leaves": 771,
+  "active_inventory_leaves": 772,
+  "physical_image_files": 725,
+  "semantics": "Cal targets[64,256,1024,4096,16384], C64<=1024/C4>=4096; all actualV null. Heldout120[20,100), openPoisson max128, output64/192, .7/1.1 each own joint-best base_rate, exact same files across3splits. Thinking=false is a request policy, not proven rendered/server behavior.",
+  "dynamic_inventory_name": "runtime-inputs-manifest.json; original copied prepared-manifest.json remains static-only",
+  "materializer_function": "materialize_inputs(static_inputs,static_manifest_sha256,forecast,forecast_sha256,forecast_source_root,client_source,wire_source,output)",
+  "runtime_unknown": [
+    "9B actual native V/forward/role/cache",
+    "Source-qualified rendered thinking policy",
+    "Fresh model/runtime/GPU/CPU qualification",
+    "E/PD measured capacities and forecast validity",
+    "Publication/review ack before heldout"
+  ]
+}

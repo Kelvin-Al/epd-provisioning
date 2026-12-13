@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "module": "E3",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "requested_job_seconds": 15600,
+  "max_cumulative_reserved_gpu_hours": 44,
+  "hard_stop_utc": "2026-12-16T10:00:00+00:00",
+  "latest_full_job_start_utc": "2026-12-16T05:40:00+00:00",
+  "prior_allocations": [
+    {
+      "job_id": 876992,
+      "state": "CANCELLED",
+      "gpu_count": 0,
+      "elapsed_seconds": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "bb7118637a787a02d8e186139bd65fc520a5cdd8",
+      "reason": "Owner authorized calendar extension while still queued; preserve earlier source"
+    },
+    {
+      "job_id": 877007,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 2657,
+      "reserved_gpu_hours": 2.9522222222222223,
+      "start_utc": "2026-12-12T16:18:21",
+      "end_utc": "2026-12-12T17:02:38",
+      "source_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2"
+    },
+    {
+      "job_id": 878749,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3330,
+      "reserved_gpu_hours": 3.7,
+      "start_utc": "2026-12-13T01:34:34",
+      "end_utc": "2026-12-13T02:30:04",
+      "source_commit": "050c6a81f8c4bf1053d9ec1aec11756c92df982b"
+    },
+    {
+      "job_id": 878880,
+      "state": "FAILED",
+      "gpu_count": 4,
+      "elapsed_seconds": 1350,
+      "reserved_gpu_hours": 1.5,
+      "start_utc": "2026-12-13T03:13:27",
+      "end_utc": "2026-12-13T03:35:57",
+      "source_commit": "4c23900c9bb8f5c859418c2a91dcb3064c6aa5c8"
+    },
+    {
+      "job_id": 879307,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3591,
+      "reserved_gpu_hours": 3.99,
+      "start_utc": "2026-12-13T04:29:28",
+      "end_utc": "2026-12-13T05:29:19",
+      "source_commit": "98322414d20d0c886c0d67158fba77d0bfa1058f"
+    },
+    {
+      "job_id": 879758,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3328,
+      "reserved_gpu_hours": 3.6977777777777776,
+      "start_utc": "2026-12-13T05:46:35",
+      "end_utc": "2026-12-13T06:42:03",
+      "source_commit": "094eaffb5cfd08de981cea8f5a189b5367a63d0a"
+    }
+  ],
+  "prior_ledger_state": "RECONCILED_TERMINAL",
+  "settings": {
+    "model": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "kv_bytes": null,
+    "chunk_tokens": 4096,
+    "max_model_len": 32768,
+    "mm_processor_kwargs": {},
+    "pd_gpu_memory_utilization": 0.85
+  },
+  "inputs": "e3/prepared",
+  "anchors": [
+    {
+      "V": 64,
+      "directory": "calibration/shared/V64"
+    },
+    {
+      "V": 256,
+      "directory": "calibration/shared/V256"
+    },
+    {
+      "V": 1024,
+      "directory": "calibration/shared/V1024"
+    },
+    {
+      "V": 4096,
+      "directory": "calibration/shared/V4096"
+    },
+    {
+      "V": 16384,
+      "directory": "calibration/shared/V16384"
+    }
+  ],
+  "calibration_deployments": [
+    {
+      "id": "E3/calibration/B1",
+      "B": 1,
+      "cap_seconds": 4200,
+      "PD_seeds": [
+        {
+          "manifest": "pd_calibration/o64/seeds/manifest.json",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64
+        },
+        {
+          "manifest": "pd_calibration/o192/seeds/manifest.json",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192
+        }
+      ]
+    }
+  ],
+  "heldout_deployments": [
+    {
+      "id": "E3/heldout/R1/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 1800,
+      "waves": [
+        {
+          "id": "o64-capacity",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json",
+          "service_manifest": "v2/R1/1e3pd/o64-capacity/manifest.json"
+        },
+        {
+          "id": "o64-slo",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R1/1e3pd/o64-slo/manifest.json"
+        },
+        {
+          "id": "o192-capacity",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o192/seeds/manifest.json",
+          "service_manifest": "v2/R1/1e3pd/o192-capacity/manifest.json"
+        },
+        {
+          "id": "o192-slo",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R1/1e3pd/o192-slo/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E3/heldout/R1/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 1800,
+      "waves": [
+        {
+          "id": "o192-capacity",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o192/seeds/manifest.json",
+          "service_manifest": "v2/R1/2e2pd/o192-capacity/manifest.json"
+        },
+        {
+          "id": "o192-slo",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R1/2e2pd/o192-slo/manifest.json"
+        },
+        {
+          "id": "o64-capacity",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json",
+          "service_manifest": "v2/R1/2e2pd/o64-capacity/manifest.json"
+        },
+        {
+          "id": "o64-slo",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R1/2e2pd/o64-slo/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E3/heldout/R1/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 1800,
+      "waves": [
+        {
+          "id": "o64-capacity",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json",
+          "service_manifest": "v2/R1/3e1pd/o64-capacity/manifest.json"
+        },
+        {
+          "id": "o64-slo",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R1/3e1pd/o64-slo/manifest.json"
+        },
+        {
+          "id": "o192-capacity",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o192/seeds/manifest.json",
+          "service_manifest": "v2/R1/3e1pd/o192-capacity/manifest.json"
+        },
+        {
+          "id": "o192-slo",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R1/3e1pd/o192-slo/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E3/heldout/R2/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 1800,
+      "waves": [
+        {
+          "id": "o192-slo",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o192/seeds/manifest.json",
+          "service_manifest": "v2/R2/3e1pd/o192-slo/manifest.json"
+        },
+        {
+          "id": "o192-capacity",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R2/3e1pd/o192-capacity/manifest.json"
+        },
+        {
+          "id": "o64-slo",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json",
+          "service_manifest": "v2/R2/3e1pd/o64-slo/manifest.json"
+        },
+        {
+          "id": "o64-capacity",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R2/3e1pd/o64-capacity/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E3/heldout/R2/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 1800,
+      "waves": [
+        {
+          "id": "o64-slo",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json",
+          "service_manifest": "v2/R2/2e2pd/o64-slo/manifest.json"
+        },
+        {
+          "id": "o64-capacity",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R2/2e2pd/o64-capacity/manifest.json"
+        },
+        {
+          "id": "o192-slo",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o192/seeds/manifest.json",
+          "service_manifest": "v2/R2/2e2pd/o192-slo/manifest.json"
+        },
+        {
+          "id": "o192-capacity",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R2/2e2pd/o192-capacity/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E3/heldout/R2/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 1800,
+      "waves": [
+        {
+          "id": "o192-slo",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o192/seeds/manifest.json",
+          "service_manifest": "v2/R2/1e3pd/o192-slo/manifest.json"
+        },
+        {
+          "id": "o192-capacity",
+          "workload_id": "ColdMMMU_o192",
+          "output_tokens": 192,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R2/1e3pd/o192-capacity/manifest.json"
+        },
+        {
+          "id": "o64-slo",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "slo",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": "pd_calibration/o64/seeds/manifest.json",
+          "service_manifest": "v2/R2/1e3pd/o64-slo/manifest.json"
+        },
+        {
+          "id": "o64-capacity",
+          "workload_id": "ColdMMMU_o64",
+          "output_tokens": 64,
+          "load": "capacity",
+          "warm_count": 16,
+          "warm_timeout_seconds": 120,
+          "warm_manifest": null,
+          "service_manifest": "v2/R2/1e3pd/o64-capacity/manifest.json"
+        }
+      ]
+    }
+  ],
+  "publication_idle_cap_seconds": 0,
+  "remaining_heldout_minimum_seconds": 4800,
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Issue 7 owner amendment 2026-12-13. E3 v2. Harness-only change, v1 retained as a finite C128 study.",
+  "PD_reference": "Full C32/64/96/128/192/256 required. Last two successive changes within 5% give min of final three. Otherwise C256 finite only. Server limit unchanged at 128.",
+  "PD_clock": {
+    "duration_seconds": 120,
+    "primary_seconds": [
+      30,
+      120
+    ],
+    "combined_drain_seconds": 90
+  },
+  "resource_clock_note": "Per-deployment caps are admission maxima. Stage time and owner calendar take precedence; no measured clock is shortened. Missing cells remain NOT_RUN.",
+  "warm_policy": "Six fresh deployments. Per output 16 serial warm requests followed by both modes with a complete drain between modes.",
+  "input_reserve_amendment": "plan/input-reserve-amendment.json",
+  "service": {
+    "duration_seconds": 120,
+    "primary_seconds": [
+      30,
+      120
+    ],
+    "combined_drain_seconds": 180,
+    "capacity_clients": "256*nPD+64",
+    "slo_poisson_factor": 0.7,
+    "slo_inflight_limit": "entire schedule",
+    "pd_server_max_num_seqs": 128
+  },
+  "source_parent": "98322414d20d0c886c0d67158fba77d0bfa1058f",
+  "inputs_v2": "e3/e3_capacity_inputs.py",
+  "legacy_schedule_note": "All low/high templates in e3/prepared are historical inert bytes kept for token-bank binding. v2 builds only v2 schedules."
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 2,
+  "kind": "E3_9B_default_processor_automatic_KV_prospective_validation",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "status": "DRAFT_REQUIRES_CLOSED_PRIOR_LEDGER_SOURCE_FREEZE_RUNTIME_QUALIFICATION",
+  "scientific_verdict": "INCONCLUSIVE",
+  "previous_draft_sha256": "7b66986a4266559c2cd55df3e06100f5f50ee8705d654ee3b42fa1bec07a60e7",
+  "previous_draft": "history/protocol-pre-execution-integration.json",
+  "pre_GPU_refinement": "Resolve actual immutable9B processor defaults and bounded common helper; no new E3 outcome has been observed. Original broader draft is preserved and is superseded for this run.",
+  "resource_envelope": {
+    "maximum_simultaneous_H800": 4,
+    "all_campaign_reserved_GPU_hours": 20,
+    "requested_seconds": 7440,
+    "maximum_stage_reserved_GPU_hours": 8.266666666666667,
+    "hard_release_HKT": "2026-12-13T06:00:00+08:00",
+    "latest_actual_start_utc": "2026-12-12T19:56:00+00:00",
+    "earlier_jobs": "All accepted earlier campaign allocations require exact terminal sacct records; full requested cap must fit residual budget and calendar."
+  },
+  "settings": {
+    "model": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "kv_bytes": null,
+    "chunk_tokens": 4096,
+    "max_model_len": 32768,
+    "mm_processor_kwargs": {},
+    "pd_gpu_memory_utilization": 0.85
+  },
+  "other_runtime_controls": {
+    "encoder_max_seqs": 1,
+    "PD_max_num_seqs": 128,
+    "enforce_eager": true,
+    "async_scheduling": false,
+    "prefix_cache": false,
+    "media_threads_per_E": 4,
+    "logical_CPU_partition": "2 client,30 server; no physical CPU exclusivity claim"
+  },
+  "input_policy": {
+    "static_inventory": "e3/prepared/prepared-manifest.json",
+    "static_input_plan": "e3/prepared/input-plan.json",
+    "same_input_wire_source_as_E2": true,
+    "PD_seed_source_rows": 16,
+    "heldout_source_rows": 704,
+    "duplicates": "Retain entity occurrence weights; no SHA deduplication.",
+    "actual_native_V": "CPU source-bound expected values must later match actual processor/native request events."
+  },
+  "calibration": {
+    "deployment": "1E:3PD",
+    "anchors_V": [
+      64,
+      256,
+      1024,
+      4096,
+      16384
+    ],
+    "anchor_images": "One distinct deterministic synthetic JPEG per anchor, reused with fresh request-scoped cache hashes.",
+    "warm_requests": 12,
+    "serial_requests": 24,
+    "serial_upper_seconds": 240,
+    "backlog_seconds": 40,
+    "backlog_primary_seconds": [
+      5,
+      35
+    ],
+    "backlog_concurrency": "64 forV64/256/1024;4 forV4096/16384",
+    "combined_client_backend_drain_seconds": 30,
+    "calibration_pool_cap_seconds": 1800,
+    "lane_fit": "M/P affine; workerX quadratic; GPU and serial API quadratic diagnostics. Equal five-anchor weighting, in-support predictions, no clipping/refit.",
+    "resource_graph": "Supplied audited M/P/X graph, not automatic discovery of H/C/R or an unknown graph."
+  },
+  "single_PD": {
+    "seed_bank": "Same16 fixed real calibration rows per output, actual serialized cache tensor retained and hashed.",
+    "output_tokens": [
+      64,
+      192
+    ],
+    "concurrency_order": [
+      32,
+      64
+    ],
+    "primary_concurrency": 64,
+    "duration_seconds": 30,
+    "primary_seconds": [
+      10,
+      30
+    ],
+    "primary_duration_seconds": 20,
+    "combined_drain_seconds": 30,
+    "C32_replaces_C64": false,
+    "scope": "One actual PD1 endpoint, verified cached embedding lineage, no E or PD vision forward; finite empirical reference includes clone/filesystem overhead. Not Eq17, peak capacity or SLO-safe rate."
+  },
+  "forecast": {
+    "before_heldout": "Publish exact source-bound calibration forecast in Git and verify acknowledgement before any heldout deployment.",
+    "capacity_rule": "Conditional min(nE*Eresource_reference,nPD*single_PD_finite_reference), all three splits and fixed tie order1:3,2:2,3:1.",
+    "methods": [
+      "full_lane",
+      "same_information_classic",
+      "worker_only",
+      "GPU_inverse",
+      "serial_inverse",
+      "direct_calibration_response_polynomial"
+    ],
+    "same_information": "Classic max-resource result is expected to equal full_lane; no superiority over equal-information operational analysis.",
+    "zero_or_unknown": "Method-specific ABSTAIN, never substitute C32, old coefficients or measured heldout rates.",
+    "SLO_prediction": "No separately calibrated SLO-safe point forecast in this bounded executable slice. Original draft stage-safe-rung screen is NOT_RUN; observed heldout SLO outcomes remain reported."
+  },
+  "heldout": {
+    "placement_order": [
+      "1E:3PD",
+      "2E:2PD",
+      "3E:1PD"
+    ],
+    "fresh_deployments": 3,
+    "per_deployment_output_order": [
+      [
+        64,
+        192
+      ],
+      [
+        192,
+        64
+      ],
+      [
+        64,
+        192
+      ]
+    ],
+    "loads_per_output": [
+      "low",
+      "high"
+    ],
+    "wave_seconds": 120,
+    "primary_seconds": [
+      20,
+      100
+    ],
+    "max_inflight": 128,
+    "rates": "Per output0.7/1.1 times frozen full_lane best conditional joint score; binary64 multiplication, no extra rounding; same Poisson schedule across placements.",
+    "templates_execution_ready": false,
+    "dynamic_inputs": "Materialize only from published forecast; second exact Git publication+ack binds complete runtime-inputs-manifest before heldout.",
+    "warm": "Each output begins with same fixed16 PD-calibration entities, serial120s timeout; high-load wave uses same warm deployment.",
+    "combined_drain_seconds_per_wave": 30,
+    "deployment_cap_seconds": 1080,
+    "schedule_blocks": 1,
+    "SLO_reference": {
+      "offered_TTFT_ms": 2000,
+      "TPOT_ms": 50,
+      "SLO_safe_prediction": null
+    },
+    "all_outcomes": "Keep errors, overflow rejections, usage unknown, unfinished, cohort censoring, all split/load/output cells; no result-conditioned retry/refit or favorable selection."
+  },
+  "KV_audit": "Record literal native available-KV GiB/tokens/block metadata and actual preemptions/queues. Automatic0.85 does not guarantee50\u201360GiB or compute-bound behavior.",
+  "budget_caps": {
+    "calibration_deployments": 1800,
+    "heldout_deployments": 3240,
+    "remaining_startup_CPU_publication_teardown_failure_reserve": 2400,
+    "total_seconds": 7440
+  },
+  "historical_runtime_limit": "Current0.33.0 four-GPU source differs from paper0.22.0 eight-GPU run; this supplies a new four-GPU9B closure, not retroactive validation of the eight-GPU implementation."
+}
