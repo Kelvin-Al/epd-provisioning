@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "mapping_dir": "pd_actual_hash_routes",
+  "level": 32,
+  "max_requests_per_instance": 1000000,
+  "request_prefixes": {
+    "1": "sel4-pdiso-s4d44a8cf3860-o8-c32-pd1-"
+  },
+  "entity_order_by_instance": {
+    "1": [
+      "e2-pdseed-e2-calibration-V4096-0000",
+      "e2-pdseed-e2-calibration-V100-0000",
+      "e2-pdseed-e2-calibration-V4096-0000",
+      "e2-pdseed-e2-calibration-V1-0000",
+      "e2-pdseed-e2-calibration-V4096-0000",
+      "e2-pdseed-e2-calibration-V7744-0000",
+      "e2-pdseed-e2-calibration-V7744-0000",
+      "e2-pdseed-e2-calibration-V100-0000",
+      "e2-pdseed-e2-calibration-V1600-0000",
+      "e2-pdseed-e2-calibration-V1600-0000",
+      "e2-pdseed-e2-calibration-V100-0000",
+      "e2-pdseed-e2-calibration-V1600-0000",
+      "e2-pdseed-e2-calibration-V1-0000",
+      "e2-pdseed-e2-calibration-V7744-0000",
+      "e2-pdseed-e2-calibration-V1-0000",
+      "e2-pdseed-e2-calibration-V1-0000"
+    ]
+  },
+  "seeds": {
+    "e2-pdseed-e2-calibration-V1600-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V1600-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000000",
+      "source_mm_hash": "819204c1483c87c0ddaebb228cbddd9915a5751384287a73ec5dff794bf8735f",
+      "source_embedding_file": "pd_seed_anchors/d3e07ff72d1149ce510a90f97284be5dff43737d927d55d89637caf71af70506.safetensors",
+      "source_embedding_sha256": "90014fb07fdb1dacfca160ce7ff7e9a63e52a823e59221c24660da2899dd4c7f",
+      "source_embedding_bytes": 6553688,
+      "retained_embedding_file": "seed_embeddings/d3e07ff72d1149ce510a90f97284be5dff43737d927d55d89637caf71af70506.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          1600,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 1600,
+      "expected_input_tokens": 1626,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    80,
+                    80
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "bbb53af1509bce59d7805db5d6fe57c5e493effd140753d9437f0cf4f53664d7",
+        "actual_tokens": "f0562cda2d44c6c2a306b5f4d8759201f31591af56ad715f21ab51567edad956",
+        "cache_save": "6502e8bfc9a79c62ad06f1355f1ecddf23b9a46c167add0d05e5087b68b6ab63"
+      }
+    },
+    "e2-pdseed-e2-calibration-V100-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V100-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000001",
+      "source_mm_hash": "5d12e41d4202575229cefeb235555f5b06e76a3549018157961cddb6f6fb33e2",
+      "source_embedding_file": "pd_seed_anchors/ec21e72b578ea5357bbf88b60187d0b12d8eb68766b1750c8e6fcfd28e9f7072.safetensors",
+      "source_embedding_sha256": "22322c1ee3b993c8457e5f020614dcef702df6e326dd69f1f229fd758551468e",
+      "source_embedding_bytes": 409688,
+      "retained_embedding_file": "seed_embeddings/ec21e72b578ea5357bbf88b60187d0b12d8eb68766b1750c8e6fcfd28e9f7072.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          100,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 100,
+      "expected_input_tokens": 126,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    20,
+                    20
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "6d830339cee6e42f8bd8913635ab084005d198c0d6ad40e8416107ccdc8e0da0",
+        "actual_tokens": "96fb764bd07ae12def0a972cface66c2df6443b0670cab7fe6230e98bccf021a",
+        "cache_save": "9604079af7abff974ac47d02f44fbd37119b25467a14e624c776b05377118159"
+      }
+    },
+    "e2-pdseed-e2-calibration-V7744-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V7744-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000002",
+      "source_mm_hash": "bb6f3c79c816fdc4e0d0450f405349884f5a6f2bd4d9e38bbcbe5891ebf3fbef",
+      "source_embedding_file": "pd_seed_anchors/12c4038e03017e17121d6b41d3d2ee6f4e4b5ca44eb65df26bea89bdcadd7081.safetensors",
+      "source_embedding_sha256": "46c4a698043423bddb3a3ef558d5749f14c71036badc11d4a0c081b69214372c",
+      "source_embedding_bytes": 31719512,
+      "retained_embedding_file": "seed_embeddings/12c4038e03017e17121d6b41d3d2ee6f4e4b5ca44eb65df26bea89bdcadd7081.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          7744,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 7744,
+      "expected_input_tokens": 7770,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    176,
+                    176
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "40ce6676fbe8d859549f76dedae2495e808d4829f2af1e1f7d9e1607d03085ee",
+        "actual_tokens": "35722a8aa1474c7bc7f3bfc5047d86f0b003ea304ce545685f2d49b5e27440ee",
+        "cache_save": "9b3828c190a42a4aded6758ba6bedc71d13865ca54e98a3045b4b55e9b16de7e"
+      }
+    },
+    "e2-pdseed-e2-calibration-V4096-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V4096-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000004",
+      "source_mm_hash": "69e7d93dbf4d5acdb92e1116909ccc5a9498ad617707eb7b6982796b37e97de1",
+      "source_embedding_file": "pd_seed_anchors/824191cbf7b6c4e2de3426017d37b5df8ad506fb571dc2886f4a4e21df96e2a8.safetensors",
+      "source_embedding_sha256": "1268a45adbcca34fd1e3f03adc157fb6e224e41a94ae177d8121ab85b8ce7938",
+      "source_embedding_bytes": 16777304,
+      "retained_embedding_file": "seed_embeddings/824191cbf7b6c4e2de3426017d37b5df8ad506fb571dc2886f4a4e21df96e2a8.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          4096,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 4096,
+      "expected_input_tokens": 4122,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    128,
+                    128
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "f09119cc3c46dd65218193c5a946341789a3e390dff73d484ae994b08548f1ab",
+        "actual_tokens": "bb711c3f4303ac0e5c673a356ffe8542b4206bcfb68c2d7cdee4b2a2de41cd8c",
+        "cache_save": "ef1c0fc2beff74336ab1329cabbc6971e832d88a14762aa1412c070809a400e0"
+      }
+    },
+    "e2-pdseed-e2-calibration-V1-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V1-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000006",
+      "source_mm_hash": "100b0998de161bddef2925d6ee5a186ba581d20d3075dbc4a0dc97d2aa6a92cc",
+      "source_embedding_file": "pd_seed_anchors/8f59b3138707ecfdeae7e9b6cbbde0269bdb6c80d4178e3196076a108caf41de.safetensors",
+      "source_embedding_sha256": "dbc9183b7f3dc1cb8a8674008bfd7cdfb8390039c496c92f7084507031ccf964",
+      "source_embedding_bytes": 4176,
+      "retained_embedding_file": "seed_embeddings/8f59b3138707ecfdeae7e9b6cbbde0269bdb6c80d4178e3196076a108caf41de.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          1,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 1,
+      "expected_input_tokens": 27,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    2,
+                    2
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "22174f755b4bc54a3528baa3bef402422956d77fa5eee82a791a0a85c1357662",
+        "actual_tokens": "a8d2d51a513ff87ece791adea126b0cd4c531bc5fa4cb88de3730d919b609b22",
+        "cache_save": "eade9725423e76dd7d1e47aed230571a930917d72c0b70b0fd2f0252011a1359"
+      }
+    }
+  },
+  "seed_manifest_sha256": "4d44a8cf38604789d5d41720e35f88ff1da99f669c17da7ec3786b3c137e3ab2",
+  "seed_manifest_relative": "pd_isolation/mixed_resolution_o8/o8/seed-manifest.json",
+  "workload_id": "mixed_resolution_o8",
+  "PD_instance": 1,
+  "PD_port": 23714,
+  "output_tokens": 8,
+  "duration_seconds": 30,
+  "primary_interval_seconds": [
+    10,
+    30
+  ],
+  "primary_duration_seconds": 20,
+  "deployment_config_sha256": "81386ef51595f21909b26b0406307fb839d10a386ce5867482c3994bf60054a3",
+  "scope": "One PD endpoint,30s closed loop:10s fill/warm then20s primary; C64 primary, C32 sensitivity never replaces it."
+}

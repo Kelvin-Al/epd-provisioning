@@ -1,0 +1,277 @@
+{
+  "B4_native_evidence": {
+    "all_initial_call_member_coverage_checks_true": true,
+    "all_service_and_primary_contained_histograms_exact_parent_match": true,
+    "batch_limit": "Configured B4 does not guarantee observed batches of four. Heldout evidence contains actual item counts one, two or three; cold 2:2 and 3:1 primary-contained calls have no multi-member call.",
+    "boundary_limit": "Initial native histogram uses starts in [15,75); supplementary comparison recomputes fully contained calls. Both definitions and original outputs remain separately preserved.",
+    "primary_contained_multimember_call_counts": [
+      {
+        "primary_contained_multimember_calls": 771,
+        "split": "1:3",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "primary_contained_multimember_calls": 211,
+        "split": "1:3",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "primary_contained_multimember_calls": 0,
+        "split": "2:2",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "primary_contained_multimember_calls": 231,
+        "split": "2:2",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "primary_contained_multimember_calls": 0,
+        "split": "3:1",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "primary_contained_multimember_calls": 1,
+        "split": "3:1",
+        "workload_id": "mixed_resolution_o8"
+      }
+    ],
+    "scope": "Physical call IDs, item/member records and complete offered-request coverage match captured hook/native records. Full source/observer qualification was not independently replayed.",
+    "window_count": 6
+  },
+  "accessed_raw_leaf_hash_count_including_inventory": 51,
+  "archive_sha256_reproduced": "1478a107ce70d14c9564e4266c1ffdf4c85ced70b1717903aa08ea0cf12f19e4",
+  "artifact_sha256": {
+    "compare_parent.py": "bfb5a5891120fcb04cbbba9efaee0d4ec225aadf36aac550df3c2ec101c4053c",
+    "finalize_handoff.py": "26132c683610f53e7a6549487245bfc078abd5d278f6eab586752953bf652b50",
+    "independent-replay.json": "9a714e99c79b0c3e92a91805e2a7578a18c771196f2c338de73a1511d5f1e0dd",
+    "independent-replay.md": "4486e31f3d8c45fb349478c2ee0ed12e997354f616d332022d392df3d3c68e41",
+    "parent-comparison.json": "c15f20e6db7f63e7c97773a11e258155415098ac30c98de6616efb2c6ef054fa",
+    "replay_e2.py": "27bf3d293647e1f777dd0f7d7e9b1d4489c2c6d9753aafefee0d61278a32082e",
+    "test_replay_e2.py": "ace84a32eae81794eeefd07a4daac90997d6251a6bd9b7cfb684adb159fb54a8"
+  },
+  "author": "Codex subagent positive_calibration; separate independent CPU replay calculator",
+  "author_relationship": "Author previously implemented a separate prospective future model/interface; did not author original frozen predictor, reducer or evaluator. No original or future model source was changed in this replay task.",
+  "capture_inventory_leaf_count": 714,
+  "checks": {
+    "ruff_exit_code": 0,
+    "runtime": "CPU; Python 3.14.6; standard library only",
+    "synthetic_unit_tests": 3,
+    "unit_test_exit_code": 0
+  },
+  "chronology": "Independent raw replay and its SHA were recorded before the parent result was read. Frozen client/reducer source was inspected read-only only after replay and parent comparison were sealed; neither was imported or executed.",
+  "descriptive_reproduction": {
+    "all_B4_lane_models_remain_empty": true,
+    "all_capacity_abstentions_remain_null": true,
+    "all_compared_window_fields_exact_equal": true,
+    "all_offered_requests_strict_success_in_these_windows": true,
+    "all_primary_offered_TTFT_observed_in_these_windows": true,
+    "all_selection_and_regret_fields_exact_equal": true,
+    "capacity_abstention_group_count_preserved": 12,
+    "eligible_selection_group_count": 8,
+    "nonzero_regret_eligible_groups": [
+      {
+        "B": "B1",
+        "absolute_regret_rps": 7.75,
+        "frozen_recommended_split": "1:3",
+        "method": "GPU_inverse",
+        "observed_oracle_rps": 30.9,
+        "observed_selected_rps": 23.15,
+        "relative_regret": 0.25080906148867316,
+        "workload_id": "cold_mmmu_o64"
+      }
+    ],
+    "offered_TTFT_P50_P90_linear_type7_exact_matches": 12,
+    "per_split_signed_prediction_errors_exact_equal_count": 24,
+    "strict_DONE_counts_and_rps_exact_parent_matches": 12,
+    "window_count": 12,
+    "zero_regret_eligible_groups": 7
+  },
+  "kind": "independent_original_E2_replay_final_handoff",
+  "limits": [
+    "Descriptive one-run replay, not campaign PASS, general gain, physical capacity, service or SLO validation.",
+    "All accessed raw leaves were hash-checked and rechecked. Full 714-leaf byte replay and all reconstructed code qualification were not performed.",
+    "Strict raw DONE counts coincide with frozen fixed-output counts here; no failures or unknown usage were used to rescue a result.",
+    "Original B1 mixed-resolution full-lane/classic negative-point abstentions and every B4 capacity abstention remain unchanged.",
+    "Direct calibration response remains a same-layout diagnostic with no replica scaling or split selection.",
+    "No imputation, refit, clipping, gate change, outcome-selected model, transport, GPU, Git or publication operation.",
+    "Only this independent-data-review directory was written. Sealed replay/report and comparison files were not overwritten. Parent publication/projection is separately owned."
+  ],
+  "offer_clock_contract": {
+    "all_12_clock_identity_diagnostics_false": true,
+    "frozen_TTFT": "Raw first-content milestone minus the same pre-wait planned_dispatch_mono_ns. Includes any inflight-slot wait and later dispatch lag.",
+    "frozen_cohort": "Reducer explicitly selects offered IDs by planned_dispatch_mono_ns in [run_start+15s,run_start+75s).",
+    "frozen_origin": "Closed-loop client records planned_dispatch_mono_ns before waiting for an inflight slot; observed_offer_mono_ns is recorded after that wait in the offered journal entry.",
+    "important_semantic_limit": "This pre-wait metric is not latency from observed_offer_mono_ns. The report label actual_closedloop_primary_offers must be read with this explicit implementation convention. No TTFT or SLO PASS follows from reproduced arithmetic.",
+    "maximum_observed_minus_planned_offer_ms": 1481.834423,
+    "no_frozen_metric_changed": true,
+    "quantiles": "Initial replay retains nearest-rank and linear type7 explicitly. Parent matches linear type7 in all 12 windows; no convention was selected after comparison.",
+    "same_population_counts_but_one_request_exchanged_per_window": true
+  },
+  "parent_report_relative_label": "CPU-analysis/heldout-evaluation.json",
+  "parent_report_sha256": "ad88ab9fb533428890001f898130f62a68e9ccefd74cb8481ae7228d7f80ff1d",
+  "post_seal_source_contract_inspection": {
+    "freeze_leaf_count": 873,
+    "reconstructed_freeze_sha256": "32b7ac1783f31991193a8f1b1151803050b2dc8c27f0d7daa67b2520b7e6cedb",
+    "source_files": {
+      "e2/reduce_profile.py": {
+        "bytes": 69216,
+        "matches_reconstructed_frozen_inventory": true,
+        "sha256": "f3a0ecb9e2da4f296d5b9a867ef76558064e063a73b32fa7efb6bc12c4b2eaa3"
+      },
+      "patch/harness/client_v2.py": {
+        "bytes": 20475,
+        "matches_reconstructed_frozen_inventory": true,
+        "sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4"
+      }
+    }
+  },
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "window_summary": [
+    {
+      "B": "B1",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 1796.560414,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 1841.974671,
+      "offered_all_run": 2118,
+      "primary_DONE_count": 1389,
+      "primary_DONE_rps": 23.15,
+      "primary_offers": 1389,
+      "split": "1:3",
+      "unoffered_reserved_tail": 14266,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B1",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 4938.111823,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 5132.6100986,
+      "offered_all_run": 1213,
+      "primary_DONE_count": 773,
+      "primary_DONE_rps": 12.883333333333333,
+      "primary_offers": 773,
+      "split": "1:3",
+      "unoffered_reserved_tail": 15171,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B1",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 929.8063884999999,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 1615.8790170000002,
+      "offered_all_run": 2795,
+      "primary_DONE_count": 1854,
+      "primary_DONE_rps": 30.9,
+      "primary_offers": 1854,
+      "split": "2:2",
+      "unoffered_reserved_tail": 13589,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B1",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 3283.439904,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 5852.21209,
+      "offered_all_run": 1846,
+      "primary_DONE_count": 1204,
+      "primary_DONE_rps": 20.066666666666666,
+      "primary_offers": 1204,
+      "split": "2:2",
+      "unoffered_reserved_tail": 14538,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B1",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 2781.052098,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 2840.0380315,
+      "offered_all_run": 1570,
+      "primary_DONE_count": 1016,
+      "primary_DONE_rps": 16.933333333333334,
+      "primary_offers": 1016,
+      "split": "3:1",
+      "unoffered_reserved_tail": 14814,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B1",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 5915.4704615,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 6231.0446896,
+      "offered_all_run": 1023,
+      "primary_DONE_count": 650,
+      "primary_DONE_rps": 10.833333333333334,
+      "primary_offers": 648,
+      "split": "3:1",
+      "unoffered_reserved_tail": 15361,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B4",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 1506.636971,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 1573.049004,
+      "offered_all_run": 2336,
+      "primary_DONE_count": 1541,
+      "primary_DONE_rps": 25.683333333333334,
+      "primary_offers": 1541,
+      "split": "1:3",
+      "unoffered_reserved_tail": 14048,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B4",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 4528.006066,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 4764.539732,
+      "offered_all_run": 1317,
+      "primary_DONE_count": 844,
+      "primary_DONE_rps": 14.066666666666666,
+      "primary_offers": 844,
+      "split": "1:3",
+      "unoffered_reserved_tail": 15067,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B4",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 916.3815394999999,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 1717.4061677,
+      "offered_all_run": 2836,
+      "primary_DONE_count": 1881,
+      "primary_DONE_rps": 31.35,
+      "primary_offers": 1882,
+      "split": "2:2",
+      "unoffered_reserved_tail": 13548,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B4",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 3058.693958,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 5194.7354062,
+      "offered_all_run": 1855,
+      "primary_DONE_count": 1210,
+      "primary_DONE_rps": 20.166666666666668,
+      "primary_offers": 1209,
+      "split": "2:2",
+      "unoffered_reserved_tail": 14529,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B4",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 2772.425194,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 2855.639653,
+      "offered_all_run": 1570,
+      "primary_DONE_count": 1016,
+      "primary_DONE_rps": 16.933333333333334,
+      "primary_offers": 1016,
+      "split": "3:1",
+      "unoffered_reserved_tail": 14814,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B4",
+      "offered_TTFT_pre_wait_P50_ms_linear_type7": 6387.132125,
+      "offered_TTFT_pre_wait_P90_ms_linear_type7": 6654.409468,
+      "offered_all_run": 966,
+      "primary_DONE_count": 601,
+      "primary_DONE_rps": 10.016666666666667,
+      "primary_offers": 601,
+      "split": "3:1",
+      "unoffered_reserved_tail": 15418,
+      "workload_id": "mixed_resolution_o8"
+    }
+  ]
+}

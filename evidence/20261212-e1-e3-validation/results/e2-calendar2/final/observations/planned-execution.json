@@ -1,0 +1,151 @@
+{
+  "calibration_deployments": [
+    {
+      "id": "E2/calibration/B1",
+      "B": 1,
+      "cap_seconds": 1050,
+      "PD_seeds": [
+        {
+          "manifest": "pd_calibration/mixed_resolution_o8/seeds/manifest.json",
+          "workload_id": "mixed_resolution_o8",
+          "output_tokens": 8
+        },
+        {
+          "manifest": "pd_calibration/cold_mmmu_o64/seeds/manifest.json",
+          "workload_id": "cold_mmmu_o64",
+          "output_tokens": 64
+        }
+      ]
+    },
+    {
+      "id": "E2/calibration/B4",
+      "B": 4,
+      "cap_seconds": 900,
+      "PD_seeds": []
+    }
+  ],
+  "heldout_deployments": [
+    {
+      "id": "E2/heldout/B1/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        },
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B4/1e3pd",
+      "B": 4,
+      "config_id": "e1m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        },
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B4/2e2pd",
+      "B": 4,
+      "config_id": "e2m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        },
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B1/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        },
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B1/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        },
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B4/3e1pd",
+      "B": 4,
+      "config_id": "e3m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        },
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        }
+      ]
+    }
+  ],
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Planned enumeration. Absence of an attempt/completion file means NOT_RUN, never a success."
+}

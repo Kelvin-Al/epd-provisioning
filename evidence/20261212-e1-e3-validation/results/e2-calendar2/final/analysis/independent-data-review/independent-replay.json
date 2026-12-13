@@ -1,0 +1,1541 @@
+{
+  "archive_sha256": "1478a107ce70d14c9564e4266c1ffdf4c85ced70b1717903aa08ea0cf12f19e4",
+  "author": "Codex subagent positive_calibration; independent replay calculator author",
+  "author_relationship": "Authored a separate future model/interface, not the original predictor/reducer/evaluator. No frozen reducer/evaluator code was imported or used to compute these metrics.",
+  "calculator_sha256": "27bf3d293647e1f777dd0f7d7e9b1d4489c2c6d9753aafefee0d61278a32082e",
+  "capture_inventory_leaf_count": 714,
+  "definitions": {
+    "native_scope": "B4 only; all-service membership selection plus primary start-clock histogram; no complete source/observer requalification.",
+    "offered_TTFT": "Primary offered population selected by planned_dispatch_mono_ns in [15,75); raw first-content time minus planned offer. Unoffered reserved tails excluded and explicitly counted.",
+    "primary_response": "Strict successful SSE DONE event timestamp in half-open [run_start+15s,run_start+75s); denominator fixed60s.",
+    "quantile_conventions": "Nearest-rank ceil(p*N) and linear type7 both disclosed; no method chosen from observed agreement.",
+    "regret": "(maximum observed primary rps across three frozen splits minus observed rps at immutable selected split), divided by oracle for relative regret.",
+    "strict_success": "Success result, transport/protocol true, HTTP2xx, no error, DONE marker true, raw DONE time identical to both result DONE fields.",
+    "unknown_policy": "Failures and unknown milestones retained as counts. Offered quantiles are null if any primary offer lacks finite strict-success TTFT; no imputation."
+  },
+  "forecast_status": "ABSTAIN_or_partial",
+  "frozen_method_arithmetic": {
+    "B4_frozen_lane_models_empty": true,
+    "abstentions_preserved": [
+      {
+        "B": "B1",
+        "method": "full_lane",
+        "missing": {
+          "media_pool": "nonpositive_lane_prediction_no_clip_or_refit"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "method": "same_information_classic",
+        "missing": {
+          "media_pool": "nonpositive_lane_prediction_no_clip_or_refit"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "method": "GPU_inverse",
+        "missing": {
+          "GPU": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "method": "full_lane",
+        "missing": {
+          "media_pool": "lane_fit_missing",
+          "processor": "lane_fit_missing",
+          "worker_X": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "method": "same_information_classic",
+        "missing": {
+          "media_pool": "lane_fit_missing",
+          "processor": "lane_fit_missing",
+          "worker_X": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "method": "serial_inverse",
+        "missing": {
+          "serial_API": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "method": "worker_only",
+        "missing": {
+          "worker_X": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "method": "GPU_inverse",
+        "missing": {
+          "GPU": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B4",
+        "method": "full_lane",
+        "missing": {
+          "media_pool": "lane_fit_missing",
+          "processor": "lane_fit_missing",
+          "worker_X": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B4",
+        "method": "same_information_classic",
+        "missing": {
+          "media_pool": "lane_fit_missing",
+          "processor": "lane_fit_missing",
+          "worker_X": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B4",
+        "method": "serial_inverse",
+        "missing": {
+          "serial_API": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B4",
+        "method": "worker_only",
+        "missing": {
+          "worker_X": "lane_fit_missing"
+        },
+        "not_imputed_or_ranked": true,
+        "reason": "unknown_E_or_PD_reference",
+        "recommended_split": null,
+        "status": "ABSTAIN",
+        "workload_id": "cold_mmmu_o64"
+      }
+    ],
+    "direct_same_layout_diagnostics": [
+      {
+        "B": "B1",
+        "forecast_rps": 12.819002993531695,
+        "no_split_selection": true,
+        "same_layout_observed_rps": 12.883333333333333,
+        "signed_rps_error": -0.06433033980163749,
+        "status": "conditional_same_layout_response_diagnostic",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "forecast_rps": 21.500662130621826,
+        "no_split_selection": true,
+        "same_layout_observed_rps": 23.15,
+        "signed_rps_error": -1.6493378693781722,
+        "status": "conditional_same_layout_response_diagnostic",
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B4",
+        "forecast_rps": null,
+        "no_split_selection": true,
+        "same_layout_observed_rps": 14.066666666666666,
+        "signed_rps_error": null,
+        "status": "ABSTAIN",
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B4",
+        "forecast_rps": null,
+        "no_split_selection": true,
+        "same_layout_observed_rps": 25.683333333333334,
+        "signed_rps_error": null,
+        "status": "ABSTAIN",
+        "workload_id": "cold_mmmu_o64"
+      }
+    ],
+    "eligible_split_selections": [
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "GPU_inverse",
+        "observed_oracle_rps": 20.066666666666666,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 12.883333333333333,
+          "2:2": 20.066666666666666,
+          "3:1": 10.833333333333334
+        },
+        "observed_selected_rps": 20.066666666666666,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": 4.345866055316826,
+          "2:2": 2.9333333333333336,
+          "3:1": 0.6666666666666661
+        },
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "serial_inverse",
+        "observed_oracle_rps": 20.066666666666666,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 12.883333333333333,
+          "2:2": 20.066666666666666,
+          "3:1": 10.833333333333334
+        },
+        "observed_selected_rps": 20.066666666666666,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": -4.914714720290672,
+          "2:2": -4.129429440581344,
+          "3:1": 0.6666666666666661
+        },
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "worker_only",
+        "observed_oracle_rps": 20.066666666666666,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 12.883333333333333,
+          "2:2": 20.066666666666666,
+          "3:1": 10.833333333333334
+        },
+        "observed_selected_rps": 20.066666666666666,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": 0.5880395437282111,
+          "2:2": 2.9333333333333336,
+          "3:1": 0.6666666666666661
+        },
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 7.75,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "1:3",
+        "frozen_scores_equal_recomputed": true,
+        "method": "GPU_inverse",
+        "observed_oracle_rps": 30.9,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 23.15,
+          "2:2": 30.9,
+          "3:1": 16.933333333333334
+        },
+        "observed_selected_rps": 23.15,
+        "recomputed_recommended_split": "1:3",
+        "relative_regret": 0.25080906148867316,
+        "signed_rps_error_by_split": {
+          "1:3": 8.122724350260285,
+          "2:2": -0.5,
+          "3:1": -1.7333333333333343
+        },
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "full_lane",
+        "observed_oracle_rps": 30.9,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 23.15,
+          "2:2": 30.9,
+          "3:1": 16.933333333333334
+        },
+        "observed_selected_rps": 30.9,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": 0.1931322156958153,
+          "2:2": -0.5,
+          "3:1": -1.7333333333333343
+        },
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "same_information_classic",
+        "observed_oracle_rps": 30.9,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 23.15,
+          "2:2": 30.9,
+          "3:1": 16.933333333333334
+        },
+        "observed_selected_rps": 30.9,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": 0.1931322156958153,
+          "2:2": -0.5,
+          "3:1": -1.7333333333333343
+        },
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "serial_inverse",
+        "observed_oracle_rps": 30.9,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 23.15,
+          "2:2": 30.9,
+          "3:1": 16.933333333333334
+        },
+        "observed_selected_rps": 30.9,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": -9.302737965934497,
+          "2:2": -3.205475931868996,
+          "3:1": -1.7333333333333343
+        },
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "absolute_regret_rps": 0.0,
+        "frozen_choice_equal_recomputed": true,
+        "frozen_recommended_split": "2:2",
+        "frozen_scores_equal_recomputed": true,
+        "method": "worker_only",
+        "observed_oracle_rps": 30.9,
+        "observed_oracle_splits": [
+          "2:2"
+        ],
+        "observed_rps_by_split": {
+          "1:3": 23.15,
+          "2:2": 30.9,
+          "3:1": 16.933333333333334
+        },
+        "observed_selected_rps": 30.9,
+        "recomputed_recommended_split": "2:2",
+        "relative_regret": 0.0,
+        "signed_rps_error_by_split": {
+          "1:3": 0.1931322156958153,
+          "2:2": -0.5,
+          "3:1": -1.7333333333333343
+        },
+        "workload_id": "cold_mmmu_o64"
+      }
+    ],
+    "frozen_point_prediction_checks_no_refit": [
+      {
+        "B": "B1",
+        "lane": "GPU",
+        "minimum_predicted_ms": 14.082281985648068,
+        "nonpositive_point_count": 0,
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "lane": "direct_response",
+        "minimum_predicted_ms": 22.705459533334853,
+        "nonpositive_point_count": 0,
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "lane": "media_pool",
+        "minimum_predicted_ms": -0.049729448007359456,
+        "nonpositive_point_count": 1,
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "lane": "processor",
+        "minimum_predicted_ms": 1.5884551195076722,
+        "nonpositive_point_count": 0,
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "lane": "serial_API",
+        "minimum_predicted_ms": 31.662630433304074,
+        "nonpositive_point_count": 0,
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "lane": "worker_X",
+        "minimum_predicted_ms": 19.164762107716665,
+        "nonpositive_point_count": 0,
+        "workload_id": "mixed_resolution_o8"
+      },
+      {
+        "B": "B1",
+        "lane": "GPU",
+        "minimum_predicted_ms": 31.600785678365426,
+        "nonpositive_point_count": 0,
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "lane": "direct_response",
+        "minimum_predicted_ms": 46.02474620420475,
+        "nonpositive_point_count": 0,
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "lane": "media_pool",
+        "minimum_predicted_ms": 3.5897691813327537,
+        "nonpositive_point_count": 0,
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "lane": "processor",
+        "minimum_predicted_ms": 11.420732050247143,
+        "nonpositive_point_count": 0,
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "lane": "serial_API",
+        "minimum_predicted_ms": 71.39121540384633,
+        "nonpositive_point_count": 0,
+        "workload_id": "cold_mmmu_o64"
+      },
+      {
+        "B": "B1",
+        "lane": "worker_X",
+        "minimum_predicted_ms": 42.35605670833613,
+        "nonpositive_point_count": 0,
+        "workload_id": "cold_mmmu_o64"
+      }
+    ]
+  },
+  "kind": "independent_original_E2_raw_replay",
+  "limits": [
+    "Descriptive one-run replay, not general performance or SLO validation.",
+    "Accessed raw leaves are hash-checked against the exact capture inventory; not a full 714-leaf or reconstructed-code revalidation.",
+    "Archive SHA rehashed; no archive extraction or mutation performed.",
+    "Native member/call agreement establishes captured batch evidence, not independent hardware measurement calibration.",
+    "Frozen abstentions remain abstentions; no fitting, clipping, threshold changes or outcome-based method selection.",
+    "Separate future model and published proposal sources remain untouched."
+  ],
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_commit": "050c6a81f8c4bf1053d9ec1aec11756c92df982b",
+  "source_sha256": {
+    "E2/heldout/B1/1e3pd/cold_mmmu_o64/service/events.jsonl": "c7beb5872b16c0c258f1de474d4244ff05176679a9a3bf5faf0174314bf67437",
+    "E2/heldout/B1/1e3pd/cold_mmmu_o64/service/run.json": "ca7dbb0d02a8efee5e3910d04f88078110cae047aabc671377a466a2906427e1",
+    "E2/heldout/B1/1e3pd/mixed_resolution_o8/service/events.jsonl": "7199b1b4d6c216925c47e0e54e053d58706fb7225a66c81d3cf3d107ad511165",
+    "E2/heldout/B1/1e3pd/mixed_resolution_o8/service/run.json": "cc47b42f8f355bc8e76b598a903be61aaecc3c2c129998ec9f67315f33451c84",
+    "E2/heldout/B1/2e2pd/cold_mmmu_o64/service/events.jsonl": "caba1ec9250dd737bb3232ed0806d83557af7aabf311c60a27949e4bb236540b",
+    "E2/heldout/B1/2e2pd/cold_mmmu_o64/service/run.json": "c45ea5235a55d48cf1f19638a1bbca05a343450d14b3a73cf7fc8dc9c86c6813",
+    "E2/heldout/B1/2e2pd/mixed_resolution_o8/service/events.jsonl": "851d7ecc513ffacefdd9d9c3e3a6374c620366a872c9a832c859a3f51e3e83bc",
+    "E2/heldout/B1/2e2pd/mixed_resolution_o8/service/run.json": "c830481229ac970d5da86bb90cce4ac2f8cd88abc2238ef1ceff800f77bae46a",
+    "E2/heldout/B1/3e1pd/cold_mmmu_o64/service/events.jsonl": "86a0c16eabf82d81246326d9cd5a932a9f6aa39a39bef0896004ed68fea78b30",
+    "E2/heldout/B1/3e1pd/cold_mmmu_o64/service/run.json": "d1e6e3629f8f1aaf97939a4116ee85e7f4d72ad7b4a4a72644ee13e7cb000a70",
+    "E2/heldout/B1/3e1pd/mixed_resolution_o8/service/events.jsonl": "7e206f75dbc1d9b13183b9382632de9d8a4b1e980da80442f22e5c62e243b077",
+    "E2/heldout/B1/3e1pd/mixed_resolution_o8/service/run.json": "444bebc255b7e5f380e151a4ee16036668ee3f5b19201fa4cfc60019f2a14209",
+    "E2/heldout/B4/1e3pd/cold_mmmu_o64/service/events.jsonl": "b5f2856ba6010b19141f6a35c1d4aea4372378090944e54e63f0053c744b3a51",
+    "E2/heldout/B4/1e3pd/cold_mmmu_o64/service/run.json": "ba4f5bfceaecf8c91faf1ad66019c0d15fdaa1e86531ef9b93090afbafddd75a",
+    "E2/heldout/B4/1e3pd/epd-profile/encoder-1/epd-4123252.jsonl": "b918e7245add494a8e8a161ab4735dcb51ee32bd835b1dbb49cb99b78ccf315a",
+    "E2/heldout/B4/1e3pd/epd-profile/encoder-1/epd-4123835.jsonl": "a227d1d6e6557a6aea240134d5f24cee023c10e26e080ab6a22a00aab22d04b5",
+    "E2/heldout/B4/1e3pd/mixed_resolution_o8/service/events.jsonl": "872e33dfe7c8348e6d2cace71db13d5c8e313e5c3382253e2c37f1388ab932e3",
+    "E2/heldout/B4/1e3pd/mixed_resolution_o8/service/run.json": "2153efa442717fd07edb2508a86c517abaa40dceb9cb4ecf7822d5f667db2efc",
+    "E2/heldout/B4/1e3pd/traces/encoder-1/selection-4123252.jsonl": "d259807c8118c01f2b694cca279e715604d6509aa4acaa74e0b07de82f77c2be",
+    "E2/heldout/B4/1e3pd/traces/encoder-1/selection-4123835.jsonl": "89d773399162e001140b3d32cfe533a4954fdaccfcf3f013899a63ffebbb2938",
+    "E2/heldout/B4/2e2pd/cold_mmmu_o64/service/events.jsonl": "c3b4812fcaec635c94b109034d965ab881d4c9d6497ef4404291fa2d87eb9df9",
+    "E2/heldout/B4/2e2pd/cold_mmmu_o64/service/run.json": "8ec957e85ea0658df2680970aedeb13c84f69cdaff76c02acbb77a3c79c46b59",
+    "E2/heldout/B4/2e2pd/epd-profile/encoder-1/epd-4130393.jsonl": "de8adc29b352ec00f9a11e16573834b053f4c05f5d85c897d8d7ceebb59d7363",
+    "E2/heldout/B4/2e2pd/epd-profile/encoder-1/epd-4130900.jsonl": "8f5845f2dd029431399ce71ec6e2ae9c6e28397bc92f7b7dcc076d7a1aa1ea9b",
+    "E2/heldout/B4/2e2pd/epd-profile/encoder-2/epd-4130394.jsonl": "1758f173b51478023b74aa9a9344cb14ae2a39829dc3a45e9f404e596c41831b",
+    "E2/heldout/B4/2e2pd/epd-profile/encoder-2/epd-4130859.jsonl": "9bc9dbb477eb9ebcddb8ba00e684a28cb1404ecda5f258d1ce0e741f60b467c7",
+    "E2/heldout/B4/2e2pd/mixed_resolution_o8/service/events.jsonl": "10835de03b27cf05bc7dca0e8f6bf2362bfba80f284ab37cdedaab2e5bf01694",
+    "E2/heldout/B4/2e2pd/mixed_resolution_o8/service/run.json": "08c3dee35622c8d6a81db54c4a1c3f6404b5a38fc8a25774e18c76f522015865",
+    "E2/heldout/B4/2e2pd/traces/encoder-1/selection-4130393.jsonl": "79ca28bef12d34b7a8dee066d11f18417e2dc219f803d06b0a6a990dc77a61d4",
+    "E2/heldout/B4/2e2pd/traces/encoder-1/selection-4130900.jsonl": "b99408f6ba99bbb431c983eff8760e7344cd84c5bda424e00c404c492457a9cf",
+    "E2/heldout/B4/2e2pd/traces/encoder-2/selection-4130394.jsonl": "9e0dd466b45e849be3ef4795e4a4d598597c9c98ab4ef68977675ac8c721f7c3",
+    "E2/heldout/B4/2e2pd/traces/encoder-2/selection-4130859.jsonl": "618d2cbd860f91fcc84343b0cc5a4bd1983a07bed4e1f4db6f2c16464fb45512",
+    "E2/heldout/B4/3e1pd/cold_mmmu_o64/service/events.jsonl": "b468a7aa0249fa046ed871f67a06ec94db4dd789346595ea1f4cf23fd8cc37a7",
+    "E2/heldout/B4/3e1pd/cold_mmmu_o64/service/run.json": "4776fe31e96a25099b6068aef8eab8985416496804687fffed1ea1663bd753ef",
+    "E2/heldout/B4/3e1pd/epd-profile/encoder-1/epd-4152057.jsonl": "4e519c24c164910f5c59d12b6893fcb955c97da147c21f311ec1503878875f7b",
+    "E2/heldout/B4/3e1pd/epd-profile/encoder-1/epd-4152328.jsonl": "344c9825ec66dc44290d3264e5b6d19780e2c01ed0c5bf23fab8d954e16e294b",
+    "E2/heldout/B4/3e1pd/epd-profile/encoder-2/epd-4152058.jsonl": "1426ec559be0dca58bcf50d1f56894d2cbfdbec6af495514319a5b6726d28b9b",
+    "E2/heldout/B4/3e1pd/epd-profile/encoder-2/epd-4152357.jsonl": "fe486da300e7facca1eff700a2efc0179f4594cf7772a685a40e2de87942d609",
+    "E2/heldout/B4/3e1pd/epd-profile/encoder-3/epd-4152059.jsonl": "9a16271fafa641a2ec348d6ea0fb223e9d7891ff4e6ff2527d8904f7db11f446",
+    "E2/heldout/B4/3e1pd/epd-profile/encoder-3/epd-4152368.jsonl": "462c11300b415083ea8820007d85d9d7f341115e184c3932ce48299ad9341c51",
+    "E2/heldout/B4/3e1pd/mixed_resolution_o8/service/events.jsonl": "a6769b631d8f60213448d440047a04be2ade7a15f8c31412f109dd64bbd11544",
+    "E2/heldout/B4/3e1pd/mixed_resolution_o8/service/run.json": "23894d5538329c2ea1fe3e4750e886efad167479845d9046eee9b3a4c4978d38",
+    "E2/heldout/B4/3e1pd/traces/encoder-1/selection-4152057.jsonl": "fc4819cc2d17ada587c2e5598d93f532d698aff351080d084377f93f437b9b14",
+    "E2/heldout/B4/3e1pd/traces/encoder-1/selection-4152328.jsonl": "2cef1f3567c9e9f64f7e2d96c84d40660a0b32c6d393105530f029d15178ca04",
+    "E2/heldout/B4/3e1pd/traces/encoder-2/selection-4152058.jsonl": "8f75f9d59542e79d4b25bf06557c2dbfa3efbf486a31395cb18d2918e857a755",
+    "E2/heldout/B4/3e1pd/traces/encoder-2/selection-4152357.jsonl": "d083b4b16dec0b3e6ec74656837f5998aa48deb160009197370426e0a67b9802",
+    "E2/heldout/B4/3e1pd/traces/encoder-3/selection-4152059.jsonl": "c37a91d89a7bd701b71f8571d353c7ffb8967330a76312592f37dd436c802e80",
+    "E2/heldout/B4/3e1pd/traces/encoder-3/selection-4152368.jsonl": "d585447b2e5c0ee3163f016d0ef0c0ccb7ae27c8d3f4bd6a7568baaf6cd5aca7",
+    "capture-inventory.json": "c8012a3c3835d2c9f7ad848f1f9efc358e7b313d1fdc0c40df3ac8f18c30c2e8",
+    "forecast-frozen.json": "d87d951f2f2379e891e9442f1257f01c121ff398a0ac6cc45908d90f3d08f4e8",
+    "forecast.json": "fa8f682312fd94bc4c059b039686554ef1157124eec74faa3903d249b14f8aa1"
+  },
+  "windows": [
+    {
+      "B": "B1",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 2118,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 1796.560414,
+          "P90_ms": 1841.974671
+        },
+        "nearest_rank": {
+          "P50_ms": 1796.560414,
+          "P90_ms": 1842.061639
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 1796.560414,
+          "P90_ms": 1841.974671
+        },
+        "nearest_rank": {
+          "P50_ms": 1796.560414,
+          "P90_ms": 1842.061639
+        }
+      },
+      "offered_count": 2118,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 2118
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1389,
+      "primary_SSE_strict_DONE_rps": 23.15,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1389,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1389,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B1/1e3pd/cold_mmmu_o64/service",
+      "split": "1:3",
+      "strict_success_all_offers": 2118,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 14266
+      },
+      "unoffered_tail_count": 14266,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B1",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1213,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 4938.111823,
+          "P90_ms": 5132.6100986
+        },
+        "nearest_rank": {
+          "P50_ms": 4938.111823,
+          "P90_ms": 5132.643899
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 4938.111823,
+          "P90_ms": 5132.6100986
+        },
+        "nearest_rank": {
+          "P50_ms": 4938.111823,
+          "P90_ms": 5132.643899
+        }
+      },
+      "offered_count": 1213,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1213
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 773,
+      "primary_SSE_strict_DONE_rps": 12.883333333333333,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 773,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 773,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B1/1e3pd/mixed_resolution_o8/service",
+      "split": "1:3",
+      "strict_success_all_offers": 1213,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 15171
+      },
+      "unoffered_tail_count": 15171,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B1",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 2795,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 929.8063884999999,
+          "P90_ms": 1615.8790170000002
+        },
+        "nearest_rank": {
+          "P50_ms": 929.799806,
+          "P90_ms": 1617.230961
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 929.8063884999999,
+          "P90_ms": 1615.8790170000002
+        },
+        "nearest_rank": {
+          "P50_ms": 929.799806,
+          "P90_ms": 1617.230961
+        }
+      },
+      "offered_count": 2795,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 2795
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1854,
+      "primary_SSE_strict_DONE_rps": 30.9,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1854,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1854,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B1/2e2pd/cold_mmmu_o64/service",
+      "split": "2:2",
+      "strict_success_all_offers": 2795,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 13589
+      },
+      "unoffered_tail_count": 13589,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B1",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1846,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 3283.439904,
+          "P90_ms": 5852.21209
+        },
+        "nearest_rank": {
+          "P50_ms": 3281.363204,
+          "P90_ms": 5854.45993
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 3283.439904,
+          "P90_ms": 5852.21209
+        },
+        "nearest_rank": {
+          "P50_ms": 3281.363204,
+          "P90_ms": 5854.45993
+        }
+      },
+      "offered_count": 1846,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1846
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1204,
+      "primary_SSE_strict_DONE_rps": 20.066666666666666,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1204,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1204,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B1/2e2pd/mixed_resolution_o8/service",
+      "split": "2:2",
+      "strict_success_all_offers": 1846,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 14538
+      },
+      "unoffered_tail_count": 14538,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B1",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1570,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 2781.052098,
+          "P90_ms": 2840.0380315
+        },
+        "nearest_rank": {
+          "P50_ms": 2781.012147,
+          "P90_ms": 2840.08177
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 2781.052098,
+          "P90_ms": 2840.0380315
+        },
+        "nearest_rank": {
+          "P50_ms": 2781.012147,
+          "P90_ms": 2840.08177
+        }
+      },
+      "offered_count": 1570,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1570
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1016,
+      "primary_SSE_strict_DONE_rps": 16.933333333333334,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1016,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1016,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B1/3e1pd/cold_mmmu_o64/service",
+      "split": "3:1",
+      "strict_success_all_offers": 1570,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 14814
+      },
+      "unoffered_tail_count": 14814,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B1",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1023,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 5915.4704615,
+          "P90_ms": 6231.0446896
+        },
+        "nearest_rank": {
+          "P50_ms": 5914.422087,
+          "P90_ms": 6233.103328
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 5915.4704615,
+          "P90_ms": 6231.0446896
+        },
+        "nearest_rank": {
+          "P50_ms": 5914.422087,
+          "P90_ms": 6233.103328
+        }
+      },
+      "offered_count": 1023,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1023
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 650,
+      "primary_SSE_strict_DONE_rps": 10.833333333333334,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 648,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 648,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B1/3e1pd/mixed_resolution_o8/service",
+      "split": "3:1",
+      "strict_success_all_offers": 1023,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 15361
+      },
+      "unoffered_tail_count": 15361,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B4",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 2336,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 1506.636971,
+          "P90_ms": 1573.049004
+        },
+        "nearest_rank": {
+          "P50_ms": 1506.636971,
+          "P90_ms": 1573.049004
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 1506.636971,
+          "P90_ms": 1573.049004
+        },
+        "nearest_rank": {
+          "P50_ms": 1506.636971,
+          "P90_ms": 1573.049004
+        }
+      },
+      "offered_count": 2336,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 2336
+      },
+      "physical_B4_evidence": {
+        "all_service_call_count": 1169,
+        "all_service_distinct_request_count": 2336,
+        "all_service_item_histogram": {
+          "1": 2,
+          "2": 1167
+        },
+        "all_service_member_count": 2336,
+        "checks": {
+          "every_offered_request_has_physical_member": true,
+          "no_repeated_request_image_member": true,
+          "selected_call_member_records_match": true,
+          "selected_item_counts_match_members": true,
+          "selected_no_cross_window_members": true,
+          "selected_positive_native_V": true,
+          "selected_trace_inside_native_worker_span": true,
+          "trace_native_call_key_sets_equal": true,
+          "unique_native_calls": true,
+          "unique_trace_calls": true
+        },
+        "physical_status_counts": {
+          "completed": 1169
+        },
+        "primary_clock_call_count": 771,
+        "primary_clock_item_histogram": {
+          "2": 771
+        },
+        "primary_clock_multimember_call_count": 771,
+        "scope": "Physical call/member evidence matched across captured hook traces and native GPU-forward records. Not full runtime/source qualification or performance validation."
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1541,
+      "primary_SSE_strict_DONE_rps": 25.683333333333334,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1541,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1541,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B4/1e3pd/cold_mmmu_o64/service",
+      "split": "1:3",
+      "strict_success_all_offers": 2336,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 14048
+      },
+      "unoffered_tail_count": 14048,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B4",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1317,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 4528.006066,
+          "P90_ms": 4764.539732
+        },
+        "nearest_rank": {
+          "P50_ms": 4527.650258,
+          "P90_ms": 4764.64283
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 4528.006066,
+          "P90_ms": 4764.539732
+        },
+        "nearest_rank": {
+          "P50_ms": 4527.650258,
+          "P90_ms": 4764.64283
+        }
+      },
+      "offered_count": 1317,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1317
+      },
+      "physical_B4_evidence": {
+        "all_service_call_count": 659,
+        "all_service_distinct_request_count": 1317,
+        "all_service_item_histogram": {
+          "1": 330,
+          "3": 329
+        },
+        "all_service_member_count": 1317,
+        "checks": {
+          "every_offered_request_has_physical_member": true,
+          "no_repeated_request_image_member": true,
+          "selected_call_member_records_match": true,
+          "selected_item_counts_match_members": true,
+          "selected_no_cross_window_members": true,
+          "selected_positive_native_V": true,
+          "selected_trace_inside_native_worker_span": true,
+          "trace_native_call_key_sets_equal": true,
+          "unique_native_calls": true,
+          "unique_trace_calls": true
+        },
+        "physical_status_counts": {
+          "completed": 659
+        },
+        "primary_clock_call_count": 422,
+        "primary_clock_item_histogram": {
+          "1": 211,
+          "3": 211
+        },
+        "primary_clock_multimember_call_count": 211,
+        "scope": "Physical call/member evidence matched across captured hook traces and native GPU-forward records. Not full runtime/source qualification or performance validation."
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 844,
+      "primary_SSE_strict_DONE_rps": 14.066666666666666,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 844,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 844,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B4/1e3pd/mixed_resolution_o8/service",
+      "split": "1:3",
+      "strict_success_all_offers": 1317,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 15067
+      },
+      "unoffered_tail_count": 15067,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B4",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 2836,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 916.3815394999999,
+          "P90_ms": 1717.4061677
+        },
+        "nearest_rank": {
+          "P50_ms": 916.00763,
+          "P90_ms": 1717.417537
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 916.3815394999999,
+          "P90_ms": 1717.4061677
+        },
+        "nearest_rank": {
+          "P50_ms": 916.00763,
+          "P90_ms": 1717.417537
+        }
+      },
+      "offered_count": 2836,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 2836
+      },
+      "physical_B4_evidence": {
+        "all_service_call_count": 2804,
+        "all_service_distinct_request_count": 2836,
+        "all_service_item_histogram": {
+          "1": 2788,
+          "3": 16
+        },
+        "all_service_member_count": 2836,
+        "checks": {
+          "every_offered_request_has_physical_member": true,
+          "no_repeated_request_image_member": true,
+          "selected_call_member_records_match": true,
+          "selected_item_counts_match_members": true,
+          "selected_no_cross_window_members": true,
+          "selected_positive_native_V": true,
+          "selected_trace_inside_native_worker_span": true,
+          "trace_native_call_key_sets_equal": true,
+          "unique_native_calls": true,
+          "unique_trace_calls": true
+        },
+        "physical_status_counts": {
+          "completed": 2804
+        },
+        "primary_clock_call_count": 1883,
+        "primary_clock_item_histogram": {
+          "1": 1883
+        },
+        "primary_clock_multimember_call_count": 0,
+        "scope": "Physical call/member evidence matched across captured hook traces and native GPU-forward records. Not full runtime/source qualification or performance validation."
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1881,
+      "primary_SSE_strict_DONE_rps": 31.35,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1882,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1882,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B4/2e2pd/cold_mmmu_o64/service",
+      "split": "2:2",
+      "strict_success_all_offers": 2836,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 13548
+      },
+      "unoffered_tail_count": 13548,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B4",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1855,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 3058.693958,
+          "P90_ms": 5194.7354062
+        },
+        "nearest_rank": {
+          "P50_ms": 3058.693958,
+          "P90_ms": 5203.233807
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 3058.693958,
+          "P90_ms": 5194.7354062
+        },
+        "nearest_rank": {
+          "P50_ms": 3058.693958,
+          "P90_ms": 5203.233807
+        }
+      },
+      "offered_count": 1855,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1855
+      },
+      "physical_B4_evidence": {
+        "all_service_call_count": 1394,
+        "all_service_distinct_request_count": 1855,
+        "all_service_item_histogram": {
+          "1": 1013,
+          "2": 301,
+          "3": 80
+        },
+        "all_service_member_count": 1855,
+        "checks": {
+          "every_offered_request_has_physical_member": true,
+          "no_repeated_request_image_member": true,
+          "selected_call_member_records_match": true,
+          "selected_item_counts_match_members": true,
+          "selected_no_cross_window_members": true,
+          "selected_positive_native_V": true,
+          "selected_trace_inside_native_worker_span": true,
+          "trace_native_call_key_sets_equal": true,
+          "unique_native_calls": true,
+          "unique_trace_calls": true
+        },
+        "physical_status_counts": {
+          "completed": 1394
+        },
+        "primary_clock_call_count": 939,
+        "primary_clock_item_histogram": {
+          "1": 708,
+          "2": 189,
+          "3": 42
+        },
+        "primary_clock_multimember_call_count": 231,
+        "scope": "Physical call/member evidence matched across captured hook traces and native GPU-forward records. Not full runtime/source qualification or performance validation."
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1210,
+      "primary_SSE_strict_DONE_rps": 20.166666666666668,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1209,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1209,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B4/2e2pd/mixed_resolution_o8/service",
+      "split": "2:2",
+      "strict_success_all_offers": 1855,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 14529
+      },
+      "unoffered_tail_count": 14529,
+      "workload_id": "mixed_resolution_o8"
+    },
+    {
+      "B": "B4",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 1570,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 2772.425194,
+          "P90_ms": 2855.639653
+        },
+        "nearest_rank": {
+          "P50_ms": 2772.405099,
+          "P90_ms": 2855.644848
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 2772.425194,
+          "P90_ms": 2855.639653
+        },
+        "nearest_rank": {
+          "P50_ms": 2772.405099,
+          "P90_ms": 2855.644848
+        }
+      },
+      "offered_count": 1570,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 1570
+      },
+      "physical_B4_evidence": {
+        "all_service_call_count": 1540,
+        "all_service_distinct_request_count": 1570,
+        "all_service_item_histogram": {
+          "1": 1525,
+          "3": 15
+        },
+        "all_service_member_count": 1570,
+        "checks": {
+          "every_offered_request_has_physical_member": true,
+          "no_repeated_request_image_member": true,
+          "selected_call_member_records_match": true,
+          "selected_item_counts_match_members": true,
+          "selected_no_cross_window_members": true,
+          "selected_positive_native_V": true,
+          "selected_trace_inside_native_worker_span": true,
+          "trace_native_call_key_sets_equal": true,
+          "unique_native_calls": true,
+          "unique_trace_calls": true
+        },
+        "physical_status_counts": {
+          "completed": 1540
+        },
+        "primary_clock_call_count": 1016,
+        "primary_clock_item_histogram": {
+          "1": 1016
+        },
+        "primary_clock_multimember_call_count": 0,
+        "scope": "Physical call/member evidence matched across captured hook traces and native GPU-forward records. Not full runtime/source qualification or performance validation."
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 1016,
+      "primary_SSE_strict_DONE_rps": 16.933333333333334,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 1016,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 1016,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B4/3e1pd/cold_mmmu_o64/service",
+      "split": "3:1",
+      "strict_success_all_offers": 1570,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 14814
+      },
+      "unoffered_tail_count": 14814,
+      "workload_id": "cold_mmmu_o64"
+    },
+    {
+      "B": "B4",
+      "checks": {
+        "dispatch_count_equal": true,
+        "dispatch_keys_equal_offered": true,
+        "offered_count_equal": true,
+        "planned_count_equal": true,
+        "primary_offer_clock_cohorts_equal": false,
+        "raw_milestone_TTFT_equals_stored": true,
+        "run_completed": true,
+        "terminal_count_equal": true,
+        "unoffered_all_not_dispatched_deadline": true,
+        "unoffered_tail_count_equal": true
+      },
+      "dispatch_count": 966,
+      "finite_subset_TTFT_ms_diagnostic": {
+        "linear_type7": {
+          "P50_ms": 6387.132125,
+          "P90_ms": 6654.409468
+        },
+        "nearest_rank": {
+          "P50_ms": 6387.132125,
+          "P90_ms": 6654.409468
+        }
+      },
+      "generation_contract_deviation_count": 0,
+      "generation_usage_unknown_count": 0,
+      "missing_offered_result_count": 0,
+      "offered_TTFT_ms": {
+        "linear_type7": {
+          "P50_ms": 6387.132125,
+          "P90_ms": 6654.409468
+        },
+        "nearest_rank": {
+          "P50_ms": 6387.132125,
+          "P90_ms": 6654.409468
+        }
+      },
+      "offered_count": 966,
+      "offered_non_strict_success_count": 0,
+      "offered_status_counts": {
+        "success": 966
+      },
+      "physical_B4_evidence": {
+        "all_service_call_count": 918,
+        "all_service_distinct_request_count": 966,
+        "all_service_item_histogram": {
+          "1": 878,
+          "2": 32,
+          "3": 8
+        },
+        "all_service_member_count": 966,
+        "checks": {
+          "every_offered_request_has_physical_member": true,
+          "no_repeated_request_image_member": true,
+          "selected_call_member_records_match": true,
+          "selected_item_counts_match_members": true,
+          "selected_no_cross_window_members": true,
+          "selected_positive_native_V": true,
+          "selected_trace_inside_native_worker_span": true,
+          "trace_native_call_key_sets_equal": true,
+          "unique_native_calls": true,
+          "unique_trace_calls": true
+        },
+        "physical_status_counts": {
+          "completed": 918
+        },
+        "primary_clock_call_count": 600,
+        "primary_clock_item_histogram": {
+          "1": 599,
+          "2": 1
+        },
+        "primary_clock_multimember_call_count": 1,
+        "scope": "Physical call/member evidence matched across captured hook traces and native GPU-forward records. Not full runtime/source qualification or performance validation."
+      },
+      "planned_count": 16384,
+      "primary_SSE_strict_DONE_count": 601,
+      "primary_SSE_strict_DONE_rps": 10.016666666666667,
+      "primary_duration_s": 60,
+      "primary_interval_s": [
+        15,
+        75
+      ],
+      "primary_offered_count": 601,
+      "primary_offered_failure_count": 0,
+      "primary_offered_finite_success_TTFT_count": 601,
+      "primary_offered_unknown_or_non_strict_TTFT_count": 0,
+      "quantile_scope": "All primary offers when fully observed; otherwise offered quantiles remain unknown, without imputation.",
+      "source_directory": "E2/heldout/B4/3e1pd/mixed_resolution_o8/service",
+      "split": "3:1",
+      "strict_success_all_offers": 966,
+      "unoffered_status_counts": {
+        "not_dispatched_deadline": 15418
+      },
+      "unoffered_tail_count": 15418,
+      "workload_id": "mixed_resolution_o8"
+    }
+  ]
+}
