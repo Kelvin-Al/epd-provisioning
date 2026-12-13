@@ -1,0 +1,229 @@
+{
+  "complete": true,
+  "observations": [
+    {
+      "time_ns": 1744246030082530,
+      "queues_zero": true,
+      "light": {
+        "complete": true,
+        "pending_work": 0,
+        "active_API_calls": 0,
+        "issues": [],
+        "scope": "Observed API/media/processor/Python worker quiescence; no native-ready or CUDA timestamp fabricated"
+      },
+      "proxy": {
+        "complete": true,
+        "active_proxy_calls": 0,
+        "issues": []
+      },
+      "metrics": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "port": 29985,
+          "start_ns": 1744245357037659,
+          "end_ns": 1744245362032871,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 3988.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.7971410161682417e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 3988.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 1,
+          "port": 29986,
+          "start_ns": 1744245362034054,
+          "end_ns": 1744245366540412,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.797141019556224e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1311.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "port": 29987,
+          "start_ns": 1744245366541283,
+          "end_ns": 1744245370955118,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.7971410184066288e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1349.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "port": 29988,
+          "start_ns": 1744245370955806,
+          "end_ns": 1744245375171138,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.7971410191558928e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1328.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        }
+      ],
+      "consecutive_empty_observations": 1,
+      "observed_before_deadline": true
+    },
+    {
+      "time_ns": 1744246967144553,
+      "queues_zero": true,
+      "light": {
+        "complete": true,
+        "pending_work": 0,
+        "active_API_calls": 0,
+        "issues": [],
+        "scope": "Observed API/media/processor/Python worker quiescence; no native-ready or CUDA timestamp fabricated"
+      },
+      "proxy": {
+        "complete": true,
+        "active_proxy_calls": 0,
+        "issues": []
+      },
+      "metrics": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "port": 29985,
+          "start_ns": 1744246291703178,
+          "end_ns": 1744246295844264,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 3988.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.7971410161682417e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 3988.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 1,
+          "port": 29986,
+          "start_ns": 1744246295845606,
+          "end_ns": 1744246299885689,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.797141019556224e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1311.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "port": 29987,
+          "start_ns": 1744246299886467,
+          "end_ns": 1744246303783392,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.7971410184066288e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1349.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "port": 29988,
+          "start_ns": 1744246303784074,
+          "end_ns": 1744246307580328,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1.7971410191558928e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 1328.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"<HF_CACHE>/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3\"} 0.0"
+          ]
+        }
+      ],
+      "consecutive_empty_observations": 2,
+      "observed_before_deadline": true
+    }
+  ]
+}

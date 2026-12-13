@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "kind": "bounded-publication-review-presentation-and-secondary-delta-addendum",
+  "generated_utc": "2026-12-13T07:22:30.643930+00:00",
+  "prior_review_sha256": "9fc7fb2b8d3acbb01a2b18d9ca4be36646495d5bc266e7375ced70702493c43d",
+  "source_publication_delta_review_verdict": "PASS",
+  "scientific_verdict": "INCONCLUSIVE",
+  "unresolved_blockers": [],
+  "checks": [
+    {
+      "check": "e2-repair1:dispatch_clock_explicit",
+      "passed": true
+    },
+    {
+      "check": "e2-repair1:actual_closed_loop_clock_explicit",
+      "passed": true
+    },
+    {
+      "check": "E2:preserved_secondary_label:all four 1:3 observations",
+      "passed": true
+    },
+    {
+      "check": "E2:preserved_secondary_label:11.129%",
+      "passed": true
+    },
+    {
+      "check": "E2:preserved_secondary_label:some positive PD waiting",
+      "passed": true
+    },
+    {
+      "check": "E2:preserved_secondary_label:not pure E-only peak-capacity",
+      "passed": true
+    },
+    {
+      "check": "E2:preserved_secondary_label:B4-specific error above 10%",
+      "passed": true
+    },
+    {
+      "check": "E2:new_link_exists",
+      "passed": true
+    },
+    {
+      "check": "e3-ackretry1:dispatch_clock_explicit",
+      "passed": true
+    },
+    {
+      "check": "E3:planned_offer_clock_explicit",
+      "passed": true
+    },
+    {
+      "check": "E3:UTF8_date_fixed",
+      "passed": true
+    },
+    {
+      "check": "E3:no_known_mojibake",
+      "passed": true
+    },
+    {
+      "check": "unchanged:RESULTS_INDEX.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e2-repair1/final/analysis/heldout-evaluation.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e2-repair1/findings-provenance.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e2-repair1/independent-data-review/sealed-v1/requests.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e2-repair1/response-and-SLO-table.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e2-repair1/placement-table.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e2-repair1/B4-physical-batch-table.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e3-ackretry1/final/analysis/heldout-evaluation.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e3-ackretry1/findings-provenance.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e3-ackretry1/independent-data-review/sealed-v1/requests.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e3-ackretry1/response-and-SLO-table.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged:results/e3-ackretry1/placement-table.csv",
+      "passed": true
+    },
+    {
+      "check": "secondary:exact_six_payload_files_plus_separate_publication_receipt",
+      "passed": true
+    },
+    {
+      "check": "secondary:private_public_exact:README.md",
+      "passed": true
+    },
+    {
+      "check": "secondary:manifestSHA:README.md",
+      "passed": true
+    },
+    {
+      "check": "secondary:private_public_exact:diagnose_encoder.py",
+      "passed": true
+    },
+    {
+      "check": "secondary:manifestSHA:diagnose_encoder.py",
+      "passed": true
+    },
+    {
+      "check": "secondary:private_public_exact:diagnostic.json",
+      "passed": true
+    },
+    {
+      "check": "secondary:manifestSHA:diagnostic.json",
+      "passed": true
+    },
+    {
+      "check": "secondary:private_public_exact:inherited-helper-provenance.json",
+      "passed": true
+    },
+    {
+      "check": "secondary:manifestSHA:inherited-helper-provenance.json",
+      "passed": true
+    },
+    {
+      "check": "secondary:private_public_exact:test_diagnostic.py",
+      "passed": true
+    },
+    {
+      "check": "secondary:manifestSHA:test_diagnostic.py",
+      "passed": true
+    },
+    {
+      "check": "secondary:private_public_exact:manifest.json",
+      "passed": true
+    },
+    {
+      "check": "secondary:all4_retained",
+      "passed": true
+    },
+    {
+      "check": "secondary:all_some_PD_waiting",
+      "passed": true
+    },
+    {
+      "check": "secondary:all_PDzero_false",
+      "passed": true
+    },
+    {
+      "check": "secondary:diagnostic_identity",
+      "passed": true
+    },
+    {
+      "check": "secondary:fourpoint_mean:GPU_inverse",
+      "passed": true
+    },
+    {
+      "check": "secondary:fourpoint_mean:full_lane",
+      "passed": true
+    },
+    {
+      "check": "secondary:fourpoint_mean:same_information_classic",
+      "passed": true
+    },
+    {
+      "check": "secondary:fourpoint_mean:serial_inverse",
+      "passed": true
+    },
+    {
+      "check": "secondary:fourpoint_mean:worker_only",
+      "passed": true
+    },
+    {
+      "check": "priorreview_still_exact",
+      "passed": true
+    },
+    {
+      "check": "secondary:publication_receipt_six_payload_SHA_bytes",
+      "passed": true
+    }
+  ],
+  "resolved_findings": [
+    "E3 chronology now uses valid UTF8 en dash and multiply sign.",
+    "E2 and E3 README explicitly distinguish dispatch-based TTFT percentile from offer-clock SLO; E2 actual closed-loop offer cohort and E3 all-planned primary cohort are stated."
+  ],
+  "secondary_diagnostic": "Exactly6files copied from the original private manifest/source, including diagnostic4c981...; all4frozen-reference selected rows and unfavorable B1Mixed11.129% retained. Each point has at least one PD with positive sampled waiting; no pure E-only/peak-capacity interpretation. This is post-run secondary4point accounting, not a replacement for the12cell primary orB4above10% result.",
+  "copied_exact": [
+    {
+      "path": "README.md",
+      "sha256": "1f488ef0fc0d8364f2b4c2e3909bf3874322886b974e91b81dbd4cd8cae7c213",
+      "bytes": 5152
+    },
+    {
+      "path": "diagnose_encoder.py",
+      "sha256": "e60108386bf93c0af353d8cec6f71637a5780f5c1741c0afcd97ae9538324a6a",
+      "bytes": 13846
+    },
+    {
+      "path": "diagnostic.json",
+      "sha256": "4c981ae3aa87148d4f4285d1b7e90fe5428ccfb3649095a9830411c8d2f7e0cb",
+      "bytes": 29044
+    },
+    {
+      "path": "inherited-helper-provenance.json",
+      "sha256": "10a19f96dc42f705d0b123289fd3fd6d45f79fd96d98c1c058c32a5af0437ebb",
+      "bytes": 292
+    },
+    {
+      "path": "test_diagnostic.py",
+      "sha256": "a91812579720268405946c607e60394dde9769199315d88fdb687714b1b0ad9d",
+      "bytes": 2578
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "e8057533d64ad801613a822190931af0828311ff9a9295b6abeecb09a8d671b6",
+      "bytes": 935
+    }
+  ],
+  "prior_selected_CSV_evaluation_index_provenance_files_verified_unchanged": [
+    "RESULTS_INDEX.md",
+    "results/e2-repair1/final/analysis/heldout-evaluation.json",
+    "results/e2-repair1/findings-provenance.json",
+    "results/e2-repair1/independent-data-review/sealed-v1/requests.csv",
+    "results/e2-repair1/response-and-SLO-table.csv",
+    "results/e2-repair1/placement-table.csv",
+    "results/e2-repair1/B4-physical-batch-table.csv",
+    "results/e3-ackretry1/final/analysis/heldout-evaluation.json",
+    "results/e3-ackretry1/findings-provenance.json",
+    "results/e3-ackretry1/independent-data-review/sealed-v1/requests.csv",
+    "results/e3-ackretry1/response-and-SLO-table.csv",
+    "results/e3-ackretry1/placement-table.csv"
+  ],
+  "source_sha256": {
+    "public/results/e2-repair1/README.md": {
+      "sha256": "6b61b899e4d07df383156f529f9d1b148c59b71562fc1603b65cd22c40201aad",
+      "bytes": 6500
+    },
+    "public/results/e3-ackretry1/README.md": {
+      "sha256": "5ba7c65870ffc6483f293ce37fe94fd581ed860ca19664c9fa2a666feef551e3",
+      "bytes": 6033
+    },
+    "public/RESULTS_INDEX.md": {
+      "sha256": "6bfaa0066aa277070e9d585233644560125f312bb7a6ded063b690462fa2a039",
+      "bytes": 4092
+    },
+    "public/results/e2-repair1/final/analysis/heldout-evaluation.json": {
+      "sha256": "5cde61f07cec8163e4d9eb3e6f0aaae29846f1d89a78432b58897b2b23d13ef4",
+      "bytes": 363865
+    },
+    "public/results/e2-repair1/findings-provenance.json": {
+      "sha256": "3fb5b874c46ebfd0a165c945f7f5ba51bd2a7ae22f972c175030e92c60d39426",
+      "bytes": 6536
+    },
+    "public/results/e2-repair1/independent-data-review/sealed-v1/requests.csv": {
+      "sha256": "b2f6710525cb1a1e877a3d9419a8de6081d0e766e270c7819336e116d67754b6",
+      "bytes": 37194695
+    },
+    "public/results/e2-repair1/response-and-SLO-table.csv": {
+      "sha256": "4beae10d54f0c3a4859ac384c0976194404950cd4a5807f154061fdfc99d60d4",
+      "bytes": 2918
+    },
+    "public/results/e2-repair1/placement-table.csv": {
+      "sha256": "9a56e5621a22685229318eab0783a1f8dcbf543a20be3e5bf825d7fe20352b11",
+      "bytes": 335
+    },
+    "public/results/e2-repair1/B4-physical-batch-table.csv": {
+      "sha256": "fc776823edb6599ee8041a7d70d5ca69f65b3e5b633775f8f612ac48ac3df0d1",
+      "bytes": 528
+    },
+    "public/results/e3-ackretry1/final/analysis/heldout-evaluation.json": {
+      "sha256": "b11bbf26fe606455bae6c51dee9134a6b94b9f028546de8a8d131cd8cf583b87",
+      "bytes": 416248
+    },
+    "public/results/e3-ackretry1/findings-provenance.json": {
+      "sha256": "5271eddeeee9c0e5d3b67eadff8e4a22a9d2bcd37dbeaeb35f23a31928ffb495",
+      "bytes": 4024
+    },
+    "public/results/e3-ackretry1/independent-data-review/sealed-v1/requests.csv": {
+      "sha256": "d2d374e19fd393deb3a3e9aa3b46ffb395de7316f8d77e5d1bfa72a90134d0e9",
+      "bytes": 5547092
+    },
+    "public/results/e3-ackretry1/response-and-SLO-table.csv": {
+      "sha256": "61bf9457d2c36dee4da15d38a32a87d6541e8c5cceb950f1ec7fea3ac4ae93db",
+      "bytes": 2852
+    },
+    "public/results/e3-ackretry1/placement-table.csv": {
+      "sha256": "e8f9909ccfec8e977566235ce3794dcd8b1f73b85b311ab1d2aa3aa5ce261598",
+      "bytes": 355
+    },
+    "private/secondary-E-diagnostic/manifest.json": {
+      "sha256": "e8057533d64ad801613a822190931af0828311ff9a9295b6abeecb09a8d671b6",
+      "bytes": 935
+    },
+    "private/secondary-E-diagnostic/README.md": {
+      "sha256": "1f488ef0fc0d8364f2b4c2e3909bf3874322886b974e91b81dbd4cd8cae7c213",
+      "bytes": 5152
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/README.md": {
+      "sha256": "1f488ef0fc0d8364f2b4c2e3909bf3874322886b974e91b81dbd4cd8cae7c213",
+      "bytes": 5152
+    },
+    "private/secondary-E-diagnostic/diagnose_encoder.py": {
+      "sha256": "e60108386bf93c0af353d8cec6f71637a5780f5c1741c0afcd97ae9538324a6a",
+      "bytes": 13846
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/diagnose_encoder.py": {
+      "sha256": "e60108386bf93c0af353d8cec6f71637a5780f5c1741c0afcd97ae9538324a6a",
+      "bytes": 13846
+    },
+    "private/secondary-E-diagnostic/diagnostic.json": {
+      "sha256": "4c981ae3aa87148d4f4285d1b7e90fe5428ccfb3649095a9830411c8d2f7e0cb",
+      "bytes": 29044
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/diagnostic.json": {
+      "sha256": "4c981ae3aa87148d4f4285d1b7e90fe5428ccfb3649095a9830411c8d2f7e0cb",
+      "bytes": 29044
+    },
+    "private/secondary-E-diagnostic/inherited-helper-provenance.json": {
+      "sha256": "10a19f96dc42f705d0b123289fd3fd6d45f79fd96d98c1c058c32a5af0437ebb",
+      "bytes": 292
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/inherited-helper-provenance.json": {
+      "sha256": "10a19f96dc42f705d0b123289fd3fd6d45f79fd96d98c1c058c32a5af0437ebb",
+      "bytes": 292
+    },
+    "private/secondary-E-diagnostic/test_diagnostic.py": {
+      "sha256": "a91812579720268405946c607e60394dde9769199315d88fdb687714b1b0ad9d",
+      "bytes": 2578
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/test_diagnostic.py": {
+      "sha256": "a91812579720268405946c607e60394dde9769199315d88fdb687714b1b0ad9d",
+      "bytes": 2578
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/manifest.json": {
+      "sha256": "e8057533d64ad801613a822190931af0828311ff9a9295b6abeecb09a8d671b6",
+      "bytes": 935
+    },
+    "public/results/e2-repair1/independent-data-review/secondary-E-diagnostic/publication-inventory.json": {
+      "sha256": "bc5cdfd1c9380e02e76da1510dcc6e65bb4ca615d7c56a87bf27b21f009c6baa",
+      "bytes": 1191
+    }
+  },
+  "scope_limits": [
+    "No repetition of all795prior checks, raw replay or broad privacy scan.",
+    "Only presentation/copy/selected-artifact integrity delta checked; no source/gate/forecast/ranking or runtime qualification changes.",
+    "No GPU, SSH, Git, network, publication operation or writes outside own private addendum.",
+    "This review is not a new scientific/gain/SLO/capacity PASS."
+  ],
+  "initial_review_check_correction": {
+    "preserved_initial_report_sha256": "1122c1339718c7b0618e33f221eea279e332ba7da95a9fa04c4fd0339b8b594c",
+    "cause": "Initial directory-cardinality check incorrectly assumed six payload files meant no additional publication metadata. The seventh file is the separate publisher receipt and exactly pins all six payload SHA/bytes; no scientific artifact or source changed.",
+    "classification": "Review-check assumption corrected; not an experiment/validator/gate repair."
+  },
+  "separate_publication_receipt_checked": true
+}

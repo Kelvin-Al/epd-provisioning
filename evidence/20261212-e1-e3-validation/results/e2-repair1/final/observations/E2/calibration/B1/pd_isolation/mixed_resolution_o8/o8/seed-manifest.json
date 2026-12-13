@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "version": "single-pd-reference-1.0.2",
+  "kind": "single_PD_verified_embedding_seeds",
+  "workload_id": "mixed_resolution_o8",
+  "output_tokens": 8,
+  "seeds": {
+    "e2-pdseed-e2-calibration-V1600-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V1600-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000000",
+      "source_mm_hash": "819204c1483c87c0ddaebb228cbddd9915a5751384287a73ec5dff794bf8735f",
+      "source_embedding_file": "pd_seed_anchors/d3e07ff72d1149ce510a90f97284be5dff43737d927d55d89637caf71af70506.safetensors",
+      "source_embedding_sha256": "90014fb07fdb1dacfca160ce7ff7e9a63e52a823e59221c24660da2899dd4c7f",
+      "source_embedding_bytes": 6553688,
+      "retained_embedding_file": "seed_embeddings/d3e07ff72d1149ce510a90f97284be5dff43737d927d55d89637caf71af70506.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          1600,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 1600,
+      "expected_input_tokens": 1626,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    80,
+                    80
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "01e30c2cd4b13e99050778e9c0dcc92aa4c3e5b73c27d10d74cbbce3441176a7",
+        "actual_tokens": "853a2496d805e82ab13ac668626a1439f0d0c592bc80544b5869edd1ed15bd95",
+        "cache_save": "d6bfabce8dc29b7e94ef39b7263155d0fe86cf227c44f6d276089fd0db7fc5bc"
+      }
+    },
+    "e2-pdseed-e2-calibration-V100-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V100-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000001",
+      "source_mm_hash": "5d12e41d4202575229cefeb235555f5b06e76a3549018157961cddb6f6fb33e2",
+      "source_embedding_file": "pd_seed_anchors/ec21e72b578ea5357bbf88b60187d0b12d8eb68766b1750c8e6fcfd28e9f7072.safetensors",
+      "source_embedding_sha256": "22322c1ee3b993c8457e5f020614dcef702df6e326dd69f1f229fd758551468e",
+      "source_embedding_bytes": 409688,
+      "retained_embedding_file": "seed_embeddings/ec21e72b578ea5357bbf88b60187d0b12d8eb68766b1750c8e6fcfd28e9f7072.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          100,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 100,
+      "expected_input_tokens": 126,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    20,
+                    20
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "f3d4f211c11e20b22836a15a65be569112636408e2809be042f397d92d97b788",
+        "actual_tokens": "f2f98963df427583d7e0e50df1938e211e0d196a872a83e48853bd8c0da397a1",
+        "cache_save": "a7e8ed46856da0b577a057b524a8e48ad4c431925e8255d21e21cf37af143b34"
+      }
+    },
+    "e2-pdseed-e2-calibration-V7744-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V7744-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000002",
+      "source_mm_hash": "bb6f3c79c816fdc4e0d0450f405349884f5a6f2bd4d9e38bbcbe5891ebf3fbef",
+      "source_embedding_file": "pd_seed_anchors/12c4038e03017e17121d6b41d3d2ee6f4e4b5ca44eb65df26bea89bdcadd7081.safetensors",
+      "source_embedding_sha256": "46c4a698043423bddb3a3ef558d5749f14c71036badc11d4a0c081b69214372c",
+      "source_embedding_bytes": 31719512,
+      "retained_embedding_file": "seed_embeddings/12c4038e03017e17121d6b41d3d2ee6f4e4b5ca44eb65df26bea89bdcadd7081.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          7744,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 7744,
+      "expected_input_tokens": 7770,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    176,
+                    176
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "879217237594f9b20d01f24e2da6d8e521bd350f98708cd4cb6f62bcb38ba1fd",
+        "actual_tokens": "3d3c354984082281e0e05a6d7ebbae6aa713f5601763b5c20894a001b90c0b2a",
+        "cache_save": "915beb4c1b7b20c1109c53e0847789cea86d5af28683c29c9c208fb8645b5d86"
+      }
+    },
+    "e2-pdseed-e2-calibration-V4096-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V4096-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000004",
+      "source_mm_hash": "69e7d93dbf4d5acdb92e1116909ccc5a9498ad617707eb7b6982796b37e97de1",
+      "source_embedding_file": "pd_seed_anchors/824191cbf7b6c4e2de3426017d37b5df8ad506fb571dc2886f4a4e21df96e2a8.safetensors",
+      "source_embedding_sha256": "1268a45adbcca34fd1e3f03adc157fb6e224e41a94ae177d8121ab85b8ce7938",
+      "source_embedding_bytes": 16777304,
+      "retained_embedding_file": "seed_embeddings/824191cbf7b6c4e2de3426017d37b5df8ad506fb571dc2886f4a4e21df96e2a8.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          4096,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 4096,
+      "expected_input_tokens": 4122,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    128,
+                    128
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "0ad41a6c919d9006504f35114414d16d72e70bda83d3524cc677464fb8db640d",
+        "actual_tokens": "85ed65f6467708b621bdadea7aa8946ea05e3142d1570b21b871088ab21b59e1",
+        "cache_save": "cddc5c2badaf8c880681fc6f9f796763c43bcdacc66b1305d103580493eb4cca"
+      }
+    },
+    "e2-pdseed-e2-calibration-V1-0000": {
+      "entity_id": "e2-pdseed-e2-calibration-V1-0000",
+      "source_request_id": "sel4-e2-pd_calibration-mixed_resolution_o8-seeds-000006",
+      "source_mm_hash": "100b0998de161bddef2925d6ee5a186ba581d20d3075dbc4a0dc97d2aa6a92cc",
+      "source_embedding_file": "pd_seed_anchors/8f59b3138707ecfdeae7e9b6cbbde0269bdb6c80d4178e3196076a108caf41de.safetensors",
+      "source_embedding_sha256": "dbc9183b7f3dc1cb8a8674008bfd7cdfb8390039c496c92f7084507031ccf964",
+      "source_embedding_bytes": 4176,
+      "retained_embedding_file": "seed_embeddings/8f59b3138707ecfdeae7e9b6cbbde0269bdb6c80d4178e3196076a108caf41de.safetensors",
+      "embedding_header": {
+        "dtype": "BF16",
+        "shape": [
+          1,
+          2048
+        ]
+      },
+      "actual_visual_tokens": 1,
+      "expected_input_tokens": 27,
+      "expected_output_tokens": 8,
+      "body_template": {
+        "ignore_eos": true,
+        "max_tokens": 8,
+        "messages": [
+          {
+            "content": [
+              {
+                "text": "Describe this image briefly.",
+                "type": "text"
+              },
+              {
+                "type": "image_embeds",
+                "image_embeds": {
+                  "image_grid_thw": [
+                    1,
+                    2,
+                    2
+                  ]
+                },
+                "uuid": "predeclared_PD_request_uuid"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "seed": 0,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "temperature": 0
+      },
+      "source_event_sha256": {
+        "metadata": "c189bf7da82b66ed80c0afe5bb83f2dd9a1db690d0984c885f68cdf2906bb3b9",
+        "actual_tokens": "0150d58a66b8ed2fe9146d3a3bbda1bb03631eee83c2b30ea78bb58f0e19da75",
+        "cache_save": "64d08144f69ae8c8e6f152b9b5025c5726f3d4b2d1bc0e6addd75768a5b6dfbc"
+      }
+    }
+  },
+  "source_entity_order": [
+    "e2-pdseed-e2-calibration-V1600-0000",
+    "e2-pdseed-e2-calibration-V100-0000",
+    "e2-pdseed-e2-calibration-V7744-0000",
+    "e2-pdseed-e2-calibration-V7744-0000",
+    "e2-pdseed-e2-calibration-V4096-0000",
+    "e2-pdseed-e2-calibration-V4096-0000",
+    "e2-pdseed-e2-calibration-V1-0000",
+    "e2-pdseed-e2-calibration-V100-0000",
+    "e2-pdseed-e2-calibration-V4096-0000",
+    "e2-pdseed-e2-calibration-V1-0000",
+    "e2-pdseed-e2-calibration-V100-0000",
+    "e2-pdseed-e2-calibration-V1600-0000",
+    "e2-pdseed-e2-calibration-V1-0000",
+    "e2-pdseed-e2-calibration-V7744-0000",
+    "e2-pdseed-e2-calibration-V1-0000",
+    "e2-pdseed-e2-calibration-V1600-0000"
+  ],
+  "input_identities": {
+    "manifest": "97767468e5ced609e3c576cda2caca3be1fb903c1b7a58b1a531b4a00cbea231",
+    "entities": "360e805c684f40d076b02d39a7a1becf2be36422446a6d2d02c37d9ce2450e42",
+    "schedule": "fdfc64a0769203e7f352c1cef792f75dddf7d0bd6c6f5a05f2db082a5f84eafc",
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "wire": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02"
+  },
+  "PD_runtime_settings": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "kv_bytes": 8589934592,
+    "chunk_tokens": 512,
+    "max_model_len": 16384,
+    "mm_processor_kwargs": {
+      "min_pixels": 784,
+      "max_pixels": 6071296
+    },
+    "pd_gpu_memory_utilization": 0.8
+  },
+  "source_qualification_sha256": "54b4198987de917b1801135d5e7ea2a3cd09031ed39319bf192d92b4512348eb",
+  "deployment_config_sha256": "28a7cd797876d6af610cfbaaa18b9dc025c872fd68083dccdc2841843f273f22",
+  "serial_run_relative": "PD-seeds/mixed_resolution_o8/o8",
+  "serial_run_source_sha256": {
+    "run.json": "669a2645cf09843945358fd183a6abad1f182d7899894d207fcccc35e3d99757",
+    "events.jsonl": "e952318a1f706a8e41c03ae4405807d8d4b3a9725caab77d73def9bca10b5a03"
+  },
+  "proxy_source_sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2",
+  "external_source_sha256": {
+    "helper": "c15155b2b73159642c1d353c99934826ada4fc87eb284ceda707abc7a6c18e0b",
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "wire": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+    "runtime_hook": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece"
+  },
+  "scope": "Calibration distribution only; exact first frozen occurrence; no raw-image fallback or model/replica-count transfer."
+}

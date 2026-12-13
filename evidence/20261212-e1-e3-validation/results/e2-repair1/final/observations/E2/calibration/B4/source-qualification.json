@@ -1,0 +1,183 @@
+{
+  "audit_verdict": "PASS",
+  "scope": "Source capability qualification; per-request evidence is independently audited",
+  "source_sha256": {
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "lightweight_hook": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece"
+  },
+  "config_id": "e1m4",
+  "config_sha256": "586dbbbb0530fe2882bcb53df8b7e7c7293fd4fa663f71ee79e1c5e72890ff12",
+  "mode": "on",
+  "roles": [
+    {
+      "role": "encoder",
+      "instance": 1,
+      "port": 29993,
+      "config_sha256": "aeeae95fb57ab6234e1a96f1e172fc86ed5b5e72cda785dea66a725074d57288",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-1.json",
+      "server_command_sha256": "a40e02633bbbf0aeff3911a7fad86dec3b6c7cf5aac73a7f93e24bfbe98948d9",
+      "observed_pids": [
+        186822,
+        187192
+      ],
+      "observed_api_pids": [
+        186822
+      ],
+      "observed_worker_pids": [
+        187192
+      ]
+    },
+    {
+      "role": "pd",
+      "instance": 1,
+      "port": 29994,
+      "config_sha256": "4f29217ec5584d5e9f5babe7ff5a5e0c441e074a7aaa3085e9cdb1bbb6aa3971",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-1.json",
+      "server_command_sha256": "000c7367e03f33df1699df79bb054de62d12685d9a9ceb570ac6d4ded5770aa7",
+      "observed_pids": [
+        186823,
+        187175
+      ],
+      "observed_api_pids": [
+        186823
+      ],
+      "observed_worker_pids": [
+        187175
+      ]
+    },
+    {
+      "role": "pd",
+      "instance": 2,
+      "port": 29995,
+      "config_sha256": "386854202bdd3f179f4b569054c5fd89733704eeb06489202531a544a2739616",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-2.json",
+      "server_command_sha256": "225dedd79368bc3bd4af1651be557bf80755aa27069fe672c176664913d610a5",
+      "observed_pids": [
+        186824,
+        187202
+      ],
+      "observed_api_pids": [
+        186824
+      ],
+      "observed_worker_pids": [
+        187202
+      ]
+    },
+    {
+      "role": "pd",
+      "instance": 3,
+      "port": 29996,
+      "config_sha256": "04348d5ed487c84a0aed136f5749efd9fa5ad5b841a50685ca566c0b42f71f93",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-3.json",
+      "server_command_sha256": "fa66281719b88fb9ec91be8c4c3cb19ca9f3582a550237f7e9a00d25e478a626",
+      "observed_pids": [
+        186825,
+        187184
+      ],
+      "observed_api_pids": [
+        186825
+      ],
+      "observed_worker_pids": [
+        187184
+      ]
+    }
+  ],
+  "native_profile_roles": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      60,
+      61,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      172,
+      173,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "client_logical_ids": [
+      182,
+      183
+    ],
+    "server_logical_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      60,
+      61,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      172,
+      173,
+      178,
+      179,
+      180,
+      181
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "runtime_qualification_sha256": "07d387d08970ca91915b1ed87ec02bac0902f55e7849955c314019ac5cbf7764",
+  "proxy_observer": {
+    "source_sha256": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+    "file": "proxy-observer.jsonl"
+  },
+  "capture_contract": {
+    "schema": "epd-selection-batching-v1",
+    "actual_tokens": true,
+    "physical_forward": true,
+    "cache_decisions": true,
+    "one_image_per_request": true,
+    "canonical_request_ids": true
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "kind": "bounded-final-publication-claims-and-table-review",
+  "generated_utc": "2026-12-13T07:18:18.850550+00:00",
+  "publication_scope_review_verdict": "PASS",
+  "scientific_verdict": "INCONCLUSIVE",
+  "unresolved_blockers": [],
+  "nonblocking_findings": [
+    {
+      "severity": "nonblocking_presentation",
+      "file": "results/e3-ackretry1/README.md",
+      "finding": "Job chronology line contains mojibake: 04:29:28â€“05:29:19 and secondsÃ—4. Numeric interval agrees with ledger; replace the displayed glyphs before publication.",
+      "requires_scientific_recompute": false
+    },
+    {
+      "severity": "nonblocking_clarity",
+      "files": [
+        "results/e2-repair1/response-and-SLO-table.csv",
+        "results/e3-ackretry1/response-and-SLO-table.csv"
+      ],
+      "finding": "TTFT_p90_ms_known_only currently contains dispatch-based TTFT_ms, while SLO uses planned-offer TTFT. Values match the frozen report, but the header does not expose the clock. Add a README clarification or explicit dispatch label; do not recompute the source values.",
+      "requires_scientific_recompute": false
+    }
+  ],
+  "author_relationship": "Reviewer previously authored E3 inputs, reusable harness components and the separate PD-population diagnostic, and independently reviewed the heldout evaluator source. This publication audit is not an independent re-certification of every self-authored runtime component. Other agents authored the sealed independent raw arithmetic and comparison reports.",
+  "scope": "Read-only staged Markdown/CSVs, frozen evaluations, sealed independent comparison sources, PD-startup literal summary and resource ledger arithmetic. No original SSE/native/raw rerun, new experiment, source/gate edit, Git, SSH, network or publication operation.",
+  "numeric_checks": 795,
+  "numeric_or_link_mismatches": [],
+  "staged_summaries_recomputed_from_CSV": {
+    "e2-repair1": {
+      "full_MAPE_percent": 9.788163023977422,
+      "GPU_MAPE_percent": 19.372959688514154,
+      "serial_MAPE_percent": 20.59380734869487,
+      "B1_full_MAPE_percent": 8.417791990875756,
+      "B4_full_MAPE_percent": 11.158534057079088,
+      "actual_offered": 20604,
+      "strict_success": 20604,
+      "unused_reserved_tail": 176004,
+      "B4_multi_primary_windows": 3
+    },
+    "e3-ackretry1": {
+      "full_MAPE_percent": 14.050576140530945,
+      "GPU_MAPE_percent": 14.985622875544896,
+      "serial_MAPE_percent": 18.1059657289852,
+      "planned_all": 32955,
+      "strict_success_all": 26313,
+      "overflow_all": 6642,
+      "raw_best_matches": 2,
+      "maximum_regret_percent": 1.554404145077716
+    }
+  },
+  "local_Markdown_links_checked": [
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e2-repair1/README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e2-repair1/response-and-SLO-table.csv",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e2-repair1/B4-physical-batch-table.csv",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e2-repair1/independent-data-review/README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e3-ackretry1/README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e3-ackretry1/response-and-SLO-table.csv",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e3-ackretry1/independent-data-review/README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/e3-ackretry1/PD-population-diagnostic/README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "preparation/non-qwen-cpu-20261213/README.md",
+      "exists": true
+    },
+    {
+      "document": "RESULTS_INDEX.md",
+      "target": "results/resource-accounting-closed.json",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "final/analysis/heldout-evaluation.json",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "response-and-SLO-table.csv",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "placement-table.csv",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "B4-physical-batch-table.csv",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "independent-data-review/secondary-E-diagnostic/README.md",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "independent-data-review/README.md",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "independent-data-review/postseal-comparison/README.md",
+      "exists": true
+    },
+    {
+      "document": "results/e2-repair1/README.md",
+      "target": "final/projection-manifest.json",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "final/analysis/heldout-evaluation.json",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "response-and-SLO-table.csv",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "placement-table.csv",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "independent-data-review/README.md",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "independent-data-review/postseal-comparison/README.md",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "PD-population-diagnostic/README.md",
+      "exists": true
+    },
+    {
+      "document": "results/e3-ackretry1/README.md",
+      "target": "final/projection-manifest.json",
+      "exists": true
+    },
+    {
+      "document": "preparation/non-qwen-cpu-20261213/README.md",
+      "target": "anchors/README.md",
+      "exists": true
+    },
+    {
+      "document": "preparation/non-qwen-cpu-20261213/README.md",
+      "target": "anchors/mmmu-features/README.md",
+      "exists": true
+    },
+    {
+      "document": "preparation/non-qwen-cpu-20261213/README.md",
+      "target": "compatibility/README.md",
+      "exists": true
+    },
+    {
+      "document": "preparation/non-qwen-cpu-20261213/README.md",
+      "target": "protocol/PROTOCOL-PROPOSAL.md",
+      "exists": true
+    },
+    {
+      "document": "preparation/non-qwen-cpu-20261213/README.md",
+      "target": "independent-review/cpu-preparation-review.json",
+      "exists": true
+    }
+  ],
+  "resources": {
+    "jobs": 6,
+    "GPU_seconds": 57024,
+    "GPU_hours": 15.84,
+    "unused_GPU_hours": 4.16,
+    "peak_from_ledger_intervals": 4,
+    "scope": "Arithmetic and interval consistency of the already-closed supplied ledger; no new remote scheduler/accounting query."
+  },
+  "preserved_negative_and_scope_findings": [
+    "E2 B4 six-cell full MAPE11.1585% remains above10%; combined9.7882% is not acceptance of this subset.",
+    "E2 physical cap4 is not physical4: actual2/3 only and multirequest in3of6 primary windows; single-item primary histograms remain.",
+    "All4 E2 full/OLS/NNLS/classic/worker/serial choices coincide; no unique model or NNLS ranking advantage.",
+    "E2 unused176004 bank tails are not offered traffic, errors or SLO-denominator requests;20604 actual offers strictly finish.",
+    "E3 14.0506% primary and2of4 exact response-best matches remain; posthoc7.3050% native single-window diagnostic does not substitute.",
+    "E3 overflow6642 retained among32955 planned/offered; source-qualified response is not SLO/model-quality PASS.",
+    "PD47.68GiB startup budget and1469098 cache tokens are not measured memory peak or a compute/bandwidth diagnosis. E2 has its own fixed8GiB PD budget.",
+    "Non-Qwen remains zero-GPU CPU/source preparation and NOT_GPU_READY.",
+    "Original source/failed attempts/primary policy are preserved; projections are explicitly not exact complete private archives."
+  ],
+  "optional_E2_secondary_preview": {
+    "source_sha256": "4c981ae3aa87148d4f4285d1b7e90fe5428ccfb3649095a9830411c8d2f7e0cb",
+    "currently_public_placement_reviewed": false,
+    "source_rows": [
+      {
+        "B": "B1",
+        "workload": "mixed_resolution_o8",
+        "full_absolute_gap_percent": 11.129004374301024,
+        "sampled_PD_waiting_zero": false
+      },
+      {
+        "B": "B1",
+        "workload": "cold_mmmu_o64",
+        "full_absolute_gap_percent": 7.741854089293117,
+        "sampled_PD_waiting_zero": false
+      },
+      {
+        "B": "B4",
+        "workload": "cold_mmmu_o64",
+        "full_absolute_gap_percent": 3.637628827783007,
+        "sampled_PD_waiting_zero": false
+      },
+      {
+        "B": "B4",
+        "workload": "mixed_resolution_o8",
+        "full_absolute_gap_percent": 1.506352167199546,
+        "sampled_PD_waiting_zero": false
+      }
+    ],
+    "required_public_wording": "Post-run all4 frozen-reference-limited points, retaining unfavorable B1 Mixed11.129%; every point has some sampled PD waiting>0, so do not label pure isolated E capacity, continuous PD nonbinding, or new primary acceptance. No original score/action replacement."
+  },
+  "source_sha256": {
+    "public/RESULTS_INDEX.md": {
+      "sha256": "6bfaa0066aa277070e9d585233644560125f312bb7a6ded063b690462fa2a039",
+      "bytes": 4092
+    },
+    "public/results/e2-repair1/README.md": {
+      "sha256": "636b51a7dc9f50447adfd32c9e248a5e8f57842d853b9aed2dfe59c2a825cd4b",
+      "bytes": 6232
+    },
+    "public/results/e3-ackretry1/README.md": {
+      "sha256": "51ae755ab7ff5b6edd0694c8bdb9123f5c8d31334e05d1d0f4f201854f17f369",
+      "bytes": 5817
+    },
+    "public/preparation/non-qwen-cpu-20261213/README.md": {
+      "sha256": "473685bbb6b3800e0d08e175df82314e01dbd2675c0803564138578616bd6589",
+      "bytes": 3008
+    },
+    "public/results/e2-repair1/final/analysis/heldout-evaluation.json": {
+      "sha256": "5cde61f07cec8163e4d9eb3e6f0aaae29846f1d89a78432b58897b2b23d13ef4",
+      "bytes": 363865
+    },
+    "private/e2-repair1/CPU-analysis/heldout-evaluation.json": {
+      "sha256": "5cde61f07cec8163e4d9eb3e6f0aaae29846f1d89a78432b58897b2b23d13ef4",
+      "bytes": 363865
+    },
+    "public/results/e2-repair1/findings-provenance.json": {
+      "sha256": "3fb5b874c46ebfd0a165c945f7f5ba51bd2a7ae22f972c175030e92c60d39426",
+      "bytes": 6536
+    },
+    "private/e2-repair1/independent-data-review/postseal-comparison/comparison.json": {
+      "sha256": "a10fe5bb838ac041010975400ef8152941d649d65ae03dd1149d44f0333126eb",
+      "bytes": 29337
+    },
+    "public/results/e2-repair1/independent-data-review/batch_membership.py": {
+      "sha256": "ea9ae3ca79e2e2a3538fe741c3ca1ab98d0e4952fdbdaa00d80e26615bcd9184",
+      "bytes": 8521
+    },
+    "public/results/e2-repair1/independent-data-review/postseal-comparison/compare_e2_parent.py": {
+      "sha256": "3bb88e34ec66d7abf564a662c8a00ef6254011305c16d60cd64065c69aeef90f",
+      "bytes": 13508
+    },
+    "public/results/e2-repair1/independent-data-review/postseal-comparison/comparison.json": {
+      "sha256": "a10fe5bb838ac041010975400ef8152941d649d65ae03dd1149d44f0333126eb",
+      "bytes": 29337
+    },
+    "public/results/e2-repair1/independent-data-review/postseal-comparison/manifest.json": {
+      "sha256": "a2c9cac2cc59d7a20e410342ca83dbe811ab5779f166c724379823514ad5c39d",
+      "bytes": 870
+    },
+    "public/results/e2-repair1/independent-data-review/postseal-comparison/README.md": {
+      "sha256": "1e92a90621b43c1df6a9a4eb335f3c8ea53b0ac92a88fbeb3c1fb241df94ea66",
+      "bytes": 4753
+    },
+    "public/results/e2-repair1/independent-data-review/postseal-comparison/test_error_accounting.py": {
+      "sha256": "1c1a9f73c894c668fa98517ebee863d81c667c4e9516d53b2ad483474204a104",
+      "bytes": 1782
+    },
+    "public/results/e2-repair1/independent-data-review/README.md": {
+      "sha256": "723e2186a2411c6828c0b261e214a7b37a37729ff51efdd5892ddb271b51ddc5",
+      "bytes": 6918
+    },
+    "public/results/e2-repair1/independent-data-review/replay_e2_raw.py": {
+      "sha256": "34f86cf01913ecd4a2c2c0e5fe3a17487fa8c20ec290da6d691a24fe23372eea",
+      "bytes": 28621
+    },
+    "public/results/e2-repair1/independent-data-review/review-manifest.json": {
+      "sha256": "72d23e57a17551125e18ee5ebdb37bf0d959e9e7cf0083227bc68aec8d95d25e",
+      "bytes": 1521
+    },
+    "public/results/e2-repair1/independent-data-review/sealed-v1/raw-review.json": {
+      "sha256": "18e629d9df56d7e6e2aab633f31b44644e928c664b2794d08fba0b6f2132f867",
+      "bytes": 242517
+    },
+    "public/results/e2-repair1/independent-data-review/sealed-v1/requests.csv": {
+      "sha256": "b2f6710525cb1a1e877a3d9419a8de6081d0e766e270c7819336e116d67754b6",
+      "bytes": 37194695
+    },
+    "public/results/e2-repair1/independent-data-review/sealed-v1/SEALED.json": {
+      "sha256": "2c0a33c870e1d036657f796666add3102f89312949fd1fae202516b3ad8f416f",
+      "bytes": 425
+    },
+    "public/results/e2-repair1/independent-data-review/test_e2_replay.py": {
+      "sha256": "248ef0e7b3bbfa6672ea84190853842b626c65707eef5d195d7ab9f376a6023f",
+      "bytes": 10737
+    },
+    "public/results/e2-repair1/response-and-SLO-table.csv": {
+      "sha256": "4beae10d54f0c3a4859ac384c0976194404950cd4a5807f154061fdfc99d60d4",
+      "bytes": 2918
+    },
+    "public/results/e2-repair1/placement-table.csv": {
+      "sha256": "9a56e5621a22685229318eab0783a1f8dcbf543a20be3e5bf825d7fe20352b11",
+      "bytes": 335
+    },
+    "public/results/e2-repair1/B4-physical-batch-table.csv": {
+      "sha256": "fc776823edb6599ee8041a7d70d5ca69f65b3e5b633775f8f612ac48ac3df0d1",
+      "bytes": 528
+    },
+    "public/results/e3-ackretry1/final/analysis/heldout-evaluation.json": {
+      "sha256": "b11bbf26fe606455bae6c51dee9134a6b94b9f028546de8a8d131cd8cf583b87",
+      "bytes": 416248
+    },
+    "private/e3-ackretry1/CPU-analysis/heldout-evaluation.json": {
+      "sha256": "b11bbf26fe606455bae6c51dee9134a6b94b9f028546de8a8d131cd8cf583b87",
+      "bytes": 416248
+    },
+    "public/results/e3-ackretry1/findings-provenance.json": {
+      "sha256": "5271eddeeee9c0e5d3b67eadff8e4a22a9d2bcd37dbeaeb35f23a31928ffb495",
+      "bytes": 4024
+    },
+    "private/e3-ackretry1/independent-data-review/postseal-comparison/comparison.json": {
+      "sha256": "1d3f9a7bb7f829ccc9fce469b8994e042b897ad3a285b7a54edbf90a113955ec",
+      "bytes": 16344
+    },
+    "public/results/e3-ackretry1/independent-data-review/postseal-comparison/compare_and_diagnose.py": {
+      "sha256": "81b57301e815caa821a6d7afa3dfc35ca8afb51b770507236e17c544bc792e36",
+      "bytes": 18541
+    },
+    "public/results/e3-ackretry1/independent-data-review/postseal-comparison/comparison.json": {
+      "sha256": "1d3f9a7bb7f829ccc9fce469b8994e042b897ad3a285b7a54edbf90a113955ec",
+      "bytes": 16344
+    },
+    "public/results/e3-ackretry1/independent-data-review/postseal-comparison/manifest.json": {
+      "sha256": "4e79f3f0a28f059ce6df87a83808f0c6294cf4e42185c695f459a39f8c678ab3",
+      "bytes": 889
+    },
+    "public/results/e3-ackretry1/independent-data-review/postseal-comparison/README.md": {
+      "sha256": "2bc823c9d77f68f8f12e3221b7eea6ce17b2fbb1da9826a326d2ed0678985464",
+      "bytes": 4267
+    },
+    "public/results/e3-ackretry1/independent-data-review/postseal-comparison/test_secondary_matching.py": {
+      "sha256": "0df996cd4ff1a68565ed6a7e0b49f113f6ad6ecb4d778265b2b2c5abaf3265de",
+      "bytes": 1426
+    },
+    "public/results/e3-ackretry1/independent-data-review/README.md": {
+      "sha256": "e8b6e0ff2002841f614bd46e17c2fd5417971e399130fa4467ce972a2ce67fa3",
+      "bytes": 5252
+    },
+    "public/results/e3-ackretry1/independent-data-review/replay_service_raw.py": {
+      "sha256": "299abf1f36b6a76298928415a54680265fd1a12f989c94e7734f05564977c798",
+      "bytes": 24842
+    },
+    "public/results/e3-ackretry1/independent-data-review/review-manifest.json": {
+      "sha256": "d1200896fcd3de6b485ae6abdcf37ec73b7febdb3e2fa3064a3adf302ec5a96b",
+      "bytes": 1431
+    },
+    "public/results/e3-ackretry1/independent-data-review/sealed-v1/raw-review.json": {
+      "sha256": "51fd1db13f6e9a7aca5a00a397fa716b16d4e436825845d94ca459dd7f386247",
+      "bytes": 275824
+    },
+    "public/results/e3-ackretry1/independent-data-review/sealed-v1/requests.csv": {
+      "sha256": "d2d374e19fd393deb3a3e9aa3b46ffb395de7316f8d77e5d1bfa72a90134d0e9",
+      "bytes": 5547092
+    },
+    "public/results/e3-ackretry1/independent-data-review/sealed-v1/SEALED.json": {
+      "sha256": "1939985221475ac4f5ceec767e480f614a4c43474b166fc18873b475522ad17d",
+      "bytes": 330
+    },
+    "public/results/e3-ackretry1/independent-data-review/test_replay_service_raw.py": {
+      "sha256": "8dd221bf4412c4dddfcf437d2fbc3e3009380811232464722900124a940e72d9",
+      "bytes": 4077
+    },
+    "public/results/e3-ackretry1/response-and-SLO-table.csv": {
+      "sha256": "61bf9457d2c36dee4da15d38a32a87d6541e8c5cceb950f1ec7fea3ac4ae93db",
+      "bytes": 2852
+    },
+    "public/results/e3-ackretry1/placement-table.csv": {
+      "sha256": "e8f9909ccfec8e977566235ce3794dcd8b1f73b85b311ab1d2aa3aa5ce261598",
+      "bytes": 355
+    },
+    "public/results/e3-ackretry1/PD-population-diagnostic/report.json": {
+      "sha256": "047150605fb08f3ac41fde0be2169a34cf6a5c9495e89be86430535ff8edcad1",
+      "bytes": 51762
+    },
+    "public/results/resource-accounting-closed.json": {
+      "sha256": "097338933bdfc0f90d13372f26d92519d1fc2bde6fceeaa1aa88d9763e3e9724",
+      "bytes": 2534
+    },
+    "private/e3-ackretry1/CPU-PD-memory-audit.json": {
+      "sha256": "010fae91fb7e1a76486d23ca437a55510d052e64223c165648c9e1846dceb999",
+      "bytes": 3398
+    },
+    "private/e2-repair1/forecast-freeze-capture/forecast.json": {
+      "sha256": "6f9b46f314166bc4d44fa38ee179bc14900bf5b9473cce537602642e6ef1fd49",
+      "bytes": 586703
+    },
+    "private/e2-repair1/independent-data-review/secondary-E-diagnostic/diagnostic.json": {
+      "sha256": "4c981ae3aa87148d4f4285d1b7e90fe5428ccfb3649095a9830411c8d2f7e0cb",
+      "bytes": 29044
+    }
+  },
+  "no_file_changes_outside_own_review": true
+}

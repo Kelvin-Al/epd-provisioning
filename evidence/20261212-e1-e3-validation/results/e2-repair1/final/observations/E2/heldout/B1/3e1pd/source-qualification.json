@@ -1,0 +1,183 @@
+{
+  "audit_verdict": "PASS",
+  "scope": "Source capability qualification; per-request evidence is independently audited",
+  "source_sha256": {
+    "client": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "lightweight_hook": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece"
+  },
+  "config_id": "e3m4",
+  "config_sha256": "6a06f90b185a539d3a1257649d1ea878ee45208766ee87b1739e46e5c92deab1",
+  "mode": "on",
+  "roles": [
+    {
+      "role": "encoder",
+      "instance": 1,
+      "port": 30033,
+      "config_sha256": "00674976a3ef32cad8ab29e20d864bafd479961ef941845c32afde21d61f93f4",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-1.json",
+      "server_command_sha256": "6be235180bce98cd60acc2fd6d977e5fc839c17a989a95a9f46b7341a82d9ed1",
+      "observed_pids": [
+        230535,
+        230869
+      ],
+      "observed_api_pids": [
+        230535
+      ],
+      "observed_worker_pids": [
+        230869
+      ]
+    },
+    {
+      "role": "encoder",
+      "instance": 2,
+      "port": 30034,
+      "config_sha256": "4e06e3af5b29f99460962fbcbc244a54d5feb0b9cbc1f6948d279735dedc1b3e",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-2.json",
+      "server_command_sha256": "bee0eb7fc398e4282fa00e99464de946607938c321275d7a1205ad9695c9b7f5",
+      "observed_pids": [
+        230536,
+        230877
+      ],
+      "observed_api_pids": [
+        230536
+      ],
+      "observed_worker_pids": [
+        230877
+      ]
+    },
+    {
+      "role": "encoder",
+      "instance": 3,
+      "port": 30035,
+      "config_sha256": "dbdff081e8b3409420518d06777f13b3956626a07aade719c02eb2d25d742c8d",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-3.json",
+      "server_command_sha256": "29298f4bc8ce18d76917d438134a66a3b273d9444c2687236ba42fba25a4bff3",
+      "observed_pids": [
+        230537,
+        230902
+      ],
+      "observed_api_pids": [
+        230537
+      ],
+      "observed_worker_pids": [
+        230902
+      ]
+    },
+    {
+      "role": "pd",
+      "instance": 1,
+      "port": 30036,
+      "config_sha256": "c1e310ca34528710426584faf5e48ee03fa8f9b92521073e5a7227a487235f5e",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-1.json",
+      "server_command_sha256": "00827b50f1bdfbc9d701c54eb331478527b0b3c37b1666e42bd762e71aa3cb3b",
+      "observed_pids": [
+        230538,
+        230890
+      ],
+      "observed_api_pids": [
+        230538
+      ],
+      "observed_worker_pids": [
+        230890
+      ]
+    }
+  ],
+  "native_profile_roles": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      60,
+      61,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      172,
+      173,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "client_logical_ids": [
+      182,
+      183
+    ],
+    "server_logical_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      60,
+      61,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      172,
+      173,
+      178,
+      179,
+      180,
+      181
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "runtime_qualification_sha256": "07d387d08970ca91915b1ed87ec02bac0902f55e7849955c314019ac5cbf7764",
+  "proxy_observer": {
+    "source_sha256": "37df70d74708f77d05878cc44916f782eb02a0abd05edaad9c87a0878cdfdfbe",
+    "file": "proxy-observer.jsonl"
+  },
+  "capture_contract": {
+    "schema": "epd-selection-batching-v1",
+    "actual_tokens": true,
+    "physical_forward": true,
+    "cache_decisions": true,
+    "one_image_per_request": true,
+    "canonical_request_ids": true
+  }
+}

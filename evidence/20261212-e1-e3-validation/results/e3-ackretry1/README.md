@@ -57,6 +57,9 @@ explicit overflow rejections. None are silently excluded. Latency quantiles use
 known observations; SLO fractions retain every planned primary arrival, including
 failed or missing observations. Client completion, strict DONE, SLO-good response,
 offer cohorts and completion windows are separately reported.
+The CSV column `TTFT_p90_ms_known_only` uses the dispatch-based `TTFT_ms`
+clock for known observations. SLO references use the planned-offer clock and
+all planned primary arrivals. These clocks and populations are distinct.
 
 ## PD population diagnostic (retrospective)
 
@@ -82,7 +85,7 @@ and ACKed 04:47:58 UTC. Dynamic inputs were frozen 04:48:07 UTC, publicly commit
 cd3128f3a97530845590a3ab026e7f2d590b58c8 and ACKed 04:49:02 UTC, before first
 heldout deployment 04:49:03 UTC. Both unchanged 180s fences were satisfied.
 
-Job 879307 completed 04:29:28â€“05:29:19 UTC on 2026-12-13,3591 secondsÃ—4 GPUs = 3.99 GPUh.
+Job 879307 completed 04:29:28–05:29:19 UTC on 2026-12-13,3591 seconds×4 GPUs = 3.99 GPUh.
 The earlier failed E3 calibration remains separately retained and charged; it
 was not imported into this fresh attempt. Code reconstruction is explicitly
 separate from the captured raw leaves. Full original predictor replay checks
