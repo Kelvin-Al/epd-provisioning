@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "kind": "explicit_calibration_only_index",
+  "profiles": [
+    {
+      "B": "B1",
+      "anchor_T": 1,
+      "anchor_V": 256,
+      "deployment_dir": "IV25/calibration/B1",
+      "serial_file": "profiles/IV25/calibration/B1/V256/serial.json",
+      "serial_sha256": "3f98e5a5d1f9c75339bf19425817f37d4edd637105d41994ed8ec36004cc3e9b",
+      "backlog_file": "profiles/IV25/calibration/B1/V256/backlog.json",
+      "backlog_sha256": "06f6f4bb6052d34d4f0f1e22c08a039550aa01d8539c0fc186fc66c25a326cbf"
+    },
+    {
+      "B": "B1",
+      "anchor_T": 3,
+      "anchor_V": 768,
+      "deployment_dir": "IV25/calibration/B1",
+      "serial_file": "profiles/IV25/calibration/B1/V768/serial.json",
+      "serial_sha256": "ecb833fed374b78287ca455bbcf1a083cdfa5ed8cdeb624759c3989b8848fbbb",
+      "backlog_file": "profiles/IV25/calibration/B1/V768/backlog.json",
+      "backlog_sha256": "ffb0e482789cec1b7f9f8efdb40cef0c12256c5f5e0c87de4fbc2a684ff8d39b"
+    },
+    {
+      "B": "B1",
+      "anchor_T": 5,
+      "anchor_V": 1280,
+      "deployment_dir": "IV25/calibration/B1",
+      "serial_file": "profiles/IV25/calibration/B1/V1280/serial.json",
+      "serial_sha256": "b67a3e5baf40e67841707751b61ac3f22fc4b5b7abc366b72ef30a9135dab0ef",
+      "backlog_file": "profiles/IV25/calibration/B1/V1280/backlog.json",
+      "backlog_sha256": "0a2eb40ddff2e94a6fd72cc7bc3cff40824fd963bdf11f93c2fe60eeff0e1d47"
+    },
+    {
+      "B": "B1",
+      "anchor_T": 7,
+      "anchor_V": 1792,
+      "deployment_dir": "IV25/calibration/B1",
+      "serial_file": "profiles/IV25/calibration/B1/V1792/serial.json",
+      "serial_sha256": "21e0e9b311b5bf4165dd3079b1c463c252c65673133465421ac9afc276ca51c5",
+      "backlog_file": "profiles/IV25/calibration/B1/V1792/backlog.json",
+      "backlog_sha256": "c7086868418966e43a44eaea58233e97e510e15f4196d1e858071764087a9cef"
+    },
+    {
+      "B": "B1",
+      "anchor_T": 10,
+      "anchor_V": 2560,
+      "deployment_dir": "IV25/calibration/B1",
+      "serial_file": "profiles/IV25/calibration/B1/V2560/serial.json",
+      "serial_sha256": "b1ee10771ff084cdba5d4797b24f00483e99f4605c900608ace4c70ac296d100",
+      "backlog_file": "profiles/IV25/calibration/B1/V2560/backlog.json",
+      "backlog_sha256": "57dfb18d22b2dabb23ccccfcf5af1896a57450f487fc36e7b044d5efb6e2dd91"
+    }
+  ],
+  "PD_profiles": [
+    {
+      "manifest": "pd_calibration/o64/seeds/manifest.json",
+      "workload_id": "ColdMMMU_o64",
+      "output_tokens": 64,
+      "file": "IV25/calibration/B1/pd_isolation/ColdMMMU_o64/o64/pd-reference.json",
+      "sha256": "0a73ef2a2b92d5b562a4426fa90fb4a675ca8f28beb14c2dd34579ff4181158d",
+      "deployment_dir": "IV25/calibration/B1",
+      "B": "shared"
+    }
+  ],
+  "runtime_descriptor": {
+    "file": "qualification/runtime.json",
+    "sha256": "b5c14d8492f4053d3c3027b74f59864a0d4b6df91dce3b5777e7df0d66037c5c"
+  },
+  "external_source_paths": {
+    "helper": "code/cal/iv_pd_profile.py"
+  },
+  "reducer_source": {
+    "file": "code/cal/reduce_profile.py",
+    "sha256": "363128f6a18a94a8a98f31f0ce6b34e5b4fba155b5cbe68857cac7c2c6101272"
+  },
+  "source_roots": {
+    "code": "code/runtime",
+    "runtime_identity": "qualification"
+  },
+  "stage": "iv25"
+}

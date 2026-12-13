@@ -1,0 +1,229 @@
+{
+  "complete": true,
+  "observations": [
+    {
+      "time_ns": 1753507813907344,
+      "queues_zero": true,
+      "light": {
+        "complete": true,
+        "pending_work": 0,
+        "active_API_calls": 0,
+        "issues": [],
+        "scope": "Observed API/media/processor/Python worker quiescence; no native-ready or CUDA timestamp fabricated"
+      },
+      "proxy": {
+        "complete": true,
+        "active_proxy_calls": 0,
+        "issues": []
+      },
+      "metrics": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "port": 25641,
+          "start_ns": 1753507786718100,
+          "end_ns": 1753507791170785,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 12.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683540379665e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 12.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 1,
+          "port": 25642,
+          "start_ns": 1753507791172160,
+          "end_ns": 1753507795076595,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683629675777e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 3.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "port": 25643,
+          "start_ns": 1753507795077605,
+          "end_ns": 1753507799188281,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683627583668e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 5.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "port": 25644,
+          "start_ns": 1753507799188878,
+          "end_ns": 1753507803039869,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683627215345e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 4.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        }
+      ],
+      "consecutive_empty_observations": 1,
+      "observed_before_deadline": true
+    },
+    {
+      "time_ns": 1753508089143268,
+      "queues_zero": true,
+      "light": {
+        "complete": true,
+        "pending_work": 0,
+        "active_API_calls": 0,
+        "issues": [],
+        "scope": "Observed API/media/processor/Python worker quiescence; no native-ready or CUDA timestamp fabricated"
+      },
+      "proxy": {
+        "complete": true,
+        "active_proxy_calls": 0,
+        "issues": []
+      },
+      "metrics": [
+        {
+          "role": "encoder",
+          "instance": 1,
+          "port": 25641,
+          "start_ns": 1753508066394329,
+          "end_ns": 1753508070314431,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 12.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683540379665e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 12.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 1,
+          "port": 25642,
+          "start_ns": 1753508070315737,
+          "end_ns": 1753508073661549,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683629675777e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 3.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 2,
+          "port": 25643,
+          "start_ns": 1753508073662280,
+          "end_ns": 1753508077429482,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683627583668e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 5.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        },
+        {
+          "role": "pd",
+          "instance": 3,
+          "port": 25644,
+          "start_ns": 1753508077430019,
+          "end_ns": 1753508080720209,
+          "metrics": [
+            "vllm:num_requests_running{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"capacity\"} 0.0",
+            "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\",reason=\"deferred\"} 0.0",
+            "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_queries_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:mm_cache_hits_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_total{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:num_preemptions_created{engine=\"0\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 1.7971683627215345e+09",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 4.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0",
+            "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"OpenGVLab/InternVL2_5-8B\"} 0.0"
+          ]
+        }
+      ],
+      "consecutive_empty_observations": 2,
+      "observed_before_deadline": true
+    }
+  ]
+}
