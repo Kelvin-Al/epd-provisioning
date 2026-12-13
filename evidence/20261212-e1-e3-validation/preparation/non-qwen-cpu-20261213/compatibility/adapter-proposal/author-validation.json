@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "InternVL_isolated_placeholder_metadata_adapter_author_CPU_evidence",
+  "state": "FINAL_PAUSE_FOR_INDEPENDENT_SOURCE_REVIEW",
+  "scope_status": "STATIC_ADAPTER_PROPOSAL_NOT_GPU_QUALIFIED",
+  "source_CPU_author_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "compatibility/README.md": "14a1eaea8f8d6a5e9b10a3dc19fbcffc8005e564cca9681172179b5ed852730c",
+    "compatibility/compatibility-matrix.json": "061149d25522b5952d0554d0437fb16f5e10849e3636331c1fc6d938fb3872d6",
+    "compatibility/adapter-proposal/contracts.py": "59a13b110bd69b05c08f0db4ea2e9e41308264c24e7579b15a9cd557dd8df3ef",
+    "compatibility/adapter-proposal/generate_adapter.py": "14f4ffffdc196e1ae0d248ae62d49704c7dd58141b6404c19eadd4e0ab767ad3",
+    "compatibility/adapter-proposal/test_adapter.py": "c64e22872501fca98f17afc4c0a50f56db4dea5f54d2350c07b2f66b4ce3d81f",
+    "compatibility/adapter-proposal/generated/internvl.py": "ec3b8f0b32f755ed7b99e484cccd6b975e11601a814b2acc995eec42cafe1fdf",
+    "compatibility/adapter-proposal/README.md": "7e3aed7a3b1eefd9ee45b42a49eb61476730db1493cdc3b602fa1a24421f38c8",
+    "compatibility/adapter-proposal/future-integration.json": "fb2565d079427c683f6fe1d52939c6e6bb1e88e2cf8d138bd8c9b3bfb17324be"
+  },
+  "parent_native_InternVL_source_sha256": "32aca0116ece9f898fbaec139872b5ea469e8099f7d6d215f6ac7d269ad63631",
+  "generated_source_sha256": "ec3b8f0b32f755ed7b99e484cccd6b975e11601a814b2acc995eec42cafe1fdf",
+  "CPU_tests": {
+    "tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "elapsed_seconds": 0.23,
+    "actual_model_imports": 0,
+    "torch_imports": 0,
+    "GPU_calls": 0,
+    "method": "Pure AST-inspected source subsets with explicit synthetic tensor/field/tokenizer interfaces. Original collector/proxy fallback reproduced; proposed metadata parser/proxy/opaque seed and symbolic native prompt counts checked."
+  },
+  "cases": [
+    "Exact source SHA/context guard; generated syntax and unchanged full InternVLChatModel AST",
+    "Native existing empty metadata field declaration and original proxy raw-image fallback",
+    "Producer-versus-EC-consumer required/optional embedding values",
+    "Missing/unknown/zero/float/unreachable T2/out-of-range metadata rejects",
+    "Supplied embeddings must match T*256 and hidden4096/3584",
+    "Raw E image path delegates unchanged; one logical image remains one even withT13",
+    "Actual native prompt-replacement function under symbolic tokenizer gives same E/PD selected token count for T1/3/5/7/10/6/13",
+    "Strict proxy rejects missing/wrong native metadata before raw fallback; opaque seed binds request/event SHA and embedding header/SHA"
+  ],
+  "initial_fixture_history": [
+    "Read-only source helper first had a local nested-string syntax error before transport execution; corrected in new private helper only.",
+    "Initial no-nv CPU source-container probe exceeded35s and was killed/waited; selected SquashFS source reads then succeeded without container/model execution.",
+    "The first added symbolic prompt test lacked the synthetic torch namespace; only its test stub was corrected. Final12 tests pass."
+  ],
+  "author_relationship": "Author previously authored related old Pool/hook/single-PD slices. This is author CPU/static evidence, not independent external scientific certification.",
+  "limits": [
+    "New adapter is not installed; future Pool/default policy, tokenizer modules, strict proxy wiring and native tile trace extension are separate unresolved integration requirements.",
+    "The source-proven metadata dictionary API uses mocked field construction and symbolic token IDs here. Actual torch/HF pipeline/GPU cache transfer and embedding values are untested.",
+    "No model weights exist in the explicitly checked caches; no weight bytes were read/downloaded, no installs or custom remote-code execution occurred.",
+    "InternVL3 retains Qwen2 text backbone; InternVL2.5 is the fully different text/vision candidate.",
+    "No current E3, frozen campaign source, source SIF, old overlay, input, forecast, result or shared state was modified. No GPU/Slurm/Git/publication action occurred."
+  ],
+  "privacy": "Public-safe artifacts contain labelled software/cache origins and canonical immutable HF URLs. Private transport helpers/snapshots stay private; no profile/key/token content or real host/account/cache path is copied into these artifacts."
+}

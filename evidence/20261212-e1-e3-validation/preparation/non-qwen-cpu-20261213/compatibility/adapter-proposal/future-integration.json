@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "state": "STATIC_ADAPTER_PROPOSAL_NOT_GPU_QUALIFIED",
+  "installed": false,
+  "GPU_authorization": null,
+  "permitted_model_scope": {
+    "OpenGVLab/InternVL2_5-8B": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+    "OpenGVLab/InternVL3-8B": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9"
+  },
+  "required_new_source_bindings": [
+    {
+      "path": "vllm/model_executor/models/internvl.py",
+      "change": "Source-guarded isolated metadata parser/factory and dictionary prompt-replacement proposal. Vision/model/weight-loading implementation stays unchanged."
+    },
+    {
+      "path": "new campaign Pool constructor and launch environment",
+      "change": "Explicitly admit only pinned non-Qwen model defaults; reject Qwen pixel-area kwargs, record native tile policy/model revision/weight manifest. Resolve tokenizer source policy separately; use owned writable HF_MODULES_CACHE if custom tokenizer loading is required."
+    },
+    {
+      "path": "new proxy scientific-request boundary",
+      "change": "Wire the strict metadata contract before existing rewrite_for_decode. Missing/unknown/wrong metadata rejects, never silently sends raw images to PD."
+    },
+    {
+      "path": "new runtime_adapter/runtime_hook trace extension",
+      "change": "Capture actual image_num_patches per logical member, grouped pixel_values_flat.shape[0], output embedding shape, and native placeholder V. Preserve logical num_items and exact request/image/hash memberships."
+    },
+    {
+      "path": "new traffic feature and forecast contracts",
+      "change": "Use frozen native tile anchors and actual source-qualified V. Do not reuse Qwen resize geometry, anchor constants or old fitted coefficients."
+    }
+  ],
+  "proposed_trace_fields": {
+    "physical_forward": {
+      "logical_members": "Existing exact request/image/hash list; count N independent of tiles",
+      "vision_tiles_per_member": "Native image_num_patches integer for each logical member",
+      "pixel_values_flat_rows": "Actual grouped input tensor first dimension; equals sum(vision_tiles_per_member)",
+      "output_embedding_tokens_per_member": "Actual returned per-image embedding first dimension; equals256T for this pinned policy",
+      "actual_visual_tokens_per_member": "Native placeholder embed count, equals corresponding embedding length",
+      "items": "Logical N, never total tile count"
+    }
+  },
+  "accounting": {
+    "demand_denominator": "Original encoded image/request count N, not tile count",
+    "CUDA": "One elapsed measurement per existing grouped embed_multimodal call, nested within worker ownership; not absolute GPU busy time",
+    "media": "Per-thread active interval union summed over threads, divided by declared native pool capacity and N",
+    "source_qualification": "CPU mocks do not establish actual native forward count, physical tile batch, cache transfer or no PD vision execution"
+  },
+  "required_future_gates": [
+    "New user grant for any non-Qwen GPU allocation and complete cumulative resource accounting",
+    "Acquire and verify exact model/tokenizer source and complete weight manifest only under separately permitted preparation",
+    "Independently review final source/strict proxy/tile traces and freeze all input/model/runtime identities before measurements",
+    "Actual native metadata/header/forward/token/cache/role qualification; failures remain INCONCLUSIVE",
+    "Fresh source-qualified calibration, same-budget estimators, public forecast acknowledgement before any heldout execution"
+  ]
+}

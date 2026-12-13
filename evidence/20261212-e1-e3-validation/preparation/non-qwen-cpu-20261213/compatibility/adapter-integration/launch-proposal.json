@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "InternVL_new_overlay_launch_preparation_only",
+  "state": "STATIC_ADAPTER_PROPOSAL_NOT_GPU_QUALIFIED",
+  "installed": false,
+  "launch_argv": null,
+  "GPU_authorization": null,
+  "required_new_overlay_targets": [
+    "vllm/model_executor/models/internvl.py",
+    "source/proxy/disagg_epd_proxy.py",
+    "e3/single_pd_profile.py",
+    "internvl_epd_contract.py"
+  ],
+  "dependency_scope": ["proxy process import path", "single-PD helper process import path"],
+  "shared_native_parser_roles": ["encoder", "pd"],
+  "source_preflight_cli": "prepare_proposal.py --native-source FILE --proxy-source FILE --seed-source FILE --model-config FILE --model-id ID --revision IMMUTABLE --output FRESH",
+  "pending_requirements": {
+    "complete_weights_and_tokenizer_sources": "UNKNOWN",
+    "new_Pool_model_and_native_defaults_admission": "NOT_IMPLEMENTED",
+    "actual_vLLM_dict_tensor_conversion": "UNKNOWN",
+    "actual_request_tiles_embeddings_placeholder_V_observer": "NOT_INSTALLED",
+    "actual_cache_source_retention_and_PD_no_vision": "UNKNOWN",
+    "source_frozen_end_to_end_runtime_qualification": "NOT_RUN",
+    "new_user_GPU_authorization": "ABSENT"
+  },
+  "compatibility_limits": [
+    "Exactly one original image per request; multi-image/video/audio rejected.",
+    "Native min1/max12 grid plus thumbnail policy; reachable tile counts1,3..13.",
+    "Only metadata sizing is available to live proxy; native V remains independently audited.",
+    "Current Qwen Pool and all existing campaign sources remain unchanged."
+  ]
+}

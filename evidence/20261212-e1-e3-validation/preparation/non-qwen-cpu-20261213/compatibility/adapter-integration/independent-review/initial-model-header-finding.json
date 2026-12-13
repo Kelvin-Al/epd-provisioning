@@ -1,0 +1,24 @@
+{
+  "counterexample": {
+    "body_model": "OpenGVLab/InternVL2_5-8B",
+    "embedding_header_fixture": [
+      3328,
+      3584
+    ],
+    "metadata_tiles": 13,
+    "native_V_fixture": 3328,
+    "old_patch_expected_argument": "header.shape[1]",
+    "old_result": "Accepted because expected width came from the observed header itself",
+    "pinned_selected_model_hidden": 4096
+  },
+  "history": "history/v1-before-model-binding",
+  "initial_contract_sha256": "501c13e4ef2d526de82d2f9174abcdc96099a34c9769735286faffd6607cdcf3",
+  "initial_generator_sha256": "90a120e1b878884ffdc76da43ce736dc36f1510a8e5681c54e68e0d1ed0fabec",
+  "kind": "initial_selected_model_header_binding_counterexample",
+  "resolution": "New bind derives width from explicit source-qualified model_id/revision and requires body model equality. Cross-model/revision/header negatives now reject.",
+  "resolved_contract_sha256": "9e1e08ef2e3e02a5c7e1e26a7d245decdafe831c915386242453e3c1e2a11e46",
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Pure synthetic source/schema fixture; no actual tensor/model/cache or GPU.",
+  "source_CPU_candidate_verdict": "FAIL"
+}

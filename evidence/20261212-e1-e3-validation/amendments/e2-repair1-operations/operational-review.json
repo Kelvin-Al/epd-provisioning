@@ -1,0 +1,211 @@
+{
+  "AST_comparisons": [
+    {
+      "AST_changed_definitions_reviewed": [
+        "Guard",
+        "Guard.__init__",
+        "Guard.verify_authorization_record",
+        "Guard.validate",
+        "Guard.status",
+        "Guard.handle_pending",
+        "Guard.handle_gate",
+        "Guard.run",
+        "main"
+      ],
+      "AST_exact_equal_definitions": [
+        "GuardError",
+        "require",
+        "digest",
+        "epoch",
+        "utc",
+        "pin",
+        "path_under",
+        "read_json",
+        "exclusive_json",
+        "replace_json",
+        "Helpers",
+        "Helpers.__init__",
+        "Helpers.verify_sources",
+        "Helpers.__call__",
+        "Guard.event",
+        "Guard.call",
+        "Guard.publication_state",
+        "Guard.check_status",
+        "Guard.fence_deadline"
+      ],
+      "baseline": "private/live_e3_publication_guard.py",
+      "candidate": "private/live_e2_repair_publication_guard.py"
+    },
+    {
+      "AST_changed_definitions_reviewed": [
+        "fetch",
+        "acknowledge",
+        "validate_capture"
+      ],
+      "AST_exact_equal_definitions": [
+        "sha",
+        "relative",
+        "privacy_check"
+      ],
+      "baseline": "private/freeze_exchange_e3_ackretry.py",
+      "candidate": "private/freeze_exchange_e2_repair_guard.py"
+    },
+    {
+      "AST_changed_definitions_reviewed": [
+        "main"
+      ],
+      "AST_exact_equal_definitions": [],
+      "baseline": "private/campaign_control_e3_ackretry.py",
+      "candidate": "private/campaign_control_e2_repair_guard.py"
+    },
+    {
+      "AST_changed_definitions_reviewed": [
+        "main"
+      ],
+      "AST_exact_equal_definitions": [
+        "git",
+        "sha",
+        "snapshot",
+        "scoped_entries"
+      ],
+      "baseline": "private/publish_forecast_e3_ackretry.py",
+      "candidate": "private/publish_forecast_e2_repair_guard.py"
+    }
+  ],
+  "CPU_checks": [
+    {
+      "elapsed_seconds": 1.15,
+      "errors": 0,
+      "failures": 0,
+      "fixture_isolation": "Only HERE rebound to this independent-review directory; source bytes unchanged.",
+      "scope": "Author pure fixtures independently rerun",
+      "skipped": 0,
+      "source": "private/e2-repair-guard-tests/test_live_guard.py",
+      "tests": 26
+    },
+    {
+      "elapsed_seconds": 0.152,
+      "errors": 0,
+      "failures": 0,
+      "fixture_isolation": "Only HERE rebound to this independent-review directory; source bytes unchanged.",
+      "scope": "Author pure fixtures independently rerun",
+      "skipped": 0,
+      "source": "private/e2-repair-guard-tests/test_helpers.py",
+      "tests": 12
+    },
+    {
+      "command": "python -B -X utf8 -m unittest test_independent_contract",
+      "errors": 0,
+      "failures": 0,
+      "scope": "Independent guard/helper/builder counterexamples",
+      "skipped": 0,
+      "tests": 13
+    },
+    {
+      "exit_code": 0,
+      "output": "All checks passed!",
+      "scope": "Independent test/report-source lint"
+    }
+  ],
+  "CPU_test_count": 51,
+  "actions_not_taken": [
+    "No actual stage build/transfer/submit/status/hold/reconcile/ACK",
+    "No transport, SSH, Git, network, GPU or live authorization",
+    "No live job status, actual ledger, heldout/native outcome, calibration measurement or result read",
+    "No operator, scientific proposal, coefficient, protocol, gate or old review source changed"
+  ],
+  "actual_admission": "UNKNOWN_NOT_AUTHORIZED_BY_THIS_REVIEW",
+  "blocking_findings": [],
+  "clock_provenance": {
+    "ACK_deadline": "min(marker+180, min(allocation_end, owner_hard_stop)-90-3420)",
+    "builder_sha256": "c23c854732ff4938b21e20056f2b65ca65c7976561b903d931132b40a307e45e",
+    "cleanup_reserve_seconds": 90,
+    "forecast_fences": 1,
+    "heldout_deployment_caps_seconds": [
+      540,
+      540,
+      540,
+      540,
+      540,
+      540
+    ],
+    "note": "3420 independently verified from original E2 plan and unchanged builder; not inferred from E3.",
+    "original_plan_sha256": "20266da772ab722813cb92e1109e8004ed72224f617f39ad801d555666d8d00e",
+    "publication_idle_cap_seconds": 180,
+    "remaining_heldout_minimum_seconds": 3420,
+    "requested_seconds": 6000
+  },
+  "closed_FETCH_script_bytes_exact_to_reviewed_E3": true,
+  "independence": {
+    "operator_author": "evidence_audit subagent",
+    "related_work_disclosure": "Reviewer authored the separate NNLS model/interface and prior bounded reviews. This is not independent authorship of that science; present review concerns different-author operator routing/admission/fencing only.",
+    "reviewer": "positive_calibration subagent",
+    "reviewer_authored_operator_copies": false
+  },
+  "integration_limits": [
+    "Parent must independently reconcile all five actual terminal receipts and ensure full6000 allocation, cleanup headroom and fresh access/calendar fit. This review creates no actual ledger and promises no GPU execution.",
+    "Parent must bind exact final plan/source/freeze/helper/dependency/config pins and complete the sole Git-writer transfer after E3 closure. The stage-specific lease and handoff flag do not discover a concurrent other-stage writer.",
+    "Same-job or cross-process publication/ACK recovery is not supported by this guard. Failures retain intent/lease evidence and require explicit owner reconciliation; do not rerun or late-ACK automatically.",
+    "Source/CPU success does not guarantee transport timing, runtime completion, quality, capacity or scientific acceptance. Original and repair evidence remain separate INCONCLUSIVE pending frozen evaluation.",
+    "Any source/config/dependency change requires affected review refresh."
+  ],
+  "operational_source_CPU_clearance": "CLEAR_AT_RECORDED_SOURCE_BYTES",
+  "own_source_sha256": {
+    "audit_review.py": "f11783f683747d042bf442cebe30d3543ff65066e75d7f7ecefa24208dd96e79",
+    "test_independent_contract.py": "2a1be2a18c10f84c6c89a62dfb27820c404d917a504e5fa4c5e90fd6169d814f"
+  },
+  "python_version": "3.14.6",
+  "resolved_review_boundary": [
+    {
+      "finding": "Accepted current receipt would preclude monitor-only resume, without an explicit CLI boundary.",
+      "initial_guard_sha256": "04c5d26b4da70567877a4181394eb58f8d9cbcddec2ccd1ca20b08397cdd4c66",
+      "resolution": "Author, following parent scope, explicitly rejects monitor-only and existing-own-receipt calls before callbacks; no recovery framework added."
+    },
+    {
+      "finding": "Initial E2 publisher mechanically reused the E3 temporary index filename.",
+      "resolution": "Dedicated e2-repair-publication.index in the new copy; old E3 source unchanged."
+    }
+  ],
+  "review_verdict": "PASS",
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Different-author E2-repair1 private operational copies only; no scientific proposal, coefficient, source, gate or protocol edit.",
+  "source_sha256": {
+    "private/build_repair_stage.py": "c23c854732ff4938b21e20056f2b65ca65c7976561b903d931132b40a307e45e",
+    "private/campaign_control_e2_repair_guard.py": "c9a7b297c72f82f76afd6f9d22b8170939a7894d0b2b040eb643870fc10f3721",
+    "private/campaign_control_e3_ackretry.py": "45f6453a3b978b57df3eb0a6871f6b1bc3383cf5bf38bcc52ed913cedd55f7ec",
+    "private/campaign_control_repair.py": "3d00bfa0a9471a569c373f4c869444e10ff1626b45dec854231d96d1e001f0ec",
+    "private/capture_closed_repair.py": "cf757530304fd08704fe430aa9d706c57f52d6e8a4a0e1d48d886ed01a266218",
+    "private/e2-repair-guard-tests/README.md": "a3e8fcafdb7e853f3a12527b350619e9bf20d214990bb23246f852a8bfa75bb1",
+    "private/e2-repair-guard-tests/author-validation.json": "4851e96f35209cb014b7f9dba534a6b66350954b749ef718f4f1c72f7e41b84b",
+    "private/e2-repair-guard-tests/baseline-source-pins.json": "0c53711bc665c93c6a90adcc0025be8fa711aa61a10d3e905e0369446eb4a9b8",
+    "private/e2-repair-guard-tests/clock-provenance.json": "f8ded8c2d910e0c2978965cf6d37aa390749174e0effd17fa2c7b6b808d40775",
+    "private/e2-repair-guard-tests/config-template.json": "9c1dc672ddc3c9f6cf722b486f46dab46556f9608131e187f48f579bf14d9136",
+    "private/e2-repair-guard-tests/protected-source-pins.json": "9f7d5b19634e7ca66bc710909e6bc0cf0e2aa8f3f7a8229c94d0aab9b4b3cdbc",
+    "private/e2-repair-guard-tests/test_helpers.py": "a7bd614296a1339480d1ef077efeab235b0c3114d4976d62d3c3ebd18c508f61",
+    "private/e2-repair-guard-tests/test_live_guard.py": "d8d0583ab7b0d1faacf3004f6944147460dccb28d3b8182dbd46d858cc58c15f",
+    "private/freeze_exchange_e2_repair_guard.py": "8915038c63f892d6f67c03c3b6afb01109fbd5ac160902a4e41f9e1644415ea1",
+    "private/freeze_exchange_e3_ackretry.py": "19c3df0bd9d0678f6118ecafcb542f1d61f4f7752dd27a1e5d3844b27c37c3b1",
+    "private/freeze_exchange_repair.py": "72e79843f495118281ba0baa02427567ad947d58d265031b4642a831b055d004",
+    "private/live_e2_repair_publication_guard.py": "3747be2291bb7901b41abcccd9e30f53ac95146ddbbb8a995a266ee9b57be3c3",
+    "private/live_e3_publication_guard.py": "61a6fa9b12747a4c216b33541beeec6eb82f9989355c9ab6a1842f3192dec60d",
+    "private/project_results_repair.py": "dec3e4bbeb310aba88b9d63d92acf59d746444f784ebe4c6353f37474fd8cb21",
+    "private/publish_forecast_e2_repair_guard.py": "86e8f1cfd1ece46bd7daf510e79d14a91b261fb504091550f1d75f1d961bc502",
+    "private/publish_forecast_e3_ackretry.py": "451e9bf8fdfbcaf47b1c15f36a651d869005d51e8c6ab5521bedde46dbc1fa1e",
+    "private/watch_stage_repair.py": "92e866acd5bf003932ec29e0e00205a9d033b3b71f73be20c2e7e638a4799efd"
+  },
+  "status": "PAUSED_FINAL",
+  "verified_contracts": [
+    "Fixed e2-repair1/E2/3B model and revision; one forecast scope. Inputs fetch/ACK/publication and E3 plan reject.",
+    "Source-lock digest and declared nonnegative_coefficients_v1 variant required; no model/coefficient choice made by this review.",
+    "All five accepted prior IDs including 879307 must be terminal, unique and equal the complete accepted receipt set. Source, finite actual elapsed/GPU/cost arithmetic and reservation receipts bind locally; submit repeats remote completeness and exact top-level sacct fields.",
+    "Integer prior actual GPU-seconds plus full6000*4 must be at most20*3600. Synthetic exact-boundary and one-second-over tests do not establish an actual available balance. Builder charges actual overrun rather than capping at request.",
+    "Fresh stage-bound authorization SHA required; scheduler deadline is min(owner hard stop, verified expiry minus60). Full6000 plus60 monitor allowance rechecked after initial publication verification and against pending max(now,ETA).",
+    "Explicit single-run --submit-once only; own accepted receipt or monitor-only invocation rejects before callbacks. Durable pre-call intent, one writer lease, no mutating callback retries, at most3 read-only status attempts.",
+    "UNKNOWN accounting exhaustion requires owner reconciliation. Same-job monitor/ACK recovery is explicitly unsupported; no late ACK or resubmission is implied.",
+    "Only exact source-owned PENDING with zero allocated GPU/elapsed can be held; active jobs are never held by this path.",
+    "ACK checks exact source/freeze/receipt/allocation, marker/forecast, live owned RUNNING job, expected awaiting phase and no closure, before preparation and immediately before nonoverwriting atomic link. Original180-second and E2 remaining-clock limits remain.",
+    "Publisher uses dedicated E2 index and exact results/e2-repair1/forecast-freeze scope. Parent-chain whole-index diff rejects deletions, prefix lookalikes, outside paths and unmerged entries; only changed/new scoped blobs rehashed. Old worktree/index/branch snapshot protections and shared publication state remain.",
+    "All10 protected old E2/E3/builder source pins match before and after tests. No original scientific source/gate or prior review artifact edited. Terminal/failure scientific verdict remains INCONCLUSIVE."
+  ]
+}

@@ -1,0 +1,30 @@
+INFO:    squashfuse not found, will not be able to mount SIF
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    underlay of /usr/bin/nvidia-smi required more than 50 (486) bind mounts
+{"stage": "preflight", "utc": "2026-12-13T03:15:29.942379+00:00"}
+{"stage": "calibration_deployment", "utc": "2026-12-13T03:16:11.236101+00:00", "deployment": "E3/calibration/B1"}
+{"stage": "calibration_anchor", "utc": "2026-12-13T03:17:46.097697+00:00", "deployment": "E3/calibration/B1", "V": 64}
+{"stage": "calibration_anchor", "utc": "2026-12-13T03:18:40.320566+00:00", "deployment": "E3/calibration/B1", "V": 256}
+{"stage": "calibration_anchor", "utc": "2026-12-13T03:19:36.374274+00:00", "deployment": "E3/calibration/B1", "V": 1024}
+{"stage": "calibration_anchor", "utc": "2026-12-13T03:20:35.785899+00:00", "deployment": "E3/calibration/B1", "V": 4096}
+{"stage": "calibration_anchor", "utc": "2026-12-13T03:21:46.462437+00:00", "deployment": "E3/calibration/B1", "V": 16384}
+{"stage": "calibration_closed", "utc": "2026-12-13T03:30:33.476572+00:00", "completed": ["E3/calibration/B1"]}
+{"stage": "awaiting_forecast_publication_ack", "utc": "2026-12-13T03:30:43.919609+00:00", "forecast_sha256": "2cbc53d6a89eeeca62cd5da57f6a290227541724242466545b73fb7c7dcc7535", "source_freeze_commit": "4c23900c9bb8f5c859418c2a91dcb3064c6aa5c8", "frozen_utc": "2026-12-13T03:30:43.917215+00:00", "heldout_deployments_started": 0}
+{"stage": "failed_or_incomplete", "utc": "2026-12-13T03:33:43.971600+00:00", "completed": ["E3/calibration/B1"], "error_category": "ValueError"}
+Traceback (most recent call last):
+  File "<NEW_ROOT>/e3-calendar2-attempt1/code/patch/execution/controller.py", line 241, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<NEW_ROOT>/e3-calendar2-attempt1/code/patch/execution/controller.py", line 230, in main
+    completed=run_stage(root,code,plan,qualification,stop,completed,sys.modules[__name__])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<NEW_ROOT>/e3-calendar2-attempt1/code/patch/execution/stage_runner.py", line 230, in run_stage
+    forecast=publish_fence(common,root,code,plan,stop,profiles,pd)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<NEW_ROOT>/e3-calendar2-attempt1/code/patch/execution/stage_runner.py", line 178, in publish_fence
+    common.require(time.time()<deadline,'No source-bound public forecast acknowledgement; heldout remains NOT_RUN')
+  File "<NEW_ROOT>/e3-calendar2-attempt1/code/patch/execution/controller.py", line 38, in require
+    raise ValueError(message)
+ValueError: No source-bound public forecast acknowledgement; heldout remains NOT_RUN
+INFO:    Cleaning up image...

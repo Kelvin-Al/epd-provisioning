@@ -1,0 +1,117 @@
+{
+  "GPU_execution_authorized": false,
+  "MMMU_partition": {
+    "PD_calibration_source_indices": "Existing fixed first16 source IDs",
+    "heldout_source_indices": "Existing fixed remaining704 source IDs",
+    "restriction": "This is a campaign subset, not the size of the full MMMU dataset; exact source IDs/image hashes/prompts and no-overlap must be pinned before reuse. No new sampling/selection based on old performance.",
+    "status": "Existing campaign subset reuse is optional and separately pinned; no images/prompts copied by this anchor task.",
+    "total_campaign_subset": 720
+  },
+  "alternative": "OpenGVLab/InternVL3-8B",
+  "before_GPU_blockers": [
+    "User approval for any new GPU execution and budget/calendar.",
+    "Exact model weights and actual installed runtime/source plus connector compatibility qualification.",
+    "Freeze the chosen primary OLS and NNLS sensitivity solver/acceptance definitions and obtain independent source review before calibration; primary method and T13 support are already selected.",
+    "New batch/tile-aware hook and validator evidence contract; no per-requestT-as-batch shortcut.",
+    "Source/inputs/forecasts frozen and public prospective ACK before heldout where required."
+  ],
+  "calibration_total_tiles": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "claims_forbidden": [
+    "No R-squared/MAPE threshold is achieved by CPU reachability; user targets remain untested.",
+    "No model quality/service/SLO/capacity/online switching claim from CPU fixtures.",
+    "No production observer-off claim; timing mode and instrumentation overhead must be explicit."
+  ],
+  "embedding_token_definition": "V_expected = int((448//14)^2 *0.5^2)*T =256T; excludes text and wrapper token overhead; actual V remains unknown until runtime metadata",
+  "family_claims": {
+    "InternVL2_5_8B": "InternViT vision plus InternLM2 text, non-Qwen vision and text architectures at the pinned checkpoint.",
+    "InternVL3_8B": "InternViT vision and Qwen2 text architecture; validates a different visual tile mechanism, not an entirely non-Qwen language backbone."
+  },
+  "heldout_interpolation_total_tiles": [
+    6
+  ],
+  "kind": "prospective_internvl_anchor_mechanism_proposal",
+  "model_preference": "OpenGVLab/InternVL2_5-8B",
+  "native_qualification_contract": [
+    "One canonical request ID and one original image/MM hash; tile_count T is a separate field.",
+    "image_num_patches original-image entry must equal expectedT; pixel_values_flat first dimension tile count must map back to the image.",
+    "Embedding rows actualV must equal256*T under the verified policy; keep actual native metadata/tensor-shape evidence, not requested geometry alone.",
+    "Physical forward members carry original request/image identity plus tile offsets/counts; distinct original request IDs determine cross-request batching, never T>1 alone.",
+    "One original image may be split across physical forwards; unique FIDs, every tile coverage, and no duplicated logical request attribution are required.",
+    "Cache save/load lineage, per-request unique cold IDs, roles, real model/source/config/runtime identity and full terminal accounting must be qualified separately.",
+    "Missing lineage or tile/shape mismatch remains INCONCLUSIVE; never silently change anchor, thumbnail, max patches, cache policy, or concurrency."
+  ],
+  "new_estimator_declarations": [
+    {
+      "fit_data": "All five qualified calibration anchors, equal anchor weights after repeated requests are reduced within each anchor; no heldout inputs/outcomes used for fitting.",
+      "formula": "D_j(T)=a_j+b_j*T",
+      "id": "tile_linear_equal_anchor_OLS",
+      "new_family_scope": "New prospective tile-family estimator; not an unchanged Qwen estimator or proof of linearity."
+    },
+    {
+      "fit_data": "Same all-five-anchor observations and weights; constraint solver/source/rank tie rules must be accepted and frozen before calibration.",
+      "formula": "D_j(T)=a_j+b_j*T with a_j>=0,b_j>=0",
+      "id": "tile_linear_equal_anchor_NNLS",
+      "new_family_scope": "Separate estimator/physical monotonicity assumption; retain original OLS output unchanged; no post-heldout selection, clipping, partial-anchor rescue or fallback."
+    }
+  ],
+  "normalization": {
+    "GPU_G": "Unique actual physical-forward CUDA elapsed sum per original image; diagnostics separate from host busy union and request count.",
+    "media_pool": "Thread-lane occupancy summed over real instances, divided by verified lane capacity and original completed images; overlapping same-resource intervals unioned without duplicating per tile.",
+    "processor": "Observed processor resource demand per original image; explicitly capture tile loop work rather than only original image header handling.",
+    "resource_ceiling": "max of audited normalized resource demands yields a conditional necessary ceiling, not a promised SLO point forecast.",
+    "worker_X": "Unique worker-span wall demand per original image; one original image can produce a tile batch of T."
+  },
+  "other_mechanisms": {
+    "LLaVA_NeXT": "Anyres crop grid and base image, spatial merge/unpadding, and newline embeddings make returned embedding length aspect/merge dependent. A256*T substitution is invalid; requires distinct token/merge oracle and physical work accounting.",
+    "Pixtral": "Dynamic image dimensions produce a patch grid; row-break/end markers affect prompt layout. Separate per-image patch counts, aspect/padded packing and attention workload must be captured; fixed448 tile linearity cannot be assumed."
+  },
+  "policy": {
+    "downsample_ratio": 0.5,
+    "dynamic_image_size": true,
+    "image_size": 448,
+    "max_dynamic_patch": 12,
+    "min_dynamic_patch": 1,
+    "patch_size": 14,
+    "use_thumbnail": true
+  },
+  "precal_policy_authority": "User explicitly requested T13 extrapolation; the parent selected OLS primary and NNLS sensitivity before any new non-Qwen calibration or GPU execution.",
+  "predeclared_sensitivity_estimators": [
+    "tile_linear_equal_anchor_NNLS"
+  ],
+  "preparation_verdict": "INCONCLUSIVE",
+  "primary_estimator": "tile_linear_equal_anchor_OLS",
+  "schema_version": 1,
+  "separate_extrapolation_total_tiles": [
+    13
+  ],
+  "support_policy": {
+    "extrapolation": "User-requested new non-Qwen support includes every reachable T in {1,3,...,13}. T>10 is labeled extrapolation beyond the fixed five-anchor calibration support, including the heldout T13 test. No additional user permission is needed for this prospective support decision. Freeze this rule before calibration; never expand it after outcomes. The old Qwen no-extrapolation gate is unchanged.",
+    "fit_choice": "OLS is the preselected primary tile-linear estimator; NNLS is the predeclared sensitivity on the same complete calibration data. Both keep their own results, qualifications and failures. No fallback, method swap, degree/support change or winner selection after outcomes.",
+    "interpolation": "T6 within cal [1,10], separate fresh JPEG bytes.",
+    "invalid_prediction": "Missing/failed source qualification or incomplete five-anchor calibration, undefined/nonpositive required resource demand, singular/invalid fit => ABSTAIN; all measurements and costs retained.",
+    "reachable_total_tile_support": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "unreachable_total_tiles": [
+      2
+    ]
+  },
+  "total_tiles_definition": "T = grid_columns*grid_rows + int(use_thumbnail and grid_count !=1); one original image/request"
+}

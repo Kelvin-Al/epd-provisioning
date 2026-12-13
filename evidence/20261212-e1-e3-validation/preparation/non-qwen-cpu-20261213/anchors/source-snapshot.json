@@ -1,0 +1,193 @@
+{
+  "actual_sif_geometry_source_correspondence": {
+    "scope": "Four pure geometry/PIL function ASTs match the inspected official vLLM commit; constructor defaults and256 token/tile expression verified in captured source. No model package import, GPU, weights readiness, or end-to-end compatibility claim.",
+    "verdict": "PASS"
+  },
+  "kind": "inspected_primary_source_snapshot",
+  "models": [
+    {
+      "config_raw_sha256": "923cb73535303a6c439c3c139dc12f1b7bddd6643dee8ddf63d0d56368d5e8d5",
+      "config_url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/config.json",
+      "language_configuration": {
+        "architectures": [
+          "InternLM2ForCausalLM"
+        ],
+        "hidden_size": 4096,
+        "model_type": "internlm2",
+        "num_hidden_layers": 32
+      },
+      "model_id": "OpenGVLab/InternVL2_5-8B",
+      "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+      "selected_configuration": {
+        "architectures": [
+          "InternVLChatModel"
+        ],
+        "downsample_ratio": 0.5,
+        "dynamic_image_size": true,
+        "force_image_size": 448,
+        "max_dynamic_patch": 12,
+        "min_dynamic_patch": 1,
+        "ps_version": "v2",
+        "use_thumbnail": true
+      },
+      "vision_configuration": {
+        "architectures": [
+          "InternVisionModel"
+        ],
+        "hidden_size": 1024,
+        "image_size": 448,
+        "model_type": "intern_vit_6b",
+        "num_hidden_layers": 24,
+        "patch_size": 14
+      }
+    },
+    {
+      "config_raw_sha256": "cd0c54d0aa85fcd979cd2af524c0c08e26cdca278f05e96b635f298e34afae39",
+      "config_url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/config.json",
+      "language_configuration": {
+        "architectures": [
+          "Qwen2ForCausalLM"
+        ],
+        "hidden_size": 3584,
+        "model_type": "qwen2",
+        "num_hidden_layers": 28
+      },
+      "model_id": "OpenGVLab/InternVL3-8B",
+      "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "selected_configuration": {
+        "architectures": [
+          "InternVLChatModel"
+        ],
+        "downsample_ratio": 0.5,
+        "dynamic_image_size": true,
+        "force_image_size": 448,
+        "max_dynamic_patch": 12,
+        "min_dynamic_patch": 1,
+        "ps_version": "v2",
+        "use_thumbnail": true
+      },
+      "vision_configuration": {
+        "architectures": [
+          "InternVisionModel"
+        ],
+        "hidden_size": 1024,
+        "image_size": 448,
+        "model_type": "intern_vit_6b",
+        "num_hidden_layers": 24,
+        "patch_size": 14
+      }
+    }
+  ],
+  "policy": {
+    "downsample_ratio": 0.5,
+    "dynamic_image_size": true,
+    "image_size": 448,
+    "max_dynamic_patch": 12,
+    "min_dynamic_patch": 1,
+    "patch_size": 14,
+    "use_thumbnail": true
+  },
+  "runtime_qualification": "INCONCLUSIVE",
+  "schema_version": 1,
+  "selection_policy": "Only selected configuration fields are saved. Upstream local-name/path metadata, model weights, and arbitrary remote module execution are excluded. Current upstream vLLM source is mechanism evidence, not qualification of the actual SIF.",
+  "sources": [
+    {
+      "bytes": 4052,
+      "owner": "OpenGVLab/InternVL2_5-8B",
+      "path": "config.json",
+      "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+      "sha256": "923cb73535303a6c439c3c139dc12f1b7bddd6643dee8ddf63d0d56368d5e8d5",
+      "url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/config.json"
+    },
+    {
+      "bytes": 34050,
+      "owner": "OpenGVLab/InternVL2_5-8B",
+      "path": "README.md",
+      "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+      "sha256": "5d8ef4c3ba534f75e13205ccd39e338b8446c0a722e6651704343353cacc50f1",
+      "url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/README.md"
+    },
+    {
+      "bytes": 15988,
+      "owner": "OpenGVLab/InternVL2_5-8B",
+      "path": "modeling_internvl_chat.py",
+      "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+      "sha256": "1915c32d984aed6750e911884ad59f92504f73b799c7443121c67b9cb21fe347",
+      "url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/modeling_internvl_chat.py"
+    },
+    {
+      "bytes": 6329,
+      "owner": "OpenGVLab/InternVL3-8B",
+      "path": "config.json",
+      "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "sha256": "cd0c54d0aa85fcd979cd2af524c0c08e26cdca278f05e96b635f298e34afae39",
+      "url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/config.json"
+    },
+    {
+      "bytes": 35851,
+      "owner": "OpenGVLab/InternVL3-8B",
+      "path": "README.md",
+      "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "sha256": "dc7223faa8943185581d44b584d5ce15afeeff0f43155fc2dee291402caa16f7",
+      "url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/README.md"
+    },
+    {
+      "bytes": 15971,
+      "owner": "OpenGVLab/InternVL3-8B",
+      "path": "modeling_internvl_chat.py",
+      "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "sha256": "76fe595f04acd077d168f038a15c697d1c66093a0c000bffb0568dfa90095ba8",
+      "url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/modeling_internvl_chat.py"
+    },
+    {
+      "bytes": 20470,
+      "owner": "vllm-project/vllm",
+      "path": "vllm/transformers_utils/processors/internvl.py",
+      "revision": "e1881041a3a65e75c8cb91dc41b02172564462cd",
+      "sha256": "29aa0dbd4b760fdcc63aa737bd896ebcc73fdabb783bf36128664558b35afd62",
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/e1881041a3a65e75c8cb91dc41b02172564462cd/vllm/transformers_utils/processors/internvl.py"
+    },
+    {
+      "bytes": 39090,
+      "owner": "vllm-project/vllm",
+      "path": "vllm/model_executor/models/internvl.py",
+      "revision": "e1881041a3a65e75c8cb91dc41b02172564462cd",
+      "sha256": "5c29332f0331feeba9750967e79344c10880b3b8c97c3c2600f7573f1b370dea",
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/e1881041a3a65e75c8cb91dc41b02172564462cd/vllm/model_executor/models/internvl.py"
+    },
+    {
+      "bytes": 24419,
+      "owner": "vllm-project/vllm",
+      "path": "vllm/model_executor/models/llava_next.py",
+      "revision": "e1881041a3a65e75c8cb91dc41b02172564462cd",
+      "sha256": "efe89e4fef3f7501efaa2ca5ee4e126a49d8b203c66bc229b50c08613352f1aa",
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/e1881041a3a65e75c8cb91dc41b02172564462cd/vllm/model_executor/models/llava_next.py"
+    },
+    {
+      "bytes": 74569,
+      "owner": "vllm-project/vllm",
+      "path": "vllm/model_executor/models/pixtral.py",
+      "revision": "e1881041a3a65e75c8cb91dc41b02172564462cd",
+      "sha256": "794a788a8f090d2f91e16cc6f0624f2f8d6251107f019d05ae564dd4242f8645",
+      "url": "https://raw.githubusercontent.com/vllm-project/vllm/e1881041a3a65e75c8cb91dc41b02172564462cd/vllm/model_executor/models/pixtral.py"
+    },
+    {
+      "bytes": 38531,
+      "owner": "actual_sif_vllm_static_source",
+      "path": "vllm/model_executor/models/internvl.py",
+      "scope": "Read-only exact source bytes; not imported, no model inference or runtime compatibility proof",
+      "sha256": "32aca0116ece9f898fbaec139872b5ea469e8099f7d6d215f6ac7d269ad63631",
+      "source_artifact_alias": "compatibility/private/SIF-source/model_executor/models/internvl.py",
+      "version": "0.33.0/g4ba787ec9"
+    },
+    {
+      "bytes": 19584,
+      "owner": "actual_sif_vllm_static_source",
+      "path": "vllm/transformers_utils/processors/internvl.py",
+      "scope": "Read-only exact source bytes; not imported, no model inference or runtime compatibility proof",
+      "sha256": "5d0c15c65fc09a3d21fd1b2c410f31869b88e8521416ca3da713df673f11a5c3",
+      "source_artifact_alias": "compatibility/private/SIF-source/transformers_utils/processors/internvl.py",
+      "version": "0.33.0/g4ba787ec9"
+    }
+  ]
+}

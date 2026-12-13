@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "separate_fresh_E2_prospective_estimator_sensitivity",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "original_E2_source_commit": "050c6a81f8c4bf1053d9ec1aec11756c92df982b",
+  "proposal_public_commit": "892962d70437b87cbbfd364f171dbc2ac11efe88",
+  "proposal_inventory_sha256": "c5969d01e22b753c291bfd2e9f5bbd189df86a862f772768b294c1275f96bc5e",
+  "steps": [
+    {
+      "step": 1,
+      "plane": "harness",
+      "description": "Actual finite serial observation clock common to both named estimators; safety cap and original drain retained."
+    },
+    {
+      "step": 2,
+      "plane": "model",
+      "description": "New nonnegative-coefficient sensitivity versus exact original OLS, on the same fresh source-qualified five-anchor calibration."
+    }
+  ],
+  "original_results_immutable": true,
+  "not_original_Algorithm2_validation": true,
+  "repeated_declared_inputs_not_new_blind_dataset": true,
+  "no_anchor_dropping_or_partial_fit": true,
+  "source_and_forecast_public_freeze_before_fresh_heldout_required": true,
+  "accepted_jobs_must_all_be_terminal_before_build": true,
+  "all_accepted_prior_jobs": [
+    876992,
+    877007,
+    878749,
+    878880,
+    879307
+  ],
+  "prior_reserved_GPU_seconds": 43712,
+  "prior_elapsed_over_requested_seconds": [],
+  "new_max_reserved_GPU_seconds": 24000,
+  "total_cap_reserved_GPU_seconds": 72000,
+  "hard_stop_utc": "2026-12-16T10:00:00+00:00",
+  "latest_full_job_start_utc": "2026-12-16T08:20:00+00:00",
+  "scientific_verdict": "INCONCLUSIVE"
+}

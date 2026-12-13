@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "module": "E2",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "requested_job_seconds": 6000,
+  "max_cumulative_reserved_gpu_hours": 20,
+  "hard_stop_utc": "2026-12-16T10:00:00+00:00",
+  "latest_full_job_start_utc": "2026-12-16T08:20:00+00:00",
+  "prior_allocations": [
+    {
+      "job_id": 876992,
+      "state": "CANCELLED",
+      "gpu_count": 0,
+      "elapsed_seconds": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "bb7118637a787a02d8e186139bd65fc520a5cdd8",
+      "reason": "Owner authorized calendar extension while still queued; preserve earlier source"
+    },
+    {
+      "job_id": 877007,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 2657,
+      "reserved_gpu_hours": 2.9522222222222223,
+      "start_utc": "2026-12-12T16:18:21",
+      "end_utc": "2026-12-12T17:02:38",
+      "source_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2"
+    },
+    {
+      "job_id": 878749,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3330,
+      "reserved_gpu_hours": 3.7,
+      "start_utc": "2026-12-13T01:34:34",
+      "end_utc": "2026-12-13T02:30:04",
+      "source_commit": "050c6a81f8c4bf1053d9ec1aec11756c92df982b"
+    },
+    {
+      "job_id": 878880,
+      "state": "FAILED",
+      "gpu_count": 4,
+      "elapsed_seconds": 1350,
+      "reserved_gpu_hours": 1.5,
+      "start_utc": "2026-12-13T03:13:27",
+      "end_utc": "2026-12-13T03:35:57",
+      "source_commit": "4c23900c9bb8f5c859418c2a91dcb3064c6aa5c8"
+    },
+    {
+      "job_id": 879307,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 3591,
+      "reserved_gpu_hours": 3.99,
+      "start_utc": "2026-12-13T04:29:28",
+      "end_utc": "2026-12-13T05:29:19",
+      "source_commit": "98322414d20d0c886c0d67158fba77d0bfa1058f"
+    }
+  ],
+  "prior_ledger_state": "RECONCILED_TERMINAL",
+  "settings": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "kv_bytes": 8589934592,
+    "chunk_tokens": 512,
+    "max_model_len": 16384,
+    "mm_processor_kwargs": {
+      "min_pixels": 784,
+      "max_pixels": 6071296
+    },
+    "pd_gpu_memory_utilization": 0.8
+  },
+  "inputs": "e2/prepared",
+  "anchors": [
+    {
+      "V": 1,
+      "directory": "calibration/shared/V1"
+    },
+    {
+      "V": 100,
+      "directory": "calibration/shared/V100"
+    },
+    {
+      "V": 1600,
+      "directory": "calibration/shared/V1600"
+    },
+    {
+      "V": 4096,
+      "directory": "calibration/shared/V4096"
+    },
+    {
+      "V": 7744,
+      "directory": "calibration/shared/V7744"
+    }
+  ],
+  "calibration_deployments": [
+    {
+      "id": "E2/calibration/B1",
+      "B": 1,
+      "cap_seconds": 1050,
+      "PD_seeds": [
+        {
+          "manifest": "pd_calibration/mixed_resolution_o8/seeds/manifest.json",
+          "workload_id": "mixed_resolution_o8",
+          "output_tokens": 8
+        },
+        {
+          "manifest": "pd_calibration/cold_mmmu_o64/seeds/manifest.json",
+          "workload_id": "cold_mmmu_o64",
+          "output_tokens": 64
+        }
+      ]
+    },
+    {
+      "id": "E2/calibration/B4",
+      "B": 4,
+      "cap_seconds": 900,
+      "PD_seeds": []
+    }
+  ],
+  "heldout_deployments": [
+    {
+      "id": "E2/heldout/B1/1e3pd",
+      "B": 1,
+      "config_id": "e1m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        },
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B4/1e3pd",
+      "B": 4,
+      "config_id": "e1m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        },
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B4/2e2pd",
+      "B": 4,
+      "config_id": "e2m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        },
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B1/2e2pd",
+      "B": 1,
+      "config_id": "e2m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        },
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B1/3e1pd",
+      "B": 1,
+      "config_id": "e3m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        },
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "E2/heldout/B4/3e1pd",
+      "B": 4,
+      "config_id": "e3m4",
+      "cap_seconds": 540,
+      "waves": [
+        {
+          "id": "cold_mmmu_o64",
+          "workload_id": "cold_mmmu_o64",
+          "warm_manifest": "validation/shared/cold_mmmu_o64/warm/manifest.json",
+          "service_manifest": "validation/shared/cold_mmmu_o64/service/manifest.json"
+        },
+        {
+          "id": "mixed_resolution_o8",
+          "workload_id": "mixed_resolution_o8",
+          "warm_manifest": "validation/shared/mixed_resolution_o8/warm/manifest.json",
+          "service_manifest": "validation/shared/mixed_resolution_o8/service/manifest.json"
+        }
+      ]
+    }
+  ],
+  "publication_idle_cap_seconds": 180,
+  "remaining_heldout_minimum_seconds": 3420,
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Prospective source-bound calibration and finite-load heldout responses; no positive-error/gain threshold invented",
+  "PD_reference": "Single-PD C64 empirical completion reference; C32 sensitivity only; not peak or SLO-safe capacity",
+  "PD_clock": {
+    "duration_seconds": 30,
+    "primary_seconds": [
+      10,
+      30
+    ],
+    "combined_drain_seconds": 30
+  },
+  "resource_clock_note": "Per-deployment caps are admission maxima. Stage time and owner calendar take precedence; no measured clock is shortened. Missing cells remain NOT_RUN.",
+  "warm_policy": "Fixed12 requests per workload before each service wave",
+  "authorization_amendment": "plan/authorization-renewal-20261213.json",
+  "input_reserve_amendment": "plan/input-reserve-amendment.json",
+  "prospective_calibration_variant": {
+    "id": "nonnegative_coefficients_v1",
+    "source_lock_relative": "predictor/variant-source-lock.json",
+    "source_lock_sha256": "d821ed7547f2dbccb45d7bdbe27d801d2c0a83350c58bce8b4891712180f09e5"
+  },
+  "prospective_repair_protocol": "plan/prospective-repair-protocol.json"
+}

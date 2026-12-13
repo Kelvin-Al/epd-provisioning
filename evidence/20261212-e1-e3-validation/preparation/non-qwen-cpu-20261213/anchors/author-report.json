@@ -1,0 +1,96 @@
+{
+  "GPU_execution_authorized": false,
+  "GPU_execution_status": "NOT_RUN",
+  "author_relationship": "Author of the new anchor generator, proposal, source excerpts and CPU fixtures. This report is author validation; independent review remains a separate prerequisite.",
+  "execution_boundaries": [
+    "Only public official metadata/source HTTP reads and offline Python/Pillow CPU operations.",
+    "No weights downloaded or read, no model installation/import, no GPU/job/login/SSH, no Git or publication.",
+    "No old experimental source/data modified; no original E3/current workload outcomes read.",
+    "All output image paths are relative; selected configs omit upstream personal filesystem metadata."
+  ],
+  "kind": "internvl_cpu_anchor_author_validation",
+  "precal_policy_amendment": {
+    "GPU_execution_authorized": false,
+    "authority": "User requested T13 extrapolation; parent selected OLS primary, NNLS sensitivity before any new non-Qwen calibration.",
+    "extrapolation_label": "T>10; heldout T13",
+    "history_relative_path": "history/before-precal-policy-amendment",
+    "no_extra_permission_for_T13": true,
+    "no_outcome_fallback": true,
+    "primary_estimator": "tile_linear_equal_anchor_OLS",
+    "sensitivity": "tile_linear_equal_anchor_NNLS",
+    "support": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  "preliminary_test_note": "The first fixture run rejected the legitimate pure abs builtin in the selected-source allowlist; only the test allowlist was corrected before the passing run. No model/runtime source or tiling algorithm changed.",
+  "prepared": {
+    "actual_tiles_and_tokens_all_null": true,
+    "calibration_T": [
+      1,
+      3,
+      5,
+      7,
+      10
+    ],
+    "heldout_T": [
+      6,
+      13
+    ],
+    "image_hashes_all_distinct": true,
+    "images": 7,
+    "total_jpeg_bytes": 8042295
+  },
+  "remaining_blockers": [
+    "Independent source/CPU review.",
+    "Exact weights plus actual model/connector/runtime qualification.",
+    "Freeze chosen OLS/NNLS solver and acceptance definitions before calibration.",
+    "GPU resource authorization."
+  ],
+  "runtime_scientific_verdict": "INCONCLUSIVE",
+  "schema_version": 1,
+  "source_CPU_preparation_verdict": "PASS",
+  "source_sha256": {
+    "README.md": "1910690122afe910a040c19efa36d297a9e4a2a84a1cea825aad231a27f7aa66",
+    "mechanism-plan.json": "7193a4288d0d3f988d75b33ed80c0d7033f92b18001de427af966849258909fd",
+    "prepare_anchors.py": "270a954dee1ded51b671a814bd5987bcd4a5c783b3775c2031e14cbc73b3d61f",
+    "prepared/manifest.json": "13d0de7d3641245ffc93265137a9c23bcad4c6c3612fb425633cd334d8a3c518",
+    "reference-functions.json": "5d2c1279cb8a241df616697312caed90fc1003bb79d0a85e8d1bf04ae7906604",
+    "source-snapshot.json": "2cd7f4d4731d8ce6eff6749898debc1e4f18f2303fa0a6d5ee0f6d01aadccc43",
+    "test_prepare_anchors.py": "0b6d0e3eb71c7995e27a0d5e3a0da6ae155ebe0ab91364a589d60ae2bc0c9d7c"
+  },
+  "static_source_verification": {
+    "actual_SIF_model_source_sha256": "32aca0116ece9f898fbaec139872b5ea469e8099f7d6d215f6ac7d269ad63631",
+    "actual_SIF_processor_source_sha256": "5d0c15c65fc09a3d21fd1b2c410f31869b88e8521416ca3da713df673f11a5c3",
+    "actual_SIF_version": "0.33.0/g4ba787ec9",
+    "actual_four_geometry_function_ASTs_match_official": true,
+    "limits": "Actual SIF sources were read locally from the compatibility agent capture. No vLLM/transformers import or model execution was performed. Source presence is not an end-to-end compatibility verdict.",
+    "official_HF_model_revisions": {
+      "OpenGVLab/InternVL2_5-8B": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+      "OpenGVLab/InternVL3-8B": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9"
+    },
+    "official_vllm_commit": "e1881041a3a65e75c8cb91dc41b02172564462cd"
+  },
+  "tests": {
+    "command": "python -B -X utf8 test_prepare_anchors.py",
+    "count": 11,
+    "differential_mismatches": 0,
+    "failed": 0,
+    "geometry_differential_cases": 500,
+    "passed": 11,
+    "reference_sets": 4,
+    "seconds": 0.902,
+    "selected_image_reference_comparisons": 28,
+    "software_python": "3.14.6"
+  }
+}

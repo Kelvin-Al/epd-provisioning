@@ -1,0 +1,568 @@
+{
+  "schema_version": 1,
+  "kind": "non_Qwen_cross_architecture_CPU_static_readiness",
+  "state": "STATIC_ADAPTER_PROPOSAL_NOT_GPU_QUALIFIED",
+  "source_static_inspection_verdict": "PASS",
+  "hardware_runtime_scientific_verdict": "INCONCLUSIVE",
+  "author_relationship": "Compatibility author previously authored related Pool, hook and seed-helper slices. CPU source/mocks are author evidence, not external scientific certification.",
+  "preferred_full_cross_architecture_candidate": "OpenGVLab/InternVL2_5-8B",
+  "framework": {
+    "SIF_sha256_prior_identity": "9f6352cf8220b8caafa06c48dd88e649d9fb11112dcf7e1837e0f16dc22e4cb0",
+    "SIF_bytes_prior_identity": 8993746944,
+    "whole_SIF_rehashed_this_step": false,
+    "selected_file_partition_offset": 49152,
+    "vllm_version": "0.33.0",
+    "version_commit_suffix": "g4ba787ec9",
+    "selected_SIF_source_files": 14,
+    "selected_overlay_source_files": 6,
+    "selected_source_bytes_total": 871072,
+    "overlay_manifest_sha256": "6b75dc66e2bd50d148eada4e4db896d26db338705716f28f1f5ac456fd84f4e5",
+    "model_source_overrides_in_declared17regular_overlay_files": []
+  },
+  "models": [
+    {
+      "model_id": "OpenGVLab/InternVL2_5-8B",
+      "immutable_revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+      "license_from_public_API": "mit",
+      "architectures": [
+        "InternVLChatModel"
+      ],
+      "text_architectures": [
+        "InternLM2ForCausalLM"
+      ],
+      "text_model_type": "internlm2",
+      "text_hidden_size_explicit": 4096,
+      "vision_model_type": "intern_vit_6b",
+      "vision_image_size": 448,
+      "vision_patch_size": 14,
+      "native_default_policy": {
+        "force_image_size": 448,
+        "downsample_ratio": 0.5,
+        "min_dynamic_patch": 1,
+        "max_dynamic_patch": 12,
+        "dynamic_image_size": true,
+        "use_thumbnail": true
+      },
+      "full_non_Qwen_text_and_vision_candidate": true,
+      "ordinary_native_model_source_entry_present": true,
+      "ordinary_GPU_runtime_qualified": false,
+      "EPD_metadata_only_current_stack": "BLOCKED_empty_parser_metadata_declaration",
+      "isolated_adapter_proposal_supplied": true,
+      "required_weight_shards": 4,
+      "weight_shard_names": [
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors"
+      ],
+      "weight_content_bytes_from_public_index": 16150730752,
+      "matching_model_repository_found_in_checked_caches": false,
+      "missing_required_shards_within_inspected_roots": 4,
+      "cache_scope": "Only3 labelled task/standard repository-cache locations; not a whole-host or other-user absence claim.",
+      "metadata_files": {
+        "config.json": {
+          "canonical_url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/config.json",
+          "bytes": 4052,
+          "sha256": "923cb73535303a6c439c3c139dc12f1b7bddd6643dee8ddf63d0d56368d5e8d5"
+        },
+        "preprocessor_config.json": {
+          "canonical_url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/preprocessor_config.json",
+          "bytes": 287,
+          "sha256": "0658115064c561026539aeeead9ed3b1a8e0cc90967df8c142849199f955d2b4"
+        },
+        "model.safetensors.index.json": {
+          "canonical_url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/model.safetensors.index.json",
+          "bytes": 51167,
+          "sha256": "9110700a238c972daba84e094fa2c79c1a7ab7595df7912f30bd5f08120e226b"
+        }
+      },
+      "tokenizer_metadata": {
+        "model_id": "OpenGVLab/InternVL2_5-8B",
+        "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+        "canonical_url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/resolve/e9e4c0dc1db56bfab10458671519b7fa3dd29463/tokenizer_config.json",
+        "bytes": 4006,
+        "sha256": "a3c739bcdfbb942f972160124327121b8d11c609c1355e05ed9b5ce8d1b5b67a",
+        "tokenizer_class": "InternLM2Tokenizer",
+        "auto_map": {
+          "AutoTokenizer": [
+            "tokenization_internlm2.InternLM2Tokenizer",
+            null
+          ]
+        }
+      },
+      "source_runtime_verdict": "INCONCLUSIVE"
+    },
+    {
+      "model_id": "OpenGVLab/InternVL3-8B",
+      "immutable_revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+      "license_from_public_API": "apache-2.0",
+      "architectures": [
+        "InternVLChatModel"
+      ],
+      "text_architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "text_model_type": "qwen2",
+      "text_hidden_size_explicit": 3584,
+      "vision_model_type": "intern_vit_6b",
+      "vision_image_size": 448,
+      "vision_patch_size": 14,
+      "native_default_policy": {
+        "force_image_size": 448,
+        "downsample_ratio": 0.5,
+        "min_dynamic_patch": 1,
+        "max_dynamic_patch": 12,
+        "dynamic_image_size": true,
+        "use_thumbnail": true
+      },
+      "full_non_Qwen_text_and_vision_candidate": false,
+      "ordinary_native_model_source_entry_present": true,
+      "ordinary_GPU_runtime_qualified": false,
+      "EPD_metadata_only_current_stack": "BLOCKED_empty_parser_metadata_declaration",
+      "isolated_adapter_proposal_supplied": true,
+      "required_weight_shards": 4,
+      "weight_shard_names": [
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors"
+      ],
+      "weight_content_bytes_from_public_index": 15888747520,
+      "matching_model_repository_found_in_checked_caches": false,
+      "missing_required_shards_within_inspected_roots": 4,
+      "cache_scope": "Only3 labelled task/standard repository-cache locations; not a whole-host or other-user absence claim.",
+      "metadata_files": {
+        "config.json": {
+          "canonical_url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/config.json",
+          "bytes": 6329,
+          "sha256": "cd0c54d0aa85fcd979cd2af524c0c08e26cdca278f05e96b635f298e34afae39"
+        },
+        "preprocessor_config.json": {
+          "canonical_url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/preprocessor_config.json",
+          "bytes": 287,
+          "sha256": "0658115064c561026539aeeead9ed3b1a8e0cc90967df8c142849199f955d2b4"
+        },
+        "model.safetensors.index.json": {
+          "canonical_url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/model.safetensors.index.json",
+          "bytes": 62420,
+          "sha256": "f403bba81945faa7d16439c69f5f0f6d8d8acfd2fec18fef53f9fa0156fa9af8"
+        }
+      },
+      "tokenizer_metadata": {
+        "model_id": "OpenGVLab/InternVL3-8B",
+        "revision": "853e3a797a661694b1b8ece0cb72dc2b23e3dac9",
+        "canonical_url": "https://huggingface.co/OpenGVLab/InternVL3-8B/resolve/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/tokenizer_config.json",
+        "bytes": 7330,
+        "sha256": "705d8fbba57dae6bff1e6a1d695ba116fbf27761a4e8373bb68f5d4f0d88f19d",
+        "tokenizer_class": "Qwen2Tokenizer",
+        "auto_map": null
+      },
+      "source_runtime_verdict": "INCONCLUSIVE"
+    },
+    {
+      "model_id": "llava-hf/llava-v1.6-mistral-7b-hf",
+      "immutable_revision": "2424fdd47412fccc66d91719126b420e9fbd7065",
+      "license_from_public_API": "apache-2.0",
+      "architectures": [
+        "LlavaNextForConditionalGeneration"
+      ],
+      "text_architectures": [
+        "MistralForCausalLM"
+      ],
+      "text_model_type": "mistral",
+      "text_hidden_size_explicit": null,
+      "vision_model_type": "clip_vision_model",
+      "vision_image_size": 336,
+      "vision_patch_size": 14,
+      "native_default_policy": {
+        "force_image_size": null,
+        "downsample_ratio": null,
+        "min_dynamic_patch": null,
+        "max_dynamic_patch": null,
+        "dynamic_image_size": null,
+        "use_thumbnail": null
+      },
+      "full_non_Qwen_text_and_vision_candidate": true,
+      "ordinary_native_model_source_entry_present": true,
+      "ordinary_GPU_runtime_qualified": false,
+      "EPD_metadata_only_current_stack": "BLOCKED_empty_parser_metadata_declaration",
+      "isolated_adapter_proposal_supplied": false,
+      "required_weight_shards": 4,
+      "weight_shard_names": [
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors"
+      ],
+      "weight_content_bytes_from_public_index": 15133495296,
+      "matching_model_repository_found_in_checked_caches": false,
+      "missing_required_shards_within_inspected_roots": 4,
+      "cache_scope": "Only3 labelled task/standard repository-cache locations; not a whole-host or other-user absence claim.",
+      "metadata_files": {
+        "config.json": {
+          "canonical_url": "https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf/resolve/2424fdd47412fccc66d91719126b420e9fbd7065/config.json",
+          "bytes": 1253,
+          "sha256": "ddf45e24cea7da06747d67a2f377b8fe65e672f61180c50adae7fd9c0392ab6e"
+        },
+        "preprocessor_config.json": {
+          "canonical_url": "https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf/resolve/2424fdd47412fccc66d91719126b420e9fbd7065/preprocessor_config.json",
+          "bytes": 772,
+          "sha256": "ecef425c1d3ee91f5e05144c4d107389f9fefd04a424d5cbfc3fb6e0525b8c55"
+        },
+        "processor_config.json": {
+          "canonical_url": "https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf/resolve/2424fdd47412fccc66d91719126b420e9fbd7065/processor_config.json",
+          "bytes": 176,
+          "sha256": "7cd8bff508772b8b4e6b0678550bf856a7f28abd0f8b237235ac83bfcb9b1c36"
+        },
+        "model.safetensors.index.json": {
+          "canonical_url": "https://huggingface.co/llava-hf/llava-v1.6-mistral-7b-hf/resolve/2424fdd47412fccc66d91719126b420e9fbd7065/model.safetensors.index.json",
+          "bytes": 70185,
+          "sha256": "53c5e4acf8c41b0072772dd648962ab27fc84b05e0cd6b6dd5f720aa175e7332"
+        }
+      },
+      "tokenizer_metadata": null,
+      "source_runtime_verdict": "INCONCLUSIVE"
+    },
+    {
+      "model_id": "mistral-community/pixtral-12b",
+      "immutable_revision": "c2756cbbb9422eba9f6c5c439a214b0392dfc998",
+      "license_from_public_API": "apache-2.0",
+      "architectures": [
+        "LlavaForConditionalGeneration"
+      ],
+      "text_architectures": null,
+      "text_model_type": "mistral",
+      "text_hidden_size_explicit": 5120,
+      "vision_model_type": "pixtral",
+      "vision_image_size": 1024,
+      "vision_patch_size": 16,
+      "native_default_policy": {
+        "force_image_size": null,
+        "downsample_ratio": null,
+        "min_dynamic_patch": null,
+        "max_dynamic_patch": null,
+        "dynamic_image_size": null,
+        "use_thumbnail": null
+      },
+      "full_non_Qwen_text_and_vision_candidate": true,
+      "ordinary_native_model_source_entry_present": true,
+      "ordinary_GPU_runtime_qualified": false,
+      "EPD_metadata_only_current_stack": "BLOCKED_empty_parser_metadata_declaration",
+      "isolated_adapter_proposal_supplied": false,
+      "required_weight_shards": 6,
+      "weight_shard_names": [
+        "model-00001-of-00006.safetensors",
+        "model-00002-of-00006.safetensors",
+        "model-00003-of-00006.safetensors",
+        "model-00004-of-00006.safetensors",
+        "model-00005-of-00006.safetensors",
+        "model-00006-of-00006.safetensors"
+      ],
+      "weight_content_bytes_from_public_index": 25365479424,
+      "matching_model_repository_found_in_checked_caches": false,
+      "missing_required_shards_within_inspected_roots": 6,
+      "cache_scope": "Only3 labelled task/standard repository-cache locations; not a whole-host or other-user absence claim.",
+      "metadata_files": {
+        "config.json": {
+          "canonical_url": "https://huggingface.co/mistral-community/pixtral-12b/resolve/c2756cbbb9422eba9f6c5c439a214b0392dfc998/config.json",
+          "bytes": 997,
+          "sha256": "da97ae391681b319832fe8121f77bee3df837fdefdffd2223c772040b7d7b5cc"
+        },
+        "preprocessor_config.json": {
+          "canonical_url": "https://huggingface.co/mistral-community/pixtral-12b/resolve/c2756cbbb9422eba9f6c5c439a214b0392dfc998/preprocessor_config.json",
+          "bytes": 483,
+          "sha256": "519f21adb05f945c2d380b550eaac6e84ebbb8a9be2a6f6e72d8f9242ba9d274"
+        },
+        "processor_config.json": {
+          "canonical_url": "https://huggingface.co/mistral-community/pixtral-12b/resolve/c2756cbbb9422eba9f6c5c439a214b0392dfc998/processor_config.json",
+          "bytes": 162,
+          "sha256": "4ef9d7939b2bf2aaa39af0c6e57c31186c0efc24b1948d14047b90e143e676dc"
+        },
+        "model.safetensors.index.json": {
+          "canonical_url": "https://huggingface.co/mistral-community/pixtral-12b/resolve/c2756cbbb9422eba9f6c5c439a214b0392dfc998/model.safetensors.index.json",
+          "bytes": 57889,
+          "sha256": "6e50c1ff619bea918d144b00a7dc9282de73368cebef5d7c5f0c030bce62fbfc"
+        }
+      },
+      "tokenizer_metadata": null,
+      "source_runtime_verdict": "INCONCLUSIVE"
+    }
+  ],
+  "cache_checks": [
+    {
+      "cache_label": "task_hf_cache",
+      "model_id": "OpenGVLab/InternVL2_5-8B",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache",
+      "model_id": "OpenGVLab/InternVL3-8B",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache",
+      "model_id": "llava-hf/llava-v1.6-mistral-7b-hf",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache",
+      "model_id": "mistral-community/pixtral-12b",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "standard_hf_hub",
+      "model_id": "OpenGVLab/InternVL2_5-8B",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "standard_hf_hub",
+      "model_id": "OpenGVLab/InternVL3-8B",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "standard_hf_hub",
+      "model_id": "llava-hf/llava-v1.6-mistral-7b-hf",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "standard_hf_hub",
+      "model_id": "mistral-community/pixtral-12b",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache_hub",
+      "model_id": "OpenGVLab/InternVL2_5-8B",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache_hub",
+      "model_id": "OpenGVLab/InternVL3-8B",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache_hub",
+      "model_id": "llava-hf/llava-v1.6-mistral-7b-hf",
+      "repository_cache_present": false,
+      "snapshots": []
+    },
+    {
+      "cache_label": "task_hf_cache_hub",
+      "model_id": "mistral-community/pixtral-12b",
+      "repository_cache_present": false,
+      "snapshots": []
+    }
+  ],
+  "source_findings": {
+    "version": "_version.py identifies0.33.0/g4ba787ec9; selected source SHA rather than an unproven full upstream commit is authoritative here.",
+    "ordinary_encoder_separation": "InternVLChatModel explicitly marks vision_model/mlp1 and language_model; _mark_language_model uses StageMissingLayer when mm_encoder_only. Ordinary registry entries include InternVLChatModel and InternLM2ForCausalLM.",
+    "metadata_gap": "BaseInternVLProcessingInfo/InternVLProcessingInfo do not override get_data_parser. BaseProcessingInfo returns MultiModalDataParser with default embedding_fields={}. PlaceholderMetadataResolver therefore selects no image metadata; collect_ec_item_metadata returns metadata={} and the proxy retains raw image content.",
+    "fallbacks": "LlavaNextProcessingInfo and PixtralHFProcessingInfo inherit BaseLlavaProcessingInfo with no metadata-parser override. The same source-level empty-declaration gap applies; the InternVL proposal is not a LLaVA/Pixtral adapter.",
+    "membership": "InternVL image_num_patches is per-logical-image T, pixel_values_flat has sum(T) image-tile rows, and _process_vision_input splits projected output back into logical image tensors. Encoder group num_items remains the logical image count, not tile count.",
+    "current_hook_scope": "Current one-original-image guard and logical grouping are generic; actual_visual_tokens use placeholder embed count. Explicit per-member native image_num_patches and grouped input/output shape measurements are not in the old trace and need a new source-bound trace extension.",
+    "Pool": "Existing explicit_mm allows only min_pixels/max_pixels and an exact Qwen9B empty-default exception. Non-Qwen defaults require a separately reviewed Pool policy. No guessed GPU argv is emitted.",
+    "tokenizer": "InternVL2.5 tokenizer_config advertises tokenization_internlm2.InternLM2Tokenizer via auto_map. Its actual native tokenizer resolution/custom code has not run. If remote tokenizer code is needed, review/pin it before execution and give modules a new owned writable HF_MODULES_CACHE; do not rely on write permission in read-only model storage.",
+    "calibration": "Old smart_resize traffic features and Qwen anchor constants/coefficients cannot be silently transferred. All new per-image demands retain image/request denominators and fresh source-bound calibration; tile reachability is a separate CPU geometry statement."
+  },
+  "remaining_blockers": [
+    "No candidate weight repository was found within the explicitly inspected task/standard caches. No weight download is authorized or performed by this preparation.",
+    "Exact current stack lacks the InternVL placeholder-metadata schema. Proposed adapter is isolated and uninstalled; strict proxy boundary and future role/source qualification are still required.",
+    "Current Pool processor policy and old Qwen traffic/anchor forecast contract cannot be reused unchanged for InternVL.",
+    "InternVL2.5 custom tokenizer metadata requires a source/code/cache policy check before actual tokenizer loading; no remote module was executed.",
+    "Native tile/input-shape versus logical request/batch accounting requires an explicit future trace contract. CPU mocks do not show GPU forwards, embedding values, EC transfer, no-PD-vision or native placeholder agreement.",
+    "No non-Qwen GPU allocation/budget is authorized. Existing original E3 and old campaign state remain untouched."
+  ],
+  "adapter_proposal": {
+    "parent_InternVL_source_sha256": "32aca0116ece9f898fbaec139872b5ea469e8099f7d6d215f6ac7d269ad63631",
+    "generated_source_sha256": "ec3b8f0b32f755ed7b99e484cccd6b975e11601a814b2acc995eec42cafe1fdf",
+    "native_field": "image_num_patches",
+    "logical_images_per_primary_request": 1,
+    "native_default_valid_tiles": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "tokens_per_tile": 256,
+    "T13_image_embedding_tokens": 3328,
+    "symbolic_CPU_tests": 12,
+    "passed": 12,
+    "failed": 0,
+    "elapsed_seconds": 0.23,
+    "installed": false,
+    "actual_model_imports": 0,
+    "GPU_calls": 0
+  },
+  "data_and_resource_actions": {
+    "new_GPU_jobs": 0,
+    "new_allocations": 0,
+    "model_weight_content_bytes_read": 0,
+    "model_weight_content_bytes_downloaded": 0,
+    "packages_installed": 0,
+    "actual_custom_remote_code_executions": 0,
+    "Git_or_publication_actions": 0,
+    "existing_campaign_files_modified": 0
+  },
+  "read_only_probe_history": [
+    {
+      "method": "apptainer exec cleanenv, no-nv, CUDA_VISIBLE_DEVICES empty, stdlib source inspection",
+      "result": "35s bounded timeout, child killed/waited; no model or GPU import requested",
+      "container_retry": false
+    },
+    {
+      "method": "selected unsquashfs-cat source reads, no container execution/framework import",
+      "result": "Succeeded; only selected source bytes, no whole-image rehash/weight reads"
+    },
+    {
+      "method": "3 labelled known-cache locations times4 exact repository names",
+      "result": "12 metadata-only checks,0 candidate repositories; no unrelated cache/scratch traversal"
+    }
+  ],
+  "primary_links": [
+    {
+      "title": "InternVL2.5 immutable config",
+      "url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/blob/e9e4c0dc1db56bfab10458671519b7fa3dd29463/config.json"
+    },
+    {
+      "title": "InternVL3 immutable config",
+      "url": "https://huggingface.co/OpenGVLab/InternVL3-8B/blob/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/config.json"
+    },
+    {
+      "title": "Official vLLM supported models (general ordinary support, not EPD qualification)",
+      "url": "https://docs.vllm.ai/en/latest/models/supported_models/"
+    }
+  ],
+  "software_source_sha256": {
+    "SIF-source/_version.py": {
+      "sha256": "83ac00973c429411aefd8e8f33cfb4a313b438b7c07e93d2fada81db86206f92",
+      "bytes": 530
+    },
+    "SIF-source/distributed/ec_transfer/ec_connector/utils.py": {
+      "sha256": "93da2184e60abb2bd5c4bcede13e9db4ed223f7689ec00cde8882b9260a2ea7d",
+      "bytes": 5679
+    },
+    "SIF-source/model_executor/models/interfaces.py": {
+      "sha256": "f3eb476c960b27cc18edeed31e391412e39d525e269d16f6fee26ebdbd01e8cf",
+      "bytes": 65597
+    },
+    "SIF-source/model_executor/models/internvl.py": {
+      "sha256": "32aca0116ece9f898fbaec139872b5ea469e8099f7d6d215f6ac7d269ad63631",
+      "bytes": 38531
+    },
+    "SIF-source/model_executor/models/llava.py": {
+      "sha256": "68cfa44596fb95241012aa0839b8e16f535b7ab7481b42e2ac59b4623d4dfee4",
+      "bytes": 25505
+    },
+    "SIF-source/model_executor/models/llava_next.py": {
+      "sha256": "5eeff78811647ba855a24889dd8b12a0e463eedb63a743a0ef66d10d12f51259",
+      "bytes": 24138
+    },
+    "SIF-source/model_executor/models/pixtral.py": {
+      "sha256": "cc14696cb69a44f4ca50d4bc19f1d1e961fd8c7c40576bd4dcd43000155a91aa",
+      "bytes": 59024
+    },
+    "SIF-source/model_executor/models/registry.py": {
+      "sha256": "b0b2221e740dd40f7e9f7532b92cf764458fd188b77ff16859a4dc529e78154c",
+      "bytes": 67558
+    },
+    "SIF-source/multimodal/parse.py": {
+      "sha256": "0b7d5db662eb466e580708138cbf804ae894d770fba370b1159803c0af55ffff",
+      "bytes": 31805
+    },
+    "SIF-source/multimodal/processing/context.py": {
+      "sha256": "e83bc205b6608ccb42dbd18a825fe196239c3307e73f16a1b6f8b0396c051bf7",
+      "bytes": 24624
+    },
+    "SIF-source/multimodal/processing/inputs.py": {
+      "sha256": "3ab9582ddfa78154d3edfc567812dc7e864b5ae2e81c5659f329ccfbc3855a5c",
+      "bytes": 4353
+    },
+    "SIF-source/multimodal/processing/processor.py": {
+      "sha256": "816d53d8edb50c47b46e8f819cb73de4a42c132672dfcea94553bb20de9ef402",
+      "bytes": 64075
+    },
+    "SIF-source/transformers_utils/processors/internvl.py": {
+      "sha256": "5d0c15c65fc09a3d21fd1b2c410f31869b88e8521416ca3da713df673f11a5c3",
+      "bytes": 19584
+    },
+    "SIF-source/transformers_utils/processors/pixtral.py": {
+      "sha256": "2e7e40fb40f3774dec7f479360e39b6c982a2d2d2dc4ac27db58c64f918f1852",
+      "bytes": 2958
+    },
+    "runtime-overlay/distributed/ec_transfer/ec_connector/example_connector.py": {
+      "sha256": "90317472003e89fdf2ad19d4fb23098c6b6b03fb8ca3894ec0bb0ac7d97951ed",
+      "bytes": 8962
+    },
+    "runtime-overlay/entrypoints/openai/chat_completion/serving.py": {
+      "sha256": "91959477c04e2d6eaf215187797fd11e4fb12d3df34cffbe165f1c7eabbaba85",
+      "bytes": 56285
+    },
+    "runtime-overlay/renderers/base.py": {
+      "sha256": "e2754e26825d0f8f3e290c6246b293986fc62ee2f7e8e787bda1ca5302ac959e",
+      "bytes": 55403
+    },
+    "runtime-overlay/v1/core/sched/scheduler.py": {
+      "sha256": "cc732d53ef3c2055d2a9fa8e6aa3c8a0d416f9fe353e493b931fef0d9319f17d",
+      "bytes": 180655
+    },
+    "runtime-overlay/v1/engine/core.py": {
+      "sha256": "63cedece7998ca93df9843790374169923922bc87ab566018b05c686f55f03ba",
+      "bytes": 123061
+    },
+    "runtime-overlay/v1/worker/gpu/mm/encoder_runner.py": {
+      "sha256": "5a5fb81669ca05a599fd27b30ef3b99094854b1098621c3aa668e84b182ec0f8",
+      "bytes": 12745
+    },
+    "existing_Issue7/patch/harness/pool.py": {
+      "sha256": "a10a6b751181e1b858156d7823b02de8c43874437e6e69dc50c3f1d75bb37f20",
+      "bytes": 32795
+    },
+    "existing_Issue7/patch/harness/runtime_hook.py": {
+      "sha256": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece",
+      "bytes": 27159
+    },
+    "existing_Issue7/patch/harness/runtime_adapter.py": {
+      "sha256": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+      "bytes": 14991
+    },
+    "existing_Issue7/patch/source/proxy/disagg_epd_proxy.py": {
+      "sha256": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2",
+      "bytes": 65079
+    },
+    "existing_Issue7/e3/single_pd_profile.py": {
+      "sha256": "c15155b2b73159642c1d353c99934826ada4fc87eb284ceda707abc7a6c18e0b",
+      "bytes": 48365
+    },
+    "existing_Issue7/predictor/freeze_forecast.py": {
+      "sha256": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b",
+      "bytes": 41520
+    },
+    "existing_Issue7/predictor/traffic_features.py": {
+      "sha256": "ccf886a248e516223c2517973dbe206cde91ba6090dcb0e95a31f70f43821db1",
+      "bytes": 6141
+    }
+  },
+  "limits": [
+    "Selected source files are hash-recorded now and compared to existing source/SIF lineage; the whole9GB SIF was not rehashed in this step.",
+    "No actual model instantiation/tokenizer/tensor pipeline was run. Tensor/field/tokenizer mocks validate inspected schema control flow, not the complete frameworks or actual native results.",
+    "Metadata SHA, seed digest and mocked cache shape are consistency contracts, not proof that a real closed producer emitted a truthful artifact. Actual future source/file rehash and independent audit remain required.",
+    "No claim of peak capacity, SLO safety, stationary rate, physical hardware support, gain, model quality or training equivalence."
+  ]
+}

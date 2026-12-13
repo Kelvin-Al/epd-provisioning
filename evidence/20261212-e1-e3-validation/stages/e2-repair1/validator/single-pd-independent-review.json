@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scope": "Bounded independent read-only source/CPU review of single_PD_reference1.0.1 after producer-integrity correction",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "source_CPU_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Not the author of this single_pd_profile.py or its tests. Previously authored E1/E2 input adapters and parts of earlier controller/calibration/PD harness dependencies; this is not independent certification of the whole stack.",
+  "reviewed_source_sha256": {
+    "e3/single_pd_profile.py": "6a4add0e552782fb262698e86e82317324509dbc9d0245987fc2618a2dd9884a",
+    "e3/test_single_pd_profile.py": "8bb0f267ec3afa4a7fe7a67f3e921a0745d06a5f358af7a36e734ab4f480b261",
+    "e3/single-pd-author-validation.json": "c6b11bd6185379442fc9b3eb90138a88f0dc1d905bfff847ba7a292e7897252d",
+    "e3/single-pd-author-correction-v101.json": "324353722490d8018b71ea60da3b62b4c8899cc6780f7e49f8a5c35e6e42a59d",
+    "patch/harness/runtime_hook.py": "a61d2d61fa620db5a81135bd1660e8777e56b2146405b2bb818992ac20759ece",
+    "patch/harness/runtime_adapter.py": "ed763e4a310243909ea897e0bd90c59af407b9ad0f515a50356b8db9bcc15644",
+    "patch/source/proxy/disagg_epd_proxy.py": "11f40a7e16651ae623b50007c3cf593879d99f4e80cf129575e1449c388185e2"
+  },
+  "independent_CPU_validation": {
+    "author_suite_repeated": 21,
+    "passed": 21,
+    "skipped": 0,
+    "reported_seconds": 2.552,
+    "additional_source_correction_counterexamples": {
+      "retained_seed_survives_actual_fixture_ec_cache_deletion_and_closed_summary_qualifies": true,
+      "original_serial_run_and_events_are_final_inventory_members": true,
+      "original_serial_mutation_yields_INCONCLUSIVE_and_null_reference": true,
+      "lost_producer_trace_yields_INCONCLUSIVE_and_null_reference": true,
+      "duplicate_producer_event_yields_INCONCLUSIVE_and_null_reference": true
+    },
+    "additional_header_fixture": {
+      "dtype": "BF16",
+      "shape": [
+        64,
+        4096
+      ],
+      "parsed": true,
+      "scope": "Synthetic binary safetensors header/file, not actual9B embedding"
+    },
+    "additional_proxy_schema_check": {
+      "old_actual_3B_metadata_used": true,
+      "synthetic_3B_and_9B_labelled_request_rewrite": "metadata-only image_embeds; model/max_tokens/chat_template_kwargs preserved",
+      "actual_9B_run": false
+    }
+  },
+  "resolved_findings": [
+    {
+      "severity": "blocking source-integrity gap before freeze",
+      "original_source_sha256": "c4e69165b2da271659d0aee292558784ff5b0271ce3e387a4eaf31b6104c5844",
+      "reproduction": "After export, mutating the original serial terminal or removing the producer trace still left the old closed summary primary_qualification PASS; source_identity stayed true and original serial files were absent from source inventory.",
+      "resolution": "Export now requires serial source inside the same deployment and stores a relative path. Final producer_identity checks both serial SHA values, the run internal events/input bindings, and one exact canonical metadata/token/save fingerprint per seed in current closed traces. Original serial files are included in source inventory; failed producer_source nulls qualified references.",
+      "resolved_source_sha256": "6a4add0e552782fb262698e86e82317324509dbc9d0245987fc2618a2dd9884a",
+      "independently_retested": true
+    }
+  ],
+  "remaining_blocking_findings": [],
+  "source_checks": {
+    "real_emitter": "Actual hook api_scope emits encoder_metadata only for encoder role, selection modeon and calibration_onlyTrue after the wrapped API returns opaque ec_transfer_params. None/non-dict response metadata fails export; no substitute emitter or raw-image fallback.",
+    "metadata_scope": "calibration_onlyFalse old operator4 captures legitimately have no encoder_metadata. Their absence cannot establish a missing emitter.",
+    "seed_selection": "Unique first frozen scheduled occurrence per entity; a failed first occurrence is rejected rather than replaced by a later success. Exact input identities/dispatch payload are checked.",
+    "tensor_scope": "No model-specific V cap or hidden-size constant. Single2D ec_cache tensor requires positive integer dimensions, valid dtype/offset/complete file size, and shape[0] equal actual request visual tokens. BF16 shape[64,4096] accepted independently.",
+    "seed_retention": "Source anchor and retained file are hardlinks to the verified same inode; retained files live outside ec-cache and remain SHA-checked after cache removal. No per-request full-tensor rehash is required.",
+    "route_and_body": "One explicit selected PD port, with fixed-output metadata-only proxy rewrite, no dataURL fallback, fresh request UUID and actual rendered-hash mapping. Real source/body/mapping/clone/cache-load lineage is required.",
+    "clocks": "Fixed20s [0,20) completion count/20; full client plus backend drain has one start+50s upper deadline. Original drain receipt must be complete, current and later than client/cutoff, and hashed.",
+    "no_contamination": "Qualification checks no encoder API/forward overlap and no PD physical forward, no other PD API route in the captured client measurement interval, parseable selected-role metrics and explicit event conservation.",
+    "levels": "C64 remains primary; C32 is retained sensitivity and never substitutes a missing/failed C64. No waiting/preemption numeric performance gate is introduced.",
+    "closure": "source_context does not force ready status and remains usable with closing/completed source context; final summarize independently requires completed Pool plus owned reaping, idle GPUs, removed EC dir, stopped metrics and no cleanup overrun.",
+    "limits": "Finite empirical reference and resource/source qualification, not saturation, Eq17 cache packing, SLO-safe throughput or scientific gain PASS."
+  },
+  "old_actual_schema_evidence": {
+    "capture_alias": "OLD_PROSPECTIVE/private/captures/r2/candidate/root",
+    "trace_relative": "results/profiles/frontend_png_o8/common/A/traces/encoder-1/selection-2628039.jsonl",
+    "trace_sha256": "d5a41913a32290cc17d4fed2a46d5979c5da5662a39f9d2d7ae4f692a008fecf",
+    "encoder_metadata_records": 298,
+    "transfer_value_keys": [
+      "item_indices",
+      "metadata",
+      "modality"
+    ],
+    "metadata_keys": [
+      "image_grid_thw"
+    ],
+    "scope": "Read-only actual historical3B cal_only metadata schema; no rate inference and no actual9B metadata claim."
+  },
+  "caller_and_upstream_prerequisites": [
+    "Run inside a frozen calibration_only Pool, encoder selection-modeon with real API metadata available; drain source serial before export.",
+    "Use the frozen two-client-CPU affinity wrapper/policy; helper sets and records two IDs but whole-allocation CPU/source identity remains upstream.",
+    "Caller performs all-role backend drain using the original start+50s deadline, then deactivate; never begin another level/E request under the old active gate.",
+    "Upstream source qualification and code/model/runtime manifest pins are trusted; this helper is not a replacement for fresh9B source/role/model/observer qualification.",
+    "No actual9B response metadata, embedding tensor or GPU result was inspected; if unavailable/incompatible, preserve INCONCLUSIVE and do not fallback."
+  ],
+  "operations": {
+    "remote": 0,
+    "GPU": 0,
+    "Git": 0,
+    "author_source_modifications": 0,
+    "owned_write": "This review JSON only; temporary synthetic fixtures were created and removed under validator."
+  }
+}

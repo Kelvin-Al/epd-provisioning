@@ -1,0 +1,64 @@
+{
+  "actual_source_extraction": {
+    "PD_calibration": 16,
+    "all_duplicate_source_occurrences_retained": true,
+    "between_partition_source_image_prompt_intersections_all_zero": true,
+    "consistent_source_IDs": 720,
+    "five_synthetic_rows_explicitly_excluded": true,
+    "heldout": 704,
+    "heldout_extrapolation_T_gt10": 317,
+    "heldout_unique_image_SHA": 691,
+    "native_actual_T_V_and_M_demand_null": true,
+    "real_entity_occurrences": 1440,
+    "source_files_consumed_and_rechecked": 726,
+    "source_manifest_sha256": "6af6241d76cbb4b503600bb4383b682392c0c6659be845f9155690a39276ea4f"
+  },
+  "author_scope": "Author of this new extractor/tests. This is author validation, not independent certification of own oracle or the full campaign stack.",
+  "execution_status": "NOT_RUN",
+  "kind": "MMMU_geometry_feature_author_validation",
+  "limits": [
+    "Input metadata/header/static geometry only; no performance results, actual native tokens, text-template rendering/tokenization, fitting or forecasting.",
+    "1440 old source-output64/192 occurrences are not a new output policy or new InternVL wire identity. SOURCE payload hashes are explicitly old-source metadata.",
+    "720 is a historically exposed campaign source subset; no new dataset sampling/weight downloads.",
+    "Public source commit was not guessed from a short prefix; it remains null, while full input inventory/source hashes are recorded.",
+    "No source files or old prepared trees were edited, no images copied/reencoded, no GPU/SSH/auth/Git/publication.",
+    "Independent review still required before future freeze/execution."
+  ],
+  "protected_parent_anchor_files_unchanged": true,
+  "protected_parent_sha256": {
+    "prepare_anchors.py": "270a954dee1ded51b671a814bd5987bcd4a5c783b3775c2031e14cbc73b3d61f",
+    "prepared/images/cal-T01.jpg": "e96c62968500597a4f5f111321dc3613c07548cdacef557fc5c294827607b34d",
+    "prepared/images/cal-T03.jpg": "9faed145b30e5d65b1225342647a0fdf9d648b25ceb71bd9ec88db8433b4e3af",
+    "prepared/images/cal-T05.jpg": "fe8af6133f8f200887188da157047192735cca8c82028a7902c1e5e414a93ddf",
+    "prepared/images/cal-T07.jpg": "801758e365f802caca2f5887ff43e7f7ff53476792b9dd387d6a9c04ab327853",
+    "prepared/images/cal-T10.jpg": "26cb93c4c611977b25142b13b89187380d6a63f3c5cfdff53d3ee249efc8fe4d",
+    "prepared/images/held-T06.jpg": "2ba01bf568fbf081c8a8930402e0b39270ce68ff6f9871acc01929b99fb86d31",
+    "prepared/images/held-T13.jpg": "ec26f8a1148aafd62858fb2d561b944c1ecff57977971c0a73dacea07d4a58c9",
+    "prepared/manifest.json": "13d0de7d3641245ffc93265137a9c23bcad4c6c3612fb425633cd334d8a3c518",
+    "reference-functions.json": "5d2c1279cb8a241df616697312caed90fc1003bb79d0a85e8d1bf04ae7906604",
+    "source-snapshot.json": "2cd7f4d4731d8ce6eff6749898debc1e4f18f2303fa0a6d5ee0f6d01aadccc43",
+    "test_prepare_anchors.py": "0b6d0e3eb71c7995e27a0d5e3a0da6ae155ebe0ab91364a589d60ae2bc0c9d7c"
+  },
+  "runtime_scientific_verdict": "INCONCLUSIVE",
+  "schema_version": 1,
+  "source_CPU_preparation_verdict": "PASS",
+  "source_partition_verdict": "PASS",
+  "source_sha256": {
+    "README.md": "22834f845611c023355b84d02bf3284359b24c509cddac8dd0dac835e04a6e76",
+    "derive_features.py": "04269036ed7095813eea970bb56ec22dd4a449ddc222822bcb4cdd22b1bf13aa",
+    "derived/artifact-manifest.json": "f4433d4607a0c941d52912359c32b6159a4f9a746bbe4d4840a33a6a51fde1ea",
+    "derived/entity-occurrences.jsonl": "6aae6093b50b35c56db93ae7175f61fbd588fa4e1ca9c0b075765aad00fe4a62",
+    "derived/provenance.json": "56a5f6d6370b61940f9223828d95a42abcbd05c6f15744e6f6addf58ddde7f68",
+    "derived/source-ID-features.jsonl": "ba70ba20d853587eeaacd0a560d816248c7c3dd3f58987b58333ccc0ddeb0baa",
+    "derived/source-PD-seed-order.json": "e700a95169bb6ff69e580ab7e544edc909322222ebb8b43664f1223275f2f196",
+    "derived/summary.json": "844dc0f53433f998943087982291fe01ef354696e1f807061a69f9f002244786",
+    "test_derive_features.py": "4eb9db5b6daa762526de3926ed01e905f164f123965dac78104f2c563f6785c5"
+  },
+  "tests": {
+    "command": "python -B -X utf8 test_derive_features.py",
+    "failed": 0,
+    "passed": 8,
+    "seconds": 0.155,
+    "synthetic_count": 8
+  }
+}

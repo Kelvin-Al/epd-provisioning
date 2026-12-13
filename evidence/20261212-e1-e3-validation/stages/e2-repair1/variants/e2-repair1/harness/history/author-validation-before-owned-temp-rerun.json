@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "serial_clock_reader_proposal_author_CPU_validation",
+  "state": "PAUSED_FOR_INDEPENDENT_REVIEW",
+  "source_CPU_author_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "variants/e2-repair1/harness/reduce_profile.py": "c39e63a2fe7799014c6ddabddb6b6014fa56b1d51a08c80d156085bd913ffbbe",
+    "variants/e2-repair1/harness/test_serial_clock.py": "33c406f5ab82ac5f43fa005635f290b3d91bb036f2c329febe4776684813eed6",
+    "variants/e2-repair1/harness/SERIAL-CLOCK-PROPOSAL.md": "491eba9fa686bf4cbc63f62aaa589d1e27162698ccb83ebf07ae87c95b68a768"
+  },
+  "parent_source_sha256": {
+    "e2/reduce_profile.py": "f3a0ecb9e2da4f296d5b9a867ef76558064e063a73b32fa7efb6bc12c4b2eaa3",
+    "e2/test_reduce_profile.py": "49f279a5016dbec385c312b3257ea693eedb4b12fc16f4e871e916fb211ebc5c",
+    "predictor/freeze_forecast.py": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b"
+  },
+  "bounded_changes": [
+    "Version string; new observation_interval helper",
+    "Serial queue and completion/API/native-ready/physical-primary counter intervals use actual client start..end; declared manifest/cutoff/drain unchanged",
+    "Serial queue report exposes actual observation clock and timeout cap",
+    "No changes to normalized lane demand, fit eligibility predicate, source/ownership/cache checks, polynomial math, or nonserial clock contracts"
+  ],
+  "clock_semantics": {
+    "serial_observation": "half-open actual client start..recorded end",
+    "configured_duration": "unchanged admission/request-timeout cap; original drain remains",
+    "serial_rates": "all remain null",
+    "incomplete24": "original calibration_outcome_eligible remains false",
+    "missing_actual_bracket": "original queue capture qualification remains INCONCLUSIVE"
+  },
+  "CPU_tests": {
+    "new_targeted": {
+      "count": 10,
+      "passed": 10,
+      "failed": 0,
+      "elapsed_seconds": 0.069
+    },
+    "existing_parent_suite_against_variant": {
+      "count": 30,
+      "passed": 30,
+      "failed": 0,
+      "elapsed_seconds": 0.567,
+      "method": "Import original test source with reduce_profile bound to this separate copy; no source modifications"
+    },
+    "actual_report_replays": 0,
+    "actual_GPU_runs": 0
+  },
+  "limits": [
+    "Author review only; independent source review still required.",
+    "Original forecast/reader/reports/currentE2/E3 remain unchanged; no original PASS promotion.",
+    "Fresh prospective validation and source/forecast publication gates required before any scientific comparison of this version.",
+    "No positivity guard, clipping, new estimator, anchor dropping or heldout-informed refit included.",
+    "No runtime/GPU correctness, hardware, SLO, capacity, quality or gain PASS is claimed."
+  ],
+  "actions_not_taken": [
+    "No edits outside owned variants/e2-repair1/harness",
+    "No actual heldout/result/capture reads in this implementation step",
+    "No remote/SSH/auth/GPU/Git/publication actions"
+  ]
+}

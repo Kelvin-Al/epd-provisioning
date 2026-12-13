@@ -1,0 +1,595 @@
+{
+  "acceptance_issue": "<new_acceptance_issue>",
+  "blocked_run_argv": null,
+  "blockers": [
+    "New non-Qwen execution grant; current E2/E3 grant does not authorize this campaign.",
+    "Accepted issue, frozen gates and primary model family before calibration.",
+    "Reviewed non-Qwen launch/source/token/cache/physical-call adapter and executable argv.",
+    "Explicit extrapolation permission for heldout T13, or a different pre-frozen heldout design.",
+    "Native qualification of actual V, single-PD auto-KV and output contract.",
+    "Fresh source freeze before calibration; forecast/rates/schedules ACK before ANY heldout GPU work."
+  ],
+  "budget": {
+    "allocated_GPU_count": 4,
+    "allocated_GPU_hours": 20.3,
+    "budget_kind": "Conservative proposed reservation caps, not measured duration or execution grant.",
+    "component_caps_seconds": {
+      "all_process_bringups": 2880,
+      "allocated_source_audit_fit_and_freeze_CPU_cap": 360,
+      "allocation_admission_and_initial_health": 600,
+      "disjoint_warmup_caps": 480,
+      "final_capture_cleanup_and_reconciliation": 600,
+      "five_calibration_anchor_serial": 1200,
+      "five_calibration_backlogs_and_drain": 375,
+      "five_calibration_serial_drains": 75,
+      "live_forecast_schedule_publication_ACK_idle_cap": 900,
+      "preserved_failure_or_restart_reserve": 1200,
+      "service_offer_windows_and_combined_drains": 8640,
+      "single_PD_C64_references_and_drains": 300,
+      "two_heldout_anchor_backlogs_and_drains": 180,
+      "two_heldout_anchor_serial": 480
+    },
+    "deployment_count": 8,
+    "optional_flip_case": true,
+    "overrun_policy": "Stop and preserve remaining work NOT_RUN; no automatic extension or rerun selection.",
+    "service_wave_count": 36,
+    "single_PD_calibration_output_count": 4,
+    "tier": "full_two_output",
+    "total_wall_seconds": 18270.0,
+    "wave_seconds": 180
+  },
+  "counterbalance_limit": "Two reversed orders do not fully balance the middle split across all temporal positions.",
+  "execution_authorized": false,
+  "low_load_oracle_policy": "Retain response ties; no capacity winner from lambda-capped low-load SSE.",
+  "model": "OpenGVLab/InternVL2_5-8B (proposed)",
+  "model_revision": "<accepted_model_revision>",
+  "outcome_policy": "Report throughput/SLO Pareto relations and incomparable/tied cases, never unconditional dual-first.",
+  "primary_estimator": "<accepted_precal_method_id>",
+  "runtime_qualified": false,
+  "runtime_source_revision": "<accepted_runtime_source_revision>",
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "status": "PREPARATION_ONLY",
+  "waves": [
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 1,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "3:1"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "2:2"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": "<calibration_only_selected_256_or_384_or_NOT_TRIGGERED>",
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 128,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "1.15 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "high",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "1:3"
+    },
+    {
+      "arrival_rate_formula": "0.85 * frozen_best_primary_score_for_this_output_case",
+      "arrival_sequence": "Frozen absolute open-loop schedule; no refill or response-driven admission.",
+      "combined_drain_cap_s": 60,
+      "global_across_splits_and_rounds": true,
+      "load": "low",
+      "offer_duration_s": 180,
+      "output_tokens": 64,
+      "primary_interval_s": [
+        30,
+        150
+      ],
+      "round": 2,
+      "split": "1:3"
+    }
+  ]
+}

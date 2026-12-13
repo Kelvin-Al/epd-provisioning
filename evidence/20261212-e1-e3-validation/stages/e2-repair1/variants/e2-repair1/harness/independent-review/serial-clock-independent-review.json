@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "kind": "serial_actual_clock_variant_independent_source_CPU_review",
+  "source_CPU_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "remaining_blockers": [],
+  "scope": "A separate prospective reader proposal only. No actual calibration, raw capture, current E2/E3 execution or heldout result was read during this review. No GPU/network/SSH/auth/Git/publication action; no author source was modified.",
+  "author_relationship": "Reviewer is not the author of the original reducer, serial-clock variant, or its tests; reviewer authored related client, pool, single-PD helper and previous aggregate-calibration recheck slices. Reused synthetic author/parent fixture constructors are disclosed; new boundary assertions and random differential probes are reviewer-owned.",
+  "source_sha256": {
+    "variants/e2-repair1/harness/reduce_profile.py": "c39e63a2fe7799014c6ddabddb6b6014fa56b1d51a08c80d156085bd913ffbbe",
+    "variants/e2-repair1/harness/test_serial_clock.py": "33c406f5ab82ac5f43fa005635f290b3d91bb036f2c329febe4776684813eed6",
+    "variants/e2-repair1/harness/run_parent_regressions.py": "3bdfaa5d0b5bc8e644af642d4521759f30e20ff643f13be62dc11d68153583a3",
+    "variants/e2-repair1/harness/SERIAL-CLOCK-PROPOSAL.md": "ca8dee4f1d8358ee7b84720daada28d54cdc66fffc9a8b965cee74dda20a4be3",
+    "variants/e2-repair1/harness/author-validation.json": "c0ba5164e0228407c117d27bcf0d594b908d3228baf48d01b28a41c54c969492",
+    "variants/e2-repair1/harness/history/author-validation-before-owned-temp-rerun.json": "e204d95a912c1e7d6c2a75925b2b7038fec894b46f66b2079c03f55cc1c7a6aa",
+    "variants/e2-repair1/harness/independent-review/test_serial_clock_independent.py": "82f35988baf2d1993e5cb61d09aa7bb02117b9f5cd3118fad84f51d5776fac17",
+    "e2/reduce_profile.py": "f3a0ecb9e2da4f296d5b9a867ef76558064e063a73b32fa7efb6bc12c4b2eaa3",
+    "e2/test_reduce_profile.py": "49f279a5016dbec385c312b3257ea693eedb4b12fc16f4e871e916fb211ebc5c",
+    "predictor/freeze_forecast.py": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b"
+  },
+  "AST_checks": {
+    "parent_source_unchanged": true,
+    "candidate_exact": true,
+    "changed_functions_exact": true,
+    "only_new_function": true,
+    "capture_predicate_AST_unchanged": true,
+    "fit_eligible_predicate_AST_unchanged": true,
+    "author_current_source_map_exact": true,
+    "author_parent_source_map_exact": true,
+    "author_history_pin_exact": true
+  },
+  "AST_changed_parent_functions": [
+    "analyze",
+    "journal_account",
+    "resource_account"
+  ],
+  "AST_added_functions": [
+    "observation_interval"
+  ],
+  "AST_unchanged_parent_functions": [
+    "canonical",
+    "digest",
+    "distribution",
+    "encoded",
+    "finite",
+    "integer",
+    "interval_point_conservation",
+    "loads",
+    "main",
+    "peak",
+    "queue_summary",
+    "relative",
+    "require",
+    "span",
+    "union_ns",
+    "validate_settings",
+    "validate_window",
+    "window_contract"
+  ],
+  "CPU_execution": {
+    "interpreter": {
+      "implementation": "cpython",
+      "version": "3.14.6"
+    },
+    "author_targeted_suite": {
+      "passed": 10,
+      "failed": 0,
+      "seconds": 0.072
+    },
+    "parent_owned_temp_regressions": {
+      "passed": 30,
+      "failed": 0,
+      "seconds": 0.578
+    },
+    "reviewer_boundary_suite": {
+      "passed": 7,
+      "failed": 0,
+      "seconds": 0.224
+    },
+    "nonserial_random_kernel_differential": {
+      "cases": 100,
+      "seed": 1201317,
+      "journal_mismatches": 0,
+      "resource_mismatches": 0,
+      "fixture_modes": "Both single-E and multi-E synthetic shapes; backlog and heldout phase labels, varied primary endpoints and client end clocks."
+    }
+  },
+  "confirmed_contracts": [
+    "Serial observation uses the typed half-open interval [actual client start, recorded end). End must be later than start and no later than the already declared drain deadline.",
+    "The original E2 120-second/E3 240-second admission/timeout cap, manifest clock policy and 30-second drain remain distinct and unchanged. A finite serial request may complete during the original drain allowance; no deadline extension is introduced.",
+    "Actual interval controls serial metric populations and bracketing, completion/API/native-ready and contained physical-call primary counters. Later backlog metric samples cannot enter the serial central population.",
+    "All serial throughput-rate fields remain null. The actual interval is not promoted to a serial capacity denominator.",
+    "The interval helper does not infer completeness: 23/24, failed requests, wrong fixed usage, overlap, terminal clocks beyond actual client closure and missing start/end brackets retain rejection or INCONCLUSIVE/fit-ineligible behavior.",
+    "Whole-resource union/N, per-thread media capacity normalization, cache/source/native-ready conservation and fit/capture predicate AST remain unchanged.",
+    "Backlog and heldout numeric accounting kernels match the old source on all differential probes. Full report bytes intentionally differ in source SHA/version metadata; no claim of byte-identical full new/old reports is made.",
+    "No positivity policy, clipping, estimator change, anchor deletion or partial fitting is part of this variant."
+  ],
+  "fixture_boundary_history": {
+    "inspected_author_history": true,
+    "documented_first_author_run": "Original parent tests temporarily allocated under the original E2 directory and automatically removed it. No existing file edits were reported. This review does not retroactively certify that step stayed inside the new harness.",
+    "documented_first_redirect_failure": "29/30 passed; one original fixture-location assertion failed, then context separation retained every original assertion.",
+    "review_execution": "Current parent-regression wrapper confines its TemporaryDirectory to the new harness and keeps original source-code lookups separate; reviewer-owned new tests use only synthetic in-memory fixtures.",
+    "reviewer_first_invocation": "Initial reviewer test import could not resolve reduce_profile; fixed only the reviewer-owned sys.path setup, then all seven tests passed. No candidate source changed."
+  },
+  "limits": [
+    "These are source/CPU fixture checks, not runtime source qualification or hardware evidence.",
+    "The proposal is informed by an already observed original calibration coverage mismatch, so it must not be portrayed as the original preregistered reader. Original INCONCLUSIVE/ABSTAIN reports remain immutable.",
+    "Any historical corrected-reader replay must be separately labelled. Any scientific comparison of the new reader/forecast requires a new immutable source/forecast freeze, acknowledgement and fresh heldout validation subject to actual cumulative budget and deadline.",
+    "No assertion is made that the newly shortened actual interval will have sufficient raw metric brackets in a future run. Missing coverage stays INCONCLUSIVE."
+  ]
+}

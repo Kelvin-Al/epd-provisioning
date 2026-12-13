@@ -1,0 +1,67 @@
+{
+  "actual_capture_or_analysis_run_verdict": "INCONCLUSIVE",
+  "author_source_modified_by_reviewer": false,
+  "confirmed_orchestration_semantics": {
+    "arithmetic_integrity_PASS_not_promoted_to_scientific_PASS": true,
+    "bad_source_identity_does_not_suppress_raw_reports": true,
+    "complete_index_rows": 8,
+    "fixed_matrix": "four ordinal deployments \u00d7 N4/cold_mmmu, native on/off/off/on",
+    "missing_not_attempted_and_client_attempt_failed_distinguished": true,
+    "negative_numeric_failure_unfinished_and_null_raw_sentinels_preserved": true,
+    "nonzero_timeout_missing_malformed_reader_outputs_remain_INCONCLUSIVE": true,
+    "pair_reader_failure_keeps_index_raw_arm_reports_and_provenance": true,
+    "partial_outputs_quarantined_not_overwritten": true
+  },
+  "frozen_math_identity": {
+    "actual_local_frozen_math_files_rehashed": [
+      {
+        "bytes": 12205,
+        "path": "e1/analyze_run.py",
+        "sha256": "2cc2f5339603eac15b80cc6335c45248a58675f23622467fb2ed691d5fbcfed7"
+      },
+      {
+        "bytes": 10386,
+        "path": "e1/analyze.py",
+        "sha256": "44f76241c08d858ad2c2635d3cac879e4dd829f7612965aa51ba0791ab81893c"
+      }
+    ],
+    "actual_scripts_not_executed_by_review": true,
+    "external_freeze_sha256": "62c256f0f69af101cf6c48052372ed6bb8fe1334ca4f40ed3a3e60628523a4c7",
+    "public_source_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2"
+  },
+  "kind": "independent_E1_offline_analysis_orchestration_review",
+  "privacy": "Only root-relative locators, immutable source identities and synthetic descriptions appear here.",
+  "resolved_findings": [
+    {
+      "id": "frozen_executable_bytes",
+      "resolution": "Before any checker or arithmetic subprocess, each of the two mathematical programs must match the externally pinned freeze inventory SHA and byte size."
+    },
+    {
+      "id": "all_cell_failure_retention",
+      "resolution": "Checker failure/missing or malformed identity matrix yields explicit unknown source identity and preserves raw analysis. Each cell handles timeout/nonzero/missing or malformed report; invalid derived files are quarantined without passing them to pair scoring. All eight planned index rows remain."
+    }
+  ],
+  "reviewed_source_sha256": {
+    "private/analyze_e1_closed.py": "1b54f91310a55835d07dd280a2ba565c39eca59ee9ab7a7888d028db9478b799",
+    "validator/e1_analysis_driver_independent_checks.py": "ce809122b13d022e7ed637b48fa93fd14928b30a54327fb639277b407c8b6e69"
+  },
+  "schema_version": 1,
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope_exclusions": [
+    "The separately reviewed identity checker and its interval algorithm were not reviewed or executed in this task. Root must bind its final reviewed source when operating the driver.",
+    "The immutable analyze_run/analyze mathematical algorithms were not re-audited; only their executable identity guards and orchestration were checked.",
+    "No real closed capture, active result, transport configuration, SSH, GPU, scheduler or Git operation was accessed.",
+    "A source/synthetic review does not establish actual source qualification, measurement completeness or a scientific performance conclusion."
+  ],
+  "source_stable_during_tests": true,
+  "static_review_verdict": "PASS",
+  "tests": {
+    "all_subprocesses": "mocked; no actual checker/analyzer command executed",
+    "capture_and_inputs": "synthetic temporary files only",
+    "entry": "validator/e1_analysis_driver_independent_checks.py",
+    "failed": 0,
+    "methods": 11,
+    "passed": 11,
+    "skipped": 0
+  }
+}

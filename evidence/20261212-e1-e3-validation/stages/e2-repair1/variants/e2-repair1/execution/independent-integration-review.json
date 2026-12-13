@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "review_verdict": "PASS",
+  "review_scope": "Local E2-repair1 stage_runner integration only; this is not a campaign verdict or GPU-run authorization.",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer": "Codex subagent positive_calibration",
+  "independence": {
+    "reviewed_integration_author": "parent agent",
+    "reviewer_authored_integration": false,
+    "reviewer_authored_referenced_model_interface": true,
+    "qualification": "Runner integration was independently reviewed. Compatibility assertions against the referenced model interface also constitute the model author's self-check; independent model review is separate."
+  },
+  "revision_identity": {
+    "kind": "Exact local file bytes; no Git or PR operation performed",
+    "base_file": "patch/execution/stage_runner.py",
+    "base_sha256": "fcb069a82631ab49fcb528444c601f5dafce186a5d5d675e04067ea6f6077a1b",
+    "reviewed_file": "variants/e2-repair1/execution/stage_runner.py",
+    "reviewed_sha256": "97546966787b392220ffe53737d121682d7af1b080054ee9ecc4ac3e775cff3a",
+    "review_tests_file": "variants/e2-repair1/execution/test_stage_runner_variant_review.py",
+    "review_tests_sha256": "77e071440e3e7b0efd57a5c5c88fa9a5b032b82f555d947836082378097c36bd",
+    "referenced_model_sha256": {
+      "freeze_forecast.py": "3b5ae22793023510e9144fa44341923785acc1b668f2c0f86d51706da15b1e94",
+      "original_ols.py": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b",
+      "nonnegative_lstsq.py": "1f2aa1e09a441d5b4ed3b4d051ea33944c1eaef1a1057ebe74a791ae889af778"
+    },
+    "pr_url": null,
+    "commit_base_and_head": "Not applicable to this local preparation review; exact file digests are recorded instead."
+  },
+  "accepted_scope": [
+    "New prospective_variant helper, cal-index source-lock digest binding, and exact NNLS-E2 CLI append in the new runner copy only.",
+    "All other calibration, heldout, clock, native-profile, publication acknowledgement and stop behavior must retain exact baseline bytes.",
+    "No actual calibration, heldout outcomes, forecast execution, GPU, remote, Git or publication operations."
+  ],
+  "blocking_findings": [],
+  "verified": [
+    "Complete reviewed runner restores exact baseline bytes when the new helper and two publish_fence additions are removed.",
+    "Every shared function other than publish_fence retains exact source text, including calibration, heldout, clock, native-profile, stop and E3 materialization logic.",
+    "Absent or explicit-null prospective descriptors produce empty binding/flags. Simulated baseline E2 and E3 publication index, invocation, ACK and progress match the original runner exactly.",
+    "Valid descriptor adds only prospective_variant_source_lock_sha256 to the cal-index and the exact --source-lock, --source-lock-sha256 and --primary-nonnegative-e2 arguments.",
+    "Unknown descriptor shapes/fields, non-E2 module values, unknown estimator IDs, invalid digest types/formats and changed lock bytes reject.",
+    "Fixed source-lock locator rejects alternate, outcome and escaping paths. Missing, symbolic and resolved-escape paths reject before hashing.",
+    "The resulting cal-index binding and source-lock arguments are accepted by the actual copied model wrapper's bind_sources using synthetic inputs.",
+    "Changing a model helper while retaining the runner's matching source-lock-file digest is still rejected by the wrapper's per-source byte hash guard."
+  ],
+  "checks": [
+    {
+      "command": "python -B -m unittest test_stage_runner_variant_review -v",
+      "working_directory": "variants/e2-repair1/execution",
+      "environment": "CPU; Python 3.14.6; NumPy 2.4.6",
+      "test_count": 13,
+      "skipped_count": 0,
+      "exit_code": 0,
+      "elapsed_test_seconds": 0.326
+    },
+    {
+      "command": "python -B -m ruff check test_stage_runner_variant_review.py",
+      "working_directory": "variants/e2-repair1/execution",
+      "exit_code": 0,
+      "result": "All checks passed"
+    }
+  ],
+  "test_boundaries": [
+    "Temporary synthetic files remain inside the review's execution slice and are removed after each test.",
+    "No actual forecast file is created: forecast invocation and digest are simulated, with an explicit nonexistence assertion.",
+    "Publication acknowledgement behavior is tested with a synthetic immediately bound ACK; no external publication occurs.",
+    "Wrapper testing calls source binding only, not fit/freeze/forecast execution."
+  ],
+  "limitations_and_followup": [
+    "Review does not establish chronological source freeze, freshness or integrity of future GPU captures, accepted budget fit, model quality, performance or campaign acceptance.",
+    "The parent must independently review final packaging and source inventory; a source/code/plan change requires affected review refresh.",
+    "Original E2/E3 completion and ledger fit remain prerequisites determined by the parent before any new GPU run.",
+    "No integration or model source was edited by this reviewer; only this review JSON and its independent test file were added."
+  ]
+}

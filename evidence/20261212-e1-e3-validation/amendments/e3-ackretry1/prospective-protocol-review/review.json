@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "kind": "pre-outcome-frozen-E3-protocol-interpretation-review",
+  "reviewed_utc": "2026-12-13T05:06:58.110878+00:00",
+  "scope_review_verdict": "PASS",
+  "scientific_verdict": "INCONCLUSIVE",
+  "actual_execution_qualification": "INCONCLUSIVE",
+  "read_live_or_heldout_measurements": false,
+  "source_or_gate_changes": false,
+  "remote_GPU_Git_network_or_publication_operations": false,
+  "author_relationship": "Reviewer previously authored E3 input preparation and earlier reusable harness components. This is a narrow source/denominator interpretation audit, not independent certification of the entire self-authored stack. Client, frozen reducer and heldout evaluator were authored by other agents.",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "ownership_label": "e3-ackretry1",
+  "source_public_commit": "98322414d20d0c886c0d67158fba77d0bfa1058f",
+  "source_freeze_sha256": "adc276c6ddc27f2afb0001b8ce3884c4b31008e193ec0844285f68f136ac2fb7",
+  "source_inventory_selected_leaves_verified": 7,
+  "source_inventory_total_leaves_not_reaudited": 881,
+  "input_verification_scope": "Both source identities, forecast bytes and pre-heldout markers; selected four dynamic manifests/schedules against declared inventories and captured receipt. No raw heldout journals, measurements, full runtime tree or actual outcome replay.",
+  "declared_heldout_deployments": [
+    {
+      "id": "E3/heldout/B1/1e3pd",
+      "cap_seconds": 1080,
+      "wave_order": [
+        "o64-low",
+        "o64-high",
+        "o192-low",
+        "o192-high"
+      ]
+    },
+    {
+      "id": "E3/heldout/B1/2e2pd",
+      "cap_seconds": 1080,
+      "wave_order": [
+        "o192-low",
+        "o192-high",
+        "o64-low",
+        "o64-high"
+      ]
+    },
+    {
+      "id": "E3/heldout/B1/3e1pd",
+      "cap_seconds": 1080,
+      "wave_order": [
+        "o64-low",
+        "o64-high",
+        "o192-low",
+        "o192-high"
+      ]
+    }
+  ],
+  "declared_heldout_waves": 12,
+  "duration_s": 120,
+  "primary_interval_s": [
+    20,
+    100
+  ],
+  "primary_denominator_s": 80,
+  "max_client_inflight": 128,
+  "shared_post_cutoff_drain_s": 30,
+  "frozen_loads": {
+    "o64-low": {
+      "base_rate_rps": 29.7,
+      "factor": 0.7,
+      "offered_rate_rps": 20.79,
+      "frozen_planned_arrivals": 2413,
+      "frozen_planned_primary_arrivals": 1616,
+      "realized_frozen_schedule_arrivals_per_second": 20.108333333333334,
+      "schedule_sha256": "d1cbf0cf347471530439cc122ff46fdd5c0d8b3ea0c3ddc975c0c1b2e2a29e3f",
+      "manifest_sha256": "7932d13cad57d231bc6a65df120d29593ed1887447ab233334b810ef22b2dee6",
+      "first_offset_ns": 14084840,
+      "last_offset_ns": 119966541140
+    },
+    "o64-high": {
+      "base_rate_rps": 29.7,
+      "factor": 1.1,
+      "offered_rate_rps": 32.67,
+      "frozen_planned_arrivals": 3801,
+      "frozen_planned_primary_arrivals": 2548,
+      "realized_frozen_schedule_arrivals_per_second": 31.675,
+      "schedule_sha256": "321d84a1b6ebff4eb7f5c465b93d7f62dfe37e1ba574b22dc5c50382532d7484",
+      "manifest_sha256": "766ee871df3e64b40bea237579f3260fc47c15129af3e41e6b8af74feb3f361a",
+      "first_offset_ns": 8963080,
+      "last_offset_ns": 119996726482
+    },
+    "o192-low": {
+      "base_rate_rps": 22.049999999999997,
+      "factor": 0.7,
+      "offered_rate_rps": 15.434999999999997,
+      "frozen_planned_arrivals": 1834,
+      "frozen_planned_primary_arrivals": 1226,
+      "realized_frozen_schedule_arrivals_per_second": 15.283333333333333,
+      "schedule_sha256": "57f02db9b7070e34d90078e41bf29dee406d572fae64e4585a55e86c7c76d07f",
+      "manifest_sha256": "adf5e11765d2e8ae4f93f2ecc06a5dcf971a451d081226fda06b20a1369172a8",
+      "first_offset_ns": 31807375,
+      "last_offset_ns": 119976838344
+    },
+    "o192-high": {
+      "base_rate_rps": 22.049999999999997,
+      "factor": 1.1,
+      "offered_rate_rps": 24.255,
+      "frozen_planned_arrivals": 2937,
+      "frozen_planned_primary_arrivals": 1984,
+      "realized_frozen_schedule_arrivals_per_second": 24.475,
+      "schedule_sha256": "cac4eeb8557accec34fa88668d2706174d09f7a98891e391e7130bf3e29a87f0",
+      "manifest_sha256": "cb699df0a16710ff56afad309f20edf1058b281b32c34374bd634ce385dd5811",
+      "first_offset_ns": 20241057,
+      "last_offset_ns": 119947012746
+    }
+  },
+  "forecast_semantic_kind": "finite_empirical_PD_hybrid_heuristic_not_Eq17_joint_bound_or_SLO_forecast",
+  "frozen_forecast_assumptions": [
+    "Supplied audited resource graph; no automatic unknown graph discovery.",
+    "Backlog occupancy per encoded image transfers from calibration to heldout under the same observer/source configuration; actual E selection and native profiling remain on.",
+    "Per-E resource means transfer across replica count and heterogeneous actual batch composition.",
+    "Equal catalogue entity moments are frozen metadata, not realized arrival/completion weights.",
+    "Single-PD C64 finite20s calibration response transfers to output-specific heldout inputs and multiple PD replicas.",
+    "min(nE*Ereference,nPD*PDreference) is a conditional heuristic, not Eq17, a strict joint bound, or an SLO-safe forecast.",
+    "X-G is a non-CUDA residual; missing H/C/R is not zero and these lanes are not automatically inferred.",
+    "No clipping, refit, heldout outcome, C32 rescue, or maximum observed service-rate selection."
+  ],
+  "source_derived_contract": {
+    "admission": "Absolute offered clock never waits for capacity. Each scheduled offer gets an offered journal entry; at 128 active client coroutines, rejected_overflow is an immediate terminal without HTTP dispatch. This limits client concurrency, not proven true backend population. All open-loop schedule rows are mandatory planned arrivals, not an unused reserved tail.",
+    "late_clock": "If scheduling reaches the admission cutoff, remaining frozen IDs get not_dispatched_deadline terminals without offers. Source capture then fails the all-frozen-arrivals-offered gate; those planned arrivals remain in the SLO cohort.",
+    "timeouts": "All requests share cutoff+30s drain_end, also bounded by owner/global deadline. A request dispatched near start may await almost150s; one near cutoff gets at most30s. Cancellation records unfinished; transport/HTTP/SSE errors and timeouts remain explicit terminals. A completed run means the clock and workers completed, not zero application failures.",
+    "backend_drain": "The client wait/cancel interval and backend empty proof share the same original start+120+30s deadline, not two successive30s allowances. Pool needs two empty observations of four-role running/waiting, observed API/media/processor/worker balances, and proxy lifecycle, with post-snapshot deadline check. HTTP cancellation alone is not quiescence.",
+    "termination": "Failure of drain/health/lifetime stops the controller; no catch-and-continue rerouting is present. Profiles and authoritative closed-index are created only after the whole deployment closes. Earlier wave raw files can remain without a closed comparison; remaining planned cases are NOT_RUN/INCONCLUSIVE, not0 or successful matrix completion.",
+    "measurement": "SSE response is strict fixed-output DONE completions timestamped in[20,100), divided by80s; it is not the fraction of arrivals in that interval and excludes completions after100s. Offer-cohort SLO uses every frozen planned arrival in[20,100), including dropped/unoffered/failed IDs. Offered TTFT starts at planned arrival; dispatch TTFT excludes dispatch lag. TPOT is client first-to-last nonempty-content elapsed/(output_tokens-1).",
+    "latency": "Latency quantiles retain n_observed, population_n and unobserved_n. Missing or failed first-token observations are not infinity or0 in the quantile sample. They remain SLO violation_or_unknown. Available latency may include failed streams where timestamps exist, so quote population coverage.",
+    "qualification": "The heldout capture gate requires the full fixed clock, completed client without worker exceptions, every frozen offer, role/source/runtime/metrics/readiness conservation and complete audited ownership. There is no blanket zero-client-failure condition in this heldout gate: calibration_fit_eligible additionally demands all offered strict successes, but is explicitly false for heldout. Accounted rejected_overflow can coexist with source-qualified descriptive response if all other source checks hold. Partial/failed native ownership can still force INCONCLUSIVE.",
+    "ranking": "E3 scoring compares observed finite-window response to min(frozen conditional reference, frozen arrival rate), retains uncapped gaps and original recommendations, and never changes actions for capped ties. Oracle/regret/top1 require all three placements qualified with identical frozen input/source signatures for that output/load. Missing/unqualified cells are not0. Relative error at observed0 is null; raw response0 remains0. Direct same-layout method has no cross-placement ranking and current frozen direct hybrid abstains.",
+    "interpretation": "These are finite offered-load responses in an instrumented E-on/PD-off system. The PD term is a single-PD C64 finite20s empirical reference, not a measured maximum or SLO-safe capacity. Transfer from16 PD calibration entities to704 heldout sources, replica count, common CPU and request mix is conditional. No actual execution or performance is certified here."
+  },
+  "overload_scenario": {
+    "correction": "Frozen o192 high is22.05*1.1=24.255rps, not25.3575 (the latter uses1.15, absent here). There are12E3 waves, not24.",
+    "ratio_to_3e1pd_conditional_reference": 3.3,
+    "unlimited_queue_fluid_excess_requests": 2028.6000000000001,
+    "hypothetical_128_request_clearance_s_at_reference": 17.41496598639456,
+    "not_actual_prediction": "The3.3ratio and2028.6fluid excess assume constant true service equal to the conditional7.35 reference and unlimited admission. Neither assumption is established. The real client rejects at finite active concurrency; backend work after HTTP error/cancel need not equal client activity. A17.415s fluid clearance of128 is only a conditional illustration, not a drain guarantee.",
+    "acceptance_consequence": "Zero failures for every arm is not promised by these load rules and is not the literal frozen heldout source gate. If an external claim requires zero failures, raw terminal/SLO evidence must support it separately; it cannot be inferred from completed/source-qualified. Overflow, timeout and quiescence failure risks must remain visible. No certain failure, certain drain success, peak-capacity or SLO claim follows from the forecast."
+  },
+  "unresolved_operational_risks_not_source_edits": [
+    "Offered load above the conditional reference can create rejection/queueing/cancellation; the true response and30s backend closure are unknown.",
+    "Two empty backend observations may not fit after a client consumes the shared full30s interval; closure failure correctly prevents later waves.",
+    "An operational failure can remove full-three-placement oracle coverage. The fixed plan is not a guarantee all12waves will finish."
+  ],
+  "recommendation": "Retain the original frozen matrix, input bytes, forecast actions and gates. Report all terminals, planned/offered/dispatch denominators, descriptive SLO coverage and any NOT_RUN/INCONCLUSIVE oracle groups. This audit requests no selective rerun, relaxation, source edit or actual job operation.",
+  "review_source_sha256": "0604533e4e3ad86b870a1d73f5c5ff1994a80e09861b375187e847824e1d89b8",
+  "source_sha256": {
+    "code/freeze.json": {
+      "bytes": 154200,
+      "sha256": "adc276c6ddc27f2afb0001b8ce3884c4b31008e193ec0844285f68f136ac2fb7"
+    },
+    "code/plan/protocol.json": {
+      "bytes": 8171,
+      "sha256": "085d37fe4d4f8acdec3f3fba82f5cc20676473b59d195684fa222b4affdd89e9"
+    },
+    "code/patch/harness/client_v2.py": {
+      "bytes": 20475,
+      "sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4"
+    },
+    "code/patch/harness/pool.py": {
+      "bytes": 32795,
+      "sha256": "a10a6b751181e1b858156d7823b02de8c43874437e6e69dc50c3f1d75bb37f20"
+    },
+    "code/patch/execution/controller.py": {
+      "bytes": 13907,
+      "sha256": "b55c091cb23c6a32397eb3eba384b917914be12db0ffb7ca559b2eba45621711"
+    },
+    "code/patch/execution/stage_runner.py": {
+      "bytes": 18786,
+      "sha256": "fcb069a82631ab49fcb528444c601f5dafce186a5d5d675e04067ea6f6077a1b"
+    },
+    "code/e2/reduce_profile.py": {
+      "bytes": 69216,
+      "sha256": "f3a0ecb9e2da4f296d5b9a867ef76558064e063a73b32fa7efb6bc12c4b2eaa3"
+    },
+    "code/analysis/evaluate_heldout.py": {
+      "bytes": 32587,
+      "sha256": "b87995d2bd8a325f9c9c9ca6831c60953a33c29b3feb8a7dd0b05dc1d5f266fe"
+    },
+    "forecast/capture-receipt.json": {
+      "bytes": 3498,
+      "sha256": "3a5670185d07566dbbfeb6ad898c79f637f1a22f0e4163eca246e70a5f24993d"
+    },
+    "forecast/source-identity.json": {
+      "bytes": 146,
+      "sha256": "dd6009b7536a35471e72a889cf9368aac337c42118885ecc2d4f0fb0a9435abd"
+    },
+    "forecast/forecast-frozen.json": {
+      "bytes": 250,
+      "sha256": "d88da7c0126d202d9ede1759e89ec01ae0db7b48995bdf7dfec682db95b22ff8"
+    },
+    "forecast/forecast.json": {
+      "bytes": 192474,
+      "sha256": "49a2cf6d91fdbe02e5964aa692017a3fc2f5cc26f851d52c5bda99bc8ef9c86f"
+    },
+    "inputs/capture-receipt.json": {
+      "bytes": 3174,
+      "sha256": "b5334b729855c08cf5acee3329d8c33f54a341404c2cc76c66793a00c34e9e0c"
+    },
+    "inputs/source-identity.json": {
+      "bytes": 146,
+      "sha256": "dd6009b7536a35471e72a889cf9368aac337c42118885ecc2d4f0fb0a9435abd"
+    },
+    "inputs/forecast-frozen.json": {
+      "bytes": 250,
+      "sha256": "d88da7c0126d202d9ede1759e89ec01ae0db7b48995bdf7dfec682db95b22ff8"
+    },
+    "inputs/forecast.json": {
+      "bytes": 192474,
+      "sha256": "49a2cf6d91fdbe02e5964aa692017a3fc2f5cc26f851d52c5bda99bc8ef9c86f"
+    },
+    "inputs/runtime-inputs-frozen.json": {
+      "bytes": 354,
+      "sha256": "b62952fb69b3444bfba8db8b7bb01a4547756dd537377ffc2d8fe0d44841f2ef"
+    },
+    "inputs/runtime-inputs-manifest.json": {
+      "bytes": 99927,
+      "sha256": "f61b314587681ef9248d0d07b2d30867b6d7db398cd120a4754ce5f0214e81ed"
+    },
+    "runtime_inputs/heldout/o64/low/manifest.json": {
+      "bytes": 896,
+      "sha256": "7932d13cad57d231bc6a65df120d29593ed1887447ab233334b810ef22b2dee6"
+    },
+    "runtime_inputs/heldout/o64/low/schedule.jsonl": {
+      "bytes": 481684,
+      "sha256": "d1cbf0cf347471530439cc122ff46fdd5c0d8b3ea0c3ddc975c0c1b2e2a29e3f"
+    },
+    "runtime_inputs/heldout/o64/high/manifest.json": {
+      "bytes": 899,
+      "sha256": "766ee871df3e64b40bea237579f3260fc47c15129af3e41e6b8af74feb3f361a"
+    },
+    "runtime_inputs/heldout/o64/high/schedule.jsonl": {
+      "bytes": 763187,
+      "sha256": "321d84a1b6ebff4eb7f5c465b93d7f62dfe37e1ba574b22dc5c50382532d7484"
+    },
+    "runtime_inputs/heldout/o192/low/manifest.json": {
+      "bytes": 926,
+      "sha256": "adf5e11765d2e8ae4f93f2ecc06a5dcf971a451d081226fda06b20a1369172a8"
+    },
+    "runtime_inputs/heldout/o192/low/schedule.jsonl": {
+      "bytes": 369467,
+      "sha256": "57f02db9b7070e34d90078e41bf29dee406d572fae64e4585a55e86c7c76d07f"
+    },
+    "runtime_inputs/heldout/o192/high/manifest.json": {
+      "bytes": 917,
+      "sha256": "cb699df0a16710ff56afad309f20edf1058b281b32c34374bd634ce385dd5811"
+    },
+    "runtime_inputs/heldout/o192/high/schedule.jsonl": {
+      "bytes": 595302,
+      "sha256": "cac4eeb8557accec34fa88668d2706174d09f7a98891e391e7130bf3e29a87f0"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_NOT_ACCEPTED",
+  "execution_authorized": false,
+  "scientific_verdict": "INCONCLUSIVE",
+  "acceptance_issue": "<new_acceptance_issue>",
+  "baseline_revision": "<baseline_sha_if_applicable>",
+  "candidate_revision": "<candidate_sha>",
+  "campaign_id": "<new_campaign_id>",
+  "primary_estimator": "tile_linear_OLS_v1",
+  "named_sensitivity_estimator": "tile_linear_NNLS_v1_no_fallback_or_outcome_swap",
+  "new_non_qwen_support_policy": {"reachable_tiles": [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "heldout_T13": "User-requested predeclared extrapolation, no additional permission required", "old_Qwen_support_policy": "Unchanged"},
+  "one_plane_per_step": "<declared_model_or_infra_or_harness_plane>",
+  "authority": "CPU preparation only; new non-Qwen execution grant required",
+  "explicit_user_settings": {"encoder_max_seqs": 1, "media_pool_workers_kM": 4, "calibration_output_tokens": 8, "max_model_len": 8192, "context_condition": "Pinned metadata and prepared input+output lengths must support8192", "gpu_memory_utilization": 0.85, "kv_cache_memory_bytes": null, "primary_ColdMMMU_output_tokens": 64, "output128": "Optional alternative/expanded case, not mandatory"},
+  "recommended_service_matrix": {"rounds": 2, "splits": ["1:3", "2:2", "3:1"], "global_load_multipliers": [0.85, 1.15], "output_tokens": [64], "wave_seconds": 120, "wave_count": 12},
+  "optional_extra_rule": "In elected64/128 expansion,128flip already covered means extraNOT_TRIGGERED; otherwise first calibration-only unique directional256/384 flip. Never duplicate128 or create a NOT_TRIGGERED wave.",
+  "proposed_user_targets": {
+    "calibration_R_squared": {"operator": ">", "value": 0.98, "scope": "Per declared primary lane over all five equal-weight anchors; fit diagnostic, not service validation", "undefined_case": "INCONCLUSIVE unless an alternative was accepted before calibration"},
+    "heldout_anchor_MAPE_percent": {"operator": "<", "value": 8, "scope": "All declared qualified heldout anchor forecasts; interpolation/extrapolation separately labeled", "abstention_or_unsupported": "INCONCLUSIVE, no dropped points or imputation"},
+    "all_configuration_response_absolute_relative_error_percent": {"operator": "<", "value": 10, "scope": "Every complete primary service cell/round for the accepted primary method, predicting min(lambda,conditional_split_reference); not a low-load capacity error gate"},
+    "offered_request_failure_count": {"operator": "==", "value": 0, "scope": "All offered transport/protocol/generation failures and unknowns per accepted frozen contract; preserve all attempts and report unoffered populations separately"},
+    "SLO_reference": {"TTFT_ms": 2000, "TPOT_ms": 50, "scope": "User-proposed references only; quantile, population and deadline contract unresolved; capacity-only model does not predict SLO safety"}
+  },
+  "required_before_calibration": [
+    "Accepted Issue, new execution grant and immutable RunSpec",
+    "Five exact calibration anchors, two exact heldout anchors, 16/704 disjoint source-entity manifests",
+    "Freeze selected tile-linear OLS primary and separate NNLS sensitivity implementations, equal-anchor weights, zero/negative policy and declared T13 extrapolation; no fallback or outcome swap",
+    "Frozen exact validators, numerical definitions, gates and stop conditions",
+    "Native model/token/EC-transfer/cache/physical-call instrumentation and actual source/config identity",
+    "Frozen primary output64 generation contract; optional128 alternative/expansion and calibration-only extra flip rule if elected; load and order formulas",
+    "Budget caps, ledger accounting, deadline and live publication ACK policy"
+  ],
+  "required_before_any_heldout_GPU_request": [
+    "Complete source-qualified calibration without partial-anchor fitting",
+    "Frozen source-bound forecasts, all expected moments, exact output choice, rates and materialized schedules",
+    "Exact public source/forecast/schedule acknowledgement under separately authorized execution/publication workflow"
+  ],
+  "claim_policy": {
+    "missing_or_mismatched_evidence": "INCONCLUSIVE",
+    "complete_frozen_gate_rejection": "FAIL",
+    "PASS": "Only complete accepted campaign evidence and every applicable frozen gate; no claim from this preparation",
+    "threshold_destination": "Acceptance Issue and campaign plan/validator only; never shared CI defaults",
+    "low_load": "Retain tied arrival-capped responses; no capacity oracle",
+    "high_load": "Global1.15*best can overload a weaker four-GPU split reference up to3.45x; missed/cancelled planned requests remain failures/unknowns, not unoffered reserved tails; do not weaken zero-failure gate",
+    "tradeoffs": "Report throughput/latency/SLO Pareto sets and incomparability; no unconditional dual-first",
+    "same_information_classic": "Expected identical to full audited-lane rule under identical information"
+  }
+}

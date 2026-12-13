@@ -1,0 +1,13 @@
+--- a/e3/single_pd_profile.py
++++ b/e3/single_pd_profile.py
+@@ -247,6 +247,10 @@
+             'expected_output_tokens': output_tokens, 'body_template': rewritten,
+             'source_event_sha256': {name: hashlib.sha256(encoded(row)).hexdigest() for name, row in
+                                     [('metadata', metadata[0]), ('actual_tokens', tokens[0]), ('cache_save', source)]}}
++        from internvl_epd_contract import bind_exported_seed
++        seeds[entity_id]['internvl_metadata_binding'] = bind_exported_seed(
++            seeds[entity_id], {'metadata': metadata[0], 'actual_tokens': tokens[0], 'cache_save': source},
++            hidden_size=header['shape'][1])
+     result = {'schema_version': 1, 'version': VERSION, 'kind': 'single_PD_verified_embedding_seeds',
+         'workload_id': document['workload_id'], 'output_tokens': output_tokens, 'seeds': seeds,
+         'source_entity_order': [row['entity_id'] for row in schedule], 'input_identities': identities,

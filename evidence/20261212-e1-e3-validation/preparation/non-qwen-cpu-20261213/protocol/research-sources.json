@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "status": "CPU_RESEARCH_PROVENANCE_ONLY",
+  "retrieved_UTC_date": "2026-12-13",
+  "campaign_runtime_pins": "Unaccepted placeholders; these citations do not authorize a model or runtime revision for execution",
+  "primary_sources": [
+    {
+      "id": "internvl25-config",
+      "url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/blob/fcffbdd97a6c583c210136624b67c207f2ee2aba/config.json",
+      "observed_facts": ["InternLM2ForCausalLM text architecture", "InternVisionModel vision architecture", "448 image size, patch14, downsample0.5", "dynamic min1/max12, thumbnail true"],
+      "scope": "Research snapshot; exact selected model revision remains an accepted Issue field"
+    },
+    {
+      "id": "internvl3-config",
+      "url": "https://huggingface.co/OpenGVLab/InternVL3-8B/blob/853e3a797a661694b1b8ece0cb72dc2b23e3dac9/config.json",
+      "observed_facts": ["Qwen2ForCausalLM text architecture", "InternVisionModel vision architecture"],
+      "scope": "Non-Qwen vision mechanism is distinct from an entirely non-Qwen model claim"
+    },
+    {
+      "id": "internvl25-preprocess",
+      "url": "https://huggingface.co/OpenGVLab/InternVL2_5-8B/blob/b5fb839054fdda5b646a27afe0aa9211edcb3efb/README.md",
+      "observed_facts": ["Dynamic aspect-ratio grid and area tie break", "Additional thumbnail when enabled and more than one grid tile"],
+      "scope": "Anchor slice independently qualifies actual pinned processor/SIF source and CPU geometry"
+    },
+    {
+      "id": "mmmu-official",
+      "url": "https://github.com/MMMU-Benchmark/MMMU",
+      "observed_facts": ["Official validation split has900 examples"],
+      "scope": "720 is the existing campaign single-image source subset, not the full official validation set;16PDcal+704heldout split needs exact source manifests"
+    },
+    {
+      "id": "vllm-cache-config",
+      "url": "https://docs.vllm.ai/en/stable/api/vllm/config/",
+      "observed_facts": ["Absent explicit KV bytes permits automatic sizing", "Explicit KV memory bytes overrides utilization-based size"],
+      "scope": "Mutable documentation; no default memory fraction, cache byte count or actual runtime compatibility is imported into the plan"
+    }
+  ],
+  "user_supplied_paper_data": {
+    "relative_label": "<supplied_paper_text>",
+    "sha256": "53b295df048dea0aa4e03f1a0c8ccedb71b8670a996aef2706d68e6899757817",
+    "read_scope": "AppendixC.2 Eq16/17, extracted text lines1964-1979; no PDF or manuscript edit",
+    "paraphrase": "Lifetime KV token-steps under chunked prefill; a packing interval with lower numeratorM_KV-Lmax and upper numeratorM_KV over tau times mean work, assumingM_KV>Lmax",
+    "interpretation_limit": "Packing slack does not identify compute-versus-bandwidth-versus-control bottlenecks"
+  },
+  "coordinated_anchor_slice": {
+    "relative_directory": "anchors",
+    "source_snapshot_sha256": "2cd7f4d4731d8ce6eff6749898debc1e4f18f2303fa0a6d5ee0f6d01aadccc43",
+    "mechanism_plan_sha256": "7193a4288d0d3f988d75b33ed80c0d7033f92b18001de427af966849258909fd",
+    "readme_sha256": "1910690122afe910a040c19efa36d297a9e4a2a84a1cea825aad231a27f7aa66",
+    "prepared_manifest_sha256": "13d0de7d3641245ffc93265137a9c23bcad4c6c3612fb425633cd334d8a3c518",
+    "calibration_tiles": [1, 3, 5, 7, 10],
+    "heldout_tiles": [6, 13],
+    "expected_visual_tokens_per_tile": 256,
+    "actual_native_V": null,
+    "primary_estimator": "Parent-selected tile-linear OLS; NNLS separate predeclared sensitivity, no fallback/outcome swap",
+    "extrapolation_policy": "User-requested T13 predeclared extrapolation within new reachable support1/3..13; no additional permission; old Qwen policy unchanged"
+  },
+  "runtime_compatibility": "NOT_GPU_READY: actual inspected InternVL generic model/tower does not resolve current parser/EC metadata/raw-image-fallback or single-PD seed/clone gaps; candidate weights not cached; separate CPU adapter proposal is not native qualification"
+}

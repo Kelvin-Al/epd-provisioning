@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "E2_repair1_nonnegative_model_independent_source_CPU_review",
+  "source_CPU_review_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "unresolved_blockers": [],
+  "reviewed_source_sha256": {
+    "variants/e2-repair1/model/freeze_forecast.py": "3b5ae22793023510e9144fa44341923785acc1b668f2c0f86d51706da15b1e94",
+    "variants/e2-repair1/model/nonnegative_lstsq.py": "1f2aa1e09a441d5b4ed3b4d051ea33944c1eaef1a1057ebe74a791ae889af778",
+    "variants/e2-repair1/model/original_ols.py": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b",
+    "variants/e2-repair1/model/test_nonnegative_variant.py": "21877dd74de6485b6e59ae5deefacecdce4e52f2c8bebda8f603802ec8e54d0b",
+    "variants/e2-repair1/model/test_original_ols.py": "23eea160407f4f3d6fc47bb1807eca354f435a302e272b1a9d0f9c3257fda70f",
+    "variants/e2-repair1/model/DESIGN.md": "3ae68fa6082cb80c994a2393d46fe7179b1ff33a996762b02ed7856421148370",
+    "variants/e2-repair1/model/CPU-TEST-REPORT.md": "a01c8157682905a1ae6169b92f394226d59ff137d3af9b587d99569e7c052184",
+    "variants/e2-repair1/model/prepared-snapshot.json": "3de98a915d8bc307f1b120017f0d8c913db7e1a5576db0f318bbaad7da0fba99",
+    "variants/e2-repair1/model/independent_review_tests.py": "c6d04fb98ccd6bbeefd3fa5a79488f2e9ff26a7937fdcf9165f32f2383fa5ed0"
+  },
+  "checks": {
+    "NNLS_mathematics": {
+      "verdict": "PASS",
+      "reason": "All independent coefficient supports enumerated for p<=3. Positive per-column scaling and common response scaling preserve the nonnegative feasible cone and LS minimizer. Each support is solved without clipping negative coefficients; KKT filtering plus objective minimization returns the convex NNLS optimum, subject to declared numerical failure handling. Singular supports can be skipped because a cone optimum has an independent-support representation.",
+      "numerical_policy": "Fixed normalized machine-epsilon KKT tolerance only; exact floating objective followed by fewer free columns and lower mask. No near-objective gain bar or post-hoc scientific threshold. Zero columns/response and singular supports have recorded deterministic behavior; nonfinite/linalg/no-certified-candidate cases fail explicitly."
+    },
+    "equal_anchor_polynomial_rule": {
+      "verdict": "PASS",
+      "reason": "Five original qualified anchors/equal weights and original degree mapping retained. V/4096 plus numerical column normalization are undone in returned raw/scaled coefficients. Nonnegative a,b,c is a new stronger monotone/convex shape assumption, not merely positive predictions or a proven physical law. Direct-response polynomial remains original OLS, not a new split-ranking method."
+    },
+    "original_OLS": {
+      "verdict": "PASS",
+      "source_sha256": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b",
+      "reason": "Original source bytes exact; original35-test source changes only its import. Under identical synthetic inputs/fixed timestamp, nested original_ols output encoded bytes equal running that unchanged OLS program. Root primary projection selects new NNLS fields explicitly and preserves both complete named outputs. This does not assert equality to an older historical forecast acquired on different calibration data."
+    },
+    "calibration_source_firewalls": {
+      "verdict": "PASS",
+      "reason": "Explicit exact three-file source lock, externally supplied lock digest and calibration-index lock declaration; loaded bytes and current disk source checked, original calibration/outcome-path protections retained. Full original source-qualified five-anchor matrix required per B. Rehashed missing anchor, changed source, invalid graph and NNLS failure cannot yield a rescued partial lane model or hidden OLS fallback."
+    },
+    "E2_primary_projection": {
+      "verdict": "PASS",
+      "reason": "Opt-in primary-nonnegative-e2 flag rejects E3 before calibration file reads; new version/primary_estimator/projection_kind declare changed estimator. Legacy root source/input/runtime descriptors retained, current entry SHA emitted, all helper/lock source identities bound, top-level outputs empty. Default sensitivity schema keeps both estimators and is not directly materializable by original E3 tooling."
+    }
+  },
+  "CPU_validation": {
+    "author_suites_independently_rerun": {
+      "tests": 59,
+      "passed": 59,
+      "failed": 0,
+      "elapsed_seconds": 8.279,
+      "legacy_OLS_tests": 35,
+      "new_variant_tests": 24
+    },
+    "independent_tests": {
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "elapsed_seconds": 1.247,
+      "rational_reference_cases": 200,
+      "objective_mismatches": 0,
+      "method": "Independent Fraction normal equations/Gaussian elimination and exhaustive rational support feasibility/objectives; no NumPy solver imported into reference routine. Tested generic small integer problems including negative responses, plus column/response scaling invariance.",
+      "other_checks": [
+        "Exact original OLS source/import-only legacy tests",
+        "Byte-equal nested original result under fixed time",
+        "Rehashed missing anchor cannot rescue a model",
+        "NNLS failure cannot present original OLS as new primary"
+      ]
+    }
+  },
+  "independence_disclosure": "Reviewer did not author this model wrapper/NNLS/OLS snapshot or original forecaster; did author the separate serial-clock reader variant and upstream harness/input work. This is independent review of this model slice, not independent certification of all shared calibration/runtime evidence.",
+  "integration_prerequisites": [
+    "Fresh separately frozen source/lock/calibration index and qualified calibration before new forecast, with fresh prospective heldout after its public immutable ACK. Existing original E2/E3 and all historical ABSTAIN/INCONCLUSIVE remain untouched.",
+    "Parent must separately review runner source-layout mapping, flags, reader identity, explicit primary declaration and source-lock path. Code/self-lock does not prove calibration chronology or GPU data freshness.",
+    "Sibling modules execute before bind_sources validates the runtime lock; therefore trusted regular source bundle/manifest must be independently verified before launching Python. This lock is a consistency/firewall mechanism, not a sandbox for untrusted Python code.",
+    "Freeze new reader separately; do not weaken its source/native or complete-anchor qualification to obtain a model. No positivity fallback, anchor dropping, validation refit or choice based on heldout results.",
+    "Future GPU work only after original jobs terminal and authoritative cumulative20GPUh/calendar admission. No new spend or rerun is authorized by CPU PASS."
+  ],
+  "limits": [
+    "All tests used synthetic fixtures and owned temporary model directories; no actual calibration or heldout data read.",
+    "NNLS numerical correctness does not establish predictive accuracy, peak capacity, resource transfer/replica independence, SLO safety, quality or gain. Negative/zero/partial future measurements must remain.",
+    "Nonnegative coefficients impose monotonicity and quadratic convexity; this may underfit real profiles and is not original Algorithm2 validation."
+  ],
+  "actions_not_taken": [
+    "No actual calibration/heldout observations or new real forecast generated",
+    "No model/GPU/SSH/auth/network/Git/publication operations",
+    "No original predictor, reader, frozen source, shared ROOT files or original result edits; only new independent review/test files in this model slice"
+  ]
+}

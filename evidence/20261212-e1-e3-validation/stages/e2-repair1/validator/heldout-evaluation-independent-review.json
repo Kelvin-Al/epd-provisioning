@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "kind": "heldout_evaluation_independent_source_CPU_review",
+  "source_cpu_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "disposition": "No remaining source-level blocker in reviewed final revision; actual closed captures and results not read.",
+  "reviewed_source_sha256": {
+    "analysis/evaluate_heldout.py": "b87995d2bd8a325f9c9c9ca6831c60953a33c29b3feb8a7dd0b05dc1d5f266fe",
+    "analysis/test_evaluate_heldout.py": "dd458f33af0f3871de6e63fea339cc160d40215fee8542409bb28aa0a372256f",
+    "analysis/HELDOUT-ACCOUNTING.md": "c03abb95c26e68d25c543a3deae2331134c20fba8eda00d3150385530bedb3c7",
+    "analysis/heldout-author-validation.json": "7844c8a0e3d4e5c77a2b90cc5c1545b7983acbb35f6e1e1cadfecf802bdea689",
+    "validator/test_heldout_evaluation_independent.py": "d47da332b6963e84e417e235574327487294641b5b9d2edd803513da359990bb",
+    "e2/reduce_profile.py": "f3a0ecb9e2da4f296d5b9a867ef76558064e063a73b32fa7efb6bc12c4b2eaa3",
+    "e2/test_reduce_profile.py": "49f279a5016dbec385c312b3257ea693eedb4b12fc16f4e871e916fb211ebc5c",
+    "predictor/freeze_forecast.py": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b",
+    "plan/e2-run.json": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "plan/e3-run.json": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347"
+  },
+  "resolved_findings": [
+    {
+      "id": "capture_inventory_all_runtime_leaves",
+      "previous_source_sha256": "36aefe2a4645d72e63f09d660483a4316bcdcd116ec7e6c524997573bfedcc3c",
+      "previous_review_file": "validator/heldout-evaluation-independent-review-v100-initial.json",
+      "previous_review_sha256": "2b294ebfa8b26a4d4cd2d1804d6abcc79c3d15b5d31ead433613989e46868f9d",
+      "counterexample": "Seal an unconsumed runtime JSON leaf, then mutate it. Prior source returned twelve qualified cells without reading that leaf.",
+      "repair": "Final source adds only a loop over every capture inventory row through existing safe SHA/size-bound reader, before CODE/scoring; independent negative now rejects it.",
+      "math_observation_and_ranking_changes": false,
+      "old_author_source_preserved": "analysis/history/heldout-36aefe2a-preview"
+    }
+  ],
+  "checks": {
+    "source_and_capture_binding": {
+      "verdict": "PASS",
+      "scope": "Safe regular relative paths with symlink/reparse rejection, duplicate-key/inventory checks, full capture SHA/bytes and CODE freeze SHA/bytes, source identity/submission/inventory commit agreement, current consumed-source recheck."
+    },
+    "frozen_plan_and_partial_coverage": {
+      "verdict": "PASS",
+      "E2": {
+        "planned_cells": 12,
+        "deployments": 6,
+        "groups": 4
+      },
+      "E3": {
+        "planned_cells": 12,
+        "deployments": 3,
+        "groups": 4
+      },
+      "scope": "Runtime CODE/plan/protocol.json defines all expected cells and exact per-deployment closed-index paths. No result glob selection. Missing/unindexed/partial data stays visible and cannot acquire a complete oracle from a subset."
+    },
+    "metrics_and_errors": {
+      "verdict": "PASS",
+      "scope": "Primary strict fixed-output SSE DONE count divided by 60s E2 or 80s E3. Full/primary counts, cohort latency, SLO, native-ready and batch diagnostics retained. Qualification separates raw gaps from qualified errors; missing not zero; observed0 has finite absolute gap and null relative denominator."
+    },
+    "forecast_and_action": {
+      "verdict": "PASS",
+      "scope": "Reads frozen forecasts/source map/publication declarations. E3 response=min(frozen reference,frozen manifest lambda), not empirical realized offers; retains uncapped gap separately and never reselects an action from capped ties. ABSTAIN/missing predictions have no invented zero error. Same-information classic equality is disclosed."
+    },
+    "oracle_and_regret": {
+      "verdict": "PASS",
+      "scope": "All three source/input-qualified splits with identical manifest, static/dynamic inventory, token, runtime, model and reducer signature required. Partial group has null oracle/regret. Ties follow existing order; relative regret undefined when oracle0. Direct finite-response baseline supports 1:3 only, with no split recommendation/ranking."
+    },
+    "scope_of_claims": {
+      "verdict": "PASS",
+      "scope": "SLO observations only; conditional response references not strict capacity or SLO-safe predictions. E2 finite C64 is not stationary saturation proof. No CI, p-value, request-level independence, validation fit, new gate or quality/gain PASS."
+    }
+  },
+  "CPU_validation": {
+    "author_suite_independently_rerun": {
+      "tests": 15,
+      "passed": 15,
+      "failed": 0,
+      "elapsed_seconds": 2.925
+    },
+    "independent_checks": {
+      "tests": 3,
+      "passed": 3,
+      "failed": 0,
+      "elapsed_seconds": 0.58,
+      "checks": [
+        "All sealed runtime leaves checked, including unconsumed tampered artifact",
+        "Actual reduce_profile synthetic file_fixture + token_log -> analyze -> evaluate_cell schema seam; full2/primary0 DONE, original latency/SLO/native-ready preserved, absolute gap3 and relative null",
+        "E3 low-load capped ties retain frozen2:2 action; source-incomplete split retains raw observations and clears whole-group oracle/regret"
+      ]
+    },
+    "static_plan_enumeration_only": true,
+    "actual_outcomes_read": false
+  },
+  "independence_disclosure": {
+    "not_authored_by_reviewer": [
+      "analysis/evaluate_heldout.py",
+      "e2/reduce_profile.py",
+      "predictor/freeze_forecast.py"
+    ],
+    "upstream_author_relationship": "Reviewer participated in prior harness/controller and E1/E2/E3 input work. This is independent review of this evaluator source/CPU seam, not independent certification of the entire execution stack.",
+    "fixture_scope": "Seam consumes the actual reducer function output on synthetic files. RowSeamInputs is a schema adapter, not a substitute for the separate full Inputs inventory tests or actual capture qualification."
+  },
+  "limits": [
+    "Caller must independently authenticate/verify the original closed archive and reconstruct exact published CODE before real use. Capture inventory and ACKs are consistency declarations, not signatures/hardware attestation or independent publication verification.",
+    "Evaluator trusts source-bound upstream reducer arithmetic/native qualification. This review does not rerun raw SSE/native observers on any real heldout data.",
+    "Full source/CPU PASS is not an actual E2/E3 runtime, model quality, latency/SLO, forecast accuracy, saturation, superiority or gain PASS.",
+    "Actual ledger/deadline/GPU closure and actual data remain outside this source-only review."
+  ],
+  "prohibitions_observed": [
+    "No actual heldout/main/S2/R4 outcome reads",
+    "No SSH/auth/network/GPU/Git actions",
+    "No author or frozen-source edits; only new independent test/review artifacts written"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "stage_bundle_v2_analysis_and_tail4_revision_scoped_independent_review",
+  "source_CPU_review_verdict": "PASS",
+  "actual_stage_freeze_dispatch": "INCONCLUSIVE",
+  "actual_runtime_scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Reviewer did not author this bundle operator revision or the heldout evaluator. Reviewer authored the tail4 recipe delta and related measurement/review artifacts; their scientific validity is covered separately. This is a narrow packaging/source-binding review, not external scientific certification.",
+  "reviewed_source_sha256": {
+    "private/build_stage_bundle.py": "18ef1c4c06e6ae44a1572cb863526a64bd9ca5f92e0b061eb7c49a3fccc55e58",
+    "private/history/build_stage_bundle-v1-before-evaluator.py": "d464e3949e8422881242b2899ac4716b17a1e8b41aa033a9a0b407053bc9d4c9",
+    "private/build_stage_plans.py": "e369de8ee798bc43ab26aa74c664f03bb2032744b7a48d932156e9d8a33dba08",
+    "plan/input-reserve-amendment.json": "38181151597d565177d30bc047b2c14fa716209760434a6fa25ef22a0028bc55",
+    "plan/e2-run.json": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "plan/e3-run.json": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347",
+    "plan/e2-tail4-traffic-features.json": "14ef3948d2c822074743cfd790fc89a84e7f74667ad7dc810c7171f586478bce",
+    "plan/e3-tail4-traffic-features.json": "85bf91cc737c5108a95c2cabf94e8b7982bb115d54d852360bc583b922448c75",
+    "analysis/evaluate_heldout.py": "b87995d2bd8a325f9c9c9ca6831c60953a33c29b3feb8a7dd0b05dc1d5f266fe",
+    "analysis/test_evaluate_heldout.py": "dd458f33af0f3871de6e63fea339cc160d40215fee8542409bb28aa0a372256f",
+    "analysis/HELDOUT-ACCOUNTING.md": "c03abb95c26e68d25c543a3deae2331134c20fba8eda00d3150385530bedb3c7",
+    "analysis/heldout-author-validation.json": "7844c8a0e3d4e5c77a2b90cc5c1545b7983acbb35f6e1e1cadfecf802bdea689",
+    "validator/heldout-evaluation-independent-review.json": "9db69f07a4c0112faa2eacf1410481442df4ab0dc366023a143cfbe61290866d",
+    "validator/calibration-tail4-independent-review.json": "bdc4173726f8ffe3bd1f8b62425eb3ff6b784165d33816b2c259dfdb38fd706e",
+    "validator/stage-bundle-independent-review.json": "4fbfadf5ea82aa14f0a68ebbf8ea47c050469bc32ee5d7fefc3a5a8dd1e3ff7b",
+    "validator/test_stage_bundle_v2_review.py": "31bc92bd881bee055a8c64b98cc0e08b0c3bdc103ce81a96f2b8fdd18b713766"
+  },
+  "unresolved_blockers": [],
+  "prior_review": {
+    "path": "validator/stage-bundle-independent-review.json",
+    "sha256": "4fbfadf5ea82aa14f0a68ebbf8ea47c050469bc32ee5d7fefc3a5a8dd1e3ff7b",
+    "old_source_sha256": "d464e3949e8422881242b2899ac4716b17a1e8b41aa033a9a0b407053bc9d4c9",
+    "old_record_preserved": true
+  },
+  "unchanged_guard_proof": {
+    "sha_check_ledger_copyfile_function_AST_equal": true,
+    "verify_review_AST_equal_except_CPU_verdict_alias_expression": true,
+    "source_CPU_review_aliases": [
+      "source_CPU_review_verdict",
+      "source_CPU_verdict",
+      "source_cpu_verdict"
+    ],
+    "source_review_PASS_and_all_SHA_checks_preserved": true,
+    "all_prior_job_coverage_budget_and_calendar_guards_unchanged": true,
+    "max_reserved_GPU_hours": 20,
+    "E2_requested_seconds": 6000,
+    "E3_requested_seconds": 7440,
+    "hard_stop_UTC": "2026-12-12T22:00:00+00:00"
+  },
+  "CPU_validation": {
+    "command": "python -B -X utf8 validator/test_stage_bundle_v2_review.py",
+    "passed": 6,
+    "failed": 0,
+    "real_stage_builds": 0,
+    "temp_miniature_full_builds": [
+      "E2",
+      "E3"
+    ],
+    "actual_seven_dependency_reviews_source_hash_checks": "PASS",
+    "scope": "Temporary synthetic ROOT/ledger/review fixtures; actual evaluator source bytes copied into those fixtures. Real reviews and amendment/log/input-manifest metadata read-only rehashed. No actual capture, outcome, private transport configuration or live ledger read."
+  },
+  "confirmed_delta": [
+    "Seven reviewed dependencies are mandatory, including the heldout evaluator and tail4 input delta; missing evaluator review stops before output creation. New source-CPU verdict aliases do not weaken PASS, blocker or exact-byte checks.",
+    "Canonical stage e2/prepared and e3/prepared now copy their active reviewed tail4 trees. Actual manifest/log hashes match plan/input-reserve-amendment.json. Synthetic wrong prepared-manifest and feature-log pins stop without a completed freeze.",
+    "Current analysis/evaluate_heldout.py, its tests, HELDOUT-ACCOUNTING.md and author metadata copied exactly into each miniature freeze. No evaluator arithmetic was changed by this operator revision.",
+    "The active tail4 recipes, author delta records, all-common-leaf comparisons and amendment copy exactly. Final executable plan adds only the amendment locator besides the existing reconciled prior ledger fields. All budget/settings/scientific clock fields remain equal to the pre-admission plan.",
+    "Explicit validator Python allowlist excludes a synthetic private operator source containing a forbidden path while retaining the allowed scientific source and every JSON/Markdown review record. Both full miniature public source trees pass the builder privacy scan; freeze manifests match every selected leaf byte/SHA/size.",
+    "Old original input fixture trees remain byte-identical. Real old recipes and input trees were not built, rewritten or replaced. Historical E1 source label mapping remains unchanged."
+  ],
+  "active_metadata": {
+    "E2_prepared_manifest_sha256": "db9dffead6e18f14b1af3fd121f82ad4ad1fdd19d4cde3f641283608307723b2",
+    "E3_prepared_manifest_sha256": "6af6241d76cbb4b503600bb4383b682392c0c6659be845f9155690a39276ea4f",
+    "E2_CPU_traffic_log_sha256": "14ef3948d2c822074743cfd790fc89a84e7f74667ad7dc810c7171f586478bce",
+    "E3_CPU_traffic_log_sha256": "85bf91cc737c5108a95c2cabf94e8b7982bb115d54d852360bc583b922448c75",
+    "amendment_sha256": "38181151597d565177d30bc047b2c14fa716209760434a6fa25ef22a0028bc55",
+    "canonical_source_mappings": "Original stage freeze labels remain provenance; active tail4/log mappings are explicit in the new freeze."
+  },
+  "limits": [
+    "No real stage bundle or submission was produced. Actual complete terminal accounting for every accepted earlier job, residual budget/calendar, final selected bytes and private-canary privacy checks remain root-operator prerequisites.",
+    "The two full-build fixtures deliberately use small synthetic input/ledger graphs; they test copy/hash/admission selection mechanics. Full real tail4 image/entity/prefix/native-unknown identities are established by the separate calibration-tail4-independent-review, not reclassified here.",
+    "This review does not rerun or certify evaluator scientific arithmetic, actual E1/E2/E3 outcomes, runtime model/native/source behavior, performance, quality or SLO claims.",
+    "No actual SSH, auth/profile, remote transport, Git, scheduler or GPU operation. Source/CPU PASS never implies scientific PASS."
+  ]
+}
