@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "kind": "CPU_only_prospective_repair_proposal_not_dispatchable_stage",
+  "frozen_utc": "2026-12-13T02:21:45.393364+00:00",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "files": [
+    {
+      "path": "execution/independent-integration-review.json",
+      "bytes": 5093,
+      "sha256": "0f70c7dbfc44d56441f95ad91df03172f9a45b58c8db550b127373b07d713fb7"
+    },
+    {
+      "path": "execution/stage_runner.py",
+      "bytes": 20321,
+      "sha256": "97546966787b392220ffe53737d121682d7af1b080054ee9ecc4ac3e775cff3a"
+    },
+    {
+      "path": "execution/test_stage_runner_variant_review.py",
+      "bytes": 14202,
+      "sha256": "77e071440e3e7b0efd57a5c5c88fa9a5b032b82f555d947836082378097c36bd"
+    },
+    {
+      "path": "harness/author-validation.json",
+      "bytes": 4467,
+      "sha256": "c0ba5164e0228407c117d27bcf0d594b908d3228baf48d01b28a41c54c969492"
+    },
+    {
+      "path": "harness/history/author-validation-before-owned-temp-rerun.json",
+      "bytes": 3097,
+      "sha256": "e204d95a912c1e7d6c2a75925b2b7038fec894b46f66b2079c03f55cc1c7a6aa"
+    },
+    {
+      "path": "harness/independent-review/serial-clock-independent-review.json",
+      "bytes": 7008,
+      "sha256": "f47705aa6f0a403efde4d04c2d7aa2eb23261fc89e33e5244878231ae160e8a2"
+    },
+    {
+      "path": "harness/independent-review/test_serial_clock_independent.py",
+      "bytes": 5634,
+      "sha256": "82f35988baf2d1993e5cb61d09aa7bb02117b9f5cd3118fad84f51d5776fac17"
+    },
+    {
+      "path": "harness/reduce_profile.py",
+      "bytes": 70200,
+      "sha256": "c39e63a2fe7799014c6ddabddb6b6014fa56b1d51a08c80d156085bd913ffbbe"
+    },
+    {
+      "path": "harness/run_parent_regressions.py",
+      "bytes": 2054,
+      "sha256": "3bdfaa5d0b5bc8e644af642d4521759f30e20ff643f13be62dc11d68153583a3"
+    },
+    {
+      "path": "harness/SERIAL-CLOCK-PROPOSAL.md",
+      "bytes": 4129,
+      "sha256": "ca8dee4f1d8358ee7b84720daada28d54cdc66fffc9a8b965cee74dda20a4be3"
+    },
+    {
+      "path": "harness/test_serial_clock.py",
+      "bytes": 8060,
+      "sha256": "33c406f5ab82ac5f43fa005635f290b3d91bb036f2c329febe4776684813eed6"
+    },
+    {
+      "path": "model/CPU-TEST-REPORT.md",
+      "bytes": 5593,
+      "sha256": "a01c8157682905a1ae6169b92f394226d59ff137d3af9b587d99569e7c052184"
+    },
+    {
+      "path": "model/DESIGN.md",
+      "bytes": 5810,
+      "sha256": "3ae68fa6082cb80c994a2393d46fe7179b1ff33a996762b02ed7856421148370"
+    },
+    {
+      "path": "model/freeze_forecast.py",
+      "bytes": 12636,
+      "sha256": "3b5ae22793023510e9144fa44341923785acc1b668f2c0f86d51706da15b1e94"
+    },
+    {
+      "path": "model/independent-model-review.json",
+      "bytes": 7716,
+      "sha256": "49e4799e5b555ee4e507da76d46998639a82b713e18c4f57e23582f6c42f862c"
+    },
+    {
+      "path": "model/independent_review_tests.py",
+      "bytes": 5919,
+      "sha256": "c6d04fb98ccd6bbeefd3fa5a79488f2e9ff26a7937fdcf9165f32f2383fa5ed0"
+    },
+    {
+      "path": "model/nonnegative_lstsq.py",
+      "bytes": 4833,
+      "sha256": "1f2aa1e09a441d5b4ed3b4d051ea33944c1eaef1a1057ebe74a791ae889af778"
+    },
+    {
+      "path": "model/original_ols.py",
+      "bytes": 41520,
+      "sha256": "41fd2b744db42b73e156532f0314ef505e5e06ae82eb1339880bf95b597cd72b"
+    },
+    {
+      "path": "model/prepared-snapshot.json",
+      "bytes": 1028,
+      "sha256": "3de98a915d8bc307f1b120017f0d8c913db7e1a5576db0f318bbaad7da0fba99"
+    },
+    {
+      "path": "model/test_nonnegative_variant.py",
+      "bytes": 13428,
+      "sha256": "21877dd74de6485b6e59ae5deefacecdce4e52f2c8bebda8f603802ec8e54d0b"
+    },
+    {
+      "path": "model/test_original_ols.py",
+      "bytes": 28105,
+      "sha256": "23eea160407f4f3d6fc47bb1807eca354f435a302e272b1a9d0f9c3257fda70f"
+    }
+  ],
+  "original_E2_source_commit": "050c6a81f8c4bf1053d9ec1aec11756c92df982b",
+  "original_E2_forecast_commit": "1cf78d8ce1ec83778980549c25852772dd4636f9",
+  "development_input_scope": "Calibration-only aggregate diagnosis and synthetic fixtures; no original E2 heldout outcome analysis used to author these candidate source changes.",
+  "scope": "Two separated preparation steps: harness serial observed clock repair common to both estimators, then model NNLS sensitivity versus exact original OLS on the same fresh future calibration. Original E2/E3 continue unchanged.",
+  "not_original_Algorithm2_validation": true,
+  "fresh_GPU_state": "NOT_RUN_NOT_SUBMITTED",
+  "scientific_verdict": "INCONCLUSIVE",
+  "requirements_before_any_future_GPU": "Original E2 and E3 must be terminal, all actual charges reconciled, full new request within the same cumulative20GPUh/max4H800/Dec16 18HK owner grant, new complete executable source/input/validator freeze and public forecasts before fresh heldout measurement. No original result, gate or forecast is replaced.",
+  "data_reuse_disclosure": "Potential fresh runs reuse declared existing calibration/heldout inputs; this is not a new blind dataset.",
+  "resource_scheduling_guarantee": false
+}
