@@ -1,0 +1,111 @@
+--- a/vllm/model_executor/models/internvl.py
++++ b/vllm/model_executor/models/internvl.py
+@@ -33,6 +33,8 @@
+     MultiModalKwargsItems,
+ )
+ from vllm.multimodal.parse import (
++    DictEmbeddingItems,
++    MultiModalDataParser,
+     ImageEmbeddingItems,
+     ImageProcessorItems,
+     ImageSize,
+@@ -130,12 +132,82 @@
+     videos: InternVLVideoInputs | None
+ 
+ 
++
++class InternVLPlaceholderDataParser(MultiModalDataParser):
++    """Image-only EC dictionary schema; values optional only on an EC consumer."""
++    embedding_fields = {
++        "image": {"image_embeds": "values", "image_num_patches": "metadata"},
++    }
++
++    def __init__(self, *, tokens_per_tile, valid_tile_counts, **kwargs):
++        super().__init__(**kwargs)
++        self.tokens_per_tile = tokens_per_tile
++        self.valid_tile_counts = frozenset(valid_tile_counts)
++
++    def _parse_image_data(self, data):
++        if not isinstance(data, dict):
++            return super()._parse_image_data(data)
++        if set(data) - {"image_embeds", "image_num_patches"}:
++            raise ValueError("Unknown InternVL embedding dictionary field")
++        counts = data.get("image_num_patches")
++        if (not isinstance(counts, torch.Tensor)
++                or counts.dtype not in (torch.int32, torch.int64)
++                or counts.ndim not in (1, 2)
++                or counts.ndim == 2 and counts.shape[1] != 1):
++            raise ValueError("image_num_patches must contain integer tile counts")
++        counts = counts.flatten()
++        values = counts.tolist()
++        if not values or any(type(n) is not int or n not in self.valid_tile_counts for n in values):
++            raise ValueError("Invalid or unreachable InternVL tile count")
++        if "image_embeds" in data:
++            embeddings = data["image_embeds"]
++            if len(embeddings) != len(values) or any(
++                embedding.ndim != 2 or embedding.shape[0] != count*self.tokens_per_tile
++                or embedding.shape[1] != self.expected_hidden_size
++                for embedding, count in zip(embeddings, values)
++            ):
++                raise ValueError("image_num_patches does not match image_embeds")
++        required, optional = self.embedding_field_sets("image")
++        return DictEmbeddingItems(
++            {**data, "image_num_patches": counts}, modality="image",
++            required_fields=required, optional_fields=optional,
++            fields_factory=lambda _: {
++                "image_embeds": MultiModalFieldConfig.batched("image"),
++                "image_num_patches": MultiModalFieldConfig.batched("image", keep_on_cpu=True),
++            },
++        )
++
++
+ class BaseInternVLProcessingInfo(BaseProcessingInfo):
+     """Basic image-only ProcessingInfo for InternVL-style models."""
+ 
+     @abstractmethod
+     def get_hf_processor(self, **kwargs: object) -> InternVLChatProcessor:
+         raise NotImplementedError
++
++
++    def get_data_parser(self) -> MultiModalDataParser:
++        processor = self.get_hf_processor()
++        image_processor = processor.image_processor
++        config = self.get_hf_config()
++        if (type(config.vision_config.patch_size) is not int
++                or config.vision_config.patch_size != 14
++                or type(config.downsample_ratio) not in (int, float)
++                or config.downsample_ratio != 0.5):
++            raise ValueError("Pinned literal patch14/downsample0.5 required")
++        if (image_processor.image_size != 448
++                or image_processor.min_dynamic_patch != 1
++                or image_processor.max_dynamic_patch != 12
++                or image_processor.dynamic_image_size is not True
++                or image_processor.use_thumbnail is not True
++                or processor.image_seq_length != 256):
++            raise ValueError("Proposal only covers pinned default InternVL 8B tile policy")
++        return InternVLPlaceholderDataParser(
++            expected_hidden_size=self._get_expected_hidden_size(),
++            allow_missing_mm_embeddings=self.allow_missing_mm_embeddings,
++            tokens_per_tile=processor.image_seq_length,
++            valid_tile_counts=(1, *range(3, 14)),
++        )
+ 
+     def get_supported_mm_limits(self) -> Mapping[str, int | None]:
+         return {"image": None}
+@@ -279,10 +351,12 @@
+ 
+         def get_replacement_internvl(item_idx: int):
+             images = mm_items.get_items(
+-                "image", (ImageEmbeddingItems, ImageProcessorItems)
+-            )
+-
+-            if isinstance(images, ImageEmbeddingItems):
++                "image", (ImageEmbeddingItems, ImageProcessorItems, DictEmbeddingItems)
++            )
++
++            if isinstance(images, DictEmbeddingItems):
++                feature_size = image_num_patches[item_idx] * hf_processor.image_seq_length
++            elif isinstance(images, ImageEmbeddingItems):
+                 feature_size = images.get_feature_size(item_idx)
+             else:
+                 assert isinstance(images, ImageProcessorItems)

@@ -1,0 +1,189 @@
+--- a/source/proxy/disagg_epd_proxy.py
++++ b/source/proxy/disagg_epd_proxy.py
+@@ -469,90 +469,93 @@
+ 
+ 
+ def rewrite_for_decode(req_data: dict, item_meta: dict[int, list[dict]]) -> dict:
+-    """Replace each media item with a metadata-only reference for the decoder.
+-
+-    The decoder receives embeddings through the connector. Sending only the
+-    placeholder metadata avoids repeating media preprocessing.
+-
+-    Each source item may produce multiple features (e.g. video and its audio).
+-    Their modalities, cache keys and placeholder metadata come from the encoder.
+-    """
+-    mm_items = extract_mm_items(req_data)
+-    # Audio processors may consume placeholders from other modalities too.
+-    # Keep the whole request raw if any item cannot be rewritten safely.
+-    raw_audio_request = any(
+-        item["type"] in {"audio_url", "input_audio"}
+-        or (
+-            item["type"] == "video_url"
+-            and (req_data.get("mm_processor_kwargs") or {}).get("use_audio_in_video")
+-        )
+-        for item in mm_items
+-    ) and any(
+-        not item_meta.get(i) or any(not feature["metadata"] for feature in item_meta[i])
+-        for i in range(len(mm_items))
+-    )
+-    rewritten = 0
+-    transfer_items = []
+-    idx = 0
+-    new_messages = []
+-    for msg in req_data.get("messages", []):
+-        content = msg.get("content")
+-        if not isinstance(content, list):
+-            new_messages.append(msg)
+-            continue
+-        new_content = []
+-        for item in content:
+-            if item.get("type") not in MM_TYPES:
+-                new_content.append(item)
++    from internvl_epd_contract import strict_rewrite
++    def _native_rewrite_for_decode(req_data: dict, item_meta: dict[int, list[dict]]) -> dict:
++        """Replace each media item with a metadata-only reference for the decoder.
++
++        The decoder receives embeddings through the connector. Sending only the
++        placeholder metadata avoids repeating media preprocessing.
++
++        Each source item may produce multiple features (e.g. video and its audio).
++        Their modalities, cache keys and placeholder metadata come from the encoder.
++        """
++        mm_items = extract_mm_items(req_data)
++        # Audio processors may consume placeholders from other modalities too.
++        # Keep the whole request raw if any item cannot be rewritten safely.
++        raw_audio_request = any(
++            item["type"] in {"audio_url", "input_audio"}
++            or (
++                item["type"] == "video_url"
++                and (req_data.get("mm_processor_kwargs") or {}).get("use_audio_in_video")
++            )
++            for item in mm_items
++        ) and any(
++            not item_meta.get(i) or any(not feature["metadata"] for feature in item_meta[i])
++            for i in range(len(mm_items))
++        )
++        rewritten = 0
++        transfer_items = []
++        idx = 0
++        new_messages = []
++        for msg in req_data.get("messages", []):
++            content = msg.get("content")
++            if not isinstance(content, list):
++                new_messages.append(msg)
+                 continue
+-            features = item_meta.get(idx, [])
+-            idx += 1
+-            item_uuid = item.get("uuid") or content_uuid(item)
+-            for feature in features:
+-                if transfer_id := feature.get("transfer_id"):
+-                    transfer_items.append(
+-                        {"mm_hash": feature["mm_hash"], "transfer_id": transfer_id}
+-                    )
+-            if raw_audio_request:
+-                new_content.append({**item, "uuid": item_uuid})
+-                continue
+-            # Whatever keys the encoder reported are the metadata its model
+-            # declared as needed to size the placeholder range; the proxy does
+-            # not need to know their names.
+-            # Downstream stacks per item; keep the existing per-item vector shape.
+-            if not features or any(not feature["metadata"] for feature in features):
+-                # Nothing to size the placeholder range with. A processor cache
+-                # hit is not a cause on its own: with the default `lru` type the
+-                # engine restores the item before the scheduler reports it. It
+-                # goes missing when the encode request failed, or under
+-                # `--mm-processor-cache-type shm`, where a hit replaces the item
+-                # with its shared-memory address and only the worker restores
+-                # it. Send the media so the decoder can derive the grid itself.
+-                new_content.append(item)
+-                continue
+-            metadata = {
+-                feature["modality"] + "_embeds": {
+-                    k: [x for v in values for x in (v if isinstance(v, list) else [v])]
+-                    for k, values in feature["metadata"].items()
++            new_content = []
++            for item in content:
++                if item.get("type") not in MM_TYPES:
++                    new_content.append(item)
++                    continue
++                features = item_meta.get(idx, [])
++                idx += 1
++                item_uuid = item.get("uuid") or content_uuid(item)
++                for feature in features:
++                    if transfer_id := feature.get("transfer_id"):
++                        transfer_items.append(
++                            {"mm_hash": feature["mm_hash"], "transfer_id": transfer_id}
++                        )
++                if raw_audio_request:
++                    new_content.append({**item, "uuid": item_uuid})
++                    continue
++                # Whatever keys the encoder reported are the metadata its model
++                # declared as needed to size the placeholder range; the proxy does
++                # not need to know their names.
++                # Downstream stacks per item; keep the existing per-item vector shape.
++                if not features or any(not feature["metadata"] for feature in features):
++                    # Nothing to size the placeholder range with. A processor cache
++                    # hit is not a cause on its own: with the default `lru` type the
++                    # engine restores the item before the scheduler reports it. It
++                    # goes missing when the encode request failed, or under
++                    # `--mm-processor-cache-type shm`, where a hit replaces the item
++                    # with its shared-memory address and only the worker restores
++                    # it. Send the media so the decoder can derive the grid itself.
++                    new_content.append(item)
++                    continue
++                metadata = {
++                    feature["modality"] + "_embeds": {
++                        k: [x for v in values for x in (v if isinstance(v, list) else [v])]
++                        for k, values in feature["metadata"].items()
++                    }
++                    for feature in features
+                 }
+-                for feature in features
+-            }
+-            new_content.append(
+-                {"type": EMBEDS_TYPES[item["type"]], **metadata, "uuid": item_uuid}
+-            )
+-            rewritten += 1
+-        new_messages.append({**msg, "content": new_content})
+-
+-    if not rewritten and not raw_audio_request:
+-        return req_data
+-    if rewritten:
+-        logger.info("Rewrote %d media item(s) as metadata references", rewritten)
+-    rewritten_request = {**req_data, "messages": new_messages}
+-    if transfer_items:
+-        ec_transfer_params = dict(req_data.get("ec_transfer_params") or {})
+-        ec_transfer_params["ec_items"] = transfer_items
+-        rewritten_request["ec_transfer_params"] = ec_transfer_params
+-    return rewritten_request
++                new_content.append(
++                    {"type": EMBEDS_TYPES[item["type"]], **metadata, "uuid": item_uuid}
++                )
++                rewritten += 1
++            new_messages.append({**msg, "content": new_content})
++
++        if not rewritten and not raw_audio_request:
++            return req_data
++        if rewritten:
++            logger.info("Rewrote %d media item(s) as metadata references", rewritten)
++        rewritten_request = {**req_data, "messages": new_messages}
++        if transfer_items:
++            ec_transfer_params = dict(req_data.get("ec_transfer_params") or {})
++            ec_transfer_params["ec_items"] = transfer_items
++            rewritten_request["ec_transfer_params"] = ec_transfer_params
++        return rewritten_request
++    return strict_rewrite(req_data, item_meta, _native_rewrite_for_decode)
+ 
+ 
+ def extract_mm_items(request_data: dict) -> list[dict]:
+@@ -1015,7 +1018,9 @@
+         req_data, e_urls, req_id, consumer_zmq
+     )
+     _t1 = time.perf_counter()
+-    prepared = req_data if NO_REWRITE else rewrite_for_decode(req_data, item_meta)
++    if NO_REWRITE:
++        raise ValueError("InternVL proposal forbids raw-media NO_REWRITE bypass")
++    prepared = rewrite_for_decode(req_data, item_meta)
+     if ec_params:
+         # A fresh body every time: `rewrite_for_decode` hands back `req_data`
+         # itself when it rewrote nothing, and this attempt's handles must not
