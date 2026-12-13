@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "kind": "calendar_renewal_resource_reconciliation_revision_scoped_independent_review",
+  "source_CPU_review_verdict": "PASS",
+  "dispatch_readiness": "INCONCLUSIVE",
+  "dispatch_prerequisite": "Fresh live accepted-job reconciliation and a renewed frozen complete prior ledger",
+  "actual_hardware_or_performance_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Read-only independent resource arithmetic/plan-boundary review. Reviewer authored some campaign helper and measurement code; this is not external hardware, financial-billing or performance certification.",
+  "reviewed_source_sha256": {
+    "private/e2-prior-ledger.json": "682574675166f9ca82e6ae57c325f604b1d68d8cd16312381ed9d6a8e67a6b2d",
+    "plan/authorization-renewal-20261213.json": "5d3631b2a6ae094a89a65bd018b877df40b0024ac41816b3ca34924c338465f0",
+    "private/e1-operator2/cancellation-reconciliation.json": "52d328c48504d419fa0e77964fd610df84e4cc3dd76658a9e24e3625bb4859c6",
+    "private/e1-calendar3/resource-reconciliation.json": "92820e001eb9bbfdebc161ac836afa5d64af13dfa659ef13cb4d2ae46e0a9693",
+    "private/e1-operator2/submission-receipt.json": "8c5bfe6ee056ae421c0a8c642733b95a4b4f360b2f757944799817f664eb4009",
+    "private/e1-calendar3/submission-receipt.json": "5474001cd5e3e1af71f9c3ca29899b903cd6b66635c4661d9ce0aa0aa0bb7806",
+    "plan/e2-run.json": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "plan/e3-run.json": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347",
+    "plan/e2-calendar2-run.json": "96c2fef4c4e43eb1647af3536bfa09e5166632054045d9f2314e17f5bcbc9876",
+    "plan/e3-calendar2-run.json": "49cb59f31370bac051e4832793f257bed6c39f51f9ca282887b1552d692874a5"
+  },
+  "unresolved_blockers": [],
+  "authorization": {
+    "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+    "renewal_artifact": "plan/authorization-renewal-20261213.json",
+    "hard_stop_UTC": "2026-12-16T10:00:00+00:00",
+    "hard_stop_HKT": "2026-12-16T18:00:00+08:00",
+    "max_simultaneous_H800": 4,
+    "cumulative_reserved_GPU_hours": 20,
+    "same_cumulative_grant_not_a_new20hours": true
+  },
+  "provided_complete_known_ledger": {
+    "documented_accepted_receipt_count": 2,
+    "all_documented_receipts_exactly_covered": true,
+    "all_rows_terminal": true,
+    "jobs": [
+      {
+        "job_id": 876992,
+        "state": "CANCELLED",
+        "allocated_GPUs": 0,
+        "elapsed_seconds": 0,
+        "allocated_GPU_seconds": 0,
+        "reserved_GPU_hours": 0.0,
+        "source_commit": "bb7118637a787a02d8e186139bd65fc520a5cdd8"
+      },
+      {
+        "job_id": 877007,
+        "state": "COMPLETED",
+        "allocated_GPUs": 4,
+        "elapsed_seconds": 2657,
+        "allocated_GPU_seconds": 10628,
+        "reserved_GPU_hours": 2.9522222222222223,
+        "source_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2"
+      }
+    ],
+    "prior_allocated_GPU_seconds": 10628,
+    "prior_reserved_GPU_hours": 2.9522222222222223,
+    "meaning": "Canceled while queued876992 contributes0; completed E1 contributes2657 wallseconds x4reservedGPUs. This includes startup/warm/measurement/idle/cleanup inside that allocation, not active-kernel time."
+  },
+  "renewed_plan_checks": {
+    "e2": {
+      "old_plan_sha256": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+      "renewed_plan_sha256": "96c2fef4c4e43eb1647af3536bfa09e5166632054045d9f2314e17f5bcbc9876",
+      "changed_keys_only": [
+        "authorization_amendment",
+        "hard_stop_utc",
+        "latest_full_job_start_utc"
+      ],
+      "all_other_scientific_runtime_budget_fields_equal": true,
+      "requested_seconds": 6000,
+      "GPUs": 4,
+      "maximum_reserved_GPU_hours": 6.666666666666667,
+      "adopted_latest_actual_start_UTC": "2026-12-16T06:00:00+00:00",
+      "adopted_latest_actual_start_HKT": "2026-12-16T14:00:00+08:00",
+      "draft_prior_ledger_state": "DRAFT_REQUIRES_ALL_EARLIER_TERMINAL_SACCT_BEFORE_FREEZE",
+      "prior_allocations_still_empty": true
+    },
+    "e3": {
+      "old_plan_sha256": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347",
+      "renewed_plan_sha256": "49cb59f31370bac051e4832793f257bed6c39f51f9ca282887b1552d692874a5",
+      "changed_keys_only": [
+        "authorization_amendment",
+        "hard_stop_utc",
+        "latest_full_job_start_utc"
+      ],
+      "all_other_scientific_runtime_budget_fields_equal": true,
+      "requested_seconds": 7440,
+      "GPUs": 4,
+      "maximum_reserved_GPU_hours": 8.266666666666667,
+      "adopted_latest_actual_start_UTC": "2026-12-16T07:56:00+00:00",
+      "adopted_latest_actual_start_HKT": "2026-12-16T15:56:00+08:00",
+      "draft_prior_ledger_state": "DRAFT_REQUIRES_ALL_EARLIER_TERMINAL_SACCT_BEFORE_FREEZE",
+      "prior_allocations_still_empty": true
+    }
+  },
+  "full_reservation_upper_bound": {
+    "E2_GPU_seconds": 24000,
+    "E3_GPU_seconds": 29760,
+    "both_new_reserved_GPU_hours": 14.933333333333334,
+    "including_all_prior_reserved_GPU_seconds": 64388,
+    "including_all_prior_reserved_GPU_hours": 17.885555555555555,
+    "remaining_if_both_full_caps_used_GPU_seconds": 7612,
+    "remaining_if_both_full_caps_used_GPU_hours": 2.1144444444444446,
+    "remaining_equivalent_wallseconds_at4GPUs": 1903,
+    "cost_policy": "All additional accepted failures, qualification, preemption, retries, allocation-held review waits and teardown count. Nothing is free merely because a model/measurement did not start."
+  },
+  "calendar_logic": {
+    "adopted_E2_latest_actual_start_UTC": "2026-12-16T06:00:00+00:00",
+    "E2_full_cap_end_UTC": "2026-12-16T07:40:00+00:00",
+    "adopted_E3_latest_actual_start_UTC": "2026-12-16T07:56:00+00:00",
+    "E3_full_cap_end_UTC": "2026-12-16T10:00:00+00:00",
+    "handoff_seconds": 960,
+    "mathematical_zero_gap_E2_then_E3_latest_UTC": "2026-12-16T06:16:00+00:00",
+    "mathematical_single_E2_latest_UTC": "2026-12-16T08:20:00+00:00",
+    "policy_note": "Actual E2 policy is the stricter06:00UTC, not the mathematical single-stage08:20UTC or zero-gap sequence06:16UTC. The16min gap is a calendar allowance, not reserved GPUh or a queue guarantee."
+  },
+  "known_answer_boundaries": [
+    {
+      "case": "e2_adopted_latest_exact",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "e2_adopted_latest_plus1second",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "case": "e3_adopted_latest_exact",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "e3_adopted_latest_plus1second",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "case": "conservative_handoff16minutes",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "full_both_stage_budget_fits_inclusive_of_prior",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "case": "cannot_reset_fully_consumed20GPUh",
+      "expected": false,
+      "observed": false
+    }
+  ],
+  "required_before_dispatch": [
+    "Parent must freshly reconcile all accepted campaign jobs with authoritative terminal Slurm records and durable receipts. This review checks the provided two-job snapshot, not a live scheduler search.",
+    "Freeze/publish the additive renewed snapshot and exact complete prior ledger before GPU admission; old immutable snapshots remain preserved. Both source plan files still carry a draft empty prior ledger for the builder to replace.",
+    "Use actual allocation Start, not submission time; exact full100min E2/124min E3 reservations and max4GPUs must satisfy the adopted latest and owner deadline.",
+    "Effective deadline remains min(scheduler End,Start+TimeLimit,owner hard stop), with existing watchdog/cleanup margins kept inside it. No scientific clock shortening, overlap, unbounded retry or automatic cap reset.",
+    "E3 freeze/admission waits for actual E2 and every earlier accepted job to be terminal; recompute actual cumulative GPU-seconds. Unknown/nonterminal usage is not treated as zero."
+  ],
+  "unchanged_science": [
+    "Calendar amendment and authorization locator only; model/runtime settings, inputs, seeds, request/generation policies, source/estimator/evaluator choices, clock/concurrency, counterbalanced orders and publication fences unchanged in the executable plans.",
+    "Original E2 source snapshot and old plans are preserved; this resource review neither reruns nor reclassifies any experiment."
+  ],
+  "limits": [
+    "No private absolute path, account, host or credential content is emitted. Only task-relative artifact labels, public source revisions and necessary scheduler job IDs are recorded.",
+    "No SSH/auth/profile/transport configuration, GPU, scheduler query, Git or publication operation; only this review artifact created.",
+    "Source/CPU PASS covers resource arithmetic and additive plan consistency. It is not a dispatch, actual runtime, hardware utilization, quality, SLO or performance PASS."
+  ]
+}

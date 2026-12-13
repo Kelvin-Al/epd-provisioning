@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "kind": "Issue7_E2_E3_calendar2_independent_operator_delta_review",
+  "source_CPU_review_verdict": "PASS",
+  "actual_dispatch_readiness": "INCONCLUSIVE",
+  "actual_runtime_scientific_verdict": "INCONCLUSIVE",
+  "unresolved_blockers": [],
+  "reviewed_source_sha256": {
+    "private/build_stage_bundle.py": "80bac29cf7b2a123f0cb4d5bc2aae301f852bd547a17f62e9d7a030db3cc8ea0",
+    "private/campaign_control.py": "c7e3d4c1d7d36d7284115e1130638a59ba2498d41c18c04ab6f8644c878012a2",
+    "private/freeze_exchange.py": "5a00bfa35a1ba96764e803c8345a98ffc01c639e42db788bcd95dfd1c8a06256",
+    "private/capture_closed.py": "60e23625d23586bb0fa9594f576a4d56b502e8525a2fd31846411ff49fb33f6d",
+    "private/project_results.py": "b156d4ca06fdf42d7fa9226f453e8fda088e3a254bc60ecea8805556faa8e0fc",
+    "private/remote_session.py": "b099014631ee76103f1196fd0581a93fc09165504b2eec185e61c04f351759c8",
+    "plan/e2-run.json": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "plan/e3-run.json": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347",
+    "plan/e2-calendar2-run.json": "96c2fef4c4e43eb1647af3536bfa09e5166632054045d9f2314e17f5bcbc9876",
+    "plan/e3-calendar2-run.json": "49cb59f31370bac051e4832793f257bed6c39f51f9ca282887b1552d692874a5",
+    "plan/authorization-renewal-20261213.json": "5d3631b2a6ae094a89a65bd018b877df40b0024ac41816b3ca34924c338465f0",
+    "validator/test_calendar_renewal_independent.py": "3444500f1fc6c8a1a2598210819c640d17e16fd8c5d6a46a05ee6d94ee8ed646",
+    "validator/calendar-renewal-resource-review.json": "ba4bbecdbd776ad8a3ef5d08933d6f71362d5f1e45f04b90749560743d100f7f",
+    "private/experiment-protocol-calendar-renewal-review/preserved-source-check.json": "1721894504ea6358ad6d9a777962892af634e60098d9ed0f755eb5355fe6f955",
+    "private/history/build_stage_bundle-before-calendar2.py": "18ef1c4c06e6ae44a1572cb863526a64bd9ca5f92e0b061eb7c49a3fccc55e58",
+    "private/history/campaign_control-before-calendar2.py": "0ed97c105b08c1369f2486a1998a3416808b467b484da767f226fc08745e612c",
+    "private/history/freeze_exchange-before-calendar2.py": "8f6d42e0f67d4252d78e3fe83c9e11025142d4693c550fa8af42f219d565ff4c",
+    "private/history/capture_closed-before-calendar2.py": "e1d9f9785989c692dd2ef230691efd8957444e9d811acd04e7974c325018c225",
+    "private/history/project_results-before-calendar2.py": "6d74cff1041ca35b704ad14b3730aa06f6625d14bc1ddcf458ff8e2984302d62"
+  },
+  "review_scope": "Read-only review of five parent-authored private operator deltas and additive calendar plans/amendment; new independent CPU fixture and this report only. No shared-source, prior frozen stage, input, forecast, evaluator or scientific-code edits.",
+  "calendar_and_resources": {
+    "hard_stop_UTC": "2026-12-16T10:00:00+00:00",
+    "hard_stop_Asia_Hong_Kong": "2026-12-16T18:00:00+08:00",
+    "max_simultaneous_H800": 4,
+    "cumulative_reserved_GPUh_cap": 20,
+    "E1_closed_declared_elapsed_seconds": 2657,
+    "E1_exact_charge_GPUh": 2.9522222222222223,
+    "E2_request_seconds": 6000,
+    "E2_latest_actual_start_UTC": "2026-12-16T06:00:00+00:00",
+    "E3_request_seconds": 7440,
+    "E3_latest_actual_start_UTC": "2026-12-16T07:56:00+00:00",
+    "combined_upper_bound_with_E1_GPUh": 17.885555555555555,
+    "unused_cap_if_both_full_GPUh": 2.1144444444444446,
+    "sequential_handoff_minutes_after_E2_full_cap_at_latest": 16,
+    "limit": "Sixteen-minute handoff is a scheduling allowance, not a guarantee of queue start or publication readiness. No scientific window or reservation is shortened."
+  },
+  "confirmed_delta": [
+    "Original plan/e2-run.json and e3-run.json remain exact bytes. New plans differ only hard_stop_utc, latest_full_job_start_utc, and authorization_amendment pointer; module, input/model/settings, clocks, orders, caps, estimators and gates unchanged.",
+    "Builder restricts ownership labels to scientific stage or stage-calendar2, requires exact same-label plan path and matching scientific module, retains full accepted-job ledger/review checks and adds the renewal review; creates fresh labelled output only. Synthetic real builds use temporary miniature ROOTs, never actual stage trees.",
+    "campaign_control adds only two explicit labels and correct E3-calendar2 9B cache selection. Remote/local/staging roots and intent/receipt names remain label-specific. Existing no-requeue, durable intent/no ambiguous retry, global accepted-receipt equality, terminal sacct cost, full cumulative reservation and latest-start checks are unchanged.",
+    "freeze_exchange maps only the scientific graph stage from ownership label to e2/e3; receipt identity, directory, Git blob paths, remote target and public ACK paths remain ownership-label specific. Existing FETCH and atomic no-overwrite ACK_BODY bytes unchanged.",
+    "capture_closed and project_results change only CLI label choices. Existing closure, safe extraction, hashing, redaction/public-projection behavior unchanged.",
+    "Existing remote.python exports TZ=UTC before the submission Python process, so the inherited sbatch environment retains UTC. Batch host/controller independently use frozen UTC hard stops and never extend effective end with scheduler tolerance.",
+    "New README hard-stop wording is generated from the actual plan rather than old06HK prose. Old source copies remain private/history/*-before-calendar2.py."
+  ],
+  "preserved_science": {
+    "old_E2_freeze_sha256": "9a5e9715ee276ba0c0d6396e3fb2443b0d9e8aa39f6c6020e0d37916097cdffb",
+    "old_E2_regular_file_count_rehashed": 870,
+    "old_E2_leaf_set_exact": true,
+    "current_scientific_Python_files_equal_old_E2": 31,
+    "seven_mandatory_scientific_reviews_current_source_hash_recheck": "PASS",
+    "applicable_existing_review_scopes": [
+      "Native hook/adapter/Pool source contracts and CPU2+30 partition",
+      "Fixed calibration/heldout and original30s drain/cleanup execution gates",
+      "Single-PD30s/[10,30) C64 primary/C32 sensitivity source protocol",
+      "Tail4 static inputs/CPU expected-token policies and no-result-selected reserve",
+      "Resource-lane/strong-baseline prospective forecast and publication fences",
+      "Heldout all12cell accounting, E3 fixed-lambda cap, complete-three-split oracle, unknown/zero handling"
+    ],
+    "limits": "These unchanged scientific source reviews remain applicable to exact bytes. They do not authenticate a new allocation or make old source-operator reviews automatically cover the five new operator SHAs. Fresh source/runtime/model/4H800/32CPU qualification is still mandatory."
+  },
+  "CPU_validation": {
+    "entry": "validator/test_calendar_renewal_independent.py",
+    "passed": 8,
+    "failed": 0,
+    "elapsed_seconds": 0.709,
+    "probes": [
+      "Exact plan-key delta and16min sequential allowance",
+      "Exact2657sec E1 debit; truncation and missing prior IDs rejected; both full caps within20",
+      "Actual-start late guard and effective hard-stop end",
+      "Two temporary miniature E2/E3 builds with new labels/scientific modules/old-stage sentinel retained/fresh-only",
+      "Wrong label, plan path, module or missing renewal review refused",
+      "Mock-only E3-calendar2 submit chooses9B cache and preserves owned target path",
+      "Synthetic forecast module mapping positive and wrong-owned-receipt/wrong-scientific-module negatives",
+      "Capture/projection choice-only exact source transform and unchanged FETCH/ACK bodies"
+    ],
+    "real_stage_builds": 0,
+    "real_transport_or_scheduler_calls": 0,
+    "actual_outcomes_read": false
+  },
+  "dispatch_prerequisites": [
+    "Parent must maintain all accepted receipt IDs and reconcile every earlier job terminal with exact authoritative cost before each stage. E3 must include actual new E2 cost, including startup, failure, idle and cleanup; never assume zero or reset to the two-row E1 ledger.",
+    "Current access reportedly expires13:00HK while test-only queue estimate may be Dec16. Before access expiry, parent should hold only its verified owned PENDING job when startup could occur without foreground publication readiness. Release only after fresh authenticated access and ability to deliver forecast public ACK within the unchanged180s gate; no automation or automatic retry is added.",
+    "Holding an accepted pending E2 does not make it terminal: do not bypass its accepted-job ledger dependency to submit overlapping E3. No max4 concurrency exception.",
+    "New stage labels need their own exact source publication, freeze/source-identity/submission receipt and future forecast/input ACK records. Do not reuse old expired-stage submission intent, ACK marker, or source commit as a new runtime approval.",
+    "Meaningful source review is not permission to publish numbers as PASS. Fresh hardware/runtime qualification, sealed captures, caller archive verification and actual evaluator evidence remain required."
+  ],
+  "linked_source_path_caveats": [
+    "Historical reviewed source labels and old plans remain immutable provenance, not current executable calendar. Active CODE/plan/protocol.json must be the renewed same-label plan with freshly reconciled ledger.",
+    "E3 expected9B cache/model identity must remain exact; ownership label must not be mistaken for scientific module by any future helper.",
+    "Current review pins ROOT-relative private operators and a private scratch source-check receipt; public scientific code need not contain those private transport operators. This source/CPU result is not a self-contained hardware or remote-publication certificate."
+  ],
+  "independence_disclosure": "Reviewer did not author these five operator/calendar amendments; participated in earlier harness/controller, E1/E2/E3 inputs, and some prior independent reviews. This is bounded operator-delta/CPU review, not external certification of the entire stack or actual grant ledger.",
+  "prohibitions_observed": [
+    "No SSH/auth/network/GPU/Git operations",
+    "No actual performance/capture outcome reads",
+    "No old PR, LaTeX, PDF or frozen E2/input/scientific source changes",
+    "No real stage bundle build/publication/submission; only temporary synthetic builds and mocks"
+  ]
+}

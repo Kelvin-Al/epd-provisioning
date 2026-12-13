@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "scope": "Independent bounded review of Pool9B empty-processor-default constructor delta, not fresh runtime qualification",
+  "source_CPU_review_verdict": "PASS",
+  "actual_runtime": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "reviewer_authorship": "Did not author this9B processor-default revision or its new tests. Authored parts of earlier pool/controller dependencies; review certifies only this explicit delta, not the entire stack.",
+  "reviewed_source_sha256": {
+    "patch/harness/pool.py": "a10a6b751181e1b858156d7823b02de8c43874437e6e69dc50c3f1d75bb37f20",
+    "validator/test_pool_contract.py": "3d1ecb8befb23ae77b3d1c05f95ee6ec58e4b866ac0035b260d5c4c4f2abd42e",
+    "e3/pool-processor-defaults-author-revision-v101.json": "bfeafa2b33814b00e64c2dd9e5c51f98e9d665409723e289df5482c8549188c8",
+    "frozen_E1_calendar3/patch/harness/pool.py": "f3bd9d5bd911c75038dc2ae1d320fc5e529e7870e08603d64443bde3912b60ae"
+  },
+  "tests": {
+    "independent_CPU_tests_passed": 15,
+    "skipped": 0,
+    "reported_seconds": 0.326,
+    "actual_processes": false,
+    "actual_GPU": false,
+    "actual_network": false,
+    "scope": "Launch/metrics/environment interactions stubbed; fake torch in environment case. No actual model or container behavior is established."
+  },
+  "checks": {
+    "one_constructor_guard_hunk_only": true,
+    "old_frozen_E1_remains_f3bd": true,
+    "explicit_positive_ordered_pixel_area_policy_preserved": true,
+    "empty_override_allowed_only_exact_Qwen_Qwen3_5_9B_repository": true,
+    "non9B_empty_override_rejected_by_tests": true,
+    "9B_default_override_is_literal_empty_object_not_inserted_3B_values": true,
+    "E1_8GiB_context8192_chunk512_explicit_policy_preserved": true,
+    "E2_8GiB_context16384_chunk512_explicit_policy_preserved": true,
+    "E3_autoKV_context32768_chunk4096_util_point85_commands_preserved": true,
+    "native_flags_role_logic_forward_and_membership_no_source_delta": true
+  },
+  "concrete_delta": "Existing MM predicate is factored into explicit_mm, OR model_default_mm=(model==Qwen/Qwen3.5-9B and mm=={}). KV/context/chunk/model-revision validation and the rest of Pool bytes/commands are unchanged.",
+  "remaining_blockers": [],
+  "limits": [
+    "The constructor permits the declared empty override but does not establish actual9B processor defaults/native V; model metadata and fresh runtime qualification remain required.",
+    "Repository equality is not independently a checkpoint pin; the existing immutable revision guard plus governing source/model manifest must bind c202 at execution.",
+    "Frozen E1 staging source was read-only and byte-verified; this update is only the unsealed live E2/E3 pool source."
+  ],
+  "operations": {
+    "remote": 0,
+    "GPU": 0,
+    "Git": 0,
+    "author_source_modified": false
+  }
+}

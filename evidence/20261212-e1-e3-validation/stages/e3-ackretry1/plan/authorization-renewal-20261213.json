@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "owner_authorized_calendar_renewal_before_E2_E3_GPU_work",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "owner_authorization_date_Asia_Hong_Kong": "2026-12-13",
+  "old_hard_stop_utc": "2026-12-12T22:00:00+00:00",
+  "new_hard_stop_utc": "2026-12-16T10:00:00+00:00",
+  "new_hard_stop_Asia_Hong_Kong": "2026-12-16T18:00:00+08:00",
+  "max_simultaneous_H800": 4,
+  "max_cumulative_reserved_gpu_hours": 20,
+  "prior_terminal_allocations": [
+    {
+      "job_id": 876992,
+      "state": "CANCELLED",
+      "gpu_count": 0,
+      "elapsed_seconds": 0,
+      "reserved_gpu_hours": 0.0,
+      "source_commit": "bb7118637a787a02d8e186139bd65fc520a5cdd8",
+      "reason": "Owner authorized calendar extension while still queued; preserve earlier source"
+    },
+    {
+      "job_id": 877007,
+      "state": "COMPLETED",
+      "gpu_count": 4,
+      "elapsed_seconds": 2657,
+      "reserved_gpu_hours": 2.9522222222222223,
+      "start_utc": "2026-12-12T16:18:21",
+      "end_utc": "2026-12-12T17:02:38",
+      "source_commit": "2d298e66622a0d049a6a41d8c0b9e30e1c20c9c2"
+    }
+  ],
+  "prior_reserved_gpu_hours": 2.9522222222222223,
+  "stage_requests": {
+    "e2": {
+      "seconds": 6000,
+      "maximum_reserved_gpu_hours": 6.666666666666667,
+      "latest_full_start_utc": "2026-12-16T06:00:00+00:00"
+    },
+    "e3": {
+      "seconds": 7440,
+      "maximum_reserved_gpu_hours": 8.266666666666667,
+      "latest_full_start_utc": "2026-12-16T07:56:00+00:00"
+    }
+  },
+  "combined_cumulative_reservation_upper_bound_gpu_hours": 17.885555555555555,
+  "remaining_after_both_caps_gpu_hours": 2.1144444444444446,
+  "E2_sequential_admission_note": "E2 latest start is conservatively 06:00UTC Dec16, leaving16min after its full100min cap before E3 latest07:56UTC. Further queue delay can still prevent E3. Do not shorten scientific windows or assume future charges.",
+  "E3_ledger_note": "Freeze and submit E3 only after all earlier accepted jobs, including new E2, are terminal and actual sacct costs reconciled. Its current plan remains a non-dispatchable draft.",
+  "charge_policy": "Same cumulative grant, including all earlier use and startup, idle, failure and cleanup. Maximum4 simultaneous H800. No overlapping stages, reset or unbounded retry.",
+  "unchanged_science": "All scientific module IDs, inputs, source, model/runtime settings, timing, counterbalanced orders, estimators, evaluators and forecast-before-heldout publication fences remain unchanged. Ownership labels only distinguish new immutable locations.",
+  "old_plan_sha256": {
+    "e2": "6ae8510ae524a6e95012019db6d09e6befd8a7c5b737b8b63a545c36b78f36ce",
+    "e3": "f7466139ce0621dc05b6b59e94a4068bcda1177c38e8466a804a9e10b65eb347"
+  },
+  "renewed_plan_sha256": {
+    "e2": "96c2fef4c4e43eb1647af3536bfa09e5166632054045d9f2314e17f5bcbc9876",
+    "e3": "49cb59f31370bac051e4832793f257bed6c39f51f9ca282887b1552d692874a5"
+  },
+  "preserved_E2_snapshot": {
+    "public_commit": "a74221b339e0cf9040c3dc1002f273de537026ad",
+    "freeze_sha256": "9a5e9715ee276ba0c0d6396e3fb2443b0d9e8aa39f6c6020e0d37916097cdffb"
+  },
+  "exclusions": "Old PRs, existing branches/evidence, manuscript, LaTeX and PDF untouched. No8GPU/E4/E5 work added.",
+  "scientific_verdict": "INCONCLUSIVE",
+  "new_E2_E3_GPU_state_at_amendment": "NOT_RUN_NOT_SUBMITTED"
+}

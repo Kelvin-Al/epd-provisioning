@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "review_verdict": "PASS",
+  "operational_code_CPU_clearance": "CLEAR_AT_RECORDED_SOURCE_BYTES",
+  "scientific_verdict": "INCONCLUSIVE",
+  "scope": "Independent source and synthetic CPU review of fixed e3-ackretry1 operator recovery only. Parent integration/run authority remains separate.",
+  "reviewer": "Codex subagent positive_calibration",
+  "independence": {
+    "guard_author": "experiment_protocol subagent",
+    "helper_author": "evidence_audit subagent",
+    "reviewer_authored_guard_or_helpers": false,
+    "reviewer_source_edits": 0,
+    "disclosure": "Reviewer previously authored a separate future model/interface and non-Qwen protocol, neither used by this retry. Reviewer identified contract gaps; the guard author implemented fixes. Reviewer wrote only independent tests/reports."
+  },
+  "blocking_findings": [],
+  "source_sha256": {
+    "private/live_e3_publication_guard.py": "61a6fa9b12747a4c216b33541beeec6eb82f9989355c9ab6a1842f3192dec60d",
+    "private/e3-publication-guard-tests/test_live_guard.py": "50535f23c3fb42318540d29987916aeb108cf0e2715700c34795ca160699e988",
+    "private/build_e3_ackretry_stage.py": "23a451d9e6633acfa6a6ee9bce18c3b32cc10b34c293692911f358385134a251",
+    "private/campaign_control_e3_ackretry.py": "45f6453a3b978b57df3eb0a6871f6b1bc3383cf5bf38bcc52ed913cedd55f7ec",
+    "private/freeze_exchange_e3_ackretry.py": "19c3df0bd9d0678f6118ecafcb542f1d61f4f7752dd27a1e5d3844b27c37c3b1",
+    "private/capture_closed_e3_ackretry.py": "c9318b36168780dd05743ba0d297d707baf09cfc496f39cfeed4edcbf89da427",
+    "private/project_results_e3_ackretry.py": "4bb879c69ebab829545576074923936318c1ec95d233f7cac349515682bb15aa",
+    "private/publish_forecast_e3_ackretry.py": "451e9bf8fdfbcaf47b1c15f36a651d869005d51e8c6ab5521bedde46dbc1fa1e",
+    "private/e3-ackretry-tests/test_retry_helpers.py": "d7c7b26ca47f29868f68feb062858347833d8b78507c69e22e9e17df4a9cb1cd",
+    "private/e3-ackretry-tests/README.md": "80202d94038ae9573f54931b9c3c5d572b9b856909b0d97d892b48ab1737495b",
+    "private/e3-ackretry-tests/author-validation.json": "3fafb06247c1e9dc75520e8776acfdb07e4fed02c6ab72cce92547ad2f7c2f22",
+    "private/build_repair_stage.py": "c23c854732ff4938b21e20056f2b65ca65c7976561b903d931132b40a307e45e",
+    "variants/e3-ackretry1/independent-review/test_guard_contract.py": "c354264541b103303e83b8c276ab0797df6aa6f14d10b9e433cad30dbb8e25a6",
+    "variants/e3-ackretry1/independent-review/test_helper_contract.py": "ede88e36c1f1ec69cc8792cdb989e89447aefcdd04ec4833723714dc2abb3997"
+  },
+  "unchanged_baseline_sha256": {
+    "private/campaign_control.py": "c7e3d4c1d7d36d7284115e1130638a59ba2498d41c18c04ab6f8644c878012a2",
+    "private/freeze_exchange.py": "5a00bfa35a1ba96764e803c8345a98ffc01c639e42db788bcd95dfd1c8a06256",
+    "private/capture_closed.py": "60e23625d23586bb0fa9594f576a4d56b502e8525a2fd31846411ff49fb33f6d",
+    "private/project_results.py": "b156d4ca06fdf42d7fa9226f453e8fda088e3a254bc60ecea8805556faa8e0fc",
+    "private/publish_forecast_only.py": "f92d917221e8214d4df85f978a11cb7386a7e9334aab7409f68bdbcca8d19779"
+  },
+  "resolved_findings": [
+    {"earlier_guard_sha256": "055b2a7f68ed82ebff0acb0d1a00c158ab0948057ad999b3b1ec104a4978871f", "finding": "Matching source/freeze/job fields alone did not require receipt/source identity corroboration.", "resolution": "check_status now requires source_identity_verified is exactly True; missing, false, integer and string substitutes reject."},
+    {"earlier_guard_sha256": "055b2a7f68ed82ebff0acb0d1a00c158ab0948057ad999b3b1ec104a4978871f", "finding": "A stale past scheduler ETA could hide insufficient remaining full-job authorization or latest-start/monitor coverage.", "resolution": "Earliest possible start is max(now,ETA); pending admission checks full allocation against authorization, scheduler, latest start and monitor window before an exact-owned pending hold."},
+    {"earlier_guard_sha256": "26f1e627343417ff51e4d1814009e388c4ec14572adab977799d645e5a00f151", "finding": "Initial publication verification could consume the monitor allowance after initial validation but before submit.", "evidence": "Independent 29s verification-delay counterexample initially failed; at final61a6 it stops before submit and the regression passes.", "resolution": "Full7440s plus60s monitor allowance is rechecked after initial verification, before submit."}
+  ],
+  "verified_contracts": [
+    "Fixed retry label/routes and scientific E3 mapping; original OLS and original scientific runtime/input/analysis bytes are not replaced by a new model.",
+    "Builder pins original inventory/core sources and reviewed path/accounting primitive; only prior-ledger/README/explicit retry provenance changes. Miniature clone tests preserve base and all science leaves.",
+    "All four terminal prior receipts/costs are required. Actual GPU-second arithmetic is retained; full7440s four-GPU request stays inside cumulative20GPUh and owner calendar. Current access expiry-minus60 imposes an additional earlier scheduler deadline.",
+    "9B cache branch includes the fixed new retry label; a missing explicit access deadline rejects before submission.",
+    "Guard acquires an exclusive durable writer lease and writes/fsyncs mutation intent before each submit/fetch/publish/ACK/hold. Mutations do not retry on ambiguity; only bounded read-only status retries are allowed.",
+    "Source/freeze/plan/job identity and source_identity_verified must match. Full authorization and monitor interval must fit; stale/future unsafe pending estimates can hold only the exact proven unallocated owned task, with no automatic release.",
+    "Both publication gates remain bounded by original marker+180s and conservative allocation/hard-stop remaining-clock arithmetic. No method, service, PD or fence extension is introduced.",
+    "Remote ACK checks source/receipt/allocation/intent, live owned RUNNING identity, expected awaiting phase, no host/controller closure, marker, forecast and dynamic inventory twice: before prepared write and before nonoverwriting atomic final link.",
+    "Independent phase-change, allocation mismatch and global-clock deadline tests leave no final ACK; expiration between preparation/link is also covered.",
+    "Scoped publisher diffs against the immutable previous parent, rejects the entire-index out-of-scope diff/deletions/unmerged/aliased entries, and byte-checks only exact changed/new selected blobs. Inherited parent objects are preserved by identity, without rereading the large old archive graph.",
+    "Original publication snapshot/index/HEAD/old-ref protections, shared publication state, explicit push destination and DCO remain. Prefix lookalikes and reparse leaves reject.",
+    "FETCH/privacy/source-graph validation remains exact apart from fixed E3 label mapping; closed-capture/projection sources restore exact baseline bytes when the one CLI-choice replacement is reversed.",
+    "Terminal and fail-closed outputs retain scientific_verdict INCONCLUSIVE. No code/CPU check becomes a scientific acceptance verdict."
+  ],
+  "CPU_checks": [
+    {"scope": "Independent guard contracts", "command": "python -B -X utf8 -m unittest test_guard_contract -v", "tests": 10, "skipped": 0, "exit_code": 0, "elapsed_seconds": 0.036},
+    {"scope": "Independent helper contracts", "command": "python -B -X utf8 -m unittest test_helper_contract -v", "tests": 6, "skipped": 0, "exit_code": 0, "elapsed_seconds": 0.062},
+    {"scope": "Guard author's pure callback suite independently rerun", "tests": 19, "skipped": 0, "exit_code": 0, "elapsed_seconds": 0.662, "isolation": "Only fixture HERE was rebound to the review's own temporary folder; source/test bytes unchanged"},
+    {"scope": "Helper author's miniature suite independently rerun", "tests": 14, "skipped": 0, "exit_code": 0, "elapsed_seconds": 0.464, "isolation": "Fixture HERE rebound inside reviewer directory; fake transport/Slurm/Git, synthetic mini-builds only"},
+    {"scope": "Independent tests lint", "command": "python -B -m ruff check test_guard_contract.py test_helper_contract.py", "exit_code": 0, "result": "All checks passed"}
+  ],
+  "environment": "CPU; Python3.14.6; standard library; all operational callbacks mocked",
+  "review_actions_not_taken": ["No actual campaign build/stage/submit/status/hold/cancel/ACK", "No GPU, remote transport, live authorization or live Slurm query", "No Git command or publication", "No guard/helper/original/campaign/non-Qwen source edit", "No raw calibration/heldout outcome used"],
+  "integration_limits": [
+    "CLEAR applies only to recorded code bytes and CPU contracts. Parent retains actual integration, source publication, stage and run approval authority.",
+    "Before real use parent must bind/recheck exact final helper/dependency/config pins, current normalized authorization record, authoritative terminal ledger, new source/freeze/plan/publication parent and sole-writer handoff.",
+    "The original878-leaf real campaign clone and actual ledger/access/remote state were not rebuilt or queried in this independent review. Builder/runtime checks still execute on real integration.",
+    "No network/publication timing or runtime success guarantee: fixed180s gates can still expire. Failure remains preserved and mutation is not automatically retried.",
+    "Original failed costs/calibration remain retained; retry is one uniform operational rerun, with no heldout-model selection/refit or scientific gate change.",
+    "A source/config/dependency change requires affected review refresh."
+  ]
+}

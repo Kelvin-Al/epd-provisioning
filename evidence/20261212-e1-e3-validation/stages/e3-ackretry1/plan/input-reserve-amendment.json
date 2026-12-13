@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "pre_E2_E3_calibration_request_reserve_amendment",
+  "governing_issue": "https://github.com/Kelvin-Al/epd-provisioning/issues/7",
+  "scope": "Only calibration closed-loop reserved request tails; no scientific clock, concurrency, input image/entity/body, fit, heldout schedule, resource grant or gain threshold changes.",
+  "reason": "The old actual 16384 slots over40 seconds allow only409.6 offers/second before finite-generator exhaustion. Prospectively increase the calibration reserve to65536 without using any E2/E3 outcome. This is not a throughput guarantee.",
+  "old_protocol_prose": "The8192 field in an earlier E2 prose draft was stale: its actual prepared tree already had16384. This amendment and the exact active input inventory supersede only that reserve count.",
+  "old_calibration_reserved_slots": 16384,
+  "new_calibration_reserved_slots": 65536,
+  "calibration_clock_seconds": 40,
+  "primary_interval_seconds": [5,35],
+  "old_prefix_bytes_preserved": true,
+  "E2_service_reserved_slots_unchanged": 16384,
+  "E3_dynamic_heldout_templates_unchanged": true,
+  "drain_note": "Executable CLI uses the same original30-second combined client/backend drain; historical recommended_drain_s fields do not extend or override it.",
+  "E1": "Already running unchanged; no E1 performance rate was used for this amendment, and E1 source/inputs are untouched.",
+  "E2": {
+    "source_tree": "e2/prepared-tail4",
+    "canonical_stage_tree": "e2/prepared",
+    "recipe": "e2/prepare_inputs_tail4.py",
+    "old_prepared_manifest_sha256": "fdc40ee115ee0bc48db05e01ff8e6798e06396366de96f7435d1d9a1b7947775",
+    "new_prepared_manifest_sha256": "db9dffead6e18f14b1af3fd121f82ad4ad1fdd19d4cde3f641283608307723b2",
+    "new_CPU_traffic_features_sha256": "14ef3948d2c822074743cfd790fc89a84e7f74667ad7dc810c7171f586478bce"
+  },
+  "E3": {
+    "source_tree": "e3/prepared-v3-tail4",
+    "canonical_stage_tree": "e3/prepared",
+    "recipe": "e3/prepare_inputs_tail4.py",
+    "old_prepared_manifest_sha256": "b71dcf3c91aed303a27322ffb975a8244ab9ee913b0d64f0ba683baabc26e551",
+    "new_prepared_manifest_sha256": "6af6241d76cbb4b503600bb4383b682392c0c6659be845f9155690a39276ea4f",
+    "new_CPU_traffic_features_sha256": "85bf91cc737c5108a95c2cabf94e8b7982bb115d54d852360bc583b922448c75"
+  },
+  "CPU_expected_token_entities": "Exactly identical733/1445 entity feature mappings. Only prepared_manifest_sha256 changed in the logs.",
+  "old_snapshots": "All original recipes, prepared trees, traffic logs and public snapshots remain unchanged; additions have separate source/CPU delta review.",
+  "future_rule": "No result-dependent tail growth, clock shortening, concurrency adjustment or favorable-case substitution.",
+  "scientific_verdict": "INCONCLUSIVE"
+}

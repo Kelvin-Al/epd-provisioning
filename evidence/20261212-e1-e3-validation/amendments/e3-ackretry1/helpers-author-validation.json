@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "kind": "fixed_E3_ACK_operator_retry_helpers_author_CPU_evidence",
+  "state": "FINAL_PAUSE_FOR_INDEPENDENT_REVIEW",
+  "source_CPU_author_verdict": "PASS",
+  "runtime_verdict": "INCONCLUSIVE",
+  "scientific_verdict": "INCONCLUSIVE",
+  "source_sha256": {
+    "private/build_e3_ackretry_stage.py": "23a451d9e6633acfa6a6ee9bce18c3b32cc10b34c293692911f358385134a251",
+    "private/campaign_control_e3_ackretry.py": "45f6453a3b978b57df3eb0a6871f6b1bc3383cf5bf38bcc52ed913cedd55f7ec",
+    "private/freeze_exchange_e3_ackretry.py": "19c3df0bd9d0678f6118ecafcb542f1d61f4f7752dd27a1e5d3844b27c37c3b1",
+    "private/capture_closed_e3_ackretry.py": "c9318b36168780dd05743ba0d297d707baf09cfc496f39cfeed4edcbf89da427",
+    "private/project_results_e3_ackretry.py": "4bb879c69ebab829545576074923936318c1ec95d233f7cac349515682bb15aa",
+    "private/publish_forecast_e3_ackretry.py": "451e9bf8fdfbcaf47b1c15f36a651d869005d51e8c6ab5521bedde46dbc1fa1e",
+    "private/e3-ackretry-tests/test_retry_helpers.py": "d7c7b26ca47f29868f68feb062858347833d8b78507c69e22e9e17df4a9cb1cd",
+    "private/e3-ackretry-tests/README.md": "80202d94038ae9573f54931b9c3c5d572b9b856909b0d97d892b48ab1737495b"
+  },
+  "unchanged_original_operator_sha256": {
+    "private/campaign_control.py": "c7e3d4c1d7d36d7284115e1130638a59ba2498d41c18c04ab6f8644c878012a2",
+    "private/freeze_exchange.py": "5a00bfa35a1ba96764e803c8345a98ffc01c639e42db788bcd95dfd1c8a06256",
+    "private/capture_closed.py": "60e23625d23586bb0fa9594f576a4d56b502e8525a2fd31846411ff49fb33f6d",
+    "private/project_results.py": "b156d4ca06fdf42d7fa9226f453e8fda088e3a254bc60ecea8805556faa8e0fc",
+    "private/publish_forecast_only.py": "f92d917221e8214d4df85f978a11cb7386a7e9334aab7409f68bdbcca8d19779"
+  },
+  "original_scientific_source": {
+    "public_commit": "4c23900c9bb8f5c859418c2a91dcb3064c6aa5c8",
+    "freeze_sha256": "867d732aacc8e4cc3329b7081437a7f2f15d489ac99f378cde7d95eccddfd95c",
+    "leaves": 878,
+    "actual_base_readonly_SHA_privacy_preflight": true
+  },
+  "CPU_tests": {
+    "count": 14,
+    "passed": 14,
+    "failed": 0,
+    "elapsed_seconds": 0.446,
+    "transport_Slurm_Git": "Mocked, no actual calls",
+    "actual_stage_builds": 0,
+    "actual_ledgers_read": 0
+  },
+  "fixed_protocol": {
+    "label": "e3-ackretry1",
+    "logical_module": "E3",
+    "request_seconds": 7440,
+    "GPU_count": 4,
+    "cumulative_reserved_GPUh_cap": 20,
+    "owner_latest_start_utc": "2026-12-16T07:56:00+00:00",
+    "owner_hard_stop_utc": "2026-12-16T10:00:00+00:00",
+    "publication_fence_seconds": 180,
+    "remaining_heldout_minimum_seconds": 3420,
+    "OLS_original": true,
+    "NNLS_enabled": false
+  },
+  "access_admission": "Verified fresh expiry-minus60s is passed by the independently reviewed guard; complete request must fit min(accessdeadline,ownerhardstop), which is also Slurm deadline. Private intent/receipt record both deadlines.",
+  "ACK_integrity": "Current awaiting phase, source/freeze/receipt/allocation/intent/marker, forecast/dynamic-inventory SHA and owned RUNNING state plus conservative deadline are rechecked before prepared write and before atomic final link. Controller/host closure or late ACK rejects; original180 fence not extended.",
+  "publication_integrity": "Exact two retry scopes only, read immutable previous parent, strict entire-index diff subset, no deletion, exact changed/new staged blob bytes only. Original source snapshot/index/HEAD/remote-oldrefs/branch state preserved; unpublished out-of-scope staging not included.",
+  "limits": [
+    "Author evidence only; independent review still required before the parent builds/stages/submits/publishes.",
+    "Local ledger is a parent-reconciled source, not independent live Slurm attestation. New actual source freeze/publications and guard access verification still required.",
+    "Code/CPU PASS is not runtime, model-quality, SLO, performance or scientific acceptance. Original operator-failed calibration and charges remain and are not imported as fresh calibration.",
+    "No new numeric scientific gates, clocks, model coefficients, native/runtime/input/analysis source or standard operator was changed."
+  ],
+  "actions_not_taken": [
+    "No actual bundle build/stage/submit/hold/cancel/status/ACK/capture/project/publication",
+    "No SSH/GPU/auth/Git or source-worktree/index/branch operations",
+    "No real terminal-ledger, access-record, failed archive, raw calibration or heldout outcome read",
+    "No old scientific source,878 original leaves, previous operators, E2-repair builder or non-Qwen proposal modifications"
+  ],
+  "actual_retry_destination_exists": false
+}

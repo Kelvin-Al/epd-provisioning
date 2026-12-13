@@ -1,0 +1,52 @@
+{
+  "CPU_tests": {
+    "actual_helper_Git_SSH_auth_Slurm_GPU_calls": 0,
+    "command": "python -B -X utf8 private/e3-publication-guard-tests/test_live_guard.py",
+    "failed": 0,
+    "passed": 19,
+    "seconds": 0.656,
+    "tests": 19
+  },
+  "actual_operator_runtime_scientific_verdict": "INCONCLUSIVE",
+  "author_relationship": "Author of this guard/tests and previous related harness/input slices; this is author evidence and awaits the model-agent independent review.",
+  "final_monitor_recheck_correction": {
+    "counterexample": "Initial Git verification consumes29s after a tight initial monitoring fit; prevent submit unless full7440+60 still fits immediately before callback.",
+    "history": "private/e3-publication-guard-tests/history/before-final-monitor-recheck",
+    "old_source_sha256": "26f1e627343417ff51e4d1814009e388c4ec14572adab977799d645e5a00f151",
+    "scientific_sources_changed": false
+  },
+  "independent_review_correction": {
+    "additional_monitor_hardening": "Full7440+60 monitoring allowance must fit guard deadline both at submit and pending; actual scheduler deadline also checked.",
+    "findings": [
+      "Require actual source_identity_verified true, not matching strings alone.",
+      "Use max(now,ETA) so a stale early ETA cannot hide exhausted complete-job access."
+    ],
+    "history": "private/e3-publication-guard-tests/history/before-identity-and-stale-ETA-guards",
+    "old_source_sha256": "055b2a7f68ed82ebff0acb0d1a00c158ab0948057ad999b3b1ec104a4978871f",
+    "scientific_sources_changed": false
+  },
+  "kind": "E3_ackretry1_live_publication_guard_author_CPU_validation",
+  "remaining_prerequisites": [
+    "Independent source/CPU review of guard and all new helper copies.",
+    "Parent exact source publication/config/auth/plan/receipt and actual terminal cumulative ledger proof.",
+    "Parent sole actual execution under the accepted grant; no actual guard or helper has run in this author task."
+  ],
+  "schema_version": 1,
+  "scope": [
+    "Fixed new e3-ackretry1 only; no scientific source, estimator, rate, clock, forecast or gate edit.",
+    "New externally verified auth record is SHA-bound; full7440s plus60access allowance must fit before submit; source control helper independently verifies actual accepted receipts/sacct and sets stricter scheduler deadline.",
+    "Two scoped immutable publication/atomicACK callbacks are autonomous once parent runs the guard; no attention-dependent human handoff between them.",
+    "Durable exclusive Git-writer lease and pre-mutation intents, no mutation retry or automatic resubmission/release/cancel/renewal.",
+    "Conservative local original180 fence and remote-helper prewrite/prelink liveness/source/deadline gate required.",
+    "Parent provides final reviewed helper/source/plan/publication config; author ran only deterministic callback mocks."
+  ],
+  "source_CPU_author_verdict": "PASS",
+  "source_sha256": {
+    "private/e3-publication-guard-tests/README.md": "991415551bd56ce31248a4124933db1515d294a5f758f6eaa34c49610dca0e08",
+    "private/e3-publication-guard-tests/config-template.json": "19b433c3cf27a039dca997c18b3e6aed0291b6c7e1ef693021fe88f9036f30d2",
+    "private/e3-publication-guard-tests/test_live_guard.py": "50535f23c3fb42318540d29987916aeb108cf0e2715700c34795ca160699e988",
+    "private/live_e3_publication_guard.py": "61a6fa9b12747a4c216b33541beeec6eb82f9989355c9ab6a1842f3192dec60d"
+  },
+  "state": "PAUSED_FOR_INDEPENDENT_REVIEW",
+  "unresolved_scientific_claims": "No runtime, service, quality or gain PASS from this preparation."
+}
