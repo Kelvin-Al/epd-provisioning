@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "rev": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+  "audit_verdict": "PASS",
+  "scope": "Static custom-code/config review for local, pinned offline load only. No runtime qualification or claim of model quality.",
+  "reviewed_files": [
+    {
+      "file": "generation_config.json",
+      "sha256": "eac5a6b0dff266d8ce2fcf6c05880d7ff71087ca273d1fafd6fd2f53b2565d2e",
+      "bytes": 115
+    },
+    {
+      "file": "added_tokens.json",
+      "sha256": "df59e170102f8d19d3e186cc91c81006c9822ea9fe8ce2b68e7be77195c01db3",
+      "bytes": 179
+    },
+    {
+      "file": "preprocessor_config.json",
+      "sha256": "0658115064c561026539aeeead9ed3b1a8e0cc90967df8c142849199f955d2b4",
+      "bytes": 287
+    },
+    {
+      "file": "special_tokens_map.json",
+      "sha256": "8cb729e6fd4c29e8c5be65cb51128735cea0ab56606a186cf8cbb30123c72eae",
+      "bytes": 844
+    },
+    {
+      "file": "tokenizer_config.json",
+      "sha256": "a3c739bcdfbb942f972160124327121b8d11c609c1355e05ed9b5ce8d1b5b67a",
+      "bytes": 4006
+    },
+    {
+      "file": "config.json",
+      "sha256": "923cb73535303a6c439c3c139dc12f1b7bddd6643dee8ddf63d0d56368d5e8d5",
+      "bytes": 4052
+    },
+    {
+      "file": "configuration_internvl_chat.py",
+      "sha256": "20bd8ddcf5c51f9fded0e3191db2bc00a7012fd3f7912dea4277fa24f17b6e32",
+      "bytes": 4088
+    },
+    {
+      "file": "configuration_intern_vit.py",
+      "sha256": "22dd687a5f142985407675fc6b1dc688c2ded93e54192543ecf28ef495a6efa8",
+      "bytes": 5548
+    },
+    {
+      "file": "configuration_internlm2.py",
+      "sha256": "9f9e14d64be7b81068e8421fd27e1c466b3fb6aeb67725ca328e56083c3f7a60",
+      "bytes": 7005
+    },
+    {
+      "file": "tokenization_internlm2_fast.py",
+      "sha256": "b6dc75cb1a276a897190a003b97a65b13b68b948d64646df67e7f18392dfbb34",
+      "bytes": 7788
+    },
+    {
+      "file": "tokenization_internlm2.py",
+      "sha256": "e548dc777a1def2f5339cfe12de8da2d12500d664e3dafa5c585c407e4b806fa",
+      "bytes": 8791
+    },
+    {
+      "file": "conversation.py",
+      "sha256": "b1b9f280e9cb9211e519e2b8071002b57cc742aadb2f49b05fa674ee3c7d83ee",
+      "bytes": 15309
+    },
+    {
+      "file": "modeling_internvl_chat.py",
+      "sha256": "1915c32d984aed6750e911884ad59f92504f73b799c7443121c67b9cb21fe347",
+      "bytes": 15988
+    },
+    {
+      "file": "modeling_intern_vit.py",
+      "sha256": "1978e330ea5533dda4d1379096aded271fc741347fc48cb4924846b56a2a6a4b",
+      "bytes": 18106
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "sha256": "9110700a238c972daba84e094fa2c79c1a7ab7595df7912f30bd5f08120e226b",
+      "bytes": 51167
+    },
+    {
+      "file": "modeling_internlm2.py",
+      "sha256": "c014d933c6afdf7414791c1859c692ca4b49c925688bcc00fbd1658ef75fb0ba",
+      "bytes": 61208
+    }
+  ],
+  "allow_trust_remote_code": true,
+  "unresolved_blockers": [],
+  "observations": [
+    "AutoTokenizer maps to the slow InternLM2 SentencePiece tokenizer. Its vocabulary export methods perform local saves and are not invoked by this probe.",
+    "AutoConfig resolves through the pinned local configuration modules. AutoModel maps to the InternVL chat model. Use native vLLM for serving.",
+    "Inspected imports, module-level operations, config dispatch, local I/O and execution-sensitive operations. No unpinned download, shell execution, or network call observed in these model sources. No model code was run during this review.",
+    "The 4-shard index agrees with the independently downloaded repository inventory. Verify all bytes before runtime. Use task-owned writable modules cache and read-only model path."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "execution": "failed",
+  "config_id": "iv1e1pd",
+  "workload_id": "InternVL-stage0",
+  "deployment_id": "deployment",
+  "encoders": 1,
+  "pd": 1,
+  "media_pool_per_encoder": 4,
+  "encoder_max_seqs": 1,
+  "mode": "on",
+  "role_modes": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "native_profile_roles": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "pd_gpu_memory_utilization": 0.85,
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      114,
+      115,
+      118,
+      119,
+      120,
+      121,
+      124,
+      125
+    ],
+    "client_logical_ids": [
+      124,
+      125
+    ],
+    "server_logical_ids": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      114,
+      115,
+      118,
+      119,
+      120,
+      121
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "started_mono_ns": 2199165052274502,
+  "calibration_only": true,
+  "error_category": "RuntimeError",
+  "children_reaped": true,
+  "allocated_gpus_idle": true,
+  "gpu_idle_observations": [
+    {
+      "time_ns": 2199198596044979,
+      "returncode": 0,
+      "process_count": 0
+    }
+  ],
+  "ec_directory_removed": true,
+  "finished_mono_ns": 2199198713262283,
+  "cleanup_deadline_mono_s": 2199258.167203975,
+  "cleanup_deadline_reached": false,
+  "metrics_collector_stopped": true
+}
