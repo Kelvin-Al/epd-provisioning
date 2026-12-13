@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "kind": "conditional_InternVL_fourGPU_runtime_author_CPU_validation",
+  "generated_utc": "2026-12-13T09:42:44.446549+00:00",
+  "state": "PAUSED_FOR_INDEPENDENT_REVIEW",
+  "source_CPU_author_verdict": "PASS",
+  "actual_runtime_and_scientific_verdict": "INCONCLUSIVE",
+  "tests": {
+    "command": "python -B -X utf8 test_runtime.py",
+    "CPU_test_count": 12,
+    "passed": 12,
+    "last_runtime_seconds": 0.496,
+    "Python": "3.14.6",
+    "model_GPU_or_custom_model_code_execution": false,
+    "scope": "Actual guarded source derivation/compile plus synthetic opaque metadata/process-less shape/wire/closure fixtures, not actual model results"
+  },
+  "checks": [
+    "All3fourGPUlayouts32CPU2+30,B1/media4/native-default model/context8192/autoKV.85",
+    "Actualworker scheduler cap event once/PID and E1/PD128 failclosed",
+    "Actual T13 input rows and projected shape mean1originalimage, with poisoned GPU-value reader to reject any cpu/tolist access",
+    "Cache tensor shape/dtype events use hostmetadata only; no added per-request byteSHA/header/copy",
+    "Strict PD API metadata on every call; startup unbounddummy allowed but ready PDvision blocked before extraction",
+    "Guarded actual source adapter/save/load hooks and exact native source",
+    "Six closed probe witnesses/controller+cleanup/report SHA required; failures block newservers",
+    "Sourceinventory mutations/extra files failclosed",
+    "Oldclientd153 exact; actualoldclient/wire SHA fixture coupling with model/Qwen override/unreachableT2 negatives",
+    "AllPython sources compile; probe attestation CLI help passes"
+  ],
+  "interfaces": {
+    "destination": "CODE/runtime",
+    "call": "runtime_api.install_and_qualify(root,code,plan,stop_epoch)",
+    "result": "root/qualification/runtime.json plusreturnedrecord_sha256; expected_native_model_source_sha256 retained",
+    "pool_code_root": "code/runtime",
+    "required_plan_runtime_pins": [
+      "package_manifest_sha256",
+      "model_manifest_sha256",
+      "model_review_sha256",
+      "probe_attestation_sha256"
+    ],
+    "required_central_files": [
+      "plan/iv25-model-manifest.json",
+      "plan/iv25-static-review.json",
+      "plan/probe-audit.json",
+      "plan/probe-controller-final.json",
+      "plan/probe-deployment-status.json",
+      "plan/iv25-probe-pass.json"
+    ],
+    "cold_and_native_fields": "README describes unchanged ec_miss/hit/resident/cache events plus actual nativeT/V/FID, actualECshape and strictPD request declarations",
+    "no_stage_scheduler_or_arrival_or_grant_reset": true
+  },
+  "latency_path_scope": "No new Tensor.cpu/item/tolist, full embedding SHA or header read per request; actual hostTensor.shape/dtype only. Original EC transfer CPUcopy/save/load and existing light stat/counters remain. Module/source hashes once per PID; optional retainedseed/calibration hashes separate.",
+  "source_parents": {
+    "kind": "four_GPU_InternVL_runtime_derivation",
+    "probe_freeze_sha256": "a4a4579fe1579fb3ed458b1b7a96dab550838b7b6685d14babb2b8a1bd990648",
+    "probe_package_manifest_sha256": "12e5cfdc801679a97990f27ca72a8f663d2b3ea4426ebfe1834d8eba86abfa7d",
+    "E3_freeze_sha256": "adc276c6ddc27f2afb0001b8ce3884c4b31008e193ec0844285f68f136ac2fb7",
+    "native_model_source_sha256": "a0593a5ac704d6cdbbfbd7ca4ba954581f8aa3f058e3d3296abcac599a91d219",
+    "hook_source_sha256": "e42e3c1d2722f09bc3a6e46fbb0d7ec9777c6b8818cb60b92445d0d8e969753a",
+    "pool_source_sha256": "c7369f12306a491087123a4607f73ba8a9d1ea72dae8c99f41bdfc405f5acc3b",
+    "old_client_source_sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+    "scientific_verdict": "INCONCLUSIVE"
+  },
+  "actual_probe_or_heldout_outcomes_read": false,
+  "no_remote_GPU_Git_network_publication": true,
+  "old_frozen_sources_modified": false,
+  "remaining_actual_qualification": [
+    "ClosedprobePASS prerequisite not inspected/claimed in this CPU task",
+    "FreshfourH800/modeltokenizer/module/source/runtime environment",
+    "Perrequest actualnative/metadata/cache/usage/cold/PDnovision closure",
+    "Actual multiE CPU/resource transfer,clock/queue/drain/cleanup and scientific claims remain central frozenvalidator responsibilities"
+  ],
+  "source_sha256": {
+    "runtime_api.py": {
+      "sha256": "8718d15fe8229ac1a5f381d75244b669facc59ab2b238efa01cd429acaa022bb",
+      "bytes": 8021
+    },
+    "probe_attestation.py": {
+      "sha256": "b06fb5321dd7712fbe8d82084c5c5352b217636226a9031f5437ac3a2283a37c",
+      "bytes": 3423
+    },
+    "derive_runtime.py": {
+      "sha256": "5343fb9ed2dc0dd809ca7d8954fb6e278a4c802b8eb5e5bdc58f9b4bfbcfd5b5",
+      "bytes": 7557
+    },
+    "hook_extension.py": {
+      "sha256": "688bfe7d648318313290bbddc2544d08cd7f7a4477ea758a5a4708b91c4457c8",
+      "bytes": 5398
+    },
+    "test_runtime.py": {
+      "sha256": "24bedd98f3c6ca00968a8a647eca32a130ce690fee9d7ab2d5e800d9cee997b8",
+      "bytes": 12798
+    },
+    "model_verify.py": {
+      "sha256": "5dd641165aebcf896165e1c0ea56b04ee746dbc816f07343a2166997ea482ee6",
+      "bytes": 2574
+    },
+    "check_modules.py": {
+      "sha256": "de8d4a8cef0cb37b3c5891283197269f73f10942a38a52cbb41337afb3551d0a",
+      "bytes": 1775
+    },
+    "freeze_package.py": {
+      "sha256": "36879667597a42927a230f6af0b2aff56de56616af69c6b582dd1eb7ac22e3ad",
+      "bytes": 876
+    },
+    "README.md": {
+      "sha256": "9e591005ad1970f1515810b3c8f9d27bb0677447f5a349b2fd30900f27a4fdc7",
+      "bytes": 9640
+    },
+    "derivation.json": {
+      "sha256": "1aa3c320f3ece37032e09d69b0e38012d3b020ffb668bf6a3063057077290f2b",
+      "bytes": 761
+    },
+    "harness/runtime_adapter.py": {
+      "sha256": "77af35fc0a68aa2f8a907e2eb2a1bb9a875e6eff2a6fa1544410ca10a2770c3b",
+      "bytes": 3571
+    },
+    "harness/runtime_hook.py": {
+      "sha256": "e42e3c1d2722f09bc3a6e46fbb0d7ec9777c6b8818cb60b92445d0d8e969753a",
+      "bytes": 32650
+    },
+    "harness/pool.py": {
+      "sha256": "c7369f12306a491087123a4607f73ba8a9d1ea72dae8c99f41bdfc405f5acc3b",
+      "bytes": 33606
+    },
+    "harness/native_internvl.py": {
+      "sha256": "a0593a5ac704d6cdbbfbd7ca4ba954581f8aa3f058e3d3296abcac599a91d219",
+      "bytes": 42486
+    },
+    "harness/input_validation.py": {
+      "sha256": "b0d28ee44888134c64789a4857223f19d195a233f1946d4ab71f3580a809341a",
+      "bytes": 1838
+    },
+    "harness/iv_contracts.py": {
+      "sha256": "751746a2335d0984af414da1991c3718b0912c8cd3470c7518e77255907eb66a",
+      "bytes": 1014
+    },
+    "harness/client_v2.py": {
+      "sha256": "d1538ea1427e013c46b7c93abcae5a7e38ee4005b8ecb98cae68f21a6f91d6c4",
+      "bytes": 20475
+    },
+    "harness/wire_v2.py": {
+      "sha256": "7a39d316fa86b862ecfd84bb92853480da4be2b30d28638dc84fe132f1ae4f02",
+      "bytes": 1270
+    }
+  }
+}

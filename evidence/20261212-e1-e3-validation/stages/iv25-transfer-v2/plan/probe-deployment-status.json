@@ -1,0 +1,102 @@
+{
+  "execution": "completed",
+  "config_id": "iv1e1pd",
+  "workload_id": "InternVL-stage0",
+  "deployment_id": "deployment",
+  "encoders": 1,
+  "pd": 1,
+  "media_pool_per_encoder": 4,
+  "encoder_max_seqs": 1,
+  "mode": "on",
+  "role_modes": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "native_profile_roles": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "pd_gpu_memory_utilization": 0.85,
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      56,
+      57,
+      58,
+      59,
+      65,
+      66,
+      67,
+      68,
+      168,
+      169,
+      170,
+      171,
+      177,
+      178,
+      179,
+      180
+    ],
+    "client_logical_ids": [
+      179,
+      180
+    ],
+    "server_logical_ids": [
+      56,
+      57,
+      58,
+      59,
+      65,
+      66,
+      67,
+      68,
+      168,
+      169,
+      170,
+      171,
+      177,
+      178
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "started_mono_ns": 1162485363465079,
+  "calibration_only": true,
+  "roles": [
+    {
+      "role": "encoder",
+      "instance": 1,
+      "port": 27809,
+      "config_sha256": "6266cb92a5de22ab154e1a8a10f77e8242445e24eb74032dafe1357dac3a2bbe",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-1.json",
+      "server_command_sha256": "87adee04b4e927d3095810bec51a9338c282a03ce94cb29b9bcc7aff2e23b61f"
+    },
+    {
+      "role": "pd",
+      "instance": 1,
+      "port": 27810,
+      "config_sha256": "4acc7155ce9cac158aaeb16acb16c39192cf479e61c2582f622daf8f74792c78",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-1.json",
+      "server_command_sha256": "73b287521cba34b8fd456b1ef93b13637a36b053f70655ffd7841fa843959a03"
+    }
+  ],
+  "ready_mono_ns": 1162548526187204,
+  "deployment_config_sha256": "5bb7b44103e1520cff2d9cbf1ed68fb14503b44e082c83dd384dca6a1e3bd353",
+  "error_category": null,
+  "children_reaped": true,
+  "allocated_gpus_idle": true,
+  "gpu_idle_observations": [
+    {
+      "time_ns": 1162554680619286,
+      "returncode": 0,
+      "process_count": 0
+    }
+  ],
+  "ec_directory_removed": true,
+  "finished_mono_ns": 1162554796610902,
+  "cleanup_deadline_mono_s": 1162613.713070766,
+  "cleanup_deadline_reached": false,
+  "metrics_collector_stopped": true
+}
