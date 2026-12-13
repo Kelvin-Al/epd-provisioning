@@ -1,0 +1,96 @@
+{
+  "execution": "starting",
+  "config_id": "iv1e1pd",
+  "workload_id": "InternVL-stage0",
+  "deployment_id": "deployment",
+  "encoders": 1,
+  "pd": 1,
+  "media_pool_per_encoder": 4,
+  "encoder_max_seqs": 1,
+  "mode": "on",
+  "role_modes": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "native_profile_roles": {
+    "encoder": "on",
+    "pd": "off"
+  },
+  "pd_gpu_memory_utilization": 0.85,
+  "cpu_policy": {
+    "allocated_logical_ids": [
+      56,
+      57,
+      58,
+      59,
+      65,
+      66,
+      67,
+      68,
+      168,
+      169,
+      170,
+      171,
+      177,
+      178,
+      179,
+      180
+    ],
+    "client_logical_ids": [
+      179,
+      180
+    ],
+    "server_logical_ids": [
+      56,
+      57,
+      58,
+      59,
+      65,
+      66,
+      67,
+      68,
+      168,
+      169,
+      170,
+      171,
+      177,
+      178
+    ],
+    "scope": "Logical affinity partition, not exclusive physical cores"
+  },
+  "started_mono_ns": 1162485363465079,
+  "calibration_only": true,
+  "roles": [
+    {
+      "role": "encoder",
+      "instance": 1,
+      "port": 27809,
+      "config_sha256": "6266cb92a5de22ab154e1a8a10f77e8242445e24eb74032dafe1357dac3a2bbe",
+      "mode": "on",
+      "native_profile_enabled": true,
+      "config_file": "configs/encoder-1.json",
+      "server_command_sha256": "87adee04b4e927d3095810bec51a9338c282a03ce94cb29b9bcc7aff2e23b61f"
+    },
+    {
+      "role": "pd",
+      "instance": 1,
+      "port": 27810,
+      "config_sha256": "4acc7155ce9cac158aaeb16acb16c39192cf479e61c2582f622daf8f74792c78",
+      "mode": "off",
+      "native_profile_enabled": false,
+      "config_file": "configs/pd-1.json",
+      "server_command_sha256": "73b287521cba34b8fd456b1ef93b13637a36b053f70655ffd7841fa843959a03"
+    }
+  ],
+  "settings": {
+    "model": "OpenGVLab/InternVL2_5-8B",
+    "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+    "kv_bytes": null,
+    "chunk_tokens": 4096,
+    "max_model_len": 8192,
+    "mm_processor_kwargs": {},
+    "pd_gpu_memory_utilization": 0.85
+  },
+  "proxy_source_sha256": "def70970d6842c77eaaa31022482fb0cbd066696d3a44b280eaa4b59c72f3e76",
+  "adapted_proxy_sha256": "a55fdd74fd9bcf8328671c4dc3e4fe1e1f181bb974defc8f357cb9b25a5ed643"
+}
